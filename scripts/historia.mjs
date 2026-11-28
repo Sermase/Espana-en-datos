@@ -14,7 +14,8 @@ async function sparql(q) {
     try {
       const r = await fetch('https://query.wikidata.org/sparql', { method: 'POST', headers: { ...UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'format=json&query=' + encodeURIComponent(q), signal: AbortSignal.timeout(120000) })
       if (!r.ok) throw new Error('HTTP ' + r.status)
-      return (await r.json()).results.bindings
+      const t = (await r.text()).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, ' ')
+      return JSON.parse(t).results.bindings
     } catch (e) { if (i === 3) throw e; await new Promise(s => setTimeout(s, 8000 * (i + 1))) }
   }
 }
@@ -23,17 +24,22 @@ const v = (b, k) => b[k]?.value
 
 // Yacimientos: instancias de «yacimiento arqueológico» (o subclases: cueva con arte, castro, dolmen, poblado…) en España con coordenadas.
 // Además, los sitios con periodo o cultura prehistórica aunque su clase sea otra (cuevas, abrigos, menhires).
+// Una fila por sitio: las etiquetas se juntan con GROUP_CONCAT para que no se multipliquen las filas.
 const CUERPO = `
-  ?s wdt:P17 wd:Q29 ; wdt:P625 ?coord .
-  OPTIONAL { ?s wdt:P31 ?tipo }
-  OPTIONAL { ?s wdt:P2348 ?per }
-  OPTIONAL { ?s wdt:P2596 ?cul }
-  OPTIONAL { ?s wdt:P1435 ?prot }
+  ?s wdt:P17 wd:Q29 .
+  ?s wdt:P625 ?coord .
+  OPTIONAL { ?s wdt:P31 ?tipo . ?tipo rdfs:label ?tipoL . FILTER(LANG(?tipoL) = "es") }
+  OPTIONAL { ?s wdt:P2348 ?per . ?per rdfs:label ?perL . FILTER(LANG(?perL) = "es") }
+  OPTIONAL { ?s wdt:P2596 ?cul . ?cul rdfs:label ?culL . FILTER(LANG(?culL) IN ("es", "en")) }
+  OPTIONAL { ?s wdt:P1435 ?prot . ?prot rdfs:label ?protL . FILTER(LANG(?protL) = "es") }
   OPTIONAL { ?s wdt:P571 ?ini }
   OPTIONAL { ?art schema:about ?s ; schema:isPartOf <https://es.wikipedia.org/> }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en,ca,gl,eu". }
-}`
-const SEL = 'SELECT ?s ?sLabel ?coord ?tipoLabel ?perLabel ?culLabel ?protLabel ?art ?ini WHERE {'
+  OPTIONAL { ?s rdfs:label ?es . FILTER(LANG(?es) = "es") }
+  OPTIONAL { ?s rdfs:label ?en . FILTER(LANG(?en) = "en") }
+} GROUP BY ?s`
+const SEL = `SELECT ?s (SAMPLE(?coord) AS ?coord) (SAMPLE(COALESCE(?es, ?en)) AS ?sLabel) (GROUP_CONCAT(DISTINCT ?tipoL; separator="|") AS ?tipoLabel)
+  (GROUP_CONCAT(DISTINCT ?perL; separator="|") AS ?perLabel) (GROUP_CONCAT(DISTINCT ?culL; separator="|") AS ?culLabel)
+  (GROUP_CONCAT(DISTINCT ?protL; separator="|") AS ?protLabel) (SAMPLE(?art) AS ?art) (MIN(?ini) AS ?ini) WHERE {`
 // 1) todo lo que Wikidata clasifica como yacimiento arqueológico (Q839954, con sus subclases: cuevas con arte, castros, dólmenes…)
 // 2) cualquier lugar de España con periodo (P2348) o cultura arqueológica (P2596), aunque su clase sea otra
 const CONSULTAS = [
@@ -69,9 +75,10 @@ for (const b of filas) {
   if (!m) continue
   const lon = +m[1], lat = +m[2]
   if (lat < 27 || lat > 44.5 || lon < -18.5 || lon > 4.6) continue
+  if (!v(b, 'sLabel')) continue
   if (!por.has(k)) por.set(k, { id: k, n: v(b, 'sLabel'), lat: +lat.toFixed(4), lon: +lon.toFixed(4), tipos: new Set(), per: new Set(), cul: new Set(), prot: new Set(), art: null, ini: null })
   const o = por.get(k)
-  for (const [c, s] of [['tipoLabel', o.tipos], ['perLabel', o.per], ['culLabel', o.cul], ['protLabel', o.prot]]) { const x = v(b, c); if (x && !/^Q\d+$/.test(x)) s.add(x) }
+  for (const [c, s] of [['tipoLabel', o.tipos], ['perLabel', o.per], ['culLabel', o.cul], ['protLabel', o.prot]]) for (const x of (v(b, c) ?? '').split('|')) if (x && !/^Q\d+$/.test(x)) s.add(x)
   if (v(b, 'art')) o.art = decodeURIComponent(v(b, 'art').split('/wiki/')[1] ?? '') || null
   if (v(b, 'ini')) o.ini = v(b, 'ini')
 }
