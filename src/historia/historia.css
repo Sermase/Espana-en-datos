@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+/* Historia: acento hueso. */
+:root { --surface: #07141d; --bg: #03090f; --panel: #07141d; --line: rgba(160, 220, 240, .12); --ink: #e6f6fb; --muted: #86a9b5; --acc: #f0d9a8; color-scheme: dark }
+* { box-sizing: border-box }
+html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: Barlow, system-ui, sans-serif }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer }
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px }
+.boot { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: var(--muted) }
+.boot svg { color: var(--acc) }
+
+.eco { max-width: 1280px; margin: 0 auto; padding: 22px 24px 40px }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px }
+.home-link { font-size: 12px; letter-spacing: .08em; color: var(--muted); text-decoration: none }
+.home-link::before { content: '‹ ' }
+.home-link:hover { color: var(--acc) }
+.brand h1 { font-family: Oxanium, sans-serif; font-weight: 700; font-size: 38px; letter-spacing: .14em; text-transform: uppercase; margin: 0; line-height: 1.05 }
+.brand p { margin: 2px 0 0; color: var(--acc); font-size: 14px }
+.rango { display: flex; gap: 4px }
+.rango button { padding: 6px 11px; border: 1px solid var(--line); border-radius: 3px; font-size: 13px; font-weight: 600; color: var(--muted) }
+.rango button.is-on { border-color: var(--acc); color: var(--ink); background: color-mix(in oklab, var(--acc) 12%, transparent) }
+
+.menu { position: sticky; top: 0; z-index: 10; display: flex; gap: 4px; margin: 18px -24px 16px; padding: 8px 24px; overflow-x: auto; background: linear-gradient(#03090f 80%, rgba(3, 9, 15, 0)); scrollbar-width: none }
+.menu button { flex: none; display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 3px; font-weight: 600; font-size: 14.5px; background: var(--panel); transition: border-color .2s, background .2s }
+.menu button svg { color: var(--muted) }
+.menu button:hover { border-color: color-mix(in oklab, var(--acc) 50%, transparent) }
+.menu button.is-on { border-color: var(--acc); background: color-mix(in oklab, var(--acc) 14%, var(--panel)) }
+.menu button.is-on svg { color: var(--acc) }
+.intro { color: #c7dde4; font-size: 15.5px; margin: 0 0 14px; max-width: 70ch }
+.src { color: var(--muted); font-size: 12px; margin-top: 24px }
+@media (max-width: 900px) {
+  .eco { padding: 14px 12px 30px }
+  .brand h1 { font-size: 28px }
+  .menu { margin: 12px -12px 12px; padding: 8px 12px }
+  .graficos { grid-template-columns: 1fr }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px }
+  .kpi { padding: 12px }
+  .kpi-v { font-size: 24px }
+}
+.fuente a, .fuentes a { color: var(--ink); text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--acc) 60%, transparent); text-underline-offset: 2px }
+.fuente a:hover, .fuentes a:hover { color: var(--acc) }
+
+/* Línea del tiempo */
+.linea { margin: 18px 0 14px }
+.linea-barra { position: relative; height: 46px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel) }
+.linea-barra button { position: absolute; top: 0; bottom: 0; border-right: 1px solid var(--line); display: flex; align-items: center; justify-content: center; overflow: hidden; font-size: 12.5px; font-weight: 600; color: var(--muted); transition: background .2s, color .2s }
+.linea-barra button:last-child { border-right: 0 }
+.linea-barra button span { white-space: nowrap; padding: 0 4px }
+.linea-barra .l-corto { display: none }
+.linea-barra button.estrecho .l-largo { display: none }
+.linea-barra button.estrecho .l-corto { display: inline }
+.linea-barra button:hover { color: var(--ink); background: color-mix(in oklab, var(--acc) 8%, transparent) }
+.linea-barra button.is-on { color: #1a140a; background: var(--acc) }
+.linea-marcas { position: relative; height: 22px; margin-top: 4px }
+.linea-marcas span { position: absolute; top: 0; transform: translateX(-50%); font-size: 11.5px; color: var(--muted); white-space: nowrap }
+.linea-marcas span:first-child { transform: none }
+.linea-marcas span::before { content: ''; position: absolute; left: 50%; top: -8px; height: 6px; border-left: 1px solid var(--muted) }
+.linea-marcas span:first-child::before { left: 0 }
+.linea-nota { font-size: 12px; color: var(--muted); margin: 2px 0 0 }
+
+/* Mapa y panel */
+.hist { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 22px; align-items: start }
+.hist-mapa { position: sticky; top: 12px }
+.hmapa { width: 100% }
+.hmapa svg { display: block; overflow: visible }
+.hm-vecinos path { fill: rgba(160, 220, 240, .035); stroke: rgba(160, 220, 240, .12); stroke-width: .6 }
+.hm-tierra { fill: #10150f; stroke: #10150f; stroke-width: .8 }
+.hm-costa { fill: none; stroke-width: .8; stroke-opacity: .5 }
+.hm-recuadro { fill: none; stroke: rgba(160, 220, 240, .2); stroke-dasharray: 3 3 }
+.hm-punto { fill-opacity: .7; cursor: pointer; animation: hm-aparece .5s ease-out backwards }
+.hm-punto.is-sel { fill-opacity: 1; stroke: #fff; stroke-width: 1.2 }
+.hm-clave { cursor: pointer; animation: hm-aparece .6s ease-out backwards }
+.hm-clave .hm-halo { opacity: 0; transition: opacity .2s }
+.hm-clave:hover .hm-halo, .hm-clave.is-sel .hm-halo { opacity: 1 }
+.hm-etiqueta text { font: 600 13px Barlow, sans-serif; fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round }
+@keyframes hm-aparece { from { opacity: 0 } }
+.hist-pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-size: 13.5px; color: var(--muted); margin-top: 6px }
+.hist-pie b { color: var(--ink); font-family: Oxanium, sans-serif }
+.hist-ley { display: inline-flex; align-items: center; gap: 6px }
+.ley-clave { width: 10px; height: 10px; border: 1.4px solid; border-radius: 50% }
+.ley-punto { width: 5px; height: 5px; border-radius: 50%; margin-left: 8px }
+.hist-ficha { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--line); border-left: 2px solid var(--acc); border-radius: 3px; background: var(--panel); display: grid; gap: 3px; font-size: 14px }
+.hist-ficha b { font-size: 15.5px }
+.hist-ficha span { color: var(--muted) }
+.hist-enl { display: flex; gap: 14px }
+.hist-enl a { color: var(--ink); display: inline-flex; align-items: center; gap: 4px }
+
+.hist-panel { border: 1px solid var(--line); border-radius: 4px; background: var(--panel); padding: 18px 20px }
+.hist-cab { display: grid; grid-template-columns: 132px 1fr; gap: 16px; align-items: center; margin-bottom: 8px }
+.ilustracion { width: 132px; height: 132px; display: block }
+.hist-num { font-size: 12px; color: var(--muted) }
+.hist-cab h2 { font: 700 26px/1.1 Oxanium, sans-serif; margin: 2px 0 6px; color: var(--acc) }
+.hist-fechas { display: block; margin: 0; font-weight: 600; font-size: 15px }
+.hist-fechas svg { vertical-align: -2px; margin-right: 4px }
+.hist-fechas small { color: var(--muted); font-weight: 400 }
+.hist-quienes { margin: 6px 0 0; color: #c7dde4; font-size: 14.5px }
+.hist-texto { font-size: 16px; line-height: 1.62; color: #d5e6ec; margin: 12px 0 0; max-width: 64ch }
+.hist-cambia { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 16px 0 0 }
+.hist-cambia li { font-size: 13px; padding: 4px 9px; border-radius: 999px; border: 1px solid color-mix(in oklab, var(--acc) 40%, transparent); color: var(--acc) }
+.hist-ver { margin-top: 18px }
+.hist-ver h3 { display: flex; align-items: center; gap: 6px; font: 600 15px Oxanium, sans-serif; margin: 0 0 8px; color: var(--muted) }
+.hist-chips { display: flex; flex-wrap: wrap; gap: 6px }
+.hist-chips button { font-size: 13.5px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 3px; background: rgba(255, 255, 255, .02) }
+.hist-chips button:hover { border-color: color-mix(in oklab, var(--acc) 60%, transparent) }
+.hist-chips button.is-on { border-color: var(--acc); background: color-mix(in oklab, var(--acc) 15%, transparent) }
+.hist-nav { display: flex; justify-content: space-between; gap: 8px; margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line) }
+.hist-nav button { font-size: 14px; color: var(--muted); padding: 4px 0 }
+.hist-nav button:hover { color: var(--acc) }
+.hist-nav .sig { margin-left: auto; color: var(--ink) }
+
+.il-trazo { stroke-dasharray: 1; stroke-dashoffset: 1; animation: il-dibuja .9s ease-out forwards }
+.il-punto { opacity: 0; animation: il-punto .4s ease-out forwards }
+@keyframes il-dibuja { to { stroke-dashoffset: 0 } }
+@keyframes il-punto { to { opacity: .8 } }
+@media (prefers-reduced-motion: reduce) {
+  .il-trazo { stroke-dashoffset: 0; animation: none }
+  .il-punto { opacity: .8; animation: none }
+  .hm-punto, .hm-clave { animation: none }
+}
+
+.hist-bloque { margin-top: 36px }
+.hist-bloque h2 { font: 600 22px Oxanium, sans-serif; margin: 0 0 8px }
+.nota-fin { color: var(--muted); font-size: 13px; line-height: 1.5; max-width: 90ch; margin-top: 28px }
+
+@media (max-width: 900px) {
+  .hist { grid-template-columns: 1fr }
+  .hist-mapa { position: static }
+}
+@media (max-width: 560px) {
+  .eco { padding: 16px 14px 32px }
+  .brand h1 { font-size: 27px; letter-spacing: .08em }
+  .linea-barra { height: 54px }
+  .linea-barra button span { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 10.5px }
+  .linea-barra button .l-largo { display: none }
+  .linea-barra button .l-corto { display: inline }
+  .linea-marcas span { font-size: 10px }
+  .hist-cab { grid-template-columns: 92px 1fr; gap: 12px }
+  .ilustracion { width: 92px; height: 92px }
+  .hist-cab h2 { font-size: 21px }
+  .hist-panel { padding: 14px }
+  .hist-texto { font-size: 15.5px }
+}

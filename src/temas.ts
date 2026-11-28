@@ -26,7 +26,7 @@ export const AREAS: { id: AreaId; nombre: string; lema: string; color: string }[
   { id: 'saber', nombre: 'Conocimiento', lema: 'Lo que estudiamos, lo que investigamos y cómo usamos la tecnología.', color: '#c3f584' },
   { id: 'territorio', nombre: 'Territorio', lema: 'El agua, el clima, las montañas y el campo.', color: '#3fe6ff' },
   { id: 'movilidad', nombre: 'Energía y movilidad', lema: 'La luz, el combustible y cómo nos movemos.', color: '#ffb02e' },
-  { id: 'ocio', nombre: 'Cultura y ocio', lema: 'Cine, museos, libros y deporte.', color: '#f78fb3' },
+  { id: 'ocio', nombre: 'Cultura y ocio', lema: 'Nuestra historia, cine, museos, libros y deporte.', color: '#f78fb3' },
 ]
 
 export const TEMAS: Tema[] = [
@@ -70,6 +70,7 @@ export const TEMAS: Tema[] = [
   { id: 'aeropuertos', area: 'movilidad', nombre: 'Aeropuertos', lema: 'Pasajeros, rutas y los aeropuertos que más crecen.', color: '#b8a6ff', vista: 'mapa', plan: 'Pasajeros de cada aeropuerto mes a mes, rutas internacionales y mercancías.' },
   { id: 'carreteras', area: 'movilidad', nombre: 'Carreteras', lema: 'Tráfico, accidentes y obras en la red de carreteras.', color: '#ff8a5c', vista: 'mapa', plan: 'Incidencias en directo, intensidad de tráfico y siniestralidad por provincia.' },
   // Cultura y ocio
+  { id: 'historia', area: 'ocio', nombre: 'Historia de España', lema: 'Capítulo 1, la prehistoria: del primer humano en Orce y Atapuerca a la llegada de Roma, con sus yacimientos en el mapa.', color: '#f0d9a8', vista: 'mapa', ruta: './historia/index.html' },
   { id: 'cultura', area: 'ocio', nombre: 'Cultura', lema: 'Cine, museos, libros y conciertos.', color: '#f78fb3', vista: 'consola', plan: 'Espectadores de cine español, museos más visitados, libros publicados y gasto cultural.' },
   { id: 'deporte', area: 'ocio', nombre: 'Deporte', lema: 'Cuánto hacemos deporte, licencias y grandes eventos.', color: '#5ee6a8', vista: 'consola', plan: 'Licencias federativas por deporte, práctica deportiva y medallas.' },
 ]

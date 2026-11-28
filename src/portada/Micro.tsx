@@ -96,6 +96,15 @@ export function Micro({ id, c }: { id: string; c: string }) {
         <circle cx="48" cy="38" r={r} fill="none" stroke={c} strokeWidth="4.5" strokeLinecap="round" transform="rotate(-90 48 38)" strokeDasharray={L} className="mi-anillo" style={{ '--len': L, '--off': L * (1 - f) } as CSSProperties} />
       </S>
     }
+    case 'historia': {
+      // Los ocho periodos en escala logarítmica, con altura según los yacimientos de cada uno
+      const cu = ((R.historia?.cuenta as number[] | undefined) ?? []), mx = Math.max(1, ...cu)
+      const x = (h: number) => 8 + ((Math.log10(1.6e6) - Math.log10(h)) / (Math.log10(1.6e6) - Math.log10(2.1e3))) * 80
+      const lim8 = [1.4e6, 3e5, 4.2e4, 1.17e4, 7.6e3, 5.2e3, 4.2e3, 2.8e3, 2.243e3]
+      return <S><line x1="6" y1="62" x2="90" y2="62" stroke={c} strokeOpacity=".35" />
+        {lim8.slice(0, -1).map((h, i) => { const a = x(h), b = x(lim8[i + 1]), alto = 4 + Math.sqrt((cu[i] ?? 0) / mx) * 44
+          return <rect key={i} x={a + 0.6} y={62 - alto} width={Math.max(1.2, b - a - 1.2)} height={alto} fill={c} fillOpacity={0.25 + (i / 8) * 0.6} className="mi-sube" style={{ animationDelay: `${i * 0.12}s` }} /> })}</S>
+    }
     case 'aire': {
       const baja = n('aire', 'vs1990') < 0
       return <S><line x1="10" y1="24" x2="86" y2="24" stroke={c} strokeDasharray="3 3" strokeOpacity=".55" />

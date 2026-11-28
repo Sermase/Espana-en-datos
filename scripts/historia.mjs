@@ -2,7 +2,7 @@
 // con su periodo y cultura según Wikidata, sus figuras de protección (Patrimonio Mundial, BIC) y su artículo de Wikipedia.
 // Cada yacimiento se asigna a uno o varios periodos de la prehistoria a partir de esas etiquetas.
 // Escribe public/historia/data/yacimientos.json y fuentes/historia-log.json. Si la consulta falla, conserva lo anterior.
-import { writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 const here = (p) => fileURLToPath(new URL(p, import.meta.url))
 mkdirSync(here('../public/historia/data'), { recursive: true })
@@ -96,7 +96,7 @@ const CLAVE = {
   'Cueva de Santimamiñe': ['psup', 'meso'], 'Cueva de la Vaquera': ['neo'], 'Barranc de la Valltorta': ['meso', 'neo'], 'Cova dels Cavalls': ['meso', 'neo'], 'Abrigo de Minateda': ['meso', 'neo'], 'Roca dels Moros': ['meso', 'neo'],
   'Dolmen de Menga': ['neo'], 'Dolmen de Viera': ['neo', 'cobre'], 'La Draga': ['neo'], "Cova de l'Or": ['neo'], 'Cueva de los Murciélagos (Albuñol)': ['neo'], 'Dolmen de Soto': ['cobre'], 'Dolmen de Dombate': ['neo'],
   'Los Millares': ['cobre'], 'Yacimiento de Valencina de la Concepción': ['cobre'], 'Tholos de El Romeral': ['cobre'], 'Camino de las Yeseras': ['cobre'],
-  'El Argar': ['bronce'], 'La Bastida (Totana)': ['bronce'], 'Motilla del Azuer': ['bronce'], 'Naveta des Tudons': ['bronce'], 'Talatí de Dalt': ['bronce', 'hierro'], 'Castellón Alto': ['bronce'], 'Peñalosa': ['bronce'],
+  'El Argar': ['bronce'], 'La Bastida (Totana)': ['bronce'], 'La Bastida de Totana': ['bronce'], 'Motilla del Azuer': ['bronce'], 'Naveta des Tudons': ['bronce'], 'Talatí de Dalt': ['bronce', 'hierro'], 'Castellón Alto': ['bronce'], 'Peñalosa': ['bronce'],
   // Variantes de título: se queda la primera que exista.
   'Sierra de Atapuerca': ['pinf', 'pmed', 'psup'], 'Gran Dolina': ['pinf'], 'Sima de los Huesos': ['pinf'], 'Barranco de la Valltorta': ['meso', 'neo'], 'Cueva de los Caballos (Tírig)': ['meso', 'neo'],
   'Abrigo Grande de Minateda': ['meso', 'neo'], 'Roca de los Moros': ['meso', 'neo'], 'Cingle de la Mola Remigia': ['meso', 'neo'], 'Cueva de la Cocina': ['meso'], 'Cueva de los Murciélagos de Albuñol': ['neo'], 'La Draga (Bañolas)': ['neo'],
@@ -143,6 +143,10 @@ for (const d of destacados.values()) {
 yac.sort((a, b) => a.n.localeCompare(b.n, 'es'))
 const cuenta = Object.fromEntries(ORDEN.map(p => [p, yac.filter(y => y.p.includes(p)).length]))
 writeFileSync(here('../public/historia/data/yacimientos.json'), JSON.stringify({ generado: new Date().toISOString().slice(0, 10), fuente: 'Wikidata (CC0)', total: yac.length, cuenta, yacimientos: yac }))
+// Resumen para la portada: total y cuántos por periodo (en orden)
+const RES = here('../src/resumen.json'), res = JSON.parse(readFileSync(RES, 'utf8'))
+res.historia = { total: yac.length, periodos: ORDEN.length, cuenta: ORDEN.map(p => cuenta[p]), pm: yac.filter(y => y.pm).length }
+writeFileSync(RES, JSON.stringify(res, null, 1) + '\n')
 const sinPer = [...por.values()].filter(o => !yac.some(y => y.id === o.id))
 writeFileSync(here('../fuentes/historia-log.json'), JSON.stringify({ fecha: new Date().toISOString(), casillas: CONSULTAS.length, fallos, filas: filas.length, sitios: por.size, prehistoricos: yac.length, cuenta,
   clavesSinEncontrar: Object.keys(CLAVE).filter(t => !destacados.has(t)), muestraDescartados: sinPer.slice(0, 80).map(o => `${o.n} | ${[...o.tipos].join(',')} | ${[...o.per].join(',')} | ${[...o.cul].join(',')}`),
