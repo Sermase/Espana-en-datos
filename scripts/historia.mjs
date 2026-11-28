@@ -25,9 +25,10 @@ const v = (b, k) => b[k]?.value
 // Yacimientos: instancias de «yacimiento arqueológico» (o subclases: cueva con arte, castro, dolmen, poblado…) en España con coordenadas.
 // Además, los sitios con periodo o cultura prehistórica aunque su clase sea otra (cuevas, abrigos, menhires).
 // Una fila por sitio: las etiquetas se juntan con GROUP_CONCAT para que no se multipliquen las filas.
-const CUERPO = `
+const CUERPO = (o, e, sur, n) => `
+  SERVICE wikibase:box { ?s wdt:P625 ?coord0 . bd:serviceParam wikibase:cornerSouthWest "Point(${o} ${sur})"^^geo:wktLiteral . bd:serviceParam wikibase:cornerNorthEast "Point(${e} ${n})"^^geo:wktLiteral . }
   ?s wdt:P17 wd:Q29 .
-  ?s wdt:P625 ?coord0 .
+  { ?s wdt:P31/wdt:P279* wd:Q839954 } UNION { ?s wdt:P2348 [] } UNION { ?s wdt:P2596 [] }
   OPTIONAL { ?s wdt:P31 ?tipo . ?tipo rdfs:label ?tipoL . FILTER(LANG(?tipoL) = "es") }
   OPTIONAL { ?s wdt:P2348 ?per . ?per rdfs:label ?perL . FILTER(LANG(?perL) = "es") }
   OPTIONAL { ?s wdt:P2596 ?cul . ?cul rdfs:label ?culL . FILTER(LANG(?culL) IN ("es", "en")) }
@@ -40,12 +41,13 @@ const CUERPO = `
 const SEL = `SELECT ?s (SAMPLE(?coord0) AS ?coord) (SAMPLE(COALESCE(?es, ?en)) AS ?sLabel) (GROUP_CONCAT(DISTINCT ?tipoL; separator="|") AS ?tipoLabel)
   (GROUP_CONCAT(DISTINCT ?perL; separator="|") AS ?perLabel) (GROUP_CONCAT(DISTINCT ?culL; separator="|") AS ?culLabel)
   (GROUP_CONCAT(DISTINCT ?protL; separator="|") AS ?protLabel) (SAMPLE(?art0) AS ?art) (MIN(?ini0) AS ?ini) WHERE {`
-// 1) todo lo que Wikidata clasifica como yacimiento arqueológico (Q839954, con sus subclases: cuevas con arte, castros, dólmenes…)
-// 2) cualquier lugar de España con periodo (P2348) o cultura arqueológica (P2596), aunque su clase sea otra
-const CONSULTAS = [
-  SEL + '\n  ?s wdt:P31/wdt:P279* wd:Q839954 .' + CUERPO,
-  SEL + '\n  { ?s wdt:P2348 [] } UNION { ?s wdt:P2596 [] }' + CUERPO,
-]
+// Se pide por casillas de 2° × 2° (y Baleares y Canarias aparte) para que ninguna consulta pase del minuto de Wikidata.
+// En cada casilla: lo que Wikidata clasifica como yacimiento arqueológico (Q839954 y subclases: cuevas con arte, castros,
+// dólmenes…) y cualquier lugar con periodo (P2348) o cultura arqueológica (P2596).
+const CASILLAS = []
+for (let o = -10; o < 4; o += 2) for (let sur = 35.8; sur < 44; sur += 2) CASILLAS.push([o, o + 2, sur, +(sur + 2).toFixed(1)])
+CASILLAS.push([-18.5, -13.2, 27.5, 29.5], [-2, 4.5, 38.5, 40.2])
+const CONSULTAS = CASILLAS.map(c => SEL + CUERPO(...c))
 
 // Periodos: se reconocen por la etiqueta (en español o inglés) de periodo, cultura, tipo o nombre.
 export const PERIODOS = [
@@ -60,8 +62,9 @@ export const PERIODOS = [
 ]
 const ORDEN = PERIODOS.map(p => p.id)
 
-let filas = []
-try { for (const q of CONSULTAS) filas.push(...await sparql(q)) } catch (e) {
+let filas = [], fallos = 0
+for (const q of CONSULTAS) { try { filas.push(...await sparql(q)) } catch (e) { fallos++; console.warn('casilla fallida:', e.message) } await new Promise(s => setTimeout(s, 1500)) }
+try { if (fallos > CONSULTAS.length / 3) throw new Error(`${fallos} casillas fallidas`) } catch (e) {
   console.error('Wikidata no responde:', e.message)
   writeFileSync(here('../fuentes/historia-log.json'), JSON.stringify({ fecha: new Date().toISOString(), error: String(e.message) }, null, 1))
   if (existsSync(here('../public/historia/data/yacimientos.json'))) process.exit(0)
@@ -86,7 +89,9 @@ for (const b of filas) {
 const yac = []
 for (const o of por.values()) {
   if (/^Q\d+$/.test(o.n)) continue
-  const texto = [...o.per, ...o.cul, ...o.tipos, o.n].join(' · ')
+  // El nombre solo cuenta si dice el tipo de monumento sin dudas («Dolmen de…», «Castro de…»): «Castro Urdiales» no es un castro.
+  const nombre = /^(dolmen|menhir|talai?[oó]t|naveta|castro d[eo]|castro del|oppidum|poblado ib[eé]rico|necr[oó]polis ib[eé]rica|sepulcro megal)/i.test(o.n) ? o.n : ''
+  const texto = [...o.per, ...o.cul, ...o.tipos, nombre].join(' · ')
   // El año de inicio, si es anterior a -50, también sitúa el yacimiento.
   const anio = o.ini ? parseInt(o.ini, 10) * (o.ini.startsWith('-') ? 1 : 1) : null
   const ps = PERIODOS.filter(p => p.re.test(texto)).map(p => p.id)
@@ -106,7 +111,7 @@ yac.sort((a, b) => a.n.localeCompare(b.n, 'es'))
 const cuenta = Object.fromEntries(ORDEN.map(p => [p, yac.filter(y => y.p.includes(p)).length]))
 writeFileSync(here('../public/historia/data/yacimientos.json'), JSON.stringify({ generado: new Date().toISOString().slice(0, 10), fuente: 'Wikidata (CC0)', total: yac.length, cuenta, yacimientos: yac }))
 const sinPer = [...por.values()].filter(o => !yac.some(y => y.id === o.id))
-writeFileSync(here('../fuentes/historia-log.json'), JSON.stringify({ fecha: new Date().toISOString(), filas: filas.length, sitios: por.size, prehistoricos: yac.length, cuenta,
+writeFileSync(here('../fuentes/historia-log.json'), JSON.stringify({ fecha: new Date().toISOString(), casillas: CONSULTAS.length, fallos, filas: filas.length, sitios: por.size, prehistoricos: yac.length, cuenta,
   muestraDescartados: sinPer.slice(0, 80).map(o => `${o.n} | ${[...o.tipos].join(',')} | ${[...o.per].join(',')} | ${[...o.cul].join(',')}`),
   tiposFrecuentes: Object.entries([...por.values()].flatMap(o => [...o.tipos]).reduce((a, t) => (a[t] = (a[t] ?? 0) + 1, a), {})).sort((a, b) => b[1] - a[1]).slice(0, 40),
   periodosFrecuentes: Object.entries([...por.values()].flatMap(o => [...o.per, ...o.cul]).reduce((a, t) => (a[t] = (a[t] ?? 0) + 1, a), {})).sort((a, b) => b[1] - a[1]).slice(0, 60) }, null, 1))
