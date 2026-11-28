@@ -27,19 +27,19 @@ const v = (b, k) => b[k]?.value
 // Una fila por sitio: las etiquetas se juntan con GROUP_CONCAT para que no se multipliquen las filas.
 const CUERPO = `
   ?s wdt:P17 wd:Q29 .
-  ?s wdt:P625 ?coord .
+  ?s wdt:P625 ?coord0 .
   OPTIONAL { ?s wdt:P31 ?tipo . ?tipo rdfs:label ?tipoL . FILTER(LANG(?tipoL) = "es") }
   OPTIONAL { ?s wdt:P2348 ?per . ?per rdfs:label ?perL . FILTER(LANG(?perL) = "es") }
   OPTIONAL { ?s wdt:P2596 ?cul . ?cul rdfs:label ?culL . FILTER(LANG(?culL) IN ("es", "en")) }
   OPTIONAL { ?s wdt:P1435 ?prot . ?prot rdfs:label ?protL . FILTER(LANG(?protL) = "es") }
-  OPTIONAL { ?s wdt:P571 ?ini }
-  OPTIONAL { ?art schema:about ?s ; schema:isPartOf <https://es.wikipedia.org/> }
+  OPTIONAL { ?s wdt:P571 ?ini0 }
+  OPTIONAL { ?art0 schema:about ?s ; schema:isPartOf <https://es.wikipedia.org/> }
   OPTIONAL { ?s rdfs:label ?es . FILTER(LANG(?es) = "es") }
   OPTIONAL { ?s rdfs:label ?en . FILTER(LANG(?en) = "en") }
 } GROUP BY ?s`
-const SEL = `SELECT ?s (SAMPLE(?coord) AS ?coord) (SAMPLE(COALESCE(?es, ?en)) AS ?sLabel) (GROUP_CONCAT(DISTINCT ?tipoL; separator="|") AS ?tipoLabel)
+const SEL = `SELECT ?s (SAMPLE(?coord0) AS ?coord) (SAMPLE(COALESCE(?es, ?en)) AS ?sLabel) (GROUP_CONCAT(DISTINCT ?tipoL; separator="|") AS ?tipoLabel)
   (GROUP_CONCAT(DISTINCT ?perL; separator="|") AS ?perLabel) (GROUP_CONCAT(DISTINCT ?culL; separator="|") AS ?culLabel)
-  (GROUP_CONCAT(DISTINCT ?protL; separator="|") AS ?protLabel) (SAMPLE(?art) AS ?art) (MIN(?ini) AS ?ini) WHERE {`
+  (GROUP_CONCAT(DISTINCT ?protL; separator="|") AS ?protLabel) (SAMPLE(?art0) AS ?art) (MIN(?ini0) AS ?ini) WHERE {`
 // 1) todo lo que Wikidata clasifica como yacimiento arqueológico (Q839954, con sus subclases: cuevas con arte, castros, dólmenes…)
 // 2) cualquier lugar de España con periodo (P2348) o cultura arqueológica (P2596), aunque su clase sea otra
 const CONSULTAS = [
