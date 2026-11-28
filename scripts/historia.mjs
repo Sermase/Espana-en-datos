@@ -97,6 +97,10 @@ const CLAVE = {
   'Dolmen de Menga': ['neo'], 'Dolmen de Viera': ['neo', 'cobre'], 'La Draga': ['neo'], "Cova de l'Or": ['neo'], 'Cueva de los Murciélagos (Albuñol)': ['neo'], 'Dolmen de Soto': ['cobre'], 'Dolmen de Dombate': ['neo'],
   'Los Millares': ['cobre'], 'Yacimiento de Valencina de la Concepción': ['cobre'], 'Tholos de El Romeral': ['cobre'], 'Camino de las Yeseras': ['cobre'],
   'El Argar': ['bronce'], 'La Bastida (Totana)': ['bronce'], 'Motilla del Azuer': ['bronce'], 'Naveta des Tudons': ['bronce'], 'Talatí de Dalt': ['bronce', 'hierro'], 'Castellón Alto': ['bronce'], 'Peñalosa': ['bronce'],
+  // Variantes de título: se queda la primera que exista.
+  'Sierra de Atapuerca': ['pinf', 'pmed', 'psup'], 'Gran Dolina': ['pinf'], 'Sima de los Huesos': ['pinf'], 'Barranco de la Valltorta': ['meso', 'neo'], 'Cueva de los Caballos (Tírig)': ['meso', 'neo'],
+  'Abrigo Grande de Minateda': ['meso', 'neo'], 'Roca de los Moros': ['meso', 'neo'], 'Cingle de la Mola Remigia': ['meso', 'neo'], 'Cueva de la Cocina': ['meso'], 'Cueva de los Murciélagos de Albuñol': ['neo'], 'La Draga (Bañolas)': ['neo'],
+  'Valencina de la Concepción': ['cobre'], 'La Bastida': ['bronce'], 'Peñalosa (yacimiento)': ['bronce'], 'Castro de Santa Tecla': ['hierro'], 'El Turuñuelo': ['hierro'], 'Yacimiento de Casas del Turuñuelo': ['hierro'], 'Lucentum': ['hierro'], 'Cueva de Chaves': ['neo'], 'El Collado (Oliva)': ['meso'],
   'Ullastret': ['hierro'], 'Numancia': ['hierro'], 'Monte de Santa Trega': ['hierro'], 'Cancho Roano': ['hierro'], 'Casas del Turuñuelo': ['hierro'], 'Castro de Baroña': ['hierro'], 'Las Cogotas': ['bronce', 'hierro'], 'Tossal de Manises': ['hierro'], 'Castro de Coaña': ['hierro'], 'Puente Tablas': ['hierro'], 'Cerro de los Santos': ['hierro'],
 }
 let clave = []
