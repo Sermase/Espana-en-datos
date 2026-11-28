@@ -1,0 +1,106 @@
+// Historia de España, capítulo 1 (prehistoria): yacimientos arqueológicos de España con coordenadas, de Wikidata (CC0),
+// con su periodo y cultura según Wikidata, sus figuras de protección (Patrimonio Mundial, BIC) y su artículo de Wikipedia.
+// Cada yacimiento se asigna a uno o varios periodos de la prehistoria a partir de esas etiquetas.
+// Escribe public/historia/data/yacimientos.json y fuentes/historia-log.json. Si la consulta falla, conserva lo anterior.
+import { writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+const here = (p) => fileURLToPath(new URL(p, import.meta.url))
+mkdirSync(here('../public/historia/data'), { recursive: true })
+mkdirSync(here('../fuentes'), { recursive: true })
+
+const UA = { 'User-Agent': 'espana-en-datos/1.0 (https://github.com/Sermase/Espana-en-datos)', Accept: 'application/sparql-results+json' }
+async function sparql(q) {
+  for (let i = 0; i < 4; i++) {
+    try {
+      const r = await fetch('https://query.wikidata.org/sparql', { method: 'POST', headers: { ...UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'format=json&query=' + encodeURIComponent(q), signal: AbortSignal.timeout(120000) })
+      if (!r.ok) throw new Error('HTTP ' + r.status)
+      return (await r.json()).results.bindings
+    } catch (e) { if (i === 3) throw e; await new Promise(s => setTimeout(s, 8000 * (i + 1))) }
+  }
+}
+const id = (u) => u?.value?.split('/').pop()
+const v = (b, k) => b[k]?.value
+
+// Yacimientos: instancias de «yacimiento arqueológico» (o subclases: cueva con arte, castro, dolmen, poblado…) en España con coordenadas.
+// Además, los sitios con periodo o cultura prehistórica aunque su clase sea otra (cuevas, abrigos, menhires).
+const CUERPO = `
+  ?s wdt:P17 wd:Q29 ; wdt:P625 ?coord .
+  OPTIONAL { ?s wdt:P31 ?tipo }
+  OPTIONAL { ?s wdt:P2348 ?per }
+  OPTIONAL { ?s wdt:P2596 ?cul }
+  OPTIONAL { ?s wdt:P1435 ?prot }
+  OPTIONAL { ?s wdt:P571 ?ini }
+  OPTIONAL { ?art schema:about ?s ; schema:isPartOf <https://es.wikipedia.org/> }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en,ca,gl,eu". }
+}`
+const SEL = 'SELECT ?s ?sLabel ?coord ?tipoLabel ?perLabel ?culLabel ?protLabel ?art ?ini WHERE {'
+// 1) todo lo que Wikidata clasifica como yacimiento arqueológico (Q839954, con sus subclases: cuevas con arte, castros, dólmenes…)
+// 2) cualquier lugar de España con periodo (P2348) o cultura arqueológica (P2596), aunque su clase sea otra
+const CONSULTAS = [
+  SEL + '\n  ?s wdt:P31/wdt:P279* wd:Q839954 .' + CUERPO,
+  SEL + '\n  { ?s wdt:P2348 [] } UNION { ?s wdt:P2596 [] }' + CUERPO,
+]
+
+// Periodos: se reconocen por la etiqueta (en español o inglés) de periodo, cultura, tipo o nombre.
+export const PERIODOS = [
+  { id: 'pinf', re: /paleol[ií]tico inferior|lower palaeolithic|lower paleolithic|achelense|acheulean|olduvayense|oldowan|homo antecessor/i },
+  { id: 'pmed', re: /paleol[ií]tico medio|middle palaeolithic|middle paleolithic|musteriense|mousterian|neandert/i },
+  { id: 'psup', re: /paleol[ií]tico superior|upper palaeolithic|upper paleolithic|auriñaciense|aurignacian|gravetiense|gravettian|solutrense|solutrean|magdaleniense|magdalenian|arte paleol[ií]tico|paleolithic art|paleolithic cave art|arte rupestre paleol/i },
+  { id: 'meso', re: /mesol[ií]tico|mesolithic|epipaleol[ií]tico|epipaleolithic|aziliense|azilian|asturiense/i },
+  { id: 'neo', re: /neol[ií]tico|neolithic|cardial|arte (rupestre )?levantino|levantine|arte esquem[aá]tico|schematic|dolmen|megal[ií]t|menhir|sepulcro de corredor|almeriense/i },
+  { id: 'cobre', re: /calcol[ií]tico|chalcolithic|edad del cobre|copper age|campaniforme|bell beaker|los millares/i },
+  { id: 'bronce', re: /edad del bronce|bronze age|arg[aá]ric|el argar|talay[oó]t|talaiot|motilla|bronce final|bronce medio|bronce antiguo|cogotas|tartessos|tart[eé]sic|naveta|taula/i },
+  { id: 'hierro', re: /edad del hierro|iron age|castro|castre[ñn]|celt[ií]ber|celtiberian|celta|celtic|ib[eé]ric|iberian|ibero|vet[oó]n|vaccei|vacceo|oppidum|verraco|tartesic|hallstatt|la t[eè]ne/i },
+]
+const ORDEN = PERIODOS.map(p => p.id)
+
+let filas = []
+try { for (const q of CONSULTAS) filas.push(...await sparql(q)) } catch (e) {
+  console.error('Wikidata no responde:', e.message)
+  writeFileSync(here('../fuentes/historia-log.json'), JSON.stringify({ fecha: new Date().toISOString(), error: String(e.message) }, null, 1))
+  if (existsSync(here('../public/historia/data/yacimientos.json'))) process.exit(0)
+  process.exit(1)
+}
+
+const por = new Map()
+for (const b of filas) {
+  const k = id(b.s)
+  const m = v(b, 'coord')?.match(/Point\(([-\d.]+) ([-\d.]+)\)/)
+  if (!m) continue
+  const lon = +m[1], lat = +m[2]
+  if (lat < 27 || lat > 44.5 || lon < -18.5 || lon > 4.6) continue
+  if (!por.has(k)) por.set(k, { id: k, n: v(b, 'sLabel'), lat: +lat.toFixed(4), lon: +lon.toFixed(4), tipos: new Set(), per: new Set(), cul: new Set(), prot: new Set(), art: null, ini: null })
+  const o = por.get(k)
+  for (const [c, s] of [['tipoLabel', o.tipos], ['perLabel', o.per], ['culLabel', o.cul], ['protLabel', o.prot]]) { const x = v(b, c); if (x && !/^Q\d+$/.test(x)) s.add(x) }
+  if (v(b, 'art')) o.art = decodeURIComponent(v(b, 'art').split('/wiki/')[1] ?? '') || null
+  if (v(b, 'ini')) o.ini = v(b, 'ini')
+}
+
+const yac = []
+for (const o of por.values()) {
+  if (/^Q\d+$/.test(o.n)) continue
+  const texto = [...o.per, ...o.cul, ...o.tipos, o.n].join(' · ')
+  // El año de inicio, si es anterior a -50, también sitúa el yacimiento.
+  const anio = o.ini ? parseInt(o.ini, 10) * (o.ini.startsWith('-') ? 1 : 1) : null
+  const ps = PERIODOS.filter(p => p.re.test(texto)).map(p => p.id)
+  if (anio != null && anio < -50) {
+    const a = anio
+    const p = a < -300000 ? 'pinf' : a < -45000 ? 'pmed' : a < -10000 ? 'psup' : a < -5500 ? 'meso' : a < -3000 ? 'neo' : a < -2200 ? 'cobre' : a < -800 ? 'bronce' : 'hierro'
+    if (!ps.includes(p)) ps.push(p)
+  }
+  // Sin periodo prehistórico reconocible: fuera (romanos, medievales…), salvo que Wikidata no diga nada y sea arte rupestre.
+  if (!ps.length) continue
+  const prot = [...o.prot]
+  const pm = prot.some(p => /patrimonio (de la humanidad|mundial)|world heritage/i.test(p))
+  const bic = prot.some(p => /bien de inter[eé]s cultural|bic\b/i.test(p))
+  yac.push({ id: o.id, n: o.n, lat: o.lat, lon: o.lon, p: ps.sort((a, b) => ORDEN.indexOf(a) - ORDEN.indexOf(b)), t: [...o.tipos].slice(0, 2), c: [...o.cul].slice(0, 2), pm: pm || undefined, bic: bic || undefined, w: o.art || undefined })
+}
+yac.sort((a, b) => a.n.localeCompare(b.n, 'es'))
+const cuenta = Object.fromEntries(ORDEN.map(p => [p, yac.filter(y => y.p.includes(p)).length]))
+writeFileSync(here('../public/historia/data/yacimientos.json'), JSON.stringify({ generado: new Date().toISOString().slice(0, 10), fuente: 'Wikidata (CC0)', total: yac.length, cuenta, yacimientos: yac }))
+const sinPer = [...por.values()].filter(o => !yac.some(y => y.id === o.id))
+writeFileSync(here('../fuentes/historia-log.json'), JSON.stringify({ fecha: new Date().toISOString(), filas: filas.length, sitios: por.size, prehistoricos: yac.length, cuenta,
+  muestraDescartados: sinPer.slice(0, 80).map(o => `${o.n} | ${[...o.tipos].join(',')} | ${[...o.per].join(',')} | ${[...o.cul].join(',')}`),
+  tiposFrecuentes: Object.entries([...por.values()].flatMap(o => [...o.tipos]).reduce((a, t) => (a[t] = (a[t] ?? 0) + 1, a), {})).sort((a, b) => b[1] - a[1]).slice(0, 40),
+  periodosFrecuentes: Object.entries([...por.values()].flatMap(o => [...o.per, ...o.cul]).reduce((a, t) => (a[t] = (a[t] ?? 0) + 1, a), {})).sort((a, b) => b[1] - a[1]).slice(0, 60) }, null, 1))
+console.log('ok', yac.length, cuenta)
