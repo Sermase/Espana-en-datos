@@ -1,0 +1,2591 @@
+{
+ "ine": {
+  "22 DPOP Cifras Oficiales de Población de los Municipios Españoles: Revisión del Padrón Municipal": [
+   [
+    2852,
+    "Población por provincias y sexo.",
+    "Thu Dec 23"
+   ],
+   [
+    2853,
+    "Población por comunidades y ciudades autónomas y sexo.",
+    "Thu Dec 23"
+   ],
+   [
+    2855,
+    "Albacete: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2910,
+    "Población por islas y sexo",
+    "Thu Dec 23"
+   ],
+   [
+    2911,
+    "Población por capitales de provincia y sexo.",
+    "Thu Dec 23"
+   ],
+   [
+    29005,
+    "Cifras oficiales del padrón por municipio",
+    "null"
+   ],
+   [
+    2851,
+    "Distribución de los municipios por comunidades y ciudades autónomas y tamaño de los municipios.",
+    "Thu Dec 23"
+   ],
+   [
+    2856,
+    "Alicante/Alacant: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2913,
+    "Distribución de los municipios por provincias y tamaño de los municipios",
+    "Thu Dec 23"
+   ],
+   [
+    2919,
+    "Variación anual de población por capitales de provincia.",
+    "Thu Dec 23"
+   ],
+   [
+    2921,
+    "Variación anual en la población por islas",
+    "Thu Dec 23"
+   ],
+   [
+    2857,
+    "Almería: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2915,
+    "Población por comunidades y ciudades autónomas y tamaño de los municipios.",
+    "Thu Dec 23"
+   ],
+   [
+    2854,
+    "Araba/Álava: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2917,
+    "Población por provincias y tamaño de los municipios",
+    "Thu Dec 23"
+   ],
+   [
+    2918,
+    "Variación anual en la población por provincias",
+    "Thu Dec 23"
+   ],
+   [
+    2920,
+    "Variación anual en la población por comunidades y ciudades autónomas",
+    "Thu Dec 23"
+   ],
+   [
+    2886,
+    "Asturias: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2858,
+    "Ávila: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2859,
+    "Badajoz: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2860,
+    "Balears, Illes: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2861,
+    "Barcelona: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2905,
+    "Bizkaia: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2862,
+    "Burgos: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2863,
+    "Cáceres: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2864,
+    "Cádiz: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2893,
+    "Cantabria: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2865,
+    "Castellón/Castelló: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2866,
+    "Ciudad Real: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2901,
+    "Córdoba: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2868,
+    "Coruña, A: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2869,
+    "Cuenca: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2873,
+    "Gipuzkoa: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2870,
+    "Girona: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2871,
+    "Granada: Población por municipios y sexo.",
+    "null"
+   ],
+   [
+    2872,
+    "Guadalajara: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2874,
+    "Huelva: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2875,
+    "Huesca: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2876,
+    "Jaén: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2877,
+    "León: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2878,
+    "Lleida: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2880,
+    "Lugo: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2881,
+    "Madrid: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2882,
+    "Málaga: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2883,
+    "Murcia: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2884,
+    "Navarra: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2885,
+    "Ourense: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2888,
+    "Palencia: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2889,
+    "Palmas, Las: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2890,
+    "Pontevedra: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2879,
+    "Rioja, La: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2891,
+    "Salamanca: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2892,
+    "Santa Cruz de Tenerife: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2894,
+    "Segovia: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2895,
+    "Sevilla: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2896,
+    "Soria: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2900,
+    "Tarragona: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2899,
+    "Teruel: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2902,
+    "Toledo: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2903,
+    "Valencia/València: Población por municipios y sexo.",
+    "null"
+   ],
+   [
+    2904,
+    "Valladolid: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2906,
+    "Zamora: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2907,
+    "Zaragoza: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2908,
+    "Ceuta: Población por municipios y sexo. ",
+    "null"
+   ],
+   [
+    2909,
+    "Melilla: Población por municipios y sexo. ",
+    "null"
+   ]
+  ],
+  "71 EM Estadística de Migraciones": [
+   [
+    24282,
+    "Flujo de inmigración procedente del extranjero por año, sexo y edad",
+    "Fri Nov 18"
+   ],
+   [
+    24312,
+    "Flujo de inmigración procedente del extranjero por comunidad autónoma, año, sexo, grupo de edad y nacionalidad  (España/extranjero) ",
+    "Fri Nov 18"
+   ],
+   [
+    24322,
+    "Flujo de inmigración procedente del extranjero por provincia, año, sexo, grupo de edad y nacionalidad (España/extranjero)",
+    "Fri Nov 18"
+   ],
+   [
+    24331,
+    "Flujo de migración interautonómica por año, sexo y edad ",
+    "Fri Nov 18"
+   ],
+   [
+    24369,
+    "Flujo de migración interautonómica por año, comunidad autónoma de origen y destino, sexo",
+    "Fri Nov 18"
+   ],
+   [
+    24379,
+    "Flujo de migración interprovincial por año, provincia de origen y destino, sexo",
+    "Fri Nov 18"
+   ],
+   [
+    24387,
+    "Flujo de inmigración procedente del extranjero por semestre, sexo y edad",
+    "null"
+   ],
+   [
+    24411,
+    "Flujo de inmigración procedente del extranjero por comunidad autónoma, semestre, sexo, grupo de edad y nacionalidad  (española/extranjera)",
+    "null"
+   ],
+   [
+    24420,
+    "Flujo de inmigración procedente del extranjero por provincia, semestre, sexo, grupo de edad y nacionalidad (española/extranjero)",
+    "null"
+   ],
+   [
+    24429,
+    "Flujo de migración interautonómica por semestre, sexo y edad ",
+    "null"
+   ],
+   [
+    24439,
+    "Flujo de migración interautonómica por semestre, comunidad autónoma de origen y destino, sexo",
+    "null"
+   ],
+   [
+    24447,
+    "Flujo de migración interprovincial por semestre, provincia de origen y destino, sexo",
+    "null"
+   ],
+   [
+    10304,
+    "Flujo de inmigración procedente del extranjero por año, sexo y generación (edad a 31 de diciembre)",
+    "Fri Nov 18"
+   ],
+   [
+    24332,
+    "Flujo de migración interautonómica por año, sexo y generación (edad a 31 de diciembre)",
+    "Fri Nov 18"
+   ],
+   [
+    24370,
+    "Saldo migratorio interautonómico por año, comunidad autónoma, sexo y edad ",
+    "Fri Nov 18"
+   ],
+   [
+    24380,
+    "Saldo migratorio interprovincial por año, provincia, sexo y edad",
+    "Fri Nov 18"
+   ],
+   [
+    24388,
+    "Flujo de inmigración procedente del extranjero por semestre, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    24430,
+    "Flujo de migración interautonómica por semestre, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    24440,
+    "Saldo migratorio interautonómico por semestre, comunidad autónoma, sexo y edad ",
+    "null"
+   ],
+   [
+    24448,
+    "Saldo migratorio interprovincial por semestre, provincia, sexo y edad",
+    "null"
+   ],
+   [
+    33532,
+    "Flujo de inmigración procedente del extranjero por comunidad autónoma, semestre, sexo, grupo de edad y país de nacimiento (España/Extranjero)",
+    "null"
+   ],
+   [
+    33536,
+    "Flujo de inmigración procedente del extranjero por provincia, semestre, sexo, grupo de edad y país de nacimento (España/extranjero)",
+    "null"
+   ],
+   [
+    33545,
+    "Flujo de inmigración procedente del extranjero por comunidad autónoma, año, sexo, grupo de edad y país de nacimiento  (España/extranjero) ",
+    "Fri Nov 18"
+   ],
+   [
+    33548,
+    "Flujo de inmigración procedente del extranjero por provincia, año, sexo, grupo de edad y país de nacimiento (España/extranjero)",
+    "Fri Nov 18"
+   ],
+   [
+    24287,
+    "Flujo de inmigración procedente del extranjero por año, sexo, grupo de edad y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24313,
+    "Flujo de inmigración procedente del extranjero por comunidad autónoma, año y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24323,
+    "Flujo de inmigración procedente del extranjero por provincia, año y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24333,
+    "Flujo de migración interautonómica por año, sexo, grupo de edad y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24371,
+    "Saldo migratorio interautonómico por año, comunidad autónoma, sexo y generación (edad a 31 de diciembre)",
+    "Fri Nov 18"
+   ],
+   [
+    24381,
+    "Saldo migratorio interprovincial por año, provincia, sexo y generación (edad a 31 de diciembre)",
+    "Fri Nov 18"
+   ],
+   [
+    24389,
+    "Flujo de inmigración procedente del extranjero por semestre, sexo, grupo de edad y nacionalidad",
+    "null"
+   ],
+   [
+    24412,
+    "Flujo de inmigración procedente del extranjero por comunidad autónoma, semestre y nacionalidad",
+    "null"
+   ],
+   [
+    24421,
+    "Flujo de inmigración procedente del extranjero por provincia, semestre y nacionalidad",
+    "null"
+   ],
+   [
+    24431,
+    "Flujo de migración interautonómica por semestre, sexo, grupo de edad y nacionalidad",
+    "null"
+   ],
+   [
+    24441,
+    "Saldo migratorio interautonómico por semestre, comunidad autónoma, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    24449,
+    "Saldo migratorio interprovincial por semestre, provincia, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    24289,
+    "Flujo de inmigración procedente del extranjero por año, sexo, grupo de edad y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24314,
+    "Flujo de inmigración procedente del extranjero por comunidad autónoma, año y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24324,
+    "Flujo de inmigración procedente del extranjero por provincia, año y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24334,
+    "Flujo de migración interautonómica por año, sexo, grupo de edad y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24373,
+    "Saldo migratorio interautonómico por año, comunidad autónoma, sexo, grupo de edad y nacionalidad (agrupación de países)",
+    "Fri Nov 18"
+   ],
+   [
+    24382,
+    "Saldo migratorio interprovincial por año, provincia, sexo, grupo de edad y nacionalidad (agrupación de países)",
+    "Fri Nov 18"
+   ],
+   [
+    24390,
+    "Flujo de inmigración procedente del extranjero por semestre, sexo, grupo de edad y país de nacimiento",
+    "null"
+   ],
+   [
+    24413,
+    "Flujo de inmigración procedente del extranjero por comunidad autónoma, semestre y país de nacimiento",
+    "null"
+   ],
+   [
+    24422,
+    "Flujo de inmigración procedente del extranjero por provincia, semestre y país de nacimiento",
+    "null"
+   ],
+   [
+    24432,
+    "Flujo de migración interautonómica por semestre, sexo, grupo de edad y país de nacimiento",
+    "null"
+   ],
+   [
+    24442,
+    "Saldo migratorio interautonómico por semestre, comunidad autónoma, sexo, grupo de edad y nacionalidad (agrupación de países)",
+    "null"
+   ],
+   [
+    24450,
+    "Saldo migratorio interprovincial por semestre, provincia, sexo, grupo de edad y nacionalidad (agrupación de países)",
+    "null"
+   ],
+   [
+    24290,
+    "Flujo de inmigración procedente del extranjero por año, sexo, grupo de edad, país de origen, nacionalidad (española/extranjera) y país de nacimiento en relación con el país de origen",
+    "Fri Nov 18"
+   ],
+   [
+    24316,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, año, sexo, grupo de edad y nacionalidad (España/extranjero)",
+    "Fri Nov 18"
+   ],
+   [
+    24325,
+    "Flujo de emigración con destino al extranjero por provincia, año, sexo, grupo de edad y nacionalidad (España/extranjero)",
+    "Fri Nov 18"
+   ],
+   [
+    24335,
+    "Flujo de migración interautonómica por año, sexo, nacionalidad (agrupación de países) y país de nacimiento (agrupación de países)",
+    "Fri Nov 18"
+   ],
+   [
+    24374,
+    "Saldo migratorio interautonómico por año, comunidad autónoma, sexo, grupo de edad y país de nacimiento (agrupación de países)",
+    "Fri Nov 18"
+   ],
+   [
+    24383,
+    "Saldo migratorio interprovincial por año, provincia, sexo, grupo de edad y país de nacimiento (agrupación de países)",
+    "Fri Nov 18"
+   ],
+   [
+    24391,
+    "Flujo de inmigración procedente del extranjero por semestre, sexo, grupo de edad, país de origen, nacionalidad (española/extranjera) y país de nacimiento en relación con el país de origen",
+    "null"
+   ],
+   [
+    24414,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, semestre, sexo, grupo de edad y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    24423,
+    "Flujo de emigración con destino al extranjero por provincia, semestre, sexo, grupo de edad y nacionalidad (española/extranjero)",
+    "null"
+   ],
+   [
+    24433,
+    "Flujo de migración interautonómica por semestre, sexo, nacionalidad (agrupación de países) y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    24443,
+    "Saldo migratorio interautonómico por semestre, comunidad autónoma, sexo, grupo de edad y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    24451,
+    "Saldo migratorio interprovincial por semestre, provincia, sexo, grupo de edad y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    24293,
+    "Flujo de inmigración procedente del extranjero por año, nacionalidad y país de nacimiento (España/extranjero)",
+    "Fri Nov 18"
+   ],
+   [
+    24375,
+    "Saldo migratorio interautonómico por año, comunidad autónoma, sexo, nacionalidad (agrupación de países) y país de nacimiento (agrupación de países)",
+    "Fri Nov 18"
+   ],
+   [
+    24384,
+    "Saldo migratorio interprovincial por año, provincia, sexo, nacionalidad (agrupación de países) y país de nacimiento (agrupación de países)",
+    "Fri Nov 18"
+   ],
+   [
+    24392,
+    "Flujo de inmigración procedente del extranjero por semestre, nacionalidad y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    24434,
+    "Flujo de migración interprovincial por semestre, sexo y edad ",
+    "null"
+   ],
+   [
+    24444,
+    "Saldo migratorio interautonómico por semestre, comunidad autónoma, sexo, nacionalidad (agrupación de países) y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    24452,
+    "Saldo migratorio interprovincial por semestre, provincia, sexo, nacionalidad (agrupación de países) y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    33534,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, semestre, sexo, grupo de edad y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    33537,
+    "Flujo de emigración con destino al extranjero por provincia, semestre, sexo, grupo de edad y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    33546,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, año, sexo, grupo de edad y país de nacimiento(España/extranjero)",
+    "Fri Nov 18"
+   ],
+   [
+    33549,
+    "Flujo de emigración con destino al extranjero por provincia, año, sexo, grupo de edad y país de nacimiento (España/extranjero)",
+    "Fri Nov 18"
+   ],
+   [
+    24294,
+    "Flujo de inmigración procedente del extranjero por año, país de nacimiento y nacionalidad (española/extranjera)",
+    "Fri Nov 18"
+   ],
+   [
+    24317,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, año y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24326,
+    "Flujo de emigración con destino al extranjero por provincia, año y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24377,
+    "Saldo migratorio interautonómico por año, comunidad autónoma y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24385,
+    "Saldo migratorio interprovincial por año, provincia y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24393,
+    "Flujo de inmigración procedente del extranjero por semestre, país de nacimiento y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    24415,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, semestre y nacionalidad",
+    "null"
+   ],
+   [
+    24424,
+    "Flujo de emigración con destino al extranjero por provincia, semestre y nacionalidad",
+    "null"
+   ],
+   [
+    24435,
+    "Flujo de migración interprovincial por semestre, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    24445,
+    "Saldo migratorio interautonómico por semestre, comunidad autónoma y nacionalidad",
+    "null"
+   ],
+   [
+    24453,
+    "Saldo migratorio interprovincial por semestre, provincia y nacionalidad",
+    "null"
+   ],
+   [
+    24295,
+    "Flujo de inmigración procedente del extranjero por año, país de origen y nacionalidad (española/extranjera)",
+    "Fri Nov 18"
+   ],
+   [
+    24318,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, año y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24327,
+    "Flujo de emigración con destino al extranjero por provincia, año y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24378,
+    "Saldo migratorio interautonómico por año, comunidad autónoma y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24386,
+    "Saldo migratorio interprovincial por año, provincia y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24394,
+    "Flujo de inmigración procedente del extranjero por semestre, país de origen y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    24416,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, semestre y país de nacimiento",
+    "null"
+   ],
+   [
+    24425,
+    "Flujo de emigración con destino al extranjero por provincia, semestre y país de nacimiento",
+    "null"
+   ],
+   [
+    24436,
+    "Flujo de migración interprovincial por semestre, sexo, grupo de edad y nacionalidad",
+    "null"
+   ],
+   [
+    24446,
+    "Saldo migratorio interautonómico por semestre, comunidad autónoma y país de nacimiento",
+    "null"
+   ],
+   [
+    24454,
+    "Saldo migratorio interprovincial por semestre, provincia y país de nacimiento",
+    "null"
+   ],
+   [
+    24296,
+    "Flujo de emigración con destino al extranjero por año, sexo y edad ",
+    "Fri Nov 18"
+   ],
+   [
+    24339,
+    "Flujo de migración interprovincial por año, sexo y edad ",
+    "Fri Nov 18"
+   ],
+   [
+    24395,
+    "Flujo de emigración con destino al extranjero por semestre, sexo y edad ",
+    "null"
+   ],
+   [
+    24437,
+    "Flujo de migración interprovincial por semestre, sexo, grupo de edad y país de nacimiento",
+    "null"
+   ],
+   [
+    30641,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, semestre y año de llegada a España",
+    "null"
+   ],
+   [
+    30642,
+    "Flujo de emigración con destino al extranjero por provincia, semestre y año de llegada a España",
+    "null"
+   ],
+   [
+    30645,
+    "Flujo de emigración con destino al extranjero por comunidad autónoma, año y año de llegada a España",
+    "Fri Nov 18"
+   ],
+   [
+    30646,
+    "Flujo de emigración con destino al extranjero por provincia, año y año de llegada a España",
+    "Fri Nov 18"
+   ],
+   [
+    24297,
+    "Flujo de emigración con destino al extranjero por año, sexo y generación (edad a 31 de diciembre)",
+    "Fri Nov 18"
+   ],
+   [
+    24340,
+    "Flujo de migración interprovincial por año, sexo y generación (edad a 31 de diciembre)",
+    "Fri Nov 18"
+   ],
+   [
+    24396,
+    "Flujo de emigración con destino al extranjero por semestre, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    24417,
+    "Saldo migratorio con el extranjero por comunidad autónoma, semestre, sexo, grupo de edad y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    24426,
+    "Saldo migratorio con el extranjero por provincia, semestre, sexo, grupo de edad y nacionalidad (España/extranjero)",
+    "null"
+   ],
+   [
+    24438,
+    "Flujo de migración interprovincial por semestre, sexo, nacionalidad (agrupación de países) y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    49993,
+    "Flujo de emigración con destino al extranjero de personas de 25 y más años, por comunidad autónoma, año, sexo y nivel de estudios (agrupación de niveles)",
+    "Thu Dec 16"
+   ],
+   [
+    49996,
+    "Flujo de emigración con destino al extranjero de personas de 25 y más años, por provincia, año, sexo y nivel de estudios (agrupación de niveles)",
+    "Thu Dec 16"
+   ],
+   [
+    24298,
+    "Flujo de emigración con destino al extranjero por año, sexo, grupo de edad y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24341,
+    "Flujo de migración interprovincial por año, sexo, grupo de edad y nacionalidad",
+    "Fri Nov 18"
+   ],
+   [
+    24397,
+    "Flujo de emigración con destino al extranjero por semestre, sexo, grupo de edad y nacionalidad",
+    "null"
+   ],
+   [
+    33535,
+    "Saldo migratorio con el extranjero por comunidad autónoma, semestre, sexo, grupo de edad y país de nacimiento (España/Extranjero)",
+    "null"
+   ],
+   [
+    33538,
+    "Saldo migratorio con el extranjero por provincia, semestre, sexo, grupo de edad y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    49994,
+    "Flujo de emigración con destino al extranjero de personas de 25 y más años, por comunidad autónoma, año, nacionalidad (española/extranjera) y nivel de estudios (agrupación de niveles)",
+    "Thu Dec 16"
+   ],
+   [
+    49997,
+    "Flujo de emigración con destino al extranjero de personas de 25 y más años, por provincia, año, nacionalidad (española/extranjera) y nivel de estudios (agrupación de niveles)",
+    "Thu Dec 16"
+   ],
+   [
+    24299,
+    "Flujo de emigración con destino al extranjero por año, sexo, grupo de edad y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24342,
+    "Flujo de migración interprovincial por año, sexo, grupo de edad y país de nacimiento",
+    "Fri Nov 18"
+   ],
+   [
+    24398,
+    "Flujo de emigración con destino al extranjero por semestre, sexo, grupo de edad y país de nacimiento",
+    "null"
+   ],
+   [
+    24418,
+    "Saldo migratorio con el extranjero por comunidad autónoma, semestre y nacionalidad",
+    "null"
+   ]
+  ],
+  "189 NOM Nomenclátor: Población del Padrón Continuo por Unidad Poblacional": [],
+  "230 PERE Estadística del Padrón de la Población Española Residente en el Extranjero": [
+   [
+    71116,
+    "Población por país de residencia, sexo y grupos de edad (quinquenales)",
+    "null"
+   ],
+   [
+    79675,
+    "Población por país de residencia, sexo y grupos de edad (quinquenales)",
+    "null"
+   ],
+   [
+    71117,
+    "Población por país de residencia (con 1000 o más residentes), provincia de inscripción (agrupadas por comunidad autónoma), sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    71124,
+    "Nuevas inscripciones por país de residencia (con 1000 o más residentes), provincia de inscripción (agrupadas por comunidad autónoma), sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    79676,
+    "Población por país de residencia, sexo y lugar de nacimiento (España, país de residencia, otros países)",
+    "null"
+   ],
+   [
+    71118,
+    "Población por municipio de inscripción y sexo",
+    "null"
+   ],
+   [
+    79677,
+    "Población por país de residencia (con 1000 o más residentes), provincia de inscripción (agrupadas por comunidad autónoma), sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    71119,
+    "Población por país de residencia, sexo y lugar de nacimiento (España, país de residencia, otros países)",
+    "null"
+   ],
+   [
+    71126,
+    "Nuevas inscripciones por país de residencia, sexo y lugar de nacimiento (España, país de residencia, otros países)",
+    "null"
+   ],
+   [
+    79678,
+    "Población por país de residencia (con 1000 o más residentes), provincia de inscripción (agrupadas por comunidad autónoma), sexo y lugar de nacimiento (provincia de inscripción, otra provincia, extranjero)",
+    "null"
+   ],
+   [
+    71121,
+    "Población por país de residencia (con 1000 o más residentes), provincia de inscripción (agrupadas por comunidad autónoma), sexo y lugar de nacimiento (provincia de inscripción, otra provincia, extranjero)",
+    "null"
+   ],
+   [
+    71127,
+    "Nuevas inscripciones por país de residencia (con 1000 o más residentes), provincia de inscripción (agrupadas por comunidad autónoma), sexo y lugar de nacimiento (provincia de inscripción, otra provincia, extranjero)",
+    "null"
+   ],
+   [
+    71122,
+    "Para nacidos en España: Población por país de residencia (con 1000 o más residentes), provincia de nacimiento (agrupadas por comunidad autónoma), sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    71128,
+    "Nuevas inscripciones de nacidos en España por país de residencia (con 1000 o más residentes), provincia de nacimiento (agrupadas por comunidad autónoma), sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    71106,
+    "Población por provincia de inscripción y grupos de edad (quinquenales)",
+    "null"
+   ]
+  ],
+  "450 ECP Estadística Continua de Población": [
+   [
+    56934,
+    "Población residente por fecha, sexo y edad (desde 1971)",
+    "Tue Dec 02"
+   ],
+   [
+    56940,
+    "Población residente por fecha, sexo y edad (desde 1971)",
+    "Tue Dec 02"
+   ],
+   [
+    56945,
+    "Población residente por fecha, sexo y edad (desde 1971)",
+    "Tue Dec 02"
+   ],
+   [
+    59011,
+    "Inmigración procedente del extranjero, por trimestre y nacionalidad (10 principales países)",
+    "null"
+   ],
+   [
+    59013,
+    "Inmigración procedente del extranjero, por trimestre y nacionalidad (3 principales países)",
+    "null"
+   ],
+   [
+    59020,
+    "Inmigración procedente del extranjero, por trimestre y nacionalidad (3 principales países)",
+    "null"
+   ],
+   [
+    59166,
+    "TABLA INFOGRAFÍA MIGRACIONES - Nacionalidad",
+    "null"
+   ],
+   [
+    59238,
+    "Población residente por fecha, sexo y edad",
+    "null"
+   ],
+   [
+    59583,
+    "Población residente por fecha, sexo y edad",
+    "null"
+   ],
+   [
+    59589,
+    "Población residente por fecha, sexo y edad",
+    "null"
+   ],
+   [
+    60124,
+    "Población residente en viviendas familiares por fecha, sexo y edad",
+    "null"
+   ],
+   [
+    60127,
+    "Población residente en viviendas familiares por fecha, sexo, grupo de edad y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    60129,
+    "Población residente en viviendas familiares por fecha, sexo, grupo de edad y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    60131,
+    "Hogares de personas residentes en viviendas familiares por fecha y tamaño del hogar",
+    "null"
+   ],
+   [
+    60133,
+    "Hogares de personas residentes en viviendas familiares por fecha y tamaño del hogar",
+    "null"
+   ],
+   [
+    60135,
+    "Hogares de personas residentes en viviendas familiares por fecha y tamaño del hogar",
+    "null"
+   ],
+   [
+    69792,
+    "Población residente por fecha, sexo y edad (desde 1971)",
+    "null"
+   ],
+   [
+    77019,
+    "Población residente por fecha, sexo, grupo de edad y nacionalidad (agrupación de países)",
+    "null"
+   ],
+   [
+    79543,
+    "Población residente por  sexo y grandes grupos de edad",
+    "Tue Nov 24"
+   ],
+   [
+    56935,
+    "Población residente por fecha, sexo y generación (edad a 31 de diciembre)",
+    "Tue Dec 02"
+   ],
+   [
+    56941,
+    "Población residente por fecha, sexo y generación (edad a 31 de diciembre)",
+    "Tue Dec 02"
+   ],
+   [
+    56946,
+    "Población residente por fecha, sexo y generación (edad a 31 de diciembre)",
+    "Tue Dec 02"
+   ],
+   [
+    56950,
+    "Población residente por fecha, sexo y grupo de edad",
+    "Tue Dec 02"
+   ],
+   [
+    59012,
+    "Inmigración procedente del extranjero, por trimestre y país de nacimiento (10 principales países)",
+    "null"
+   ],
+   [
+    59026,
+    "Inmigración procedente del extranjero, por trimestre y país de nacimiento (3 principales países)",
+    "null"
+   ],
+   [
+    59028,
+    "Inmigración procedente del extranjero, por trimestre y país de nacimiento (3 principales países)",
+    "null"
+   ],
+   [
+    59237,
+    "TABLA INFOGRAFÍA MIGRACIONES - País de nacimiento",
+    "null"
+   ],
+   [
+    59239,
+    "Población residente por fecha, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    59584,
+    "Población residente por fecha, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    59590,
+    "Población residente por fecha, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    59662,
+    "Población residente por fecha, sexo y grupo de edad",
+    "null"
+   ],
+   [
+    60125,
+    "Población residente en viviendas familiares por fecha, sexo, grupo de edad y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    60128,
+    "Población residente en viviendas familiares por fecha, sexo, grupo de edad y lugar de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    60130,
+    "Población residente en viviendas familiares por fecha, sexo, grupo de edad y lugar de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    60132,
+    "Tamaño medio de los hogares de personas residentes en viviendas familiares por fecha",
+    "null"
+   ],
+   [
+    60134,
+    "Tamaño medio de los hogares de personas residentes en viviendas familiares por fecha",
+    "null"
+   ],
+   [
+    60136,
+    "Tamaño medio de los hogares de personas residentes en viviendas familiares por fecha",
+    "null"
+   ],
+   [
+    69793,
+    "Población residente por fecha, sexo y generación (edad a 31 de diciembre)",
+    "null"
+   ],
+   [
+    77023,
+    "Población residente por fecha, sexo, grupo de edad y nacionalidad (agrupación de países)",
+    "null"
+   ],
+   [
+    79544,
+    "Población residente por  sexo y nacionalidad (española/extranjera)",
+    "Tue Nov 24"
+   ],
+   [
+    56936,
+    "Población residente por fecha, sexo, grupo de edad y nacionalidad",
+    "Tue Dec 02"
+   ],
+   [
+    56942,
+    "Población residente por fecha, sexo, grupo de edad y nacionalidad (agrupación de países)",
+    "Tue Dec 02"
+   ],
+   [
+    56947,
+    "Población residente por fecha, sexo, grupo de edad y nacionalidad (agrupación de países)",
+    "Tue Dec 02"
+   ],
+   [
+    56951,
+    " Población residente por fecha, sexo, nacionalidad (española/extranjera)",
+    "Tue Dec 02"
+   ],
+   [
+    59014,
+    "Emigración con destino al extranjero, por trimestre y nacionalidad (10 principales países)",
+    "null"
+   ],
+   [
+    59018,
+    "Emigración con destino al extranjero, por trimestre y nacionalidad (3 principales países)",
+    "null"
+   ],
+   [
+    59022,
+    "Emigración con destino al extranjero, por trimestre y nacionalidad (3 principales países)",
+    "null"
+   ],
+   [
+    59585,
+    "Población residente por fecha, sexo, grupo de edad y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    59587,
+    "Población residente por fecha, sexo, grupo de edad y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    59591,
+    "Población residente por fecha, sexo, grupo de edad y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    59663,
+    " Población residente por fecha, sexo, nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    60126,
+    "Población residente en viviendas familiares por fecha, sexo, grupo de edad y lugar de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    79545,
+    "Población residente por  sexo y país de nacimiento  (España/extranjero)",
+    "Tue Nov 24"
+   ],
+   [
+    82104,
+    "Población residente por fecha, sexo, grupo de edad y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    56937,
+    "Población residente por fecha, sexo, grupo de edad y país de nacimiento",
+    "Tue Dec 02"
+   ],
+   [
+    56943,
+    "Población residente por fecha, sexo, grupo de edad y lugar de nacimiento (agrupación de países)",
+    "Tue Dec 02"
+   ],
+   [
+    56948,
+    "Población residente por fecha, sexo, grupo de edad y lugar de nacimiento (agrupación de países)",
+    "Tue Dec 02"
+   ],
+   [
+    56952,
+    " Población residente por fecha, sexo y lugar de nacimiento (España/extranjero)",
+    "Tue Dec 02"
+   ],
+   [
+    59015,
+    "Emigración con destino al extranjero, por trimestre y país de nacimiento (10 principales países)",
+    "null"
+   ],
+   [
+    59029,
+    "Emigración con destino al extranjero, por trimestre y país de nacimiento (3 principales países)",
+    "null"
+   ],
+   [
+    59586,
+    "Población residente por fecha, sexo, grupo de edad y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    59588,
+    "Población residente por fecha, sexo, grupo de edad y lugar de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    59592,
+    "Población residente por fecha, sexo, grupo de edad y lugar de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    59664,
+    " Población residente por fecha, sexo y lugar de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    56938,
+    "Población residente por fecha, sexo, edad, nacionalidad (agrupación de países) y lugar de nacimiento (agrupación de países)",
+    "Tue Dec 02"
+   ],
+   [
+    56944,
+    "Población residente por fecha, sexo, nacionalidad (agrupación de países) y lugar de nacimiento (agrupación de países)",
+    "Tue Dec 02"
+   ],
+   [
+    56949,
+    "Población residente por fecha, sexo, nacionalidad (agrupación de países) y lugar de nacimiento (agrupación de países)",
+    "Tue Dec 02"
+   ],
+   [
+    59027,
+    "Emigración con destino al extranjero, por trimestre y país de nacimiento (3 principales países)",
+    "null"
+   ],
+   [
+    82105,
+    "Población residente por fecha, sexo, grupo de edad y lugar de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    56939,
+    "Población residente por fecha, sexo, generación (edad a 31 de diciembre), nacionalidad (agrupación de países) y lugar de nacimiento (agrupación de países)",
+    "Tue Dec 02"
+   ],
+   [
+    79273,
+    "Población residente por fecha, sexo, nacionalidad(española/extranjera) y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    79277,
+    "Población residente por fecha, sexo, nacionalidad(española/extranjera) y país de nacimiento (España/extranjero)",
+    "Tue May 23"
+   ],
+   [
+    79278,
+    "Población residente por fecha, sexo, nacionalidad(española/extranjera) y país de nacimiento (España/extranjero)",
+    "Tue May 23"
+   ],
+   [
+    79274,
+    "Población residente por fecha, sexo, nacionalidad(española/extranjera) y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    79275,
+    "Población residente por fecha, sexo, nacionalidad(española/extranjera) y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    79276,
+    "Población residente por fecha, sexo, nacionalidad(española/extranjera) y país de nacimiento (España/extranjero)",
+    "Tue May 23"
+   ],
+   [
+    77099,
+    "Población residente por fecha, sexo, nacionalidad (agrupación de países) y lugar de nacimiento (agrupación de países)",
+    "Tue May 23"
+   ],
+   [
+    69797,
+    "Población residente en islas por fecha, sexo y grupo de edad",
+    "null"
+   ]
+  ],
+  "455 EMCR Estadística de Migraciones y Cambios de Residencia": [
+   [
+    69687,
+    "Inmigraciones procedentes del extranjero por año, sexo y edad",
+    "null"
+   ],
+   [
+    69691,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año, sexo, edad (grupos quinquenales) y nacionalidad  (española/extranjera)",
+    "null"
+   ],
+   [
+    69696,
+    "Inmigraciones procedentes del extranjero por municipio, año y sexo",
+    "null"
+   ],
+   [
+    69699,
+    "Inmigraciones procedentes del extranjero por isla, año, sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    69702,
+    "Emigraciones con destino al extranjero por año, sexo y edad",
+    "null"
+   ],
+   [
+    69706,
+    "Emigraciones con destino al extranjero por comunidad autónoma, provincia, año, sexo, edad (grupos quinquenales) y nacionalidad  (española/extranjera)",
+    "null"
+   ],
+   [
+    69711,
+    "Emigraciones con destino al extranjero por municipio, año y sexo",
+    "null"
+   ],
+   [
+    69714,
+    "Emigraciones con destino al extranjero por isla, año, sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    69717,
+    "Migraciones interautonómicas por año, sexo y edad ",
+    "null"
+   ],
+   [
+    69729,
+    "Inmigraciones interautonómicas por comunidad autónoma de destino, año, sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    69743,
+    "Inmigraciones intermunicipales por municipio de destino, año, sexo y nacionalidad (españoles/extranjeros)",
+    "null"
+   ],
+   [
+    69758,
+    "Saldos por año, sexo, nacionalidad y tipo de saldo",
+    "null"
+   ],
+   [
+    69762,
+    "Saldos por comunidad autónoma, año, sexo, edad (grupos quinquenales), nacionalidad (España/extranjero) y tipo de saldo",
+    "null"
+   ],
+   [
+    69764,
+    "Saldos por provincia, año, sexo, edad (grupos quinquenales), nacionalidad (España/extranjero) y tipo de saldo",
+    "null"
+   ],
+   [
+    69766,
+    "Saldos por isla año, sexo y tipo de saldo",
+    "null"
+   ],
+   [
+    69767,
+    "Saldos por municipio, año, sexo y tipo de saldo",
+    "null"
+   ],
+   [
+    75690,
+    "Migraciones y cambios de residencia por área submunicipal año, sexo y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69688,
+    "Inmigraciones procedentes del extranjero por año, sexo, edad (grandes grupos), nacionalidad y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69692,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año, sexo, edad (grupos quinquenales) y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69697,
+    "Inmigraciones procedentes del extranjero por capital de provincia, año, sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    69700,
+    "Inmigraciones procedentes del extranjero por isla, año y nacionalidad (agrupación de países)",
+    "null"
+   ],
+   [
+    69703,
+    "Emigraciones con destino al extranjero por año, sexo, edad (grandes grupos), nacionalidad y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69707,
+    "Emigraciones con destino al extranjero por comunidad autónoma, provincia, año, sexo, edad (grupos quinquenales) y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69712,
+    "Emigraciones con destino al extranjero por capital de provincia, año, sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    69715,
+    "Emigraciones con destino al extranjero por isla, año y nacionalidad (agrupación de países)",
+    "null"
+   ],
+   [
+    69718,
+    "Migraciones interautonómicas por año, sexo, edad (grandes grupos) y nacionalidad",
+    "null"
+   ],
+   [
+    69730,
+    "Inmigraciones interautonómicas por comunidad de destino, año, sexo y nacionalidad (españoles/extranjeros)",
+    "null"
+   ],
+   [
+    69744,
+    "Inmigraciones intermunicipales por municipio de destino, año, sexo y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69754,
+    "Migraciones intermunicipales por año, sexo, edad (grandes grupos), nacionalidad (española/extranjera) y relación residencial a principio y final de año",
+    "null"
+   ],
+   [
+    69759,
+    "Saldos por año, sexo, edad (grupos quinquenales), nacionalidad (agrupación de países) y tipo de saldo",
+    "null"
+   ],
+   [
+    69763,
+    "Saldos por comunidad autónoma, año, sexo, edad (grupos quinquenales), país de nacimiento (España/extranjero) y tipo de saldo",
+    "null"
+   ],
+   [
+    69765,
+    "Saldos por provincia, año, sexo, edad (grupos quinquenales), país de nacimiento (España/extranjero) y tipo de saldo",
+    "null"
+   ],
+   [
+    76268,
+    "Migraciones y cambios de residencia por área submunicipal año, grupo de edad y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69689,
+    "Inmigraciones procedentes del extranjero por año, sexo, edad (grandes grupos), país de nacimiento y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    69693,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año y nacionalidad",
+    "null"
+   ],
+   [
+    69698,
+    "Inmigraciones procedentes del extranjero por capital de provincia, año, país de nacimiento (España/extranjero) y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    69701,
+    "Inmigraciones procedentes del extranjero por isla, año y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    69704,
+    "Emigraciones con destino al extranjero por año, sexo, edad (grandes grupos), país de nacimiento y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    69708,
+    "Emigraciones con destino al extranjero por comunidad autónoma, provincia, año y nacionalidad",
+    "null"
+   ],
+   [
+    69713,
+    "Emigraciones con destino al extranjero por capital de provincia, año, país de nacimiento (España/extranjero) y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    69716,
+    "Emigraciones con destino al extranjero por isla, año y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    69719,
+    "Migraciones interautonómicas por año, sexo, edad (grandes grupos) y país de nacimiento",
+    "null"
+   ],
+   [
+    69731,
+    "Inmigraciones  interautonómicas por comunidad de destino, año, sexo y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69745,
+    "Emigraciones intermunicipales por municipio de procedencia, año, sexo y nacionalidad (españoles/extranjeros)",
+    "null"
+   ],
+   [
+    69755,
+    "Migraciones intermunicipales por año, sexo, edad (grandes grupos), país de nacimiento (España/extranjero) y relación residencial a principio y final de año",
+    "null"
+   ],
+   [
+    69760,
+    "Saldos por año, sexo, país de nacimiento y tipo de saldo",
+    "null"
+   ],
+   [
+    76269,
+    "Migraciones por área submunicipal, año y país de nacimiento (5 principales países)",
+    "null"
+   ],
+   [
+    69690,
+    "Inmigraciones procedentes del extranjero por año, sexo, país de procedencia y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    69694,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año y país de nacimiento",
+    "null"
+   ],
+   [
+    69705,
+    "Emigraciones con destino al extranjero por año, sexo, país de destino y nacionalidad (española/extranjera)",
+    "null"
+   ],
+   [
+    69709,
+    "Emigraciones con destino al extranjero por comunidad autónoma, provincia, año y país de nacimiento",
+    "null"
+   ],
+   [
+    69720,
+    "Migraciones interautonómicas por año, sexo, nacionalidad (agrupación de países) y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    69732,
+    "Inmigraciones interprovinciales por provincia de destino, año, sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    69746,
+    "Emigraciones intermunicipales por municipio de procedencia, año, sexo y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69756,
+    "Migraciones intermunicipales por comunidad y provincia, año y relación residencial a principio y final de año",
+    "null"
+   ],
+   [
+    69761,
+    "Saldos por año, sexo, edad (grupos quinquenales), país de nacimiento (agrupación de países) y tipo de saldo",
+    "null"
+   ],
+   [
+    69695,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año y país de procedencia",
+    "null"
+   ],
+   [
+    69710,
+    "Emigraciones con destino al extranjero por comunidad autónoma, provincia, año y país de destino",
+    "null"
+   ],
+   [
+    69733,
+    "Inmigraciones interprovinciales por provincia de destino, año, sexo y nacionalidad (españoles/extranjeros)",
+    "null"
+   ],
+   [
+    69747,
+    "Inmigraciones intermunicipales por capital de provincia de destino, año, sexo y edad (grupos quinquenales)",
+    "null"
+   ],
+   [
+    69757,
+    "Migraciones intermunicipales por capital de provincia, año y relación residencial a principio y final de año",
+    "null"
+   ],
+   [
+    76221,
+    "Inmigraciones procedentes del extranjero por año, sexo, edad (grandes grupos), relación con la actividad y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    76233,
+    "Emigraciones con destino al extranjero por año, sexo, edad (grandes grupos), relación con la actividad y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    69734,
+    "Inmigraciones interprovinciales por provincia de destino, año, sexo y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69748,
+    "Inmigraciones intermunicipales por capital de provincia de destino, año, sexo y nacionalidad (agrupación de países)",
+    "null"
+   ],
+   [
+    76222,
+    "Inmigraciones procedentes del extranjero por año, sexo, edad (grandes grupos), relación con la actividad y país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76234,
+    "Emigraciones con destino al extranjero por año, sexo, edad (grandes grupos), relación con la actividad y país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76829,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año, sexo,  relación con la actividad (agrupado) y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    76836,
+    "Emigraciones con destino al extranjero por comunidad autónoma y provincia, año, sexo,  relación con la actividad (agrupado) y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    69735,
+    "Emigraciones interautonómicas por comunidad autónoma de procedencia, año, sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    69749,
+    "Inmigraciones intermunicipales por capital de provincia de destino, año, sexo y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    76223,
+    "Inmigraciones procedentes del extranjero por año, sexo, relación con la actividad y nacionalidad (principales países) ",
+    "Thu Dec 11"
+   ],
+   [
+    76235,
+    "Emigraciones con destino al extranjero por año, sexo, relación con la actividad y nacionalidad (principales países) ",
+    "Thu Dec 11"
+   ],
+   [
+    76830,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año, sexo,  relación con la actividad (agrupado) y  país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76837,
+    "Emigraciones con destino al extranjero por comunidad autónoma y provincia, año, sexo,  relación con la actividad (agrupado) y  país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    69736,
+    "Emigraciones interautonómicas por comunidad de procedencia, año, sexo y nacionalidad (españoles/extranjeros)",
+    "null"
+   ],
+   [
+    69750,
+    "Emigraciones intermunicipales por capital de provincia de procedencia, año, sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    76224,
+    "Inmigraciones procedentes del extranjero por año, sexo, relación con la actividad y país de nacimiento (principales países) ",
+    "Thu Dec 11"
+   ],
+   [
+    76236,
+    "Emigraciones con destino al extranjero por año, sexo, relación con la actividad y país de nacimiento (principales países) ",
+    "Thu Dec 11"
+   ],
+   [
+    76831,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año, edad (grandes grupos) y relación con la actividad (agrupado)",
+    "Thu Dec 11"
+   ],
+   [
+    76838,
+    "Emigraciones con destino al extranjero por comunidad autónoma y provincia, año,  edad (grandes grupos) y  relación con la actividad (agrupado)",
+    "Thu Dec 11"
+   ],
+   [
+    69737,
+    "Emigraciones interautonómicas por comunidad de procedencia, año, sexo y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    69751,
+    "Emigraciones intermunicipales por capital de provincia de procedencia, año, sexo y nacionalidad (agrupación de países)",
+    "null"
+   ],
+   [
+    76225,
+    "Inmigraciones procedentes del extranjero por año, sexo, edad (grandes grupos), nivel de estudios (detalle) y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    76237,
+    "Emigraciones con destino al extranjero por año, sexo, edad (grandes grupos), nivel de estudios (detalle) y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    76832,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año, sexo, nivel de estudios y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    76839,
+    "Emigraciones con destino al extranjero por comunidad autónoma y provincia, año, sexo, nivel de estudios y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    69738,
+    "Emigraciones interprovinciales por provincia de procedencia, año, sexo y edad (grandes grupos)",
+    "null"
+   ],
+   [
+    69752,
+    "Emigraciones intermunicipales por capital de provincia de procedencia, año, sexo y país de nacimiento(agrupación de países)",
+    "null"
+   ],
+   [
+    76226,
+    "Inmigraciones procedentes del extranjero por año, sexo, edad (grandes grupos), nivel de estudios (detalle) y país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76238,
+    "Emigraciones con destino al extranjero por año, sexo, edad (grandes grupos), nivel de estudios (detalle) y país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76833,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año, sexo, nivel de estudios y  país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76840,
+    "Emigraciones con destino al extranjero por comunidad autónoma y provincia, año, sexo, nivel de estudios y  país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    69721,
+    "Migraciones interprovinciales por año, sexo y edad ",
+    "null"
+   ],
+   [
+    69739,
+    "Emigraciones interprovinciales por provincia de procedencia, año, sexo y nacionalidad (españoles/extranjeros)",
+    "null"
+   ],
+   [
+    69753,
+    "Migraciones intermunicipales por año, tamaño del municipio de procedencia, y tamaño del municipio de destino",
+    "null"
+   ],
+   [
+    76227,
+    "Inmigraciones procedentes del extranjero por año, sexo, nivel de estudios (detalle) y nacionalidad (principales países) ",
+    "Thu Dec 11"
+   ],
+   [
+    76239,
+    "Emigraciones con destino al extranjero por año, sexo, nivel de estudios (detalle) y nacionalidad (principales países) ",
+    "Thu Dec 11"
+   ],
+   [
+    76834,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año, edad (grandes grupos) y nivel de estudios",
+    "Thu Dec 11"
+   ],
+   [
+    76841,
+    "Emigraciones con destino al extranjero por comunidad autónoma y provincia, año,  edad (grandes grupos) y nivel de estudios",
+    "Thu Dec 11"
+   ],
+   [
+    69722,
+    "Migraciones interprovinciales por año, sexo, edad (grandes grupos) y nacionalidad",
+    "null"
+   ],
+   [
+    69740,
+    "Emigraciones interprovinciales por provincia de procedencia, año, sexo y país de nacimiento (España/extranjero)",
+    "null"
+   ],
+   [
+    76228,
+    "Inmigraciones procedentes del extranjero por año, sexo, nivel de estudios (detalle)  y país de nacimiento (principales países) ",
+    "Thu Dec 11"
+   ],
+   [
+    76240,
+    "Emigraciones con destino al extranjero por año, sexo, nivel de estudios (detalle)  y país de nacimiento (principales países) ",
+    "Thu Dec 11"
+   ],
+   [
+    76835,
+    "Inmigraciones procedentes del extranjero por comunidad autónoma y provincia, año y ocupación",
+    "Thu Dec 11"
+   ],
+   [
+    76842,
+    "Emigraciones con destino al extranjero por comunidad autónoma y provincia, año y ocupación",
+    "Thu Dec 11"
+   ],
+   [
+    69723,
+    "Migraciones interprovinciales por año, sexo, edad (grandes grupos) y país de nacimiento",
+    "null"
+   ],
+   [
+    69741,
+    "Migraciones interautonómicas por año, sexo y comunidad autónoma de procedencia y destino",
+    "null"
+   ],
+   [
+    76229,
+    "Inmigraciones procedentes del extranjero por año, edad (grandes grupos), ocupación y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    76241,
+    "Emigraciones con destino al extranjero por año, edad (grandes grupos), ocupación y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    76843,
+    "Emigraciones con destino al extranjero por comunidad autónoma y provincia, año, sexo y año de llegada a España",
+    "null"
+   ],
+   [
+    69724,
+    "Migraciones interprovinciales por año, sexo, nacionalidad (agrupación de países) y país de nacimiento (agrupación de países)",
+    "null"
+   ],
+   [
+    69742,
+    "Migraciones interprovinciales por año, sexo y provincia de procedencia y destino",
+    "null"
+   ],
+   [
+    76230,
+    "Inmigraciones procedentes del extranjero por año, sexo, ocupación y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    76243,
+    "Emigraciones con destino al extranjero por año, edad (grandes grupos), ocupación y país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76231,
+    "Inmigraciones procedentes del extranjero por año, edad (grandes grupos), ocupación y país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76242,
+    "Emigraciones con destino al extranjero por año, sexo, ocupación y nacionalidad (española/extranjera)",
+    "Thu Dec 11"
+   ],
+   [
+    76232,
+    "Inmigraciones procedentes del extranjero por año, sexo, ocupación y país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76244,
+    "Emigraciones con destino al extranjero por año, sexo, ocupación y país de nacimiento (España/extranjero)",
+    "Thu Dec 11"
+   ],
+   [
+    76245,
+    "Emigraciones con destino al extranjero por año, sexo, año de llegada a España y nacionalidad (española/extranjera)",
+    "null"
+   ]
+  ]
+ },
+ "muestras": {
+  "2852": {
+   "n": 159,
+   "s": [
+    "Total Nacional. Total. Total habitantes. Personas.  = 47385107 (2021 28)",
+    "Total Nacional. Hombres. Total habitantes. Personas.  = 23222953 (2021 28)",
+    "Total Nacional. Mujeres. Total habitantes. Personas.  = 24162154 (2021 28)",
+    "Albacete. Total. Total habitantes. Personas.  = 386464 (2021 28)",
+    "Albacete. Hombres. Total habitantes. Personas.  = 193205 (2021 28)",
+    "Albacete. Mujeres. Total habitantes. Personas.  = 193259 (2021 28)",
+    "Alicante/Alacant. Total. Total habitantes. Personas.  = 1881762 (2021 28)",
+    "Alicante/Alacant. Hombres. Total habitantes. Personas.  = 932018 (2021 28)"
+   ]
+  },
+  "2911": {
+   "n": 153,
+   "s": [
+    "Total capitales de provincia. Total. Total habitantes. Personas.  = 15041697 (2021 28)",
+    "Total capitales de provincia. Hombres. Total habitantes. Personas.  = 7134153 (2021 28)",
+    "Total capitales de provincia. Mujeres. Total habitantes. Personas.  = 7907544 (2021 28)",
+    "Albacete. Total. Total habitantes. Personas.  = 172722 (2021 28)",
+    "Albacete. Hombres. Total habitantes. Personas.  = 84365 (2021 28)",
+    "Albacete. Mujeres. Total habitantes. Personas.  = 88357 (2021 28)",
+    "Alacant/Alicante. Total. Total habitantes. Personas.  = 337304 (2021 28)",
+    "Alacant/Alicante. Hombres. Total habitantes. Personas.  = 163052 (2021 28)"
+   ]
+  },
+  "2913": {
+   "n": 742,
+   "s": [
+    "Total Nacional. Total municipios. Municipio. Total.  = 8131 (2021 28)",
+    "Total Nacional. Menos de 101. Municipio. Total.  = 1379 (2021 28)",
+    "Total Nacional. De 101 a 500. Municipio. Total.  = 2614 (2021 28)",
+    "Total Nacional. De 501 a 1.000. Municipio. Total.  = 1004 (2021 28)",
+    "Total Nacional. De 1.001 a 2.000. Municipio. Total.  = 874 (2021 28)",
+    "Total Nacional. De 2.001 a 3.000. Municipio. Total.  = 464 (2021 28)",
+    "Total Nacional. De 3.001 a 5.000. Municipio. Total.  = 483 (2021 28)",
+    "Total Nacional. De 5.001 a 10.000. Municipio. Total.  = 553 (2021 28)"
+   ]
+  },
+  "2917": {
+   "n": 636,
+   "s": [
+    "Total Nacional. Total municipios. Personas. Total.  = 47385107 (2021 28)",
+    "Total Nacional. Menos de 101. Personas. Total.  = 78172 (2021 28)",
+    "Total Nacional. De 101 a 500. Personas. Total.  = 651192 (2021 28)",
+    "Total Nacional. De 501 a 1.000. Personas. Total.  = 721010 (2021 28)",
+    "Total Nacional. De 1.001 a 2.000. Personas. Total.  = 1240089 (2021 28)",
+    "Total Nacional. De 2.001 a 5.000. Personas. Total.  = 2996629 (2021 28)",
+    "Total Nacional. De 5.001 a 10.000. Personas. Total.  = 3902355 (2021 28)",
+    "Total Nacional. De 10.001 a 20.000. Personas. Total.  = 4894070 (2021 28)"
+   ]
+  },
+  "2918": {
+   "n": 159,
+   "s": [
+    "Total Nacional. Total. Total habitantes. Personas.  = 47385107 (2021 28)",
+    "Total Nacional. Total. Total habitantes. Variación absoluta.  = -65688 (2021 28)",
+    "Total Nacional. Total. Total habitantes. Variación anual.  = -0.14 (2021 28)",
+    "Albacete. Total. Total habitantes. Personas.  = 386464 (2021 28)",
+    "Albacete. Total. Total habitantes. Variación absoluta.  = -1806 (2021 28)",
+    "Albacete. Total. Total habitantes. Variación anual.  = -0.47 (2021 28)",
+    "Alicante/Alacant. Total. Total habitantes. Personas.  = 1881762 (2021 28)",
+    "Alicante/Alacant. Total. Total habitantes. Variación absoluta.  = 1874 (2021 28)"
+   ]
+  },
+  "2919": {
+   "n": 153,
+   "s": [
+    "Total capitales de provincia. Total. Total habitantes. Personas.  = 15041697 (2021 28)",
+    "Total capitales de provincia. Total. Total habitantes. Variación absoluta.  = -132891 (2021 28)",
+    "Total capitales de provincia. Total. Total habitantes. Variación anual.  = -0.88 (2021 28)",
+    "Albacete. Total. Total habitantes. Personas.  = 172722 (2021 28)",
+    "Albacete. Total. Total habitantes. Variación absoluta.  = -1614 (2021 28)",
+    "Albacete. Total. Total habitantes. Variación anual.  = -0.93 (2021 28)",
+    "Alacant/Alicante. Total. Total habitantes. Personas.  = 337304 (2021 28)",
+    "Alacant/Alicante. Total. Total habitantes. Variación absoluta.  = -178 (2021 28)"
+   ]
+  },
+  "24287": {
+   "n": 4260,
+   "s": [
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. Total.  = 528856 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 0 a 4 años.  = 25069 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 5 a 9 años.  = 28822 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 10 a 14 años.  = 26574 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 15 a 19 años.  = 39802 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 20 a 24 años.  = 62620 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 25 a 29 años.  = 73345 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 30 a 34 años.  = 61596 (2021 28)"
+   ]
+  },
+  "24312": {
+   "n": 3600,
+   "s": [
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. Total.  = 528856 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 0 a 4 años.  = 25069 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 5 a 9 años.  = 28822 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 10 a 14 años.  = 26574 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 15 a 19 años.  = 39802 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 20 a 24 años.  = 62620 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 25 a 29 años.  = 73345 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 30 a 34 años.  = 61596 (2021 28)"
+   ]
+  },
+  "24313": {
+   "n": 1420,
+   "s": [
+    "Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 528856 (2021 28)",
+    "Española. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 72283 (2021 28)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. País de la UE27_2020 sin España.  = 110171 (2021 28)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. País de la UE28 sin España.  = undefined (undefined undefined)",
+    "Bélgica. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 4673 (2021 28)",
+    "Bulgaria. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 3129 (2021 28)",
+    "Dinamarca. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 844 (2021 28)",
+    "Finlandia. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 857 (2021 28)"
+   ]
+  },
+  "24322": {
+   "n": 9540,
+   "s": [
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. Total.  = 528856 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 0 a 4 años.  = 25069 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 5 a 9 años.  = 28822 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 10 a 14 años.  = 26574 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 15 a 19 años.  = 39802 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 20 a 24 años.  = 62620 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 25 a 29 años.  = 73345 (2021 28)",
+    "Ambos sexos. Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 30 a 34 años.  = 61596 (2021 28)"
+   ]
+  },
+  "24323": {
+   "n": 3763,
+   "s": [
+    "Total. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 528856 (2021 28)",
+    "Española. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 72283 (2021 28)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. País de la UE27_2020 sin España.  = 110171 (2021 28)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. País de la UE28 sin España.  = undefined (undefined undefined)",
+    "Bélgica. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 4673 (2021 28)",
+    "Bulgaria. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 3129 (2021 28)",
+    "Dinamarca. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 844 (2021 28)",
+    "Finlandia. Flujo de inmigraciones procedentes del extranjero. Total Nacional.  = 857 (2021 28)"
+   ]
+  },
+  "24333": {
+   "n": 4260,
+   "s": [
+    "Ambos sexos. Total. Flujo de migración  interautonómicas. Total Nacional. Total.  = 367848 (2021 28)",
+    "Ambos sexos. Total. Flujo de migración  interautonómicas. Total Nacional. De 0 a 4 años.  = 20525 (2021 28)",
+    "Ambos sexos. Total. Flujo de migración  interautonómicas. Total Nacional. De 5 a 9 años.  = 13282 (2021 28)",
+    "Ambos sexos. Total. Flujo de migración  interautonómicas. Total Nacional. De 10 a 14 años.  = 11682 (2021 28)",
+    "Ambos sexos. Total. Flujo de migración  interautonómicas. Total Nacional. De 15 a 19 años.  = 13075 (2021 28)",
+    "Ambos sexos. Total. Flujo de migración  interautonómicas. Total Nacional. De 20 a 24 años.  = 26455 (2021 28)",
+    "Ambos sexos. Total. Flujo de migración  interautonómicas. Total Nacional. De 25 a 29 años.  = 47552 (2021 28)",
+    "Ambos sexos. Total. Flujo de migración  interautonómicas. Total Nacional. De 30 a 34 años.  = 47472 (2021 28)"
+   ]
+  },
+  "24370": {
+   "n": 5244,
+   "s": [
+    "Ambos sexos. Andalucía. Saldo de migración interautonómico. Total.  = 5219 (2021 28)",
+    "Ambos sexos. Andalucía. Saldo de migración interautonómico. 0 años.  = 110 (2021 28)",
+    "Ambos sexos. Andalucía. Saldo de migración interautonómico. 1 año.  = 257 (2021 28)",
+    "Ambos sexos. Andalucía. Saldo de migración interautonómico. 2 años.  = 203 (2021 28)",
+    "Ambos sexos. Andalucía. Saldo de migración interautonómico. 3 años.  = 114 (2021 28)",
+    "Ambos sexos. Andalucía. Saldo de migración interautonómico. 4 años.  = 140 (2021 28)",
+    "Ambos sexos. Andalucía. Saldo de migración interautonómico. 5 años.  = 138 (2021 28)",
+    "Ambos sexos. Andalucía. Saldo de migración interautonómico. 6 años.  = 164 (2021 28)"
+   ]
+  },
+  "24371": {
+   "n": 5520,
+   "s": [
+    "Ambos sexos. Saldo de migración interautonómico. Total Nacional. Total.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interautonómico. Total Nacional. 0 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interautonómico. Total Nacional. 1 año.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interautonómico. Total Nacional. 2 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interautonómico. Total Nacional. 3 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interautonómico. Total Nacional. 4 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interautonómico. Total Nacional. 5 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interautonómico. Total Nacional. 6 años.  = undefined (undefined undefined)"
+   ]
+  },
+  "24379": {
+   "n": 8427,
+   "s": [
+    "Ambos sexos. Total Nacional. Flujo de migraciones interprovinciales. Total Nacional.  = 482346 (2021 28)",
+    "Ambos sexos. Albacete. Flujo de migraciones interprovinciales. Total Nacional.  = 4687 (2021 28)",
+    "Ambos sexos. Alicante/Alacant. Flujo de migraciones interprovinciales. Total Nacional.  = 16495 (2021 28)",
+    "Ambos sexos. Almería. Flujo de migraciones interprovinciales. Total Nacional.  = 8025 (2021 28)",
+    "Ambos sexos. Araba/Álava. Flujo de migraciones interprovinciales. Total Nacional.  = 3946 (2021 28)",
+    "Ambos sexos. Asturias. Flujo de migraciones interprovinciales. Total Nacional.  = 6988 (2021 28)",
+    "Ambos sexos. Ávila. Flujo de migraciones interprovinciales. Total Nacional.  = 3332 (2021 28)",
+    "Ambos sexos. Badajoz. Flujo de migraciones interprovinciales. Total Nacional.  = 6172 (2021 28)"
+   ]
+  },
+  "24380": {
+   "n": 14628,
+   "s": [
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. Total.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 0 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 1 año.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 2 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 3 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 4 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 5 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 6 años.  = undefined (undefined undefined)"
+   ]
+  },
+  "24381": {
+   "n": 14628,
+   "s": [
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. Total.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 0 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 1 año.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 2 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 3 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 4 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 5 años.  = undefined (undefined undefined)",
+    "Ambos sexos. Saldo de migración interprovincial. Total Nacional. 6 años.  = undefined (undefined undefined)"
+   ]
+  },
+  "24389": {
+   "n": 4260,
+   "s": [
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. Total.  = 478990 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 0 a 4 años.  = 23864 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 5 a 9 años.  = 29907 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 10 a 14 años.  = 29002 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 15 a 19 años.  = 35946 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 20 a 24 años.  = 55327 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 25 a 29 años.  = 64879 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 30 a 34 años.  = 57100 (2022 26)"
+   ]
+  },
+  "24411": {
+   "n": 3600,
+   "s": [
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. Total.  = 478990 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 0 a 4 años.  = 23864 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 5 a 9 años.  = 29907 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 10 a 14 años.  = 29002 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 15 a 19 años.  = 35946 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 20 a 24 años.  = 55327 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 25 a 29 años.  = 64879 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 30 a 34 años.  = 57100 (2022 26)"
+   ]
+  },
+  "24412": {
+   "n": 1420,
+   "s": [
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Total.  = 478990 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Española.  = 37209 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. País de la UE27_2020 sin España.  = 60999 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. País de la UE28 sin España.  = undefined (undefined undefined)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Bélgica.  = 2230 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Bulgaria.  = 1717 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Dinamarca.  = 493 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Finlandia.  = 528 (2022 26)"
+   ]
+  },
+  "24420": {
+   "n": 9540,
+   "s": [
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. Total.  = 478990 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 0 a 4 años.  = 23864 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 5 a 9 años.  = 29907 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 10 a 14 años.  = 29002 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 15 a 19 años.  = 35946 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 20 a 24 años.  = 55327 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 25 a 29 años.  = 64879 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. De 30 a 34 años.  = 57100 (2022 26)"
+   ]
+  },
+  "24421": {
+   "n": 3763,
+   "s": [
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Total.  = 478990 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Española.  = 37209 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. País de la UE27_2020 sin España.  = 60999 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. País de la UE28 sin España.  = undefined (undefined undefined)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Bélgica.  = 2230 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Bulgaria.  = 1717 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Dinamarca.  = 493 (2022 26)",
+    "Total Nacional. Flujo de inmigraciones procedentes del extranjero. Finlandia.  = 528 (2022 26)"
+   ]
+  },
+  "24431": {
+   "n": 4260,
+   "s": [
+    "Total Nacional. Ambos sexos. Flujo de migración  interautonómicas. Total. Total.  = 172792 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de migración  interautonómicas. Total. De 0 a 4 años.  = 9460 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de migración  interautonómicas. Total. De 5 a 9 años.  = 5083 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de migración  interautonómicas. Total. De 10 a 14 años.  = 4431 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de migración  interautonómicas. Total. De 15 a 19 años.  = 5253 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de migración  interautonómicas. Total. De 20 a 24 años.  = 13169 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de migración  interautonómicas. Total. De 25 a 29 años.  = 25534 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de migración  interautonómicas. Total. De 30 a 34 años.  = 23466 (2022 26)"
+   ]
+  },
+  "24440": {
+   "n": 5244,
+   "s": [
+    "Andalucía. Ambos sexos. Total. Saldo de migración interautonómico.  = 769 (2022 26)",
+    "Andalucía. Ambos sexos. 0 años. Saldo de migración interautonómico.  = 126 (2022 26)",
+    "Andalucía. Ambos sexos. 1 año. Saldo de migración interautonómico.  = 109 (2022 26)",
+    "Andalucía. Ambos sexos. 2 años. Saldo de migración interautonómico.  = 119 (2022 26)",
+    "Andalucía. Ambos sexos. 3 años. Saldo de migración interautonómico.  = 61 (2022 26)",
+    "Andalucía. Ambos sexos. 4 años. Saldo de migración interautonómico.  = 71 (2022 26)",
+    "Andalucía. Ambos sexos. 5 años. Saldo de migración interautonómico.  = 54 (2022 26)",
+    "Andalucía. Ambos sexos. 6 años. Saldo de migración interautonómico.  = 61 (2022 26)"
+   ]
+  },
+  "24447": {
+   "n": 8427,
+   "s": [
+    "Ambos sexos. Flujo de migraciones interprovinciales. Total Nacional. Total Nacional.  = 228362 (2022 26)",
+    "Ambos sexos. Flujo de migraciones interprovinciales. Total Nacional. Albacete.  = 2525 (2022 26)",
+    "Ambos sexos. Flujo de migraciones interprovinciales. Total Nacional. Alicante/Alacant.  = 8229 (2022 26)",
+    "Ambos sexos. Flujo de migraciones interprovinciales. Total Nacional. Almería.  = 3798 (2022 26)",
+    "Ambos sexos. Flujo de migraciones interprovinciales. Total Nacional. Araba/Álava.  = 1900 (2022 26)",
+    "Ambos sexos. Flujo de migraciones interprovinciales. Total Nacional. Asturias.  = 3481 (2022 26)",
+    "Ambos sexos. Flujo de migraciones interprovinciales. Total Nacional. Ávila.  = 1827 (2022 26)",
+    "Ambos sexos. Flujo de migraciones interprovinciales. Total Nacional. Badajoz.  = 3015 (2022 26)"
+   ]
+  },
+  "24448": {
+   "n": 14628,
+   "s": [
+    "Total Nacional. Ambos sexos. Total. Saldo de migración interprovincial.  = undefined (undefined undefined)",
+    "Total Nacional. Ambos sexos. 0 años. Saldo de migración interprovincial.  = undefined (undefined undefined)",
+    "Total Nacional. Ambos sexos. 1 año. Saldo de migración interprovincial.  = undefined (undefined undefined)",
+    "Total Nacional. Ambos sexos. 2 años. Saldo de migración interprovincial.  = undefined (undefined undefined)",
+    "Total Nacional. Ambos sexos. 3 años. Saldo de migración interprovincial.  = undefined (undefined undefined)",
+    "Total Nacional. Ambos sexos. 4 años. Saldo de migración interprovincial.  = undefined (undefined undefined)",
+    "Total Nacional. Ambos sexos. 5 años. Saldo de migración interprovincial.  = undefined (undefined undefined)",
+    "Total Nacional. Ambos sexos. 6 años. Saldo de migración interprovincial.  = undefined (undefined undefined)"
+   ]
+  },
+  "33532": {
+   "n": 3600,
+   "s": [
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. Total.  = 478990 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 0 a 4 años. Total.  = 23864 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 5 a 9 años. Total.  = 29907 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 10 a 14 años. Total.  = 29002 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 15 a 19 años. Total.  = 35946 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 20 a 24 años. Total.  = 55327 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 25 a 29 años. Total.  = 64879 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 30 a 34 años. Total.  = 57100 (2022 26)"
+   ]
+  },
+  "33536": {
+   "n": 9540,
+   "s": [
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total. Total.  = 478990 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 0 a 4 años. Total.  = 23864 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 5 a 9 años. Total.  = 29907 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 10 a 14 años. Total.  = 29002 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 15 a 19 años. Total.  = 35946 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 20 a 24 años. Total.  = 55327 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 25 a 29 años. Total.  = 64879 (2022 26)",
+    "Total Nacional. Ambos sexos. Flujo de inmigraciones procedentes del extranjero. De 30 a 34 años. Total.  = 57100 (2022 26)"
+   ]
+  },
+  "33545": {
+   "n": 3600,
+   "s": [
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. Total. Total.  = 528856 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 0 a 4 años. Total.  = 25069 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 5 a 9 años. Total.  = 28822 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 10 a 14 años. Total.  = 26574 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 15 a 19 años. Total.  = 39802 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 20 a 24 años. Total.  = 62620 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 25 a 29 años. Total.  = 73345 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 30 a 34 años. Total.  = 61596 (2021 28)"
+   ]
+  },
+  "33548": {
+   "n": 9540,
+   "s": [
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. Total. Total.  = 528856 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 0 a 4 años. Total.  = 25069 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 5 a 9 años. Total.  = 28822 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 10 a 14 años. Total.  = 26574 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 15 a 19 años. Total.  = 39802 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 20 a 24 años. Total.  = 62620 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 25 a 29 años. Total.  = 73345 (2021 28)",
+    "Ambos sexos. Flujo de inmigraciones procedentes del extranjero. Total Nacional. De 30 a 34 años. Total.  = 61596 (2021 28)"
+   ]
+  }
+ },
+ "eurostat": {
+  "migr_imm1ctz": {
+   "label": "Immigration by age group, sex and citizenship",
+   "t": [
+    "2024"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "citizen": "EUR=Europe* | EU27_2007=European Union - 27 countries (2007-2013) | EU25=European Union - 25 countries (2004-2006) | EU15=European Union - 15 countries (1995-2004) | BE=Belgium | BG=Bulgaria | CZ=Czechia | DK=Denmark | DE=Germany | EE=Estonia | IE=Ireland | EL=Greece | ES=Spain | FR=France | YT=Mayotte (FR - part of EU as of 01.01.2014) | HR=Croatia | IT=Italy | CY=Cyprus | LV=Latvia | LT=Lithuania | LU=Luxembourg | HU=Hungary | MT=Malta | NL=Netherlands | AT=Austria …(288)",
+    "agedef": "REACH=Age reached during the year | COMPLET=Age in completed years",
+    "age": "TOTAL=Total | Y_LT5=Less than 5 years | Y5-9=From 5 to 9 years | Y10-14=From 10 to 14 years | Y_LT15=Less than 15 years | Y15-19=From 15 to 19 years | Y15-64=From 15 to 64 years | Y20-24=From 20 to 24 years | Y25-29=From 25 to 29 years | Y30-34=From 30 to 34 years | Y35-39=From 35 to 39 years | Y40-44=From 40 to 44 years | Y45-49=From 45 to 49 years | Y50-54=From 50 to 54 years | Y55-59=From 55 to 59 years | Y60-64=From 60 to 64 years | Y65-69=From 65 to 69 years | Y_GE65=65 years or over | Y70-74=From 70 to 74 years | Y75-79=From 75 to 79 years | Y80-84=From 80 to 84 years | Y85-89=From 85 to 89 years | Y_GE85=85 years or over | Y90-94=From 90 to 94 years | Y95-99=From 95 to 99 years …(27)",
+    "unit": "NR=Number",
+    "sex": "T=Total | M=Males | F=Females"
+   },
+   "valores": 11100
+  },
+  "migr_emi1ctz": {
+   "label": "Emigration by age group, sex and citizenship",
+   "t": [
+    "2024"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "citizen": "EUR=Europe* | EU27_2007=European Union - 27 countries (2007-2013) | EU25=European Union - 25 countries (2004-2006) | EU15=European Union - 15 countries (1995-2004) | BE=Belgium | BG=Bulgaria | CZ=Czechia | DK=Denmark | DE=Germany | EE=Estonia | IE=Ireland | EL=Greece | ES=Spain | FR=France | YT=Mayotte (FR - part of EU as of 01.01.2014) | HR=Croatia | IT=Italy | CY=Cyprus | LV=Latvia | LT=Lithuania | LU=Luxembourg | HU=Hungary | MT=Malta | NL=Netherlands | AT=Austria …(282)",
+    "agedef": "REACH=Age reached during the year | COMPLET=Age in completed years",
+    "age": "TOTAL=Total | Y_LT5=Less than 5 years | Y5-9=From 5 to 9 years | Y10-14=From 10 to 14 years | Y_LT15=Less than 15 years | Y15-19=From 15 to 19 years | Y15-64=From 15 to 64 years | Y20-24=From 20 to 24 years | Y25-29=From 25 to 29 years | Y30-34=From 30 to 34 years | Y35-39=From 35 to 39 years | Y40-44=From 40 to 44 years | Y45-49=From 45 to 49 years | Y50-54=From 50 to 54 years | Y55-59=From 55 to 59 years | Y60-64=From 60 to 64 years | Y65-69=From 65 to 69 years | Y_GE65=65 years or over | Y70-74=From 70 to 74 years | Y75-79=From 75 to 79 years | Y80-84=From 80 to 84 years | Y85-89=From 85 to 89 years | Y_GE85=85 years or over | Y90-94=From 90 to 94 years | Y95-99=From 95 to 99 years …(27)",
+    "unit": "NR=Number",
+    "sex": "T=Total | M=Males | F=Females"
+   },
+   "valores": 10938
+  },
+  "migr_imm5prv": {
+   "label": "Immigration by age group, sex and country of previous residence",
+   "t": [
+    "2024"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "partner": "EUR=Europe* | EU27_2007=European Union - 27 countries (2007-2013) | EU25=European Union - 25 countries (2004-2006) | EU15=European Union - 15 countries (1995-2004) | BE=Belgium | BG=Bulgaria | CZ=Czechia | DK=Denmark | DE=Germany | EE=Estonia | IE=Ireland | EL=Greece | ES=Spain | FR=France | YT=Mayotte (FR - part of EU as of 01.01.2014) | HR=Croatia | IT=Italy | CY=Cyprus | LV=Latvia | LT=Lithuania | LU=Luxembourg | HU=Hungary | MT=Malta | NL=Netherlands | AT=Austria …(297)",
+    "agedef": "REACH=Age reached during the year | COMPLET=Age in completed years",
+    "age": "TOTAL=Total | Y_LT5=Less than 5 years | Y5-9=From 5 to 9 years | Y10-14=From 10 to 14 years | Y_LT15=Less than 15 years | Y15-19=From 15 to 19 years | Y15-64=From 15 to 64 years | Y20-24=From 20 to 24 years | Y25-29=From 25 to 29 years | Y30-34=From 30 to 34 years | Y35-39=From 35 to 39 years | Y40-44=From 40 to 44 years | Y45-49=From 45 to 49 years | Y50-54=From 50 to 54 years | Y55-59=From 55 to 59 years | Y60-64=From 60 to 64 years | Y65-69=From 65 to 69 years | Y_GE65=65 years or over | Y70-74=From 70 to 74 years | Y75-79=From 75 to 79 years | Y80-84=From 80 to 84 years | Y85-89=From 85 to 89 years | Y_GE85=85 years or over | Y90-94=From 90 to 94 years | Y95-99=From 95 to 99 years …(27)",
+    "unit": "NR=Number",
+    "sex": "T=Total | M=Males | F=Females"
+   },
+   "valores": 10722
+  },
+  "migr_asyappctza": {
+   "label": "Asylum applicants by type, citizenship, age and sex - annual aggregated data",
+   "t": [
+    "2025"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "citizen": "EU27_2020=European Union - 27 countries (from 2020) | BE=Belgium | BG=Bulgaria | CZ=Czechia | DK=Denmark | DE=Germany | EE=Estonia | IE=Ireland | EL=Greece | ES=Spain | FR=France | HR=Croatia | IT=Italy | CY=Cyprus | LV=Latvia | LT=Lithuania | LU=Luxembourg | HU=Hungary | MT=Malta | NL=Netherlands | AT=Austria | PL=Poland | PT=Portugal | RO=Romania | SI=Slovenia …(206)",
+    "applicant": "TOTAL=Total | FRST=First time applicant | SSEQ=Subsequent applicant",
+    "sex": "T=Total | M=Males | F=Females | UNK=Unknown",
+    "unit": "PER=Person",
+    "age": "TOTAL=Total | Y_LT14=Less than 14 years | Y14-17=From 14 to 17 years | Y_LT18=Less than 18 years | Y18-34=From 18 to 34 years | Y35-64=From 35 to 64 years | Y_GE65=65 years or over | UNK=Unknown"
+   },
+   "valores": 19776
+  },
+  "migr_asyappctzm": {
+   "label": "Asylum applicants by type, citizenship, age and sex - monthly data",
+   "t": [
+    "2026-10"
+   ],
+   "dims": {
+    "freq": "M=Monthly",
+    "unit": "PER=Person",
+    "citizen": "EU27_2020=European Union - 27 countries (from 2020) | BE=Belgium | BG=Bulgaria | CZ=Czechia | DK=Denmark | DE=Germany | EE=Estonia | IE=Ireland | EL=Greece | ES=Spain | FR=France | HR=Croatia | IT=Italy | CY=Cyprus | LV=Latvia | LT=Lithuania | LU=Luxembourg | HU=Hungary | MT=Malta | NL=Netherlands | AT=Austria | PL=Poland | PT=Portugal | RO=Romania | SI=Slovenia …(206)",
+    "sex": "T=Total | M=Males | F=Females | UNK=Unknown",
+    "applicant": "TOTAL=Total | FRST=First time applicant | SSEQ=Subsequent applicant",
+    "age": "TOTAL=Total | Y_LT14=Less than 14 years | Y14-17=From 14 to 17 years | Y_LT18=Less than 18 years | Y18-34=From 18 to 34 years | Y35-64=From 35 to 64 years | Y_GE65=65 years or over | UNK=Unknown"
+   },
+   "valores": 0
+  },
+  "migr_asydcfsta": {
+   "label": "First instance decisions on applications by type of decision, citizenship, age and sex - annual aggregated data",
+   "t": [
+    "2025"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "unit": "PER=Person",
+    "citizen": "EU27_2020=European Union - 27 countries (from 2020) | BE=Belgium | BG=Bulgaria | CZ=Czechia | DK=Denmark | DE=Germany | EE=Estonia | IE=Ireland | EL=Greece | ES=Spain | FR=France | HR=Croatia | IT=Italy | CY=Cyprus | LV=Latvia | LT=Lithuania | LU=Luxembourg | HU=Hungary | MT=Malta | NL=Netherlands | AT=Austria | PL=Poland | PT=Portugal | RO=Romania | SI=Slovenia …(206)",
+    "sex": "T=Total | M=Males | F=Females | UNK=Unknown",
+    "age": "TOTAL=Total | Y_LT14=Less than 14 years | Y14-17=From 14 to 17 years | Y_LT18=Less than 18 years | Y18-34=From 18 to 34 years | Y35-64=From 35 to 64 years | Y_GE65=65 years or over | UNK=Unknown",
+    "decision": "TOTAL=Total | POS=Positive decision | POS_RFG=Positive decision - refugee status | POS_HUM=Positive decision - humanitarian status | POS_SPROT=Positive decision - subsidiary protection status | NEG=Negative decision"
+   },
+   "valores": 39552
+  },
+  "migr_resfirst": {
+   "label": "First permits by reason, length of validity and citizenship",
+   "t": [
+    "2025"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "reason": "TOTAL=Total | FAM=Family reasons | EDUC=Education reasons | EMP=Employment reasons | OTH=Other reason",
+    "citizen": "HR=Croatia | IS=Iceland | LI=Liechtenstein | NO=Norway | CH=Switzerland | UK=United Kingdom | UK_OCT=British overseas countries and territories | BA=Bosnia and Herzegovina | ME=Montenegro | MD=Moldova | MK=North Macedonia | GE=Georgia | AL=Albania | RS=Serbia | TR=Türkiye | UA=Ukraine | XK=Kosovo* | AD=Andorra | BY=Belarus | VA=Holy See | MC=Monaco | RU=Russia | SM=San Marino | AO=Angola | CM=Cameroon …(178)",
+    "duration": "TOTAL=Total | M3-5=From 3 to 5 months | M6-11=From 6 to 11 months | M_GE12=12 months or over",
+    "unit": "PER=Person"
+   },
+   "valores": 3560
+  },
+  "migr_acq": {
+   "label": "Acquisition of citizenship by age group, sex and former citizenship",
+   "t": [
+    "2024"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "citizen": "EUR=Europe* | EU28=European Union - 28 countries (2013-2020) | EU27_2007=European Union - 27 countries (2007-2013) | EU25=European Union - 25 countries (2004-2006) | EU15=European Union - 15 countries (1995-2004) | BE=Belgium | BG=Bulgaria | CZ=Czechia | DK=Denmark | DE=Germany | EE=Estonia | IE=Ireland | EL=Greece | ES=Spain | FR=France | YT=Mayotte (FR - part of EU as of 01.01.2014) | HR=Croatia | IT=Italy | CY=Cyprus | LV=Latvia | LT=Lithuania | LU=Luxembourg | HU=Hungary | MT=Malta | NL=Netherlands …(281)",
+    "agedef": "REACH=Age reached during the year | COMPLET=Age in completed years",
+    "age": "TOTAL=Total | Y_LT5=Less than 5 years | Y5-9=From 5 to 9 years | Y10-14=From 10 to 14 years | Y_LT15=Less than 15 years | Y15-19=From 15 to 19 years | Y15-64=From 15 to 64 years | Y20-24=From 20 to 24 years | Y25-29=From 25 to 29 years | Y30-34=From 30 to 34 years | Y35-39=From 35 to 39 years | Y40-44=From 40 to 44 years | Y45-49=From 45 to 49 years | Y50-54=From 50 to 54 years | Y55-59=From 55 to 59 years | Y60-64=From 60 to 64 years | Y65-69=From 65 to 69 years | Y_GE65=65 years or over | Y70-74=From 70 to 74 years | Y75-79=From 75 to 79 years | Y80-84=From 80 to 84 years | Y85-89=From 85 to 89 years | Y_GE85=85 years or over | Y90-94=From 90 to 94 years | Y95-99=From 95 to 99 years …(27)",
+    "unit": "NR=Number",
+    "sex": "T=Total | M=Males | F=Females"
+   },
+   "valores": 38070
+  },
+  "migr_pop1ctz": {
+   "label": "Population on 1 January by age group, sex and citizenship",
+   "t": [
+    "2025"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "citizen": "EUR=Europe* | EU28=European Union - 28 countries (2013-2020) | EU27_2007=European Union - 27 countries (2007-2013) | EU25=European Union - 25 countries (2004-2006) | EU15=European Union - 15 countries (1995-2004) | BE=Belgium | BG=Bulgaria | CZ=Czechia | DK=Denmark | DE=Germany | EE=Estonia | IE=Ireland | EL=Greece | ES=Spain | FR=France | YT=Mayotte (FR - part of EU as of 01.01.2014) | HR=Croatia | IT=Italy | CY=Cyprus | LV=Latvia | LT=Lithuania | LU=Luxembourg | HU=Hungary | MT=Malta | NL=Netherlands …(287)",
+    "age": "TOTAL=Total | Y_LT5=Less than 5 years | Y5-9=From 5 to 9 years | Y10-14=From 10 to 14 years | Y_LT15=Less than 15 years | Y15-19=From 15 to 19 years | Y15-64=From 15 to 64 years | Y20-24=From 20 to 24 years | Y25-29=From 25 to 29 years | Y30-34=From 30 to 34 years | Y35-39=From 35 to 39 years | Y40-44=From 40 to 44 years | Y45-49=From 45 to 49 years | Y50-54=From 50 to 54 years | Y55-59=From 55 to 59 years | Y60-64=From 60 to 64 years | Y65-69=From 65 to 69 years | Y_GE65=65 years or over | Y70-74=From 70 to 74 years | Y75-79=From 75 to 79 years | Y80-84=From 80 to 84 years | Y85-89=From 85 to 89 years | Y_GE85=85 years or over | Y90-94=From 90 to 94 years | Y95-99=From 95 to 99 years …(27)",
+    "unit": "NR=Number",
+    "sex": "T=Total | M=Males | F=Females"
+   },
+   "valores": 5022
+  },
+  "migr_pop3ctb": {
+   "label": "Population on 1 January by age group, sex and country of birth",
+   "t": [
+    "2025"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "c_birth": "EUR=Europe* | EU28=European Union - 28 countries (2013-2020) | EU27_2007=European Union - 27 countries (2007-2013) | EU25=European Union - 25 countries (2004-2006) | EU15=European Union - 15 countries (1995-2004) | BE=Belgium | BG=Bulgaria | CZ=Czechia | DK=Denmark | DE=Germany | EE=Estonia | IE=Ireland | EL=Greece | ES=Spain | FR=France | FR91=Guadeloupe (NUTS 2010) | FR92=Martinique (NUTS 2010) | FR93=Guyane (NUTS 2010) | FR94=Réunion (NUTS 2010) | YT=Mayotte (FR - part of EU as of 01.01.2014) | HR=Croatia | IT=Italy | CY=Cyprus | LV=Latvia | LT=Lithuania …(307)",
+    "age": "TOTAL=Total | Y_LT5=Less than 5 years | Y5-9=From 5 to 9 years | Y10-14=From 10 to 14 years | Y_LT15=Less than 15 years | Y15-19=From 15 to 19 years | Y15-64=From 15 to 64 years | Y20-24=From 20 to 24 years | Y25-29=From 25 to 29 years | Y30-34=From 30 to 34 years | Y35-39=From 35 to 39 years | Y40-44=From 40 to 44 years | Y45-49=From 45 to 49 years | Y50-54=From 50 to 54 years | Y55-59=From 55 to 59 years | Y60-64=From 60 to 64 years | Y65-69=From 65 to 69 years | Y_GE65=65 years or over | Y70-74=From 70 to 74 years | Y75-79=From 75 to 79 years | Y80-84=From 80 to 84 years | Y85-89=From 85 to 89 years | Y_GE85=85 years or over | Y90-94=From 90 to 94 years | Y95-99=From 95 to 99 years …(27)",
+    "unit": "NR=Number",
+    "sex": "T=Total | M=Males | F=Females"
+   },
+   "valores": 4941
+  },
+  "migr_imm8": {
+   "label": "Immigration by age and sex",
+   "t": [
+    "2024"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "agedef": "REACH=Age reached during the year | COMPLET=Age in completed years",
+    "age": "TOTAL=Total | Y_LT1=Less than 1 year | Y1=1 year | Y2=2 years | Y3=3 years | Y4=4 years | Y5=5 years | Y6=6 years | Y7=7 years | Y8=8 years | Y9=9 years | Y10=10 years | Y11=11 years | Y12=12 years | Y13=13 years | Y14=14 years | Y15=15 years | Y16=16 years | Y17=17 years | Y18=18 years | Y19=19 years | Y20=20 years | Y21=21 years | Y22=22 years | Y23=23 years …(103)",
+    "unit": "NR=Number",
+    "sex": "T=Total | M=Males | F=Females"
+   },
+   "valores": 618
+  },
+  "migr_eipre": {
+   "label": "Third country nationals found to be illegally present - annual data (rounded)",
+   "t": [
+    "2025"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "reason": "TOTAL=Total | ENTRY_NLEG=Illegal entry | OSTAY=Overstay | OTH=Other reason",
+    "apprehen": "TOTAL=Total | BRD_EXT=In the external border area | BCP_SLA=At the border crossing point – at sea, land, air | BCP_S=Between border crossing points - at sea | BCP_L=Between border crossing points - at land | INL=In the inland area",
+    "citizen": "HR=Croatia | IS=Iceland | LI=Liechtenstein | NO=Norway | CH=Switzerland | UK=United Kingdom | UK_OCT=British overseas countries and territories | BA=Bosnia and Herzegovina | ME=Montenegro | MD=Moldova | MK=North Macedonia | GE=Georgia | AL=Albania | RS=Serbia | TR=Türkiye | UA=Ukraine | XK=Kosovo* | AD=Andorra | BY=Belarus | VA=Holy See | MC=Monaco | RU=Russia | SM=San Marino | AO=Angola | CM=Cameroon …(178)",
+    "sex": "T=Total | M=Males | F=Females | UNK=Unknown",
+    "age": "TOTAL=Total | Y_LT14=Less than 14 years | Y14-17=From 14 to 17 years | Y_LT18=Less than 18 years | Y18-34=From 18 to 34 years | Y_GE35=35 years or over | UNK=Unknown",
+    "unit": "PER=Person"
+   },
+   "valores": 116256
+  },
+  "migr_eirtn": {
+   "label": "Third country nationals returned following an order to leave - annual data (rounded)",
+   "t": [
+    "2025"
+   ],
+   "dims": {
+    "freq": "A=Annual",
+    "citizen": "HR=Croatia | UK=United Kingdom | UK_OCT=British overseas countries and territories | BA=Bosnia and Herzegovina | ME=Montenegro | MD=Moldova | MK=North Macedonia | GE=Georgia | AL=Albania | RS=Serbia | TR=Türkiye | UA=Ukraine | XK=Kosovo* | AD=Andorra | BY=Belarus | VA=Holy See | MC=Monaco | RU=Russia | SM=San Marino | AO=Angola | CM=Cameroon | CF=Central African Republic | TD=Chad | CG=Congo | CD=Democratic Republic of the Congo …(175)",
+    "c_dest": "THRD=Third country | TOTAL=Total",
+    "age": "TOTAL=Total | Y_LT14=Less than 14 years | Y14-17=From 14 to 17 years | Y_LT18=Less than 18 years | Y18-34=From 18 to 34 years | Y_GE35=35 years or over | UNK=Unknown",
+    "sex": "T=Total | M=Males | F=Females | UNK=Unknown",
+    "unit": "PER=Person"
+   },
+   "valores": 9688
+  }
+ }
+}
