@@ -1,8 +1,6 @@
 {
- "fecha": "2026-11-29T08:08:10.554Z",
- "avisos": [
-  "pobProv: d is not iterable"
- ],
+ "fecha": "2026-11-29T08:11:15.886Z",
+ "avisos": [],
  "inm": {
   "filas": 3043,
   "tiempos": [
@@ -80,53 +78,10 @@
    "2024"
   ]
  },
- "saldosNombres": [
-  "Total Nacional. Todas las edades. Total. Total. Saldo total. Dato base. ",
-  "Total Nacional. Todas las edades. Total. Total. Saldo exterior. Dato base. ",
-  "Total Nacional. Todas las edades. Total. Total. Saldo interior. Dato base. ",
-  "Total Nacional. Todas las edades. Total. Hombres. Saldo total. Dato base. ",
-  "Total Nacional. Todas las edades. Total. Hombres. Saldo exterior. Dato base. ",
-  "Total Nacional. Todas las edades. Total. Hombres. Saldo interior. Dato base. ",
-  "Total Nacional. Todas las edades. Total. Mujeres. Saldo total. Dato base. ",
-  "Total Nacional. Todas las edades. Total. Mujeres. Saldo exterior. Dato base. ",
-  "Total Nacional. Todas las edades. Total. Mujeres. Saldo interior. Dato base. ",
-  "Total Nacional. Todas las edades. Española. Total. Saldo total. Dato base. ",
-  "Total Nacional. Todas las edades. Española. Total. Saldo exterior. Dato base. ",
-  "Total Nacional. Todas las edades. Española. Total. Saldo interior. Dato base. ",
-  "Total Nacional. Todas las edades. Española. Hombres. Saldo total. Dato base. ",
-  "Total Nacional. Todas las edades. Española. Hombres. Saldo exterior. Dato base. ",
-  "Total Nacional. Todas las edades. Española. Hombres. Saldo interior. Dato base. ",
-  "Total Nacional. Todas las edades. Española. Mujeres. Saldo total. Dato base. ",
-  "Total Nacional. Todas las edades. Española. Mujeres. Saldo exterior. Dato base. ",
-  "Total Nacional. Todas las edades. Española. Mujeres. Saldo interior. Dato base. ",
-  "Total Nacional. Todas las edades. Extranjera. Total. Saldo total. Dato base. ",
-  "Total Nacional. Todas las edades. Extranjera. Total. Saldo exterior. Dato base. ",
-  "Total Nacional. Todas las edades. Extranjera. Total. Saldo interior. Dato base. ",
-  "Total Nacional. Todas las edades. Extranjera. Hombres. Saldo total. Dato base. ",
-  "Total Nacional. Todas las edades. Extranjera. Hombres. Saldo exterior. Dato base. ",
-  "Total Nacional. Todas las edades. Extranjera. Hombres. Saldo interior. Dato base. ",
-  "Total Nacional. Todas las edades. Extranjera. Mujeres. Saldo total. Dato base. ",
-  "Total Nacional. Todas las edades. Extranjera. Mujeres. Saldo exterior. Dato base. ",
-  "Total Nacional. Todas las edades. Extranjera. Mujeres. Saldo interior. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Total. Total. Saldo total. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Total. Total. Saldo exterior. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Total. Total. Saldo interior. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Total. Hombres. Saldo total. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Total. Hombres. Saldo exterior. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Total. Hombres. Saldo interior. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Total. Mujeres. Saldo total. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Total. Mujeres. Saldo exterior. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Total. Mujeres. Saldo interior. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Española. Total. Saldo total. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Española. Total. Saldo exterior. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Española. Total. Saldo interior. Dato base. ",
-  "Total Nacional. De 0 a 4 años. Española. Hombres. Saldo total. Dato base. "
+ "provSinCodigo": [
+  "Balears, Illes"
  ],
- "saldosTipos": [
-  "Saldo total",
-  "Saldo exterior",
-  "Saldo interior"
- ],
+ "pobProv": 52,
  "pereNombres": [
   "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Ambos sexos. Dato base. Total lugar de nacimiento. Población española residente en el extranjero. ",
   "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Ambos sexos. Dato base. España. Población española residente en el extranjero. ",
@@ -141,7 +96,31 @@
   "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Hombres. Dato base. Total lugar de nacimiento. Población española residente en el extranjero. ",
   "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Hombres. Dato base. España. Población española residente en el extranjero. "
  ],
- "pereSinCodigo": [],
+ "pereSinCodigo": [
+  "Belarús",
+  "República Eslovaca",
+  "Santa Sede",
+  "Botswana",
+  "Comores",
+  "Costa de Marfil",
+  "Djibouti",
+  "Guinea-Bissau",
+  "Lesotho",
+  "Malawi",
+  "Swazilandia",
+  "Zimbabwe",
+  "Bahréin",
+  "Bangladesh",
+  "Bhután",
+  "Iraq",
+  "Kazajstán",
+  "Myanmar",
+  "Palestina",
+  "Qatar",
+  "Otros países de Asia",
+  "Fiji",
+  "Timor Oriental"
+ ],
  "resumen": {
   "año": "2024",
   "inm": 1288562,
