@@ -1,0 +1,180 @@
+{
+ "fecha": "2026-11-29T08:08:10.554Z",
+ "avisos": [
+  "pobProv: d is not iterable"
+ ],
+ "inm": {
+  "filas": 3043,
+  "tiempos": [
+   "2008",
+   "2024"
+  ]
+ },
+ "inmEdad": {
+  "filas": 360,
+  "tiempos": [
+   "2020",
+   "2024"
+  ]
+ },
+ "emi": {
+  "filas": 3168,
+  "tiempos": [
+   "2008",
+   "2024"
+  ]
+ },
+ "emiEdad": {
+  "filas": 348,
+  "tiempos": [
+   "2020",
+   "2024"
+  ]
+ },
+ "destino": {
+  "filas": 1172,
+  "tiempos": [
+   "2015",
+   "2024"
+  ]
+ },
+ "nacim": {
+  "filas": 2025,
+  "tiempos": [
+   "1998",
+   "2025"
+  ]
+ },
+ "ctz": {
+  "filas": 2063,
+  "tiempos": [
+   "1998",
+   "2025"
+  ]
+ },
+ "asilo": {
+  "filas": 3700,
+  "tiempos": [
+   "2008",
+   "2025"
+  ]
+ },
+ "decisiones": {
+  "filas": 22248,
+  "tiempos": [
+   "2008",
+   "2025"
+  ]
+ },
+ "permisos": {
+  "filas": 90,
+  "tiempos": [
+   "2008",
+   "2025"
+  ]
+ },
+ "acq": {
+  "filas": 8345,
+  "tiempos": [
+   "2008",
+   "2024"
+  ]
+ },
+ "saldosNombres": [
+  "Total Nacional. Todas las edades. Total. Total. Saldo total. Dato base. ",
+  "Total Nacional. Todas las edades. Total. Total. Saldo exterior. Dato base. ",
+  "Total Nacional. Todas las edades. Total. Total. Saldo interior. Dato base. ",
+  "Total Nacional. Todas las edades. Total. Hombres. Saldo total. Dato base. ",
+  "Total Nacional. Todas las edades. Total. Hombres. Saldo exterior. Dato base. ",
+  "Total Nacional. Todas las edades. Total. Hombres. Saldo interior. Dato base. ",
+  "Total Nacional. Todas las edades. Total. Mujeres. Saldo total. Dato base. ",
+  "Total Nacional. Todas las edades. Total. Mujeres. Saldo exterior. Dato base. ",
+  "Total Nacional. Todas las edades. Total. Mujeres. Saldo interior. Dato base. ",
+  "Total Nacional. Todas las edades. Española. Total. Saldo total. Dato base. ",
+  "Total Nacional. Todas las edades. Española. Total. Saldo exterior. Dato base. ",
+  "Total Nacional. Todas las edades. Española. Total. Saldo interior. Dato base. ",
+  "Total Nacional. Todas las edades. Española. Hombres. Saldo total. Dato base. ",
+  "Total Nacional. Todas las edades. Española. Hombres. Saldo exterior. Dato base. ",
+  "Total Nacional. Todas las edades. Española. Hombres. Saldo interior. Dato base. ",
+  "Total Nacional. Todas las edades. Española. Mujeres. Saldo total. Dato base. ",
+  "Total Nacional. Todas las edades. Española. Mujeres. Saldo exterior. Dato base. ",
+  "Total Nacional. Todas las edades. Española. Mujeres. Saldo interior. Dato base. ",
+  "Total Nacional. Todas las edades. Extranjera. Total. Saldo total. Dato base. ",
+  "Total Nacional. Todas las edades. Extranjera. Total. Saldo exterior. Dato base. ",
+  "Total Nacional. Todas las edades. Extranjera. Total. Saldo interior. Dato base. ",
+  "Total Nacional. Todas las edades. Extranjera. Hombres. Saldo total. Dato base. ",
+  "Total Nacional. Todas las edades. Extranjera. Hombres. Saldo exterior. Dato base. ",
+  "Total Nacional. Todas las edades. Extranjera. Hombres. Saldo interior. Dato base. ",
+  "Total Nacional. Todas las edades. Extranjera. Mujeres. Saldo total. Dato base. ",
+  "Total Nacional. Todas las edades. Extranjera. Mujeres. Saldo exterior. Dato base. ",
+  "Total Nacional. Todas las edades. Extranjera. Mujeres. Saldo interior. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Total. Total. Saldo total. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Total. Total. Saldo exterior. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Total. Total. Saldo interior. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Total. Hombres. Saldo total. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Total. Hombres. Saldo exterior. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Total. Hombres. Saldo interior. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Total. Mujeres. Saldo total. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Total. Mujeres. Saldo exterior. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Total. Mujeres. Saldo interior. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Española. Total. Saldo total. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Española. Total. Saldo exterior. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Española. Total. Saldo interior. Dato base. ",
+  "Total Nacional. De 0 a 4 años. Española. Hombres. Saldo total. Dato base. "
+ ],
+ "saldosTipos": [
+  "Saldo total",
+  "Saldo exterior",
+  "Saldo interior"
+ ],
+ "pereNombres": [
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Ambos sexos. Dato base. Total lugar de nacimiento. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Ambos sexos. Dato base. España. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Ambos sexos. Dato base. País de residencia. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Ambos sexos. Dato base. Otros Países. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Ambos sexos. Dato base. No consta. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Mujeres. Dato base. Total lugar de nacimiento. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Mujeres. Dato base. España. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Mujeres. Dato base. País de residencia. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Mujeres. Dato base. Otros Países. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Mujeres. Dato base. No consta. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Hombres. Dato base. Total lugar de nacimiento. Población española residente en el extranjero. ",
+  "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Hombres. Dato base. España. Población española residente en el extranjero. "
+ ],
+ "pereSinCodigo": [],
+ "resumen": {
+  "año": "2024",
+  "inm": 1288562,
+  "emi": 662294,
+  "serieInm": [
+   280772,
+   305454,
+   342114,
+   414746,
+   532132,
+   643684,
+   750480,
+   467918,
+   887960,
+   1258894,
+   1250991,
+   1288562
+  ],
+  "serieEmi": [
+   532303,
+   400430,
+   343875,
+   327325,
+   368860,
+   309526,
+   296248,
+   248561,
+   696866,
+   531889,
+   608695,
+   662294
+  ],
+  "fueraPct": 19.3,
+  "fueraAño": "2025"
+ }
+}
