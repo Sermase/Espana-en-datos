@@ -106,44 +106,43 @@ try {
 
 // 7) INE: saldos por provincia (con el extranjero e interprovincial) y población de cada provincia
 const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]/g, '')
+// Provincias: el nombre del INE («Alicante/Alacant», «Coruña, A») al código de dos cifras, con los nombres de src/provincias.json
+const PROVS = JSON.parse(readFileSync(here('../src/provincias.json'), 'utf8')).features.map(f => f.properties)
+const codProv = (n) => {
+  const partes = n.replace(/^(.*), (A|As|O|Os|La|Las|Los|El|L')$/, '$2 $1').split('/').map(norm)
+  return PROVS.find(p => p.n.replace(/^(.*), (A|As|O|Os|La|Las|Los|El|L')$/, '$2 $1').split('/').map(norm).some(x => partes.includes(x)))?.id ?? null
+}
 try {
   const d = await tabla(69764, 3)
-  log.saldosNombres = d.slice(0, 40).map(s => s.Nombre)
-  const prov = {}
+  const prov = {}, sinCod = new Set()
   let año = null
   for (const s of d) {
+    // «<territorio>. Todas las edades. <nacionalidad>. <sexo>. <tipo de saldo>. Dato base.»
     const p = s.Nombre.split('. ').map(x => x.trim()).filter(Boolean)
-    // Nos quedamos con: ambos sexos, todas las edades, total de nacionalidad
-    if (!p.some(x => /^ambos sexos$/i.test(x)) || !p.some(x => /^todas las edades$|^total$/i.test(x))) continue
-    if (p.some(x => /^(española|extranjera|españoles|extranjeros)$/i.test(x))) continue
-    if (p.some(x => /^(de |\d+ a |\d+ y m)/i.test(x) && !/^de \d+ y más/i.test(x) && /a[ñn]os/.test(x))) continue
-    const cod = p.map(x => x.match(/^(\d{2}) /)?.[1]).find(Boolean)
-    const tipo = p.find(x => /saldo/i.test(x))
-    if (!cod || !tipo) continue
-    const k = /extranjero|exterior/i.test(tipo) ? 'ext' : /interprovincial/i.test(tipo) ? 'prov' : /interautonómico|interautonomico/i.test(tipo) ? 'ccaa' : /total|migratorio/i.test(tipo) ? 'tot' : null
-    if (!k) continue
+    if (p[1] !== 'Todas las edades' || p[2] !== 'Total' || p[3] !== 'Total') continue
+    const k = /exterior/i.test(p[4]) ? 'ext' : /interior/i.test(p[4]) ? 'int' : /total/i.test(p[4]) ? 'tot' : null
+    if (!k || /^total nacional$/i.test(p[0])) continue
+    const cod = codProv(p[0]); if (!cod) { sinCod.add(p[0]); continue }
     const x = [...(s.Data ?? [])].filter(v => v.Valor != null).sort((a, b) => b.Anyo - a.Anyo)[0]
     if (!x) continue
     año = Math.max(año ?? 0, x.Anyo)
     ;(prov[cod] ??= {})[k] = Math.round(x.Valor)
   }
-  log.saldosTipos = [...new Set(d.map(s => s.Nombre.split('. ').find(x => /saldo/i.test(x))))].slice(0, 10)
+  log.provSinCodigo = [...sinCod]
   datos.provincias = { año, v: prov }
 } catch (e) { log.avisos.push('provincias: ' + e.message) }
+// Población de cada provincia a 1 de enero (Eurostat, NUTS 3) para calcular el saldo por cada mil habitantes.
+// Baleares y las dos provincias canarias se suman de sus islas.
+const NUTS = { ES111: '15', ES112: '27', ES113: '32', ES114: '36', ES120: '33', ES130: '39', ES211: '01', ES212: '20', ES213: '48', ES220: '31', ES230: '26', ES241: '22', ES242: '44', ES243: '50', ES300: '28',
+  ES411: '05', ES412: '09', ES413: '24', ES414: '34', ES415: '37', ES416: '40', ES417: '42', ES418: '47', ES419: '49', ES421: '02', ES422: '13', ES423: '16', ES424: '19', ES425: '45', ES431: '06', ES432: '10',
+  ES511: '08', ES512: '17', ES513: '25', ES514: '43', ES521: '03', ES522: '12', ES523: '46', ES531: '07', ES532: '07', ES533: '07', ES611: '04', ES612: '11', ES613: '14', ES614: '18', ES615: '21', ES616: '23', ES617: '29', ES618: '41',
+  ES620: '30', ES630: '51', ES640: '52', ES703: '38', ES704: '35', ES705: '35', ES706: '38', ES707: '38', ES708: '35', ES709: '38' }
 try {
-  // Población por provincia: ECP, tabla de provincias (se prueban dos)
-  for (const id of [56945, 56940]) {
-    const d = await tabla(id, 1)
-    const pob = {}
-    for (const s of d) {
-      const p = s.Nombre.split('. ').map(x => x.trim())
-      if (!p.some(x => /^total$/i.test(x)) || !p.some(x => /todas las edades/i.test(x))) continue
-      const cod = p.map(x => x.match(/^(\d{2}) /)?.[1]).find(Boolean)
-      if (cod && s.Data?.[0]?.Valor) pob[cod] = s.Data[0].Valor
-    }
-    log['pob' + id] = { n: Object.keys(pob).length, ej: d.slice(0, 6).map(s => s.Nombre) }
-    if (Object.keys(pob).length >= 50) { datos.pobProv = pob; break }
-  }
+  const d = await get(`${EST}demo_r_pjanaggr3?lang=en&sex=T&age=TOTAL&unit=NR&lastTimePeriod=1&${Object.keys(NUTS).map(g => 'geo=' + g).join('&')}`)
+  const geos = Object.keys(d.dimension.geo.category.index), pob = {}
+  for (const [k, v] of Object.entries(d.value)) { const g = geos[+k % geos.length]; pob[NUTS[g]] = (pob[NUTS[g]] ?? 0) + v }
+  datos.pobProv = { año: Object.keys(d.dimension.time.category.index)[0], v: pob }
+  log.pobProv = Object.keys(pob).length
 } catch (e) { log.avisos.push('pobProv: ' + e.message) }
 // 8) Españoles en el extranjero (PERE): por país de residencia, último año y serie del total
 try {
@@ -156,14 +155,13 @@ try {
   const isoDe = (n) => ALIAS[norm(n)] ?? iso.get(norm(n)) ?? null
   const porPais = {}, total = {}, sinCodigo = new Set()
   for (const s of d) {
-    const p = s.Nombre.split('. ').map(x => x.trim()).filter(Boolean)
-    if (!p.some(x => /^ambos sexos$/i.test(x)) || !p.some(x => /^total$/i.test(x))) continue
-    if (p.some(x => /^(españa|pa[ií]s de residencia|otros pa[ií]ses)$/i.test(x))) continue
-    const lugar = p.find(x => !/^(ambos sexos|total|personas|población|habitantes)$/i.test(x) && !/^población|^personas/i.test(x))
-    const vals = (s.Data ?? []).filter(v => v.Valor != null)
-    if (!lugar) continue
-    if (/^total/i.test(lugar)) { for (const v of vals) total[v.Anyo] = v.Valor; continue }
-    const c = isoDe(lugar)
+    // «[n.] <PAÍS o CONTINENTE>. Ambos sexos. Dato base. Total lugar de nacimiento. Población española residente en el extranjero.»
+    const p = s.Nombre.split('. ').map(x => x.trim()).filter(Boolean).filter(x => !/^\d+$/.test(x))
+    if (p[1] !== 'Ambos sexos' || !p.includes('Total lugar de nacimiento')) continue
+    const lugar = p[0], vals = (s.Data ?? []).filter(v => v.Valor != null)
+    if (/^TOTAL PA[IÍ]SES/i.test(lugar)) { for (const v of vals) total[v.Anyo] = v.Valor; continue }
+    if (lugar === lugar.toUpperCase()) continue // continentes y agregados, en mayúsculas
+    const c = isoDe(lugar.replace(/^\d+\.\s*/, ''))
     if (!c) { sinCodigo.add(lugar); continue }
     const x = [...vals].sort((a, b) => b.Anyo - a.Anyo)[0]
     if (x) porPais[c] = { v: x.Valor, a: x.Anyo }
