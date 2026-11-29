@@ -109,6 +109,7 @@ const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().rep
 // Provincias: el nombre del INE («Alicante/Alacant», «Coruña, A») al código de dos cifras, con los nombres de src/provincias.json
 const PROVS = JSON.parse(readFileSync(here('../src/provincias.json'), 'utf8')).features.map(f => f.properties)
 const codProv = (n) => {
+  if (/balears/i.test(n)) return '07'
   const partes = n.replace(/^(.*), (A|As|O|Os|La|Las|Los|El|L')$/, '$2 $1').split('/').map(norm)
   return PROVS.find(p => p.n.replace(/^(.*), (A|As|O|Os|La|Las|Los|El|L')$/, '$2 $1').split('/').map(norm).some(x => partes.includes(x)))?.id ?? null
 }
@@ -150,8 +151,8 @@ try {
   log.pereNombres = d.slice(0, 12).map(s => s.Nombre)
   const nombres = new Intl.DisplayNames(['es'], { type: 'region' })
   const iso = new Map()
-  for (const a of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') for (const b of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') { try { const n = nombres.of(a + b); if (n && n !== a + b) iso.set(norm(n), a + b) } catch {} }
-  const ALIAS = { estadosunidosdeamerica: 'US', reinounido: 'GB', paisesbajos: 'NL', rusia: 'RU', federacionrusa: 'RU', republicadominicana: 'DO', republicacheca: 'CZ', chequia: 'CZ', corea: 'KR', republicadecorea: 'KR', venezuela: 'VE', bolivia: 'BO', emiratosarabesunidos: 'AE', china: 'CN', suiza: 'CH', andorra: 'AD', mexico: 'MX', brasil: 'BR', peru: 'PE', marruecos: 'MA', turquia: 'TR', irlanda: 'IE' }
+  for (const a of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') for (const b of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') { try { const n = nombres.of(a + b); if (n && n !== a + b && !iso.has(norm(n))) iso.set(norm(n), a + b) } catch {} }
+  const ALIAS = { estadosunidosdeamerica: 'US', reinounido: 'GB', paisesbajos: 'NL', rusia: 'RU', federacionrusa: 'RU', republicadominicana: 'DO', republicacheca: 'CZ', chequia: 'CZ', corea: 'KR', republicadecorea: 'KR', venezuela: 'VE', bolivia: 'BO', emiratosarabesunidos: 'AE', china: 'CN', suiza: 'CH', andorra: 'AD', mexico: 'MX', brasil: 'BR', peru: 'PE', marruecos: 'MA', turquia: 'TR', irlanda: 'IE', belarus: 'BY', republicaeslovaca: 'SK', santasede: 'VA', botswana: 'BW', comores: 'KM', costademarfil: 'CI', djibouti: 'DJ', guineabissau: 'GW', lesotho: 'LS', malawi: 'MW', swazilandia: 'SZ', zimbabwe: 'ZW', bahrein: 'BH', bangladesh: 'BD', bhutan: 'BT', iraq: 'IQ', kazajstan: 'KZ', myanmar: 'MM', palestina: 'PS', qatar: 'QA', fiji: 'FJ', timororiental: 'TL' }
   const isoDe = (n) => ALIAS[norm(n)] ?? iso.get(norm(n)) ?? null
   const porPais = {}, total = {}, sinCodigo = new Set()
   for (const s of d) {

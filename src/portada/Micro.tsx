@@ -96,6 +96,14 @@ export function Micro({ id, c }: { id: string; c: string }) {
         <circle cx="48" cy="38" r={r} fill="none" stroke={c} strokeWidth="4.5" strokeLinecap="round" transform="rotate(-90 48 38)" strokeDasharray={L} className="mi-anillo" style={{ '--len': L, '--off': L * (1 - f) } as CSSProperties} />
       </S>
     }
+    case 'migraciones': {
+      // Mini marea: llegadas hacia arriba, salidas hacia abajo, últimos doce años
+      const up = (R.migraciones?.serieInm as number[] | undefined) ?? [], dn = (R.migraciones?.serieEmi as number[] | undefined) ?? []
+      const mx = Math.max(1, ...up, ...dn), w = 80 / Math.max(1, up.length)
+      return <S><line x1="6" y1="38" x2="90" y2="38" stroke={c} strokeOpacity=".4" />
+        {up.map((v, i) => <rect key={'u' + i} x={8 + i * w} y={38 - (v / mx) * 30} width={w - 1.5} height={(v / mx) * 30} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.06}s` }} />)}
+        {dn.map((v, i) => <rect key={'d' + i} x={8 + i * w} y={38} width={w - 1.5} height={(v / mx) * 30} fill="#ff9f6e" fillOpacity=".75" />)}</S>
+    }
     case 'historia': {
       // Los ocho periodos en escala logarítmica, con altura según los yacimientos de cada uno
       const cu = ((R.historia?.cuenta as number[] | undefined) ?? []), mx = Math.max(1, ...cu)

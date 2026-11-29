@@ -37,6 +37,7 @@ function cifras(id: string): { n: number; f: (v: number) => string; l: string }[
     case 'igualdad': return [{ n: Number(r.brecha), f: v => `${es(v, 1)} %`, l: `brecha salarial por hora, ${r.año}` }, { n: Number(r.ue), f: v => `${es(v, 1)} %`, l: 'media de la UE' }]
     case 'coches': return [{ n: Number(r.nuevos), f: v => es(v, 0), l: 'turismos nuevos en 12 meses' }, { n: Number(r.enchufables), f: v => `${es(v, 1)} %`, l: 'eléctricos o enchufables' }]
     case 'hogares': return [{ n: Number(r.gasto), f: v => `${es(v, 0)} €`, l: `gasto medio por hogar en ${r.año}` }, { n: Number(r.ahorro), f: v => `${es(v, 1)} %`, l: `tasa de ahorro en ${r.añoAhorro}` }]
+    case 'migraciones': return [{ n: Number(r.inm) / 1000, f: v => `${es(v, 0)} mil`, l: `llegaron a vivir a España en ${r.año}` }, { n: Number(r.fueraPct), f: pct(1), l: `de residentes nacidos fuera (${r.fueraAño})` }]
     case 'historia': return [{ n: Number(r.total), f: ent, l: 'yacimientos prehistóricos en el mapa' }, { n: Number(r.periodos ?? 8), f: ent, l: 'periodos, de Orce a Roma' }]
     case 'aire': return [{ n: Number(r.gei) / 1000, f: v => `${es(v, 1)} Mt`, l: `de CO₂ equivalente en ${r.año}` }, { n: Number(r.vs1990), f: v => `${v > 0 ? '+' : '−'}${es(Math.abs(v), 1)} %`, l: 'frente a 1990' }]
     case 'seguridad': return [{ n: Number(r.total) / 1e6, f: v => `${es(v, 2)} M`, l: `delitos conocidos en ${r.año}` }, { n: Number(r.tasa), f: v => es(v, 1), l: 'por cada 1.000 habitantes' }]
@@ -44,7 +45,7 @@ function cifras(id: string): { n: number; f: (v: number) => string; l: string }[
     default: return []
   }
 }
-const FUENTE: Record<string, string> = { historia: 'Wikidata, cada semana', hoy: 'IGN, AEMET, BOE, Red Eléctrica y BCE, cada dos horas', sanidad: 'INE y Eurostat, cada semana', turismo: 'INE y Eurostat, cada semana', igualdad: 'INE y Eurostat, cada semana', coches: 'DGT, cada mes', hogares: 'INE y Eurostat, cada semana', aire: 'Agencia Europea, cada dos horas', seguridad: 'Ministerio del Interior, cada trimestre', impuestos: 'Agencia Tributaria, cada semana', cuentas: 'Eurostat, cada semana', subvenciones: 'BDNS, cada día', vivienda: 'INE, cada semana', agua: `Datos del ${fecha}`, poblacion: 'Padrón del INE', economia: 'Eurostat, cada día', energia: 'En directo, Red Eléctrica', comercio: 'Eurostat, cada semana', gasolineras: 'Datos de hoy' }
+const FUENTE: Record<string, string> = { migraciones: 'Eurostat e INE, cada semana', historia: 'Wikidata, cada semana', hoy: 'IGN, AEMET, BOE, Red Eléctrica y BCE, cada dos horas', sanidad: 'INE y Eurostat, cada semana', turismo: 'INE y Eurostat, cada semana', igualdad: 'INE y Eurostat, cada semana', coches: 'DGT, cada mes', hogares: 'INE y Eurostat, cada semana', aire: 'Agencia Europea, cada dos horas', seguridad: 'Ministerio del Interior, cada trimestre', impuestos: 'Agencia Tributaria, cada semana', cuentas: 'Eurostat, cada semana', subvenciones: 'BDNS, cada día', vivienda: 'INE, cada semana', agua: `Datos del ${fecha}`, poblacion: 'Padrón del INE', economia: 'Eurostat, cada día', energia: 'En directo, Red Eléctrica', comercio: 'Eurostat, cada semana', gasolineras: 'Datos de hoy' }
 
 
 
