@@ -418,7 +418,7 @@ html, body { overflow-x: hidden }
   .ficha { min-height: 0; padding: 16px; margin-top: 10px } .ficha p { font-size: 14.5px }
   .barra-fecha { font-size: 11.5px }
   .filtro { margin: 0 -18px; padding: 8px 18px }
-  .tarjetas { grid-template-columns: 1fr; gap: 10px }
+  .tarjetas { grid-template-columns: minmax(0, 1fr); gap: 10px }
   .tarjeta { padding: 14px 12px 13px 18px }
   .ta-dato { font-size: 24px }
   .micro { width: 84px; height: 66px }
