@@ -12,7 +12,7 @@ export function Marea({ años, llegan, seVan, color, salida }: { años: string[]
   const [vref, visto] = useInView<HTMLDivElement>()
   const reduce = useReducedMotion()
   const [i, setI] = useState<number | null>(null)
-  const H = W < 560 ? 300 : 380, m = { t: 26, r: 14, b: 30, l: W < 560 ? 44 : 56 }
+  const H = W < 560 ? 300 : 380, m = { t: 26, r: 14, b: 30, l: W < 560 ? 50 : 60 }
   const pts = años.map((a, k) => ({ a, up: llegan[k] ?? 0, dn: seVan[k] ?? 0 }))
   const max = Math.max(...pts.map(p => Math.max(p.up, p.dn)), 1)
   const ticks = niceTicks(0, max, 3)
@@ -30,6 +30,7 @@ export function Marea({ años, llegan, seVan, color, salida }: { años: string[]
   const negativos = pts.filter(p => p.up - p.dn < 0)
   const mover = (cx: number) => { const k = Math.round(((cx - m.l) / (W - m.l - m.r)) * (años.length - 1)); setI(Math.max(0, Math.min(años.length - 1, k))) }
   const cada = W < 560 ? 4 : 2
+  const eti = (t: number) => (t >= 1e6 ? `${nf(t / 1e6, 1)} M` : `${nf(t / 1000)} mil`)
   return (
     <figure className="marea" ref={vref}>
       <div className="marea-cifras" aria-live="polite">
@@ -47,7 +48,7 @@ export function Marea({ años, llegan, seVan, color, salida }: { años: string[]
           </defs>
           {ticks.filter(t => t > 0).map(t => <g key={t} className="mr-grid">
             <line x1={m.l} x2={W - m.r} y1={y(t)} y2={y(t)} /><line x1={m.l} x2={W - m.r} y1={y(-t)} y2={y(-t)} />
-            <text x={m.l - 6} y={y(t) + 4}>{nf(t / 1000)} mil</text><text x={m.l - 6} y={y(-t) + 4}>{nf(t / 1000)} mil</text>
+            <text x={m.l - 6} y={y(t) + 4}>{eti(t)}</text><text x={m.l - 6} y={y(-t) + 4}>{eti(t)}</text>
           </g>)}
           <g clipPath="url(#mr-clip)">
             <path d={g.sube} fill="url(#mr-up)" />
