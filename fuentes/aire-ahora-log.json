@@ -1,8 +1,8 @@
 {
  "avisos": [],
- "descarga": "200 1437773",
- "filas": 57179,
- "ultimaHora": "2026-11-29T15:00:00.000Z",
+ "descarga": "200 1544008",
+ "filas": 60447,
+ "ultimaHora": "2026-11-29T23:00:00.000Z",
  "miteco": 0,
  "metadatos": [
   {
@@ -22,6 +22,6 @@
    "estaciones": 0
   }
  ],
- "estaciones": 454,
+ "estaciones": 526,
  "sinCoordenadas": 0
 }
