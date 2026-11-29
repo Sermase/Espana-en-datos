@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-29T08:11:15.886Z",
+ "fecha": "2026-11-29T08:17:57.347Z",
  "avisos": [],
  "inm": {
   "filas": 3043,
@@ -78,9 +78,7 @@
    "2024"
   ]
  },
- "provSinCodigo": [
-  "Balears, Illes"
- ],
+ "provSinCodigo": [],
  "pobProv": 52,
  "pereNombres": [
   "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Ambos sexos. Dato base. Total lugar de nacimiento. Población española residente en el extranjero. ",
@@ -97,29 +95,7 @@
   "1. TOTAL PAÍSES (TODOS LOS CONTINENTES). Hombres. Dato base. España. Población española residente en el extranjero. "
  ],
  "pereSinCodigo": [
-  "Belarús",
-  "República Eslovaca",
-  "Santa Sede",
-  "Botswana",
-  "Comores",
-  "Costa de Marfil",
-  "Djibouti",
-  "Guinea-Bissau",
-  "Lesotho",
-  "Malawi",
-  "Swazilandia",
-  "Zimbabwe",
-  "Bahréin",
-  "Bangladesh",
-  "Bhután",
-  "Iraq",
-  "Kazajstán",
-  "Myanmar",
-  "Palestina",
-  "Qatar",
-  "Otros países de Asia",
-  "Fiji",
-  "Timor Oriental"
+  "Otros países de Asia"
  ],
  "resumen": {
   "año": "2024",
