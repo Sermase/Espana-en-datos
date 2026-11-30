@@ -1,0 +1,24 @@
+{
+ "ops": [
+  [
+   489,
+   "ELEC",
+   "Procesos electorales"
+  ],
+  [
+   490,
+   "OCE",
+   "Cifras del censo electoral"
+  ]
+ ],
+ "tablas": {
+  "Procesos electorales": [],
+  "Cifras del censo electoral": [
+   [
+    80107,
+    "Cifras de electores y recuento de excluidos de recibir propaganda electoral"
+   ]
+  ]
+ },
+ "muestras": {}
+}
