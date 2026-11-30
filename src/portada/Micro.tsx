@@ -104,6 +104,15 @@ export function Micro({ id, c }: { id: string; c: string }) {
         {up.map((v, i) => <rect key={'u' + i} x={8 + i * w} y={38 - (v / mx) * 30} width={w - 1.5} height={(v / mx) * 30} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.06}s` }} />)}
         {dn.map((v, i) => <rect key={'d' + i} x={8 + i * w} y={38} width={w - 1.5} height={(v / mx) * 30} fill="#ff9f6e" fillOpacity=".75" />)}</S>
     }
+    case 'elecciones': {
+      // Mini hemiciclo: 70 puntos en cuatro filas, cada uno cinco escaños, con el color de cada partido
+      const ps = (R.elecciones?.partidos as { id: string; e: number; c: string | null }[] | undefined) ?? []
+      const filas = [[38, 24], [31, 19], [24, 15], [17, 12]] as const, pts: [number, number, number][] = []
+      filas.forEach(([r, k]) => { for (let j = 0; j < k; j++) { const a = Math.PI - Math.PI * j / (k - 1); pts.push([48 + r * Math.cos(a), 62 - r * Math.sin(a), a]) } })
+      pts.sort((p, q) => q[2] - p[2])
+      const dueño: (string | null)[] = []; ps.forEach(p => { for (let k = 0; k < Math.round(p.e / 5); k++) dueño.push(p.c) })
+      return <S>{pts.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={2} fill={dueño[i] ?? 'rgba(255,255,255,.15)'} />)}</S>
+    }
     case 'historia': {
       // Los ocho periodos en escala logarítmica, con altura según los yacimientos de cada uno
       const cu = ((R.historia?.cuenta as number[] | undefined) ?? []), mx = Math.max(1, ...cu)

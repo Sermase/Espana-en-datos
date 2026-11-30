@@ -30,6 +30,7 @@ const ORG = [
   [/(^|\.)mir\.es$/, 'Interior', 'Ministerio del Interior', AGE],
   [/infosubvenciones\.es$/, 'BDNS', 'Base de Datos Nacional de Subvenciones (IGAE)', AGE + '; sin datos de personas físicas'],
   [/fomento\.gob\.es$|mivau\.gob\.es$|transportes\.gob\.es$/, 'Vivienda', 'Ministerio de Vivienda y Agenda Urbana', AGE],
+  [/wikipedia\.org$/, 'Wikipedia', 'Wikipedia (recoge el escrutinio provisional del Ministerio del Interior)', 'CC BY-SA 4.0'],
   [/wikidata\.org$/, 'Wikidata', 'Wikidata (datos de apoyo: nombres y enlaces)', 'CC0'],
 ]
 const SIN_ORG = /sermase\.github\.io|^github\.com$|wikipedia\.org$|w3\.org$|schema\.org$/
@@ -101,7 +102,7 @@ for (const s of readdirSync(raiz + 'scripts').filter(f => f.endsWith('.mjs') && 
   const src = leer('scripts/' + s)
   const cab = src.split('\n').filter(l => l.startsWith('//')).slice(0, 4).map(l => l.replace(/^\/\/\s?/, '')).join(' ').replace(/\s+/g, ' ').trim()
   const desc = cab.split(/(?<=[.:])\s/)[0].replace(/[:.]$/, '')
-  const hosts = [...new Set([...src.matchAll(/https?:\/\/([a-zA-Z0-9.-]+)/g)].map(m => m[1].toLowerCase()))].filter(h => !SIN_ORG.test(h))
+  const hosts = [...new Set([...src.matchAll(/https?:\/\/([a-zA-Z0-9.-]+)/g)].map(m => m[1].toLowerCase()))].filter(h => !SIN_ORG.test(h) || (/wikipedia\.org$/.test(h) && /action=raw/.test(src)))
   const salidas = [...new Set([...src.matchAll(/((?:public|src)\/[\w/.-]+\.json)/g)].map(m => m[1]))].filter(p => !/resumen\.json$|fuentes\.json$/.test(p))
   // Las salidas de otro tema que el script solo lee (población, municipios) no son suyas: se quedan las que comparten carpeta con la principal o las que escribe.
   const escritas = salidas.filter(p => new RegExp(`(writeFileSync|OUT|out|here)\\([^)]*${p.split('/').slice(-2).join('/').replace(/[.]/g, '\\.')}|${p.split('/').at(-1).replace('.', '\\.')}`).test(src))
