@@ -151,3 +151,18 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .rio-b { height: 18px }
   .rio-s em { display: none }
 }
+
+/* Tabla de D'Hondt */
+.dh-tabla { display: grid; gap: 3px; overflow-x: auto }
+.dh-f { display: grid; grid-template-columns: 96px repeat(6, minmax(62px, 1fr)) 64px; gap: 3px; align-items: center; min-width: 560px }
+.dh-f > span, .dh-f > b { padding: 7px 6px; text-align: right; font: 500 13px Oxanium, sans-serif; font-variant-numeric: tabular-nums; border-radius: 2px; background: rgba(255,255,255,.03); color: var(--muted); position: relative }
+.dh-cab > span { background: none; font-size: 12px }
+.dh-f > b { color: var(--ink); text-align: center; font-size: 16px; background: none }
+.dh-p { display: flex; align-items: center; gap: 6px; text-align: left !important; color: var(--ink) !important; background: none !important }
+.dh-p i { width: 10px; height: 10px; border-radius: 50%; background: var(--c) }
+.dh-gana { color: #061018 !important; background: var(--c) !important; font-weight: 700 !important; animation: dh-in .4s both }
+.dh-gana sup { position: absolute; top: 2px; left: 4px; font-size: 9px; opacity: .7 }
+@keyframes dh-in { from { opacity: 0; transform: scale(.8) } }
+@media (prefers-reduced-motion: reduce) { .dh-gana { animation: none } }
+.dh-f > span { white-space: nowrap }
+@media (max-width: 900px) { .dh-f { grid-template-columns: 64px repeat(6, 64px) 44px; min-width: 0 } .dh-f > span { font-size: 12px; padding: 6px 4px } }

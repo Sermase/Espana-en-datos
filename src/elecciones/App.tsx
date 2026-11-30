@@ -12,9 +12,9 @@ export type Eleccion = { clave: string; fecha: string; censo: number | null; vot
 type Datos = { fecha: string; ultima: string; elecciones: Eleccion[] }
 const SECCIONES = [
   { id: 'resultados', nombre: 'Resultados', icon: Landmark },
-  { id: 'sin-dhondt', nombre: "Sin D'Hondt", icon: Scale },
   { id: 'suma', nombre: '¿Quién suma 176?', icon: Calculator },
   { id: 'evolucion', nombre: 'Evolución desde 1977', icon: History },
+  { id: 'sin-dhondt', nombre: "La ley D'Hondt", icon: Scale },
 ] as const
 type Sec = (typeof SECCIONES)[number]['id']
 const SIS: { id: Sistema; nombre: string; corto: string }[] = [
@@ -111,7 +111,23 @@ function Simulacion({ e }: { e: Eleccion }) {
   const otrosPct = e.otros / e.validos * 100
   const minimo = Math.min(...ps.map(p => p.votos))
   const i0 = esc.indexOf(Math.max(...esc)), r0 = real.indexOf(Math.max(...real))
+  // Ejemplo de la tabla de D'Hondt: los cinco más votados, 7 escaños, como una provincia mediana
+  const ej = [...ps].sort((a, b) => b.votos - a.votos).slice(0, 5), E = 7, DIV = 6
+  const cocientes = ej.flatMap((p, i) => Array.from({ length: DIV }, (_, d) => ({ i, d, q: p.votos / (d + 1) }))).sort((a, b) => b.q - a.q)
+  const ganan = new Set(cocientes.slice(0, E).map(c => `${c.i}-${c.d}`))
+  const escEj = ej.map((_, i) => cocientes.slice(0, E).filter(c => c.i === i).length)
   return <div className="graficos">
+    <Card t="Cómo funciona D'Hondt" wide lead={<>Los votos de cada partido se dividen entre 1, 2, 3… y los escaños van a los cocientes más altos. Ejemplo con los votos de toda España del {fechaDe(e)} y 7 escaños, como una provincia mediana: {ej.map((p, i) => `${p.id} ${escEj[i]}`).join(', ')}.{escEj.filter(x => x === 0).length ? <> Con el {pct(ej[escEj.indexOf(0)].votos / e.validos * 100)} de los votos, {ej[escEj.indexOf(0)].id} se queda sin nada.</> : ''}</>}>
+      <div className="dh-tabla" role="table" aria-label="Tabla de cocientes de D'Hondt">
+        <div className="dh-f dh-cab" role="row"><span role="columnheader" />{Array.from({ length: DIV }, (_, d) => <span key={d} role="columnheader">÷{d + 1}</span>)}<span role="columnheader">Escaños</span></div>
+        {ej.map((p, i) => <div className="dh-f" key={p.id} role="row" style={{ ['--c' as string]: vivo(p.color) }}>
+          <span className="dh-p" role="rowheader"><i />{p.id}</span>
+          {Array.from({ length: DIV }, (_, d) => { const k = `${i}-${d}`, n = cocientes.findIndex(c => c.i === i && c.d === d); return <span key={d} role="cell" className={ganan.has(k) ? 'dh-gana' : ''} style={{ animationDelay: `${n * 0.12}s` }}>{nf(Math.round(p.votos / (d + 1) / 1000))} mil{ganan.has(k) && <sup>{n + 1}º</sup>}</span> })}
+          <b role="cell">{escEj[i]}</b>
+        </div>)}
+      </div>
+      <p className="nota">En las elecciones reales el reparto se hace en cada una de las 52 provincias con sus propios votos, y solo entran los partidos con al menos el 3 % en esa provincia.</p>
+    </Card>
     <Card t="El mismo voto, otro reparto" wide lead={<>Los 350 escaños repartidos con los votos del {fechaDe(e)}, pero con otras reglas. Elige una:</>}>
       <div className="sistemas" role="radiogroup" aria-label="Sistema de reparto">
         {SIS.map(s => <button key={s.id} role="radio" aria-checked={sis === s.id} className={sis === s.id ? 'is-on' : ''} onClick={() => setSis(s.id)}><b>{s.corto}</b><small>{s.nombre}</small></button>)}
