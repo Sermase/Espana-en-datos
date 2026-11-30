@@ -1,0 +1,279 @@
+{
+ "paginas": {
+  "https://29neleccionesgenerales.es/": {
+   "st": 200,
+   "final": "https://29neleccionesgenerales.es/",
+   "len": 27451,
+   "titulo": "Elecciones a las Cortes Generales 2026",
+   "texto": " Elecciones a las Cortes Generales 2026 A+ A- CASTELLANO CATALÀ GALEGO EUSKARA VALENCIÀ ENGLISH Desplegar menú Información general Cómo votar Impresos electores Calendarios Resuelva sus dudas Vídeos explicativos Las elecciones en cifras Campañas institucionales Enlaces de interés Formaciones políticas Información general Impresos electrónicos Candidaturas Subvenciones por gastos electorales Instrucción del Tribunal de Cuentas sobre fiscalización contabilidades Información Mesas Información general Manual de instrucciones Mesas Breves instrucciones Mesa Accesibilidad Guía sobre accesibilidad Procedimiento de voto accesible Personas con discapacidad integrantes de una Mesa electoral Apoyo a las personas con discapacidad intelectual Cartelería accesible Idiomas CASTELLANO CATALÀ GALEGO EUSKARA VALENCIÀ ENGLISH A+ A- Resultados provisionales CONSULTAR Rueda de prensa sobre el dispositivo electoral Dossier de prensa (PDF) Descarga la app Aplicación gratuita para iOS y Android Manuales para personas que integran la Mesa A la Mesa electoral le corresponde presidir el acto de la votación, controlar el desarrollo de la votación y realizar el recuento y el escrutinio. Descarga aquí el Manual Breves instrucciones para las Mesas electorales Descarga aquí (tríptico) Voto por correo desde España Pídelo hasta el 19 de noviembre Leer más Voto accesible Las personas con discapacidad visual podrán recibir en su domicilio la documentación del voto accesible. Leer más Calendario Consulta los pri",
+   "enlaces": [
+    "https://29neleccionesgenerales.es/formaciones-politicas/candidaturas/proclamadas-congreso",
+    "https://resultados.29neleccionesgenerales.es/"
+   ]
+  },
+  "https://www.29neleccionesgenerales.es/": "fetch failed",
+  "https://resultados.29neleccionesgenerales.es/": {
+   "st": 200,
+   "final": "https://resultados.29neleccionesgenerales.es/",
+   "len": 27339,
+   "titulo": "Resultados Elecciones Generales 29N",
+   "texto": " Resultados Elecciones Generales 29N ",
+   "enlaces": [
+    "https://resultados.29neleccionesgenerales.es/favicon.ico",
+    "https://resultados.29neleccionesgenerales.es/assets/logo192.png",
+    "https://resultados.29neleccionesgenerales.es/assets/manifest.json",
+    "https://resultados.29neleccionesgenerales.es/assets/index-CsUxc12z.js",
+    "https://resultados.29neleccionesgenerales.es/assets/index-BN6mtXMm.css",
+    "https://resultados.29neleccionesgenerales.es/favicon.svg"
+   ]
+  },
+  "https://resultados.generales29n.es/": "fetch failed",
+  "https://resultados.generales2026.es/": "fetch failed",
+  "https://resultados.29neleccionesgenerales.es/congreso/": {
+   "st": 404,
+   "final": "https://resultados.29neleccionesgenerales.es/congreso/",
+   "len": 27339,
+   "titulo": "Resultados Elecciones Generales 29N",
+   "texto": " Resultados Elecciones Generales 29N ",
+   "enlaces": [
+    "https://resultados.29neleccionesgenerales.es/favicon.ico",
+    "https://resultados.29neleccionesgenerales.es/assets/logo192.png",
+    "https://resultados.29neleccionesgenerales.es/assets/manifest.json",
+    "https://resultados.29neleccionesgenerales.es/assets/index-CsUxc12z.js",
+    "https://resultados.29neleccionesgenerales.es/assets/index-BN6mtXMm.css",
+    "https://resultados.29neleccionesgenerales.es/favicon.svg"
+   ]
+  },
+  "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/": {
+   "st": 403,
+   "final": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "len": 5815,
+   "titulo": "Just a moment...",
+   "texto": " Just a moment... Enable JavaScript and cookies to continue ",
+   "enlaces": []
+  },
+  "https://resultados.generales23j.es/": "fetch failed",
+  "https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/": {
+   "st": 403,
+   "final": "https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/",
+   "len": 6178,
+   "titulo": "Just a moment...",
+   "texto": " Just a moment... Enable JavaScript and cookies to continue ",
+   "enlaces": []
+  },
+  "https://resultados.29neleccionesgenerales.es/assets/manifest.json": {
+   "st": 200,
+   "final": "https://resultados.29neleccionesgenerales.es/assets/manifest.json",
+   "len": 440,
+   "texto": "{ \"background_color\": \"#ffffff\", \"display\": \"standalone\", \"icons\": [ { \"src\": \"../favicon.ico\", \"sizes\": \"64x64 48x48 32x32 16x16\", \"type\": \"image/x-icon\" }, { \"src\": \"logo192.png\", \"sizes\": \"192x192\", \"type\": \"image/png\" } ], \"name\": \"Elecciones a Cortes Generales 2026\", \"short_name\": \"Elecciones a Cortes Generales 2026\", \"start_url\": \"../\", \"theme_color\": \"#ffffff\" } ",
+   "enlaces": []
+  },
+  "https://resultados.29neleccionesgenerales.es/assets/index-CsUxc12z.js": {
+   "st": 200,
+   "final": "https://resultados.29neleccionesgenerales.es/assets/index-CsUxc12z.js",
+   "len": 990908,
+   "texto": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"assets/polyfill-force-CNbJMcC_.js\",\"assets/intl-localematcher-DxPQ2T5O.js\",\"assets/polyfill-force-2ybZ-E6X.js\",\"assets/index.esm-DSDquaRz.js\",\"assets/index.esm-D98ydbHJ.js\",\"assets/index.esm-D6TjSkN6.js\",\"assets/actas-modal.container-KNKRscx8.js\",\"assets/election-switch-BsCBAbZe.js\",\"assets/segmented-control-tenant.component-D8Dy2BjP.js\",\"assets/segmented-control-CBET5NTH.js\",\"assets/segmented-control-DEIUA2Ox.js\",\"assets/dist-_gaAuEDb.js\",\"assets/dist-DxWRCSl6.js\",\"assets/resolve-scope-elections.selector-CZB6k8R7.js\",\"assets/use-breakpoint-DqSz8lOr.js\",\"assets/usehooks-Kw8YDznp.js\",\"assets/dialog-DcjQ0Fyr.js\",\"assets/require-react-element-Cyfct1ho.js\",\"assets/es2015-Cocr-NRE.js\",\"assets/heading-D70Ef9Nw.js\",\"assets/scroll-area-DTdyS_Sg.js\",\"assets/dist-Cv4kgHSS.js\",\"assets/separator-CQLniXij.js\",\"assets/pdf-viewer-CsN1BuFo.js\",\"assets/text-field-B7vbKHpk.js\",\"assets/ui-icon-ClciRSgX.js\",\"assets/resolve-funnel.selector-BNo070X4.js\",\"assets/radio-group-BRFlYx3f.js\",\"assets/icons-X8MQZwLC.js\",\"assets/select-CuBj2qZU.js\",\"assets/route-DBDi-iVR2.js\",\"assets/showcase-examples.atom-DJUooSId.js\",\"assets/route-12jsbOAk.js\",\"assets/skip-to-content-NnjZL3fN.js\",\"assets/player-slot-xIgedWzw.js\",\"assets/dropdown-menu-BjI5ROFw.js\",\"assets/AnimatePresence-QvLsLGg-.js\",\"assets/react-CESR-u2Q.js\",\"assets/config.selectors-CNQmi47D.js\",\"assets/showcase-pTP6d5DA.js\",\"assets/router-link-D_I6TCrz.js\",\"assets/link-DqJgjiGf.js\",\"assets/card-",
+   "enlaces": [
+    "https://resultados.29neleccionesgenerales.es/assets/$%7Bt%7D",
+    "https://resultados.29neleccionesgenerales.es/assets/%60+i+%60",
+    "https://resultados.29neleccionesgenerales.es/assets/%60+Vt(e)+%60"
+   ]
+  },
+  "https://resultados.29neleccionesgenerales.es/assets/$%7Bt%7D": {
+   "st": 404,
+   "final": "https://resultados.29neleccionesgenerales.es/assets/$%7Bt%7D",
+   "len": 27339,
+   "titulo": "Resultados Elecciones Generales 29N",
+   "texto": " Resultados Elecciones Generales 29N ",
+   "enlaces": [
+    "https://resultados.29neleccionesgenerales.es/favicon.ico",
+    "https://resultados.29neleccionesgenerales.es/assets/logo192.png",
+    "https://resultados.29neleccionesgenerales.es/assets/manifest.json",
+    "https://resultados.29neleccionesgenerales.es/assets/index-CsUxc12z.js",
+    "https://resultados.29neleccionesgenerales.es/assets/index-BN6mtXMm.css",
+    "https://resultados.29neleccionesgenerales.es/favicon.svg"
+   ]
+  },
+  "https://resultados.29neleccionesgenerales.es/assets/%60+i+%60": {
+   "st": 404,
+   "final": "https://resultados.29neleccionesgenerales.es/assets/%60+i+%60",
+   "len": 27339,
+   "titulo": "Resultados Elecciones Generales 29N",
+   "texto": " Resultados Elecciones Generales 29N ",
+   "enlaces": [
+    "https://resultados.29neleccionesgenerales.es/favicon.ico",
+    "https://resultados.29neleccionesgenerales.es/assets/logo192.png",
+    "https://resultados.29neleccionesgenerales.es/assets/manifest.json",
+    "https://resultados.29neleccionesgenerales.es/assets/index-CsUxc12z.js",
+    "https://resultados.29neleccionesgenerales.es/assets/index-BN6mtXMm.css",
+    "https://resultados.29neleccionesgenerales.es/favicon.svg"
+   ]
+  },
+  "https://resultados.29neleccionesgenerales.es/assets/%60+Vt(e)+%60": {
+   "st": 404,
+   "final": "https://resultados.29neleccionesgenerales.es/assets/%60+Vt(e)+%60",
+   "len": 27339,
+   "titulo": "Resultados Elecciones Generales 29N",
+   "texto": " Resultados Elecciones Generales 29N ",
+   "enlaces": [
+    "https://resultados.29neleccionesgenerales.es/favicon.ico",
+    "https://resultados.29neleccionesgenerales.es/assets/logo192.png",
+    "https://resultados.29neleccionesgenerales.es/assets/manifest.json",
+    "https://resultados.29neleccionesgenerales.es/assets/index-CsUxc12z.js",
+    "https://resultados.29neleccionesgenerales.es/assets/index-BN6mtXMm.css",
+    "https://resultados.29neleccionesgenerales.es/favicon.svg"
+   ]
+  }
+ },
+ "js": {
+  "https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js": [],
+  "https://29neleccionesgenerales.es/js/mediaelement-and-player.min.js": [],
+  "https://29neleccionesgenerales.es/js/lang/es.js": [],
+  "https://29neleccionesgenerales.es/js/lang/ca.js": [],
+  "https://29neleccionesgenerales.es/js/lang/gl.js": [],
+  "https://29neleccionesgenerales.es/js/lang/eu.js": [],
+  "https://resultados.29neleccionesgenerales.es/assets/index-CsUxc12z.js": [
+   "/locales/{{lng}}/{{ns}}.json",
+   "${yp.VITE_BASE_PATH}/${f}/{{lng}}/{{ns}}.json",
+   "${rM}/current.json",
+   ")}/maps/manifest.json",
+   "assets/polyfill-force-CNbJMcC_.js",
+   "assets/intl-localematcher-DxPQ2T5O.js",
+   "assets/polyfill-force-2ybZ-E6X.js",
+   "assets/index.esm-DSDquaRz.js",
+   "assets/index.esm-D98ydbHJ.js",
+   "assets/index.esm-D6TjSkN6.js",
+   "assets/actas-modal.container-KNKRscx8.js",
+   "assets/election-switch-BsCBAbZe.js",
+   "assets/segmented-control-tenant.component-D8Dy2BjP.js",
+   "assets/segmented-control-CBET5NTH.js",
+   "assets/segmented-control-DEIUA2Ox.js",
+   "assets/dist-_gaAuEDb.js",
+   "assets/dist-DxWRCSl6.js",
+   "assets/resolve-scope-elections.selector-CZB6k8R7.js",
+   "assets/use-breakpoint-DqSz8lOr.js",
+   "assets/usehooks-Kw8YDznp.js",
+   "assets/dialog-DcjQ0Fyr.js",
+   "assets/require-react-element-Cyfct1ho.js",
+   "assets/es2015-Cocr-NRE.js",
+   "assets/heading-D70Ef9Nw.js",
+   "assets/scroll-area-DTdyS_Sg.js",
+   "assets/dist-Cv4kgHSS.js",
+   "assets/separator-CQLniXij.js",
+   "assets/pdf-viewer-CsN1BuFo.js",
+   "assets/text-field-B7vbKHpk.js",
+   "assets/ui-icon-ClciRSgX.js",
+   "assets/resolve-funnel.selector-BNo070X4.js",
+   "assets/radio-group-BRFlYx3f.js",
+   "assets/icons-X8MQZwLC.js",
+   "assets/select-CuBj2qZU.js",
+   "assets/route-DBDi-iVR2.js",
+   "assets/showcase-examples.atom-DJUooSId.js",
+   "assets/route-12jsbOAk.js",
+   "assets/skip-to-content-NnjZL3fN.js",
+   "assets/player-slot-xIgedWzw.js",
+   "assets/dropdown-menu-BjI5ROFw.js",
+   "assets/AnimatePresence-QvLsLGg-.js",
+   "assets/react-CESR-u2Q.js",
+   "assets/config.selectors-CNQmi47D.js",
+   "assets/showcase-pTP6d5DA.js",
+   "assets/router-link-D_I6TCrz.js",
+   "assets/link-DqJgjiGf.js",
+   "assets/card-DsXjPlE5.js",
+   "assets/language-switcher-BsJrSCV5.js",
+   "assets/components-DqAAVDO2.js",
+   "assets/geolocalizacion-B7o3gZ_v.js",
+   "assets/use-map-query-DO726uPP.js",
+   "assets/scope-row-variant-ByVirmwm.js",
+   "assets/tenant.predicates-Bh7lLZBH.js",
+   "assets/react-DoOGGXmG.js",
+   "assets/utils-rnGCirAb.js",
+   "assets/search-Dey8Z8_r.js",
+   "assets/badge-DJvOURH7.js",
+   "assets/code-CAj_WYRy.js",
+   "assets/funnel-DbcVN7Zm.js",
+   "assets/filter-DJPbMXz-.js",
+   "assets/dimensions-Rq_phnTl.js",
+   "assets/index.esm-BDf7lslm.js",
+   "assets/buscar-overlay-mdKWnWIC.js",
+   "assets/search-BNun6LEL.js",
+   "assets/highlighted-text-CG8RHcKY.js",
+   "assets/sheet-BV08qVzu.js",
+   "assets/buscar-1hRvaw3-.js",
+   "assets/breakpoints-D0nOzWYZ.js",
+   "assets/table-C277-E53.js",
+   "assets/espera-fTVywBKQ.js",
+   "assets/scope-actions-k4HiXR9P.js",
+   "assets/header-condensed-DvwPSVRs.js",
+   "assets/phase-time-D7pIY22d.js",
+   "assets/google-play-badge-DdfiiIkc.js",
+   "assets/election-day.card-DOEbWLnI.js",
+   "assets/advance-name-Cx8Auqyu.js",
+   "assets/Trans-gIjPzDjr.js",
+   "assets/route-D3omzQx7.js",
+   "assets/pages-strip-CEbQtEt7.js",
+   "assets/header-nav-Jo_1OdpA.js",
+   "assets/navigation.hooks-HR1lR5aN.js",
+   "assets/use-reduced-motion-DUqB05gD.js",
+   "assets/use-fitting-step-B19BraCF.js",
+   "assets/header-presence-B9yD_RNA.js"
+  ]
+ },
+ "zips": {
+  "02202307_MUNI.zip": [
+   403,
+   null,
+   "text/html; charset=UTF-8",
+   null
+  ],
+  "02202307_MESA.zip": [
+   403,
+   null,
+   "text/html; charset=UTF-8",
+   null
+  ],
+  "02201911_MUNI.zip": [
+   403,
+   null,
+   "text/html; charset=UTF-8",
+   null
+  ],
+  "02201904_MUNI.zip": [
+   403,
+   null,
+   "text/html; charset=UTF-8",
+   null
+  ],
+  "02201606_MUNI.zip": [
+   403,
+   null,
+   "text/html; charset=UTF-8",
+   null
+  ],
+  "02201512_MUNI.zip": [
+   403,
+   null,
+   "text/html; charset=UTF-8",
+   null
+  ],
+  "02201111_MUNI.zip": [
+   403,
+   null,
+   "text/html; charset=UTF-8",
+   null
+  ],
+  "02202611_MUNI.zip": [
+   403,
+   null,
+   "text/html; charset=UTF-8",
+   null
+  ],
+  "02202611_MESA.zip": [
+   403,
+   null,
+   "text/html; charset=UTF-8",
+   null
+  ]
+ },
+ "json": {}
+}
