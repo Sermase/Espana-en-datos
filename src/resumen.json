@@ -188,16 +188,17 @@
   "fecha": "2026-11-29",
   "participacion": 79.52,
   "escrutado": 99.99,
+  "n": 17,
   "partidos": [
    {
     "id": "PP",
     "e": 132,
-    "c": "#1e4b8f"
+    "c": "#1d84ce"
    },
    {
     "id": "PSOE",
     "e": 116,
-    "c": "#ff0000"
+    "c": "#e30613"
    },
    {
     "id": "Vox",

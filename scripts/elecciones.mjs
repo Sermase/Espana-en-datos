@@ -1,5 +1,6 @@
 // Elecciones generales: resultados del Congreso desde Wikipedia (que recoge el escrutinio del Ministerio del Interior).
 // La web oficial de resultados y el portal Infoelectoral no admiten descargas automáticas; Wikipedia (CC BY-SA 4.0) sí.
+// Todas las generales desde 1977, con la tabla nacional completa de cada una (debe sumar 350 escaños).
 // Escribe public/elecciones/data/elecciones.json, resumen.elecciones y fuentes/elecciones-log.json.
 // Para probar sin red: ELEC_LOCAL=fuentes/wiki-eg node scripts/elecciones.mjs (lee <clave>.txt de esa carpeta).
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
@@ -31,30 +32,50 @@ const enlace = (s) => { const m = String(s).match(/\[\[([^|\]]+)(?:\|([^\]]+))?\
 const seccion = (t, titulo) => { const i = t.search(new RegExp('\\n=+\\s*' + titulo + '\\s*=+')); if (i < 0) return ''; const r = t.slice(i + 1); const nivel = r.match(/^=+/)[0].length; const fin = r.slice(3).search(new RegExp('\\n={2,' + nivel + '}[^=]')); return fin < 0 ? r : r.slice(0, fin + 3) }
 
 // Siglas cortas por artículo enlazado (configuración de nombres, no datos)
-const SIGLAS = [[/^Partido Popular/, 'PP'], [/Socialista Obrero|Grupo Parlamentario Socialista/, 'PSOE'], [/^Vox/, 'Vox'], [/Esquerra Republicana/, 'ERC'], [/^Frente Amplio/, 'FA'], [/Euskal Herria Bildu/, 'EH Bildu'], [/^Junts/, 'Junts'], [/Adelante Andaluc/, 'Adelante Andalucía'], [/^Compromís/, 'Compromís'], [/Bloque Nacionalista Galego/, 'BNG'], [/Nacionalista Vasco/, 'PNV'], [/^Coalición Canaria/, 'CC'], [/Unión del Pueblo Navarro/, 'UPN'], [/Se Acabó la Fiesta/, 'SALF'], [/^Podemos/, 'Podemos'], [/^Frente Obrero/, 'Frente Obrero'], [/Animalista/, 'PACMA'], [/Unidad del Pueblo Canario/, 'UPC'], [/^Sumar/, 'Sumar'], [/Ciudadanos/, 'Cs'], [/Unidas Podemos|Unidos Podemos/, 'Unidas Podemos'], [/Más País/, 'Más País'], [/Teruel Existe/, 'Teruel Existe'], [/Ara Més/, 'Ara Més']]
+const SIGLAS = [[/^Unión de Centro Democrático/, 'UCD'], [/^Alianza Popular/, 'AP'], [/^Coalición Popular/, 'CP'], [/Partido Comunista de España/, 'PCE'], [/Centro Democrático y Social/, 'CDS'], [/Convergència i Unió/, 'CiU'], [/^Izquierda Unida/, 'IU'], [/Unión Progreso y Democracia/, 'UPyD'], [/^Amaiur/, 'Amaiur'], [/^Herri Batasuna/, 'HB'], [/^Eusko Alkartasuna/, 'EA'], [/Euskadiko Ezkerra/, 'EE'], [/^Partido Andalucista|Partido Socialista de Andalucía/, 'PA'], [/^En Comú Podem/, 'ECP'], [/Candidatura d'Unitat Popular/, 'CUP'], [/^Unidos Podemos|^Unidas Podemos/, 'UP'], [/^Más País/, 'Más País'], [/^Partido Popular/, 'PP'], [/Socialista Obrero|Grupo Parlamentario Socialista/, 'PSOE'], [/^Vox/, 'Vox'], [/Esquerra Republicana/, 'ERC'], [/^Frente Amplio/, 'FA'], [/Euskal Herria Bildu/, 'EH Bildu'], [/^Junts|Junts per Catalunya/, 'Junts'], [/Adelante Andaluc/, 'Adelante Andalucía'], [/Compromís/, 'Compromís'], [/Bloque Nacionalista Galego/, 'BNG'], [/Nacionalista Vasco/, 'PNV'], [/^Coalición Canaria/, 'CC'], [/Unión del Pueblo Navarro/, 'UPN'], [/Se Acabó la Fiesta/, 'SALF'], [/^Podemos/, 'Podemos'], [/^Frente Obrero/, 'Frente Obrero'], [/Animalista/, 'PACMA'], [/Unidad del Pueblo Canario/, 'UPC'], [/^Sumar/, 'Sumar'], [/Ciudadanos/, 'Cs'], [/Más País/, 'Más País'], [/Teruel Existe/, 'Teruel Existe'], [/Ara Més/, 'Ara Més']]
 const sigla = (l) => { for (const [re, s] of SIGLAS) if (re.test(l.destino) || re.test(l.texto)) return s; return l.texto.length <= 18 ? l.texto : l.texto.split(/[\s:-]+/).filter(w => /^[A-ZÁÉÍÓÚÑ]/.test(w)).map(w => w[0]).join('') }
 const color = (fila) => { const m = fila.match(/\{\{\s*porcentaje\s*\|[^|}]*\|[^|}]*\|\s*(?:c=)?#?([0-9a-fA-F]{6})\s*\}\}/i) || fila.match(/bgcolor\s*=\s*"?#?([0-9a-fA-F]{6})/i); return m ? '#' + m[1].toLowerCase() : null }
 
-/** Tabla «Generales»: una fila por candidatura con votos, escaños y cambio. */
-function tablaNacional(t) {
-  const sec = seccion(t, 'Generales'); if (!sec) return null
-  const tabla = sec.slice(sec.indexOf('{|'), sec.indexOf('\n|}') + 3)
-  const filas = tabla.split(/\n\|-[^\n]*\n/).slice(1)
-  const partidos = []; const tot = {}
-  for (const f of filas) {
-    const celdas = f.split('\n').filter(l => /^[|!]/.test(l) && !/^\|\}/.test(l)).map(l => l.replace(/^[|!]\s*/, ''))
-    const plano = celdas.join(' ')
-    const pie = plano.match(/'''(Votos válidos|Votos nulos|Votantes|Abstención|Electores)'''\s*\|?\s*([\d{}esdEScn\s.,]+)/)
-    if (pie) { tot[{ 'Votos válidos': 'validos', 'Votos nulos': 'nulos', Votantes: 'votantes', 'Abstención': 'abstencion', Electores: 'censo' }[pie[1]]] = num(celdas.find(c => /\d\{\{esd\}\}|\d{4,}/.test(c.replace(/'''[^']*'''/, '')) && !/'''/.test(c)) ?? pie[2]) }
-    const part = plano.match(/'''Participación'''\s*\{\{\s*porcentaje\s*\|\s*([\d.,]+)/i); if (part) tot.participacion = dec(part[1])
-    const esc = plano.match(/\{\{\s*En curso\s*\|\s*([\d.,]+)\s*%/i); if (esc) tot.escrutado = dec(esc[1])
-    if (/^En blanco/.test(celdas[1] ?? '')) { tot.blancos = num(celdas[2]); continue }
-    if (celdas.length < 7 || !/\[\[/.test(celdas[1] ?? '')) continue
-    const l = enlace(celdas[1]), cambio = celdas[7] ?? ''
-    const d = /Creciente/i.test(cambio) ? num(cambio.replace(/\{\{[^}]*\}\}/g, '')) : /Decreciente/i.test(cambio) ? -num(cambio.replace(/\{\{[^}]*\}\}/g, '')) : /Igual/i.test(cambio) ? 0 : null
-    partidos.push({ id: sigla(l), nombre: l.texto, votos: num(celdas[2]), escanos: num(celdas[6]) ?? 0, dif: d, color: color(f) })
+/** Tabla nacional de cualquier año: la primera tabla cuyas filas (partido, votos, %, escaños) sumen 350 escaños. */
+const numW = (s) => { const t = String(s ?? '').replace(/\{\{\s*(?:refn|efn|nota|ref)\b[\s\S]*?\}\}/gi, '').replace(/<sup[^>]*>.*?<\/sup>|<ref[^>]*>[\s\S]*?<\/ref>|<ref[^>]*\/>/g, '').replace(/&nbsp;|\{\{\s*esd\s*\}\}| | /gi, ' ').replace(/\{\{\s*(?:nts|formatnum)\s*\|\s*([\d.,\s]+)\s*\}\}/gi, '$1').replace(/'''?/g, '').replace(/<[^>]+>/g, '').trim(); return t }
+const limpiaCelda = (c) => { // quita atributos «align="right" |» del principio
+  let s = c, depth = 0
+  for (let i = 0; i < s.length; i++) { const two = s.slice(i, i + 2); if (two === '[[' || two === '{{') { depth++; i++ } else if (two === ']]' || two === '}}') { depth--; i++ } else if (s[i] === '|' && depth === 0) { const pre = s.slice(0, i); if (/=/.test(pre) && !/\[\[|\{\{/.test(pre)) return s.slice(i + 1).trim(); break } }
+  return s.trim()
+}
+const celdas = (fila) => { const out = []; for (const ln of fila.split('\n')) { if (!/^[|!]/.test(ln) || /^\|[-}+]/.test(ln)) continue; const body = ln.slice(1); const partes = []; { let d = 0, ini = 0; for (let i = 0; i < body.length; i++) { const two = body.slice(i, i + 2); if (two === '[[' || two === '{{') { d++; i++ } else if (two === ']]' || two === '}}') { d--; i++ } else if (d === 0 && (two === '||' || two === '!!')) { partes.push(body.slice(ini, i)); ini = i + 2; i++ } } partes.push(body.slice(ini)) } for (const p of partes) out.push(limpiaCelda(p)) } return out }
+const esEntero = (t) => /^\d{1,3}(?:[ .,]\d{3})+$|^\d+$/.test(t)
+const tablas = (t) => { const out = []; let i = 0; while ((i = t.indexOf('\n{|', i)) >= 0) { let d = 0, j = i; for (; j < t.length; j++) { if (t.startsWith('\n{|', j)) d++; else if (t.startsWith('\n|}', j)) { d--; if (d === 0) break } } out.push(t.slice(i + 1, j + 3)); i = j + 3 } return out }
+function generica(t) {
+  let mejor = null
+  for (const tb of tablas(t)) {
+    if (!/Votos|votos/.test(tb.slice(0, 3000))) continue
+    const filas = tb.split(/\n\|-[^\n]*/).slice(1)
+    const ps = []; let blancos = null
+    for (const f of filas) {
+      const c = celdas(f); if (c.length < 3 || /padding-left/.test(c[0])) continue
+      const plano = c.join(' ')
+      const ic = c.findIndex(x => /\[\[(?!(?:Archivo|File|Imagen|Image):)/i.test(x))
+      const iv = c.findIndex(x => { const v = numW(x); return esEntero(v) && +v.replace(/\D/g, '') >= 1000 })
+      if (iv < 0) continue
+      if (/En blanco|Votos en blanco/i.test(plano) && ic < 0 || /^'*En blanco|^'*Votos en blanco/i.test(c[ic] ?? c[0] ?? '')) { blancos = +numW(c[iv]).replace(/\D/g, ''); continue }
+      if (ic < 0 || ic > iv) continue
+      const ip = c.findIndex((x, k) => k > iv && /^\d{1,2}(?:[.,]\d+)?$/.test(numW(x).replace(/\{\{\s*porcentaje\s*\|\s*([\d.,]+).*$/i, '$1')) || (k > iv && /\{\{\s*porcentaje/i.test(x)))
+      const ie = c.findIndex((x, k) => k > Math.max(iv, ip) && /^\d{1,3}(?![\d.,]?\d)/.test(numW(x)))
+      if (ie < 0) continue
+      const esc = +numW(c[ie]).match(/^\d+/)[0]
+      if (esc > 350) continue
+      const l = c[ic].match(/\[\[(?!(?:Archivo|File|Imagen|Image):)([^|\]]+)(?:\|([^\]]+))?\]\]/i)
+      const paren = c[ic].replace(/<[^>]+>/g, '').match(/\(([^()]{1,24})\)\s*'*\s*$/) || c[ic].match(/\]\]\s*\(([^()]{1,24})\)/)
+      if (!l) continue
+      ps.push({ destino: l[1].trim(), texto: (l[2] ?? l[1]).trim(), sigla: (c[ic].match(/Renglóndoble\|\s*\[\[[^\]]+\]\]\s*\|\s*([^}|]{1,24})\}\}/i) || paren)?.[1]?.replace(/'''?/g, '').trim(), votos: +numW(c[iv]).replace(/\D/g, ''), escanos: esc, color: (f.match(/bgcolor\s*=\s*"?#?([0-9a-fA-F]{6})/) || f.match(/background(?:-color)?\s*:\s*#([0-9a-fA-F]{6})/) || [])[1] })
+      if (/Total|Votos válidos/i.test(plano)) ps.pop()
+    }
+    const s = ps.reduce((a, p) => a + p.escanos, 0)
+    if (ps.length >= 4 && s === 350) { mejor = { partidos: ps, blancos }; break }
+    if (ps.length >= 4 && (!mejor || Math.abs(s - 350) < Math.abs(mejor.s - 350))) mejor = { partidos: ps, blancos, s }
   }
-  return { partidos, ...tot }
+  return mejor
 }
 
 /** Ficha de la elección (todos los años): participación y partidos principales. */
@@ -94,39 +115,59 @@ function provincias(t) {
   return out.length >= 50 ? out : null
 }
 
-const datos = { fecha: new Date().toISOString().slice(0, 10), ultima: ULTIMA, fechaUltima: FECHA[ULTIMA], historia: [] }
-for (const k of Object.keys(AÑOS)) {
+/** Totales de la tabla (votos válidos, nulos, votantes, electores, participación, % escrutado), si los trae. */
+function totales(t) {
+  const o = {}
+  const v = (re) => { const m = t.match(re); return m ? +numW(m[1]).replace(/\D/g, '') || null : null }
+  o.validos = v(/'''Votos válidos'''\s*\n\|\s*([^\n]+)/); o.nulos = v(/'''Votos nulos'''\s*\n\|\s*([^\n]+)/); o.votantes = v(/'''Votantes'''\s*\n\|\s*([^\n]+)/); o.censo = v(/'''Electores'''\s*\n\|\s*([^\n]+)/)
+  const p = t.match(/'''Participación'''\s*\{\{\s*porcentaje\s*\|\s*([\d.,]+)/i); if (p) o.participacion = dec(p[1])
+  const e = t.match(/\{\{\s*En curso\s*\|\s*([\d.,]+)\s*%/i); if (e) o.escrutado = dec(e[1])
+  if (/sin incluir el voto CERA|únicamente al voto en España/i.test(t)) o.soloResidentes = true
+  return o
+}
+// Colores de partidos que la tabla no trae en hexadecimal (configuración, no datos)
+const COLOR = { PP: '#1d84ce', PSOE: '#e30613', Vox: '#63be21', UCD: '#197e36', AP: '#1f4fa0', CP: '#1f4fa0', PCE: '#c0172a', IU: '#a81e2a', CDS: '#3c9a3c', CiU: '#18307b', PNV: '#048904', ERC: '#ffb32e', Cs: '#eb6109', UPyD: '#e5007d', Podemos: '#672f6c', UP: '#672f6c', Sumar: '#e51c55', ECP: '#7b4a8f', 'EH Bildu': '#00d0b6', Amaiur: '#00a99d', HB: '#5b8c2a', Junts: '#20c0c2', BNG: '#adcfef', CC: '#ffd700', UPN: '#0056a3', Compromís: '#d95f02', 'Más País': '#0fdea0', FA: '#f03c00' }
+
+const elecciones = []
+for (const k of Object.keys(AÑOS).sort((a, b) => FECHA[a].localeCompare(FECHA[b]))) {
   const t = await wikitexto(k); if (!t) continue
-  const f = ficha(t)
-  if (k === ULTIMA) {
-    const n = tablaNacional(t)
-    if (!n || n.partidos.reduce((s, p) => s + p.escanos, 0) !== 350) { log.avisos.push('tabla nacional incompleta: ' + (n ? n.partidos.reduce((s, p) => s + p.escanos, 0) : 'sin tabla')); }
-    else {
-      const listados = n.partidos.reduce((s, p) => s + (p.votos ?? 0), 0)
-      n.otros = n.validos ? n.validos - (n.blancos ?? 0) - listados : null
-      datos.nacional = n
-      datos.provincias = provincias(t)
-    }
+  const f = ficha(t) ?? { partidos: [] }
+  const g = generica(t)
+  const suma = g ? g.partidos.reduce((a, p) => a + p.escanos, 0) : 0
+  if (!g || suma !== 350) { log.avisos.push(`${k}: tabla con ${suma} escaños, no se usa`); continue }
+  const tot = { ...totales(t) }
+  const ff = (re) => { const ini = t.indexOf('{{Ficha de elección'); const m = t.slice(ini, ini + 30000).match(re); return m ? num(String(m[1]).split(/<br|Senado/i)[0]) : null }
+  tot.censo ??= ff(/\n\s*\|\s*registrados\s*=\s*([^\n]+)/); tot.votantes ??= ff(/\n\s*\|\s*votantes\s*=\s*([^\n]+)/); tot.validos ??= ff(/\n\s*\|\s*válidos\s*=\s*([^\n]+)/)
+  tot.nulos ??= ff(/\n\s*\|\s*nulos\s*=\s*([^\n]+)/); tot.participacion ??= f.participacion
+  const blancos = g.blancos ?? ff(/\n\s*\|\s*blancos\s*=\s*([^\n]+)/)
+  // Partidos: misma sigla, una sola fila (algunas tablas parten coaliciones)
+  const ps = new Map()
+  for (const p of g.partidos) {
+    const l = { destino: p.destino, texto: p.texto }
+    let id = SIGLAS.find(([re]) => re.test(l.destino) || re.test(l.texto))?.[1] ?? (p.sigla && p.sigla.length <= 16 ? p.sigla : sigla(l))
+    id = id.replace(/^C's$/, 'Cs').replace(/^EAJ[-/]PNV$/, 'PNV')
+    const x = ps.get(id) ?? { id, nombre: l.texto, votos: 0, escanos: 0, color: null }
+    x.votos += p.votos; x.escanos += p.escanos; x.color ??= p.color ? '#' + p.color.toLowerCase() : null
+    ps.set(id, x)
   }
-  if (f) { datos.historia.push({ clave: k, fecha: FECHA[k], participacion: f.participacion, partidos: f.partidos.slice(0, 8) }); log.años[k] = [f.participacion, f.partidos.length, f.partidos.slice(0, 2).map(p => p.id + ' ' + p.escanos).join(', ')] }
+  const partidos = [...ps.values()].map(p => ({ ...p, color: COLOR[p.id] ?? p.color })).sort((a, b) => b.escanos - a.escanos || b.votos - a.votos)
+  const listados = partidos.reduce((a, p) => a + p.votos, 0)
+  const validos = tot.validos && tot.validos >= listados ? tot.validos : listados + (blancos ?? 0)
+  elecciones.push({ clave: k, fecha: FECHA[k], censo: tot.censo ?? null, votantes: tot.votantes ?? null, validos, blancos: blancos ?? null, nulos: tot.nulos ?? null, participacion: tot.participacion ?? null, escrutado: tot.escrutado ?? null, soloResidentes: !!tot.soloResidentes, otros: Math.max(0, validos - listados - (blancos ?? 0)), partidos })
+  log.años[k] = [partidos.length, partidos.slice(0, 3).map(p => p.id + ' ' + p.escanos).join(', '), tot.participacion]
   if (!process.env.ELEC_LOCAL) await new Promise(r => setTimeout(r, 1200))
 }
-// La última de la historia sale de la tabla completa, no de la ficha.
-if (datos.nacional) {
-  const h = datos.historia.find(x => x.clave === ULTIMA), n = datos.nacional
-  const conjunto = n.validos ?? 0
-  const top = [...n.partidos].sort((a, b) => b.votos - a.votos).slice(0, 8).map(p => ({ id: p.id, votos: p.votos, pct: conjunto ? Math.round(p.votos / conjunto * 10000) / 100 : null, escanos: p.escanos }))
-  if (h) { h.partidos = top; h.participacion = n.participacion ?? h.participacion } else datos.historia.push({ clave: ULTIMA, fecha: FECHA[ULTIMA], participacion: n.participacion, partidos: top })
-}
-if (!datos.nacional) { log.avisos.push('sin resultados de ' + ULTIMA + ': no se escribe'); writeFileSync(here('../fuentes/elecciones-log.json'), JSON.stringify(log, null, 1)); console.log('sin datos', log.avisos); process.exit(0) }
+// Cambio de escaños frente a la elección anterior, por sigla (null si la sigla no se presentaba antes)
+elecciones.forEach((e, i) => { const ant = elecciones[i - 1]; for (const p of e.partidos) { const q = ant?.partidos.find(x => x.id === p.id); p.dif = ant ? (q ? p.escanos - q.escanos : null) : null } })
+const ult = elecciones.find(e => e.clave === ULTIMA)
+if (!ult) { log.avisos.push('sin resultados de ' + ULTIMA + ': no se escribe'); writeFileSync(here('../fuentes/elecciones-log.json'), JSON.stringify(log, null, 1)); console.log('sin datos', log.avisos); process.exit(0) }
+const datos = { fecha: new Date().toISOString().slice(0, 10), ultima: ULTIMA, elecciones }
 mkdirSync(here('../public/elecciones/data'), { recursive: true })
 writeFileSync(here('../public/elecciones/data/elecciones.json'), JSON.stringify(datos))
 try {
   const R = here('../src/resumen.json'), r = existsSync(R) ? JSON.parse(readFileSync(R, 'utf8')) : {}
-  const p = [...datos.nacional.partidos].sort((a, b) => b.escanos - a.escanos)
-  r.elecciones = { fecha: FECHA[ULTIMA], participacion: datos.nacional.participacion, escrutado: datos.nacional.escrutado ?? 100, partidos: p.filter(x => x.escanos > 0).map(x => ({ id: x.id, e: x.escanos, c: x.color })) }
+  r.elecciones = { fecha: FECHA[ULTIMA], participacion: ult.participacion, escrutado: ult.escrutado ?? 100, n: elecciones.length, partidos: ult.partidos.filter(x => x.escanos > 0).map(x => ({ id: x.id, e: x.escanos, c: x.color })) }
   writeFileSync(R, JSON.stringify(r, null, 1) + '\n'); log.resumen = r.elecciones
 } catch (e) { log.avisos.push('resumen: ' + e.message) }
-log.nacional = { partidos: datos.nacional.partidos.length, otros: datos.nacional.otros, escrutado: datos.nacional.escrutado, provincias: datos.provincias?.length ?? 0 }
 writeFileSync(here('../fuentes/elecciones-log.json'), JSON.stringify(log, null, 1))
-console.log('ok', log.nacional, log.avisos)
+console.log('ok', elecciones.length, 'elecciones', log.avisos)

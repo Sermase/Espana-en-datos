@@ -127,3 +127,27 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .hemi-ley button { font-size: 12.5px; padding: 4px 7px }
 }
 @media (prefers-reduced-motion: reduce) { .hemi circle, .efectos span { transition: none !important } }
+
+/* Selector de elección */
+.años { display: flex; gap: 4px; overflow-x: auto; margin: -6px 0 14px; padding-bottom: 4px; scrollbar-width: thin }
+.años button { flex: none; padding: 6px 10px; border: 1px solid var(--line); border-radius: 3px; font: 600 13px Oxanium, sans-serif; color: var(--muted); font-variant-numeric: tabular-nums }
+.años button.is-on { border-color: var(--acc); color: var(--ink); background: color-mix(in oklab, var(--acc) 12%, transparent) }
+
+/* Río de escaños */
+.rio { display: grid; gap: 5px }
+.rio-f { display: grid; grid-template-columns: 92px minmax(0, 1fr) 34px; align-items: center; gap: 10px }
+.rio-a { text-align: right; font: 600 13px Oxanium, sans-serif; color: var(--muted); padding: 0 }
+.rio-a:hover { color: var(--ink) }
+.rio-b { position: relative; height: 24px; background: rgba(255,255,255,.04); border-radius: 2px }
+.rio-s { position: absolute; top: 0; bottom: 0; box-shadow: inset -1px 0 0 var(--panel); cursor: pointer; transition: opacity .25s; display: flex; align-items: center; overflow: hidden }
+.rio-s em { font-style: normal; font-size: 11px; font-weight: 600; color: #061018; padding-left: 5px; white-space: nowrap; mix-blend-mode: normal; text-shadow: 0 0 2px rgba(255,255,255,.4) }
+.rio-176 { position: absolute; top: -3px; bottom: -3px; left: calc(176 / 350 * 100%); width: 2px; background: #fff; pointer-events: none }
+.rio-tip { position: absolute; z-index: 3; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); white-space: nowrap; background: #0b1b26; border: 1px solid var(--line); border-radius: 3px; padding: 4px 8px; font-size: 12.5px; pointer-events: none }
+.rio-n { font: 600 14px Oxanium, sans-serif; font-variant-numeric: tabular-nums }
+.chips.seguir { margin-top: 12px }
+@media (max-width: 900px) {
+  .rio-f { grid-template-columns: 58px minmax(0, 1fr) 26px; gap: 6px }
+  .rio-a { font-size: 11.5px }
+  .rio-b { height: 18px }
+  .rio-s em { display: none }
+}
