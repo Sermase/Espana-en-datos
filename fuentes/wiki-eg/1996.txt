@@ -1,0 +1,987 @@
+{{Ficha de elección
+|país=España
+|fecha_elección=Domingo 3 de marzo de 1996
+|nombre_elección=Elecciones generales de 1996
+|ancho=53
+|elección_anterior=Elecciones generales de España de 1993
+|fecha_anterior=1993
+|variante=
+|tamaño_bandera=50px
+|siguiente_elección=Elecciones generales de España de 2000
+|siguiente_fecha=2000
+|tipo                = [[Elecciones generales de España|Elecciones generales]]<br />{{Desplegable|1=* [[Escrutinio proporcional plurinominal]] mediante [[sistema d'Hondt]] con [[listas cerradas]] al [[Congreso de los Diputados]]{{refn|group="lower-alpha"|En las circunscripciones de Ceuta y Melilla, distritos uninominales, el escrutinio es en la práctica [[Escrutinio mayoritario uninominal|mayoritario]]}}
+* [[Escrutinio mayoritario plurinominal parcial]] con [[listas abiertas]] al [[Senado (España)|Senado]]}}
+|escaños_para_elecciones = 350
+|endisputa           = <small>[[Cortes Generales]] para la [[VI legislatura de España|{{versalita|vi}} legislatura]]</small>
+|endisputa2          = 350 [[Congreso de los Diputados (España)|diputados]]{{refn|group=lower-alpha|Que a su vez eligen al [[Presidente del Gobierno de España|presidente del Gobierno]].{{Refn|1=El presidente del Gobierno es elegido por el Congreso de los Diputados, de acuerdo a lo establecido en la Constitución:
+{{Cita|Artículo 99.
+# Después de cada renovación del Congreso de los Diputados, y en los demás supuestos constitucionales en que así proceda, el Rey, previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria, y a través del Presidente del Congreso, propondrá un candidato a la Presidencia del Gobierno.
+# El candidato propuesto conforme a lo previsto en el apartado anterior expondrá ante el Congreso de los Diputados el programa político del Gobierno que pretenda formar y solicitará la confianza de la Cámara.
+# Si el Congreso de los Diputados, por el voto de la mayoría absoluta de sus miembros, otorgare su confianza a dicho candidato, el Rey le nombrará Presidente. De no alcanzarse dicha mayoría, se someterá la misma propuesta a nueva votación cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviere la mayoría simple.
+# Si efectuadas las citadas votaciones no se otorgase la confianza para la investidura, se tramitarán sucesivas propuestas en la forma prevista en los apartados anteriores.
+# Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura, ningún candidato hubiere obtenido la confianza del Congreso, el Rey disolverá ambas Cámaras y convocará nuevas elecciones con el refrendo del Presidente del Congreso.
+Artículo 100.
+# Los demás miembros del Gobierno serán nombrados y separados por el Rey, a propuesta de su Presidente.|[[Constitución española de 1978]].<ref name="constitución">{{Cita web |url=http://www.boe.es/buscar/pdf/1978/BOE-A-1978-31229-consolidado.pdf |título=Constitución Española |editorial=[[Agencia Estatal Boletín Oficial del Estado]] |fecha=27 de diciembre de 1978 |fechaacceso=5 de marzo de 2015}}</ref>}}|group="nota"}}}}<br />208 [[Senado de España|senadores]]{{refn|group=lower-alpha|Sobre un total de 264.}}
+|cargo=[[Presidente del Gobierno de España|Presidente del Gobierno]]
+|habitantes={{esd|40 231 253}}
+|registrados={{esd|32 531 833}}
+|votantes=Congreso: {{Nts|25172058}}<br />Senado: {{Nts|25155510}}
+|participación= 77.38
+|participación_ant= 76.44
+|válidos= Congreso: {{Nts|25046276}}<br />Senado: {{Nts|24502854}}
+|blancos= Congreso: {{Nts|243345}}<br />Senado: {{Nts|482601}}
+|nulos= Congreso: {{Nts|125782}}<br />Senado: {{Nts|652656}}
+|imagen1=Imagen:People's Party (Spain) Logo (1993-2000).svg
+|símbolo1=
+|color1={{Color político|Partido Popular}}
+|partido1=[[Partido Popular|PP]]
+|partido1_coalición1=[[Partido Aragonés Regionalista|PAR]]
+|partido2_coalición1=[[Unión del Pueblo Navarro|UPN]]
+|diputados1=156
+|porcentaje1=38.79
+|votos1=9716006
+|diputados1_ant=141
+|votos1_ant=8201463
+|imagen2=Imagen:Logo PSOE, 1976-2001.svg
+|símbolo2=
+|color2=#DC241F
+|partido2=[[Partido Socialista Obrero Español|PSOE]]
+|diputados2=141
+|porcentaje2=37.63
+|votos2=9425678
+|diputados2_ant=159
+|votos2_ant=9150083
+|imagen3=Imagen:Logo IU 1989-2008.svg
+|símbolo3=
+|color3=#B22222
+|partido3=[[Izquierda Unida (España)|IU]]
+|partido1_coalición3=[[Iniciativa per Catalunya|IC]]
+|partido2_coalición3=[[Esquerda Galega]]
+|partido3_coalición3=[[Los Verdes de Andalucía]]
+|partido4_coalición3=[[Los Verdes de la Región de Murcia]]
+|partido5_coalición3=[[Los Verdes de Extremadura]]
+|diputados3=21
+|porcentaje3=10.54
+|votos3=2639774
+|diputados3_ant=18
+|votos3_ant=2253722
+|imagen4=Imagen:Logo antic CiU.gif
+|símbolo4=
+|color4=navy
+|partido4=[[Convergència i Unió|CiU]]
+|diputados4=16
+|porcentaje4=4.6
+|votos4=1151633
+|diputados4_ant=17
+|votos4_ant=1165783
+|imagen5=Archivo:HSSamarbete.svg
+|color5=Gray
+|partido5=Otros partidos
+|diputados5=16
+|porcentaje5=5.25
+|votos5=1315897
+|diputados5_ant=15
+|votos5_ant=1281211
+|diagrama_título     = Distribución de escaños en el Congreso de los Diputados
+|diagrama            = Imagen:SpainCongressDiagram1996.svg
+|diagrama_tamaño     = 300px
+|leyenda1            = {{Lista de columnas|3|
+{{leyenda|#3282A8|color2=white|texto2=156|[[Partido Popular|PP]]}}
+{{leyenda|#EF1C27|color2=white|texto2=141|[[Partido Socialista Obrero Español|PSOE]]}}
+{{leyenda|#732021|color2=white|texto2=21|[[Izquierda Unida (España)|IU]]}}
+{{leyenda|#18307B|color2=white|texto2=16|[[Convergència i Unió|CiU]]}}
+{{leyenda|#4AAE4A|color2=white|texto2=5|[[Partido Nacionalista Vasco|PNV]]}}
+{{leyenda|#FFD700|color2=black|texto2=4|[[Coalición Canaria|CC]]}}
+{{leyenda|#633000|color2=white|texto2=2|[[Herri Batasuna|HB]]}}
+{{leyenda|#8DD6FF|color2=black|texto2=2|[[Bloque Nacionalista Gallego|BNG]]}}
+{{leyenda|#FFB232|color2=black|texto2=1|[[Esquerra Republicana de Catalunya|ERC]]}}
+{{leyenda|#77AC1C|color2=white|texto2=1|[[Eusko Alkartasuna|EA]]}}
+{{leyenda|#3333CD|color2=white|texto2=1|[[Unió Valenciana|UV]]}}
+}}
+|mapa = File:1996 Spanish general election map.svg
+|mapa_título = Partido más votado por provincia
+|mapa_tamaño = 315px
+
+|mapa2 = File:1996 Spanish election - AC results.svg
+|mapa2_título = Partido más votado por comunidad autónoma
+|mapa2_tamaño = 315px
+|predecesor=[[Felipe González]]
+|partido_predecesor=[[Imagen:Logo PSOE, 1976-2001.svg|15px]]
+|sucesor=[[José María Aznar]]
+|partido_sucesor=[[Archivo:People's Party (Spain) Logo (1993-2000).svg|30px]]
+|extra_encabezado = Notas
+|extra_contenido = {{Listaref|group="lower-alpha"}}
+|líder1=[[José María Aznar]]|líder2=[[Felipe González]]|líder3=[[Julio Anguita]]|líder4=[[Joaquim Molins]]}}
+El domingo 3 de marzo de 1996 se celebraron '''[[Elecciones generales de España|elecciones generales]] en [[España]]'''. El [[presidente del Gobierno]], [[Felipe González]], se vio obligado políticamente a convocar elecciones cuando aún no habían pasado tres años de las anteriores, después de que la coalición [[Convergencia i Uniò|Convergencia y Unión]] contribuyese, con su voto, a que el Parlamento enmendase a la totalidad el proyecto de ley de [[Presupuestos Generales del Estado|presupuestos generales del Estado]] de 1996. De hecho, las elecciones estaban originalmente previstas para el domingo 6 de julio de 1997, adelantándose más de un año.
+
+La de 1996 fue la elección más reñida del período democrático de España. El PSOE, en el Gobierno desde hacía casi 14 años, perdió las elecciones en favor del [[Partido Popular]], siendo su líder en aquel momento [[José María Aznar]]. Por su parte, la Izquierda Unida de [[Julio Anguita]] aumentó su número de escaños hasta conseguir su máximo histórico, 21 escaños. El Partido Popular se convirtió en el partido vencedor con 156 escaños, y con una diferencia de solo un 1,16 % de votos y 15 escaños sobre el PSOE, que se despedía del poder después de 14 años seguidos de gobierno. El triunfo por la mínima de los populares requirió dos meses de negociaciones hasta que en mayo Aznar logra ser investido presidente con el apoyo de los nacionalistas de [[Convergència i Unió|CIU]] (16, [[Pacto del Majestic]]), [[PNV]] (5) y [[Coalición Canaria]] (4).
+
+Respecto a [[elecciones generales españolas de 1993|1993]] el [[PP]] ganó al [[PSOE]] en las provincias de [[Asturias]], [[Cantabria]], [[provincia de Álava|Álava]], [[provincia de Huesca|Huesca]], [[provincia de Zaragoza|Zaragoza]], [[provincia de Teruel|Teruel]], [[provincia de Albacete|Albacete]], [[provincia de Toledo|Toledo]] y en la [[ciudad autónoma]] de [[Melilla]].
+
+El mismo día tuvieron lugar [[Elecciones al Parlamento de Andalucía de 1996|elecciones parlamentarias en Andalucía]]. Al igual que las generales, fueron anticipadas debido a la imposibilidad de aprobar los presupuestos, ya que el PSOE no contaba con mayoría en el Parlamento andaluz y no obtuvo el apoyo de ninguno de los otros grupos con representación en la cámara.<ref>{{Cita noticia|apellidos=País |nombre=Ediciones El |título=Chaves anuncia elecciones en Andalucía  para comienzos de 1996 |url=http://elpais.com/diario/1995/11/23/portada/817081203_850215.html |fecha=23 de noviembre de 1995 |fechaacceso=7 de enero de 2017|periódico=EL PAÍS}}</ref>
+
+== Campaña electoral ==
+[[Felipe González]] convocó elecciones después de no poder aprobar los presupuestos para 1996, luego de que [[Convergencia i Unió]] rompiera el pacto de legislatura que había acordado con los socialistas tras las anteriores elecciones. El PSOE presentó en su campaña electoral una «España en positivo», que había cambiado radicalmente desde 1982, y en la que, pese a la [[Crisis económica de 1993 en España|crisis económica]], los españoles vivían a gusto. El PSOE protagonizó la polémica de la campaña con un vídeo en el que presentaba a la oposición del PP como una fuerza oscura, amenazante y contraria al progreso, personificándola en figuras aterradoras, como un [[dóberman]] que ladra al espectador.<ref>{{Obra citada|título=Video electoral PSOE 1996 (doberman)|apellidos=Cristina Rodríguez|url=https://www.youtube.com/watch?v=vFV0qDSPB4o|urlarchivo=https://web.archive.org/web/20170106211535/https://www.youtube.com/watch?v=vFV0qDSPB4o|fechaarchivo=6 de enero de 2017|fechaacceso=7 de enero de 2017|fecha=31 de octubre de 2008|deadurl=}}{{cbignore}}</ref>
+
+El mensaje del PP era simple: España necesitaba un cambio. Después de cuatro legislaturas, Felipe González había formado una España a su medida, y aquella España estaba azotada por el paro y la corrupción. Aznar se postuló para iniciar una nueva etapa presentando un mensaje acogedor, ensalzando a las clases medias y los emprendedores. En estas elecciones el PP concluyó su ''viaje al centro'' para mostrarse como un partido moderado y moderno, mostrándose definitivamente alejado, en su imagen y sus planteamientos, del origen franquista de su predecesor, [[Alianza Popular]].<ref>{{Cita web |url=https://www.youtube.com/watch?v=tEZOKUwcjqw |título=01PP1996 |fechaacceso=7 de enero de 2017 |sitioweb=www.youtube.com}}{{cbignore}}</ref><ref>[https://cadenaser.com/ser/2008/06/21/espana/1214005817_850215.html Aznar le recuerda a Rajoy que "el PP es un partido de centro desde 1989"] - Cadena SER</ref>
+
+El mensaje de Izquierda Unida, con [[Julio Anguita]] en máximos históricos de popularidad, fue simple: «Decide». En esta ocasión, para la fuerza de izquierdas había llegado el momento de condicionar la mayoría y entrar en el Gobierno. Los nacionalistas, pese a haber roto el pacto con González, continuaban ofreciéndose para formar parte de la gobernabilidad en el Congreso.
+
+=== Lemas electorales ===
+* [[Partido Popular]]: ''Con la nueva mayoría.''
+* [[Partido Socialista Obrero Español]]: ''España en positivo.''
+* [[Izquierda Unida (España)|Izquierda Unida]]: ''Decide.''
+* [[Convergencia i Unió]]: ''Fem que Catalunya sigui clau.'' (Hagamos que Cataluña sea clave)
+
+== Resultados ==
+=== Congreso de los Diputados ===
+* Electorado: 32&nbsp;531&nbsp;833
+** 32&nbsp;005&nbsp;768 residentes en España
+** 526&nbsp;065 residentes en el extranjero
+* Votantes: 25&nbsp;172&nbsp;058 (77,38&nbsp;%)
+** 24&nbsp;990&nbsp;315 (78,08&nbsp;%) residentes en España
+** 181&nbsp;743 (34,55&nbsp;%) residentes en el extranjero
+* Abstención: 7&nbsp;359&nbsp;775 (22,62&nbsp;%)
+* Votos válidos: 25&nbsp;046&nbsp;276 (99,50&nbsp;%)
+* Votos nulos: 125&nbsp;782 (0,50&nbsp;%)
+* Votos a candidaturas: 24&nbsp;802&nbsp;931 (99,03&nbsp;%)
+* Votos en blanco: 243&nbsp;345 (0,97&nbsp;%)
+
+{| class="wikitable"
+| colspan="6" bgcolor="#BFCFFF" align="center" | [[Archivo:Flag of Spain.svg|border|40px]] [[Elecciones generales de España de 1993#Resultados|←]] '''[[Elecciones generales de España]], 3 de marzo de 1996''' [[Elecciones generales de España de 2000#Resultados|→]]
+|- style="background:#CFDFFF; color:#000; font-size:100%"
+! Partido
+! Cabeza de lista
+! Votos
+! %
+! Escaños
+! +/-
+|-----
+| '''[[Partido Popular]] (PP)''' <sup>a</sup>
+| [[José María Aznar]]
+| align="right" | 9&nbsp;716&nbsp;006
+| align="right" | 38,79
+| align="right" | '''156''' <sup>b</sup>
+| align="right" | +15
+|-
+| '''[[Partido Socialista Obrero Español]] (PSOE)''' <sup>c</sup>
+| [[Felipe González]]
+| align="right" | 9&nbsp;425&nbsp;678
+| align="right" | 37,63
+| align="right" | '''141''' <sup>d</sup>
+| align="right" | -18
+|-
+| '''[[Izquierda Unida (España)|Izquierda Unida]] (IU)''' <sup>e</sup>
+| [[Julio Anguita]]
+| align="right" | 2&nbsp;639&nbsp;774
+| align="right" | 10,54
+| align="right" | '''21''' <sup>f</sup>
+| align="right" | +3
+|-
+| '''[[Convergència i Unió]] (CiU)'''
+| [[Joaquim Molins]]
+| align="right" | 1&nbsp;151&nbsp;633
+| align="right" | 4,6
+| align="right" | '''16''' <sup>g</sup>
+| align="right" | -1
+|-
+| '''[[Partido Nacionalista Vasco]] (EAJ-PNV)'''
+| [[Iñaki Anasagasti]]
+| align="right" | 318&nbsp;951
+| align="right" | 1,27
+| align="right" | '''5'''
+| align="right" | =
+|-
+| '''[[Coalición Canaria]] (CC)'''
+| [[José Carlos Mauricio]]
+| align="right" | 220&nbsp;418
+| align="right" | 0,88
+| align="right" | '''4''' <sup>h</sup>
+| align="right" | =
+|-
+| '''[[Bloque Nacionalista Galego]] (BNG)'''
+| [[Francisco Rodríguez Sánchez]]
+| align="right" | 220&nbsp;147
+| align="right" | 0,88
+| align="right" | '''2'''
+| align="right" | +2
+|-
+| '''[[Herri Batasuna]] (HB)'''
+|
+| align="right" | 181&nbsp;304
+| align="right" | 0,72
+| align="right" | '''2'''
+| align="right" | =
+|-
+| '''[[Esquerra Republicana de Catalunya]] (ERC)'''
+| [[Pilar Rahola]]
+| align="right" | 167&nbsp;641
+| align="right" | 0,67
+| align="right" | '''1'''
+| align="right" | =
+|-
+| '''[[Eusko Alkartasuna]] (EA)'''
+| [[Begoña Lasagabaster]]
+| align="right" | 115&nbsp;861
+| align="right" | 0,46
+| align="right" | '''1'''
+| align="right" | =
+|-
+| '''[[Unió Valenciana]] (UV)'''
+| [[José María Chiquillo]]
+| align="right" | 91&nbsp;575
+| align="right" | 0,37
+| align="right" | '''1'''
+| align="right" | =
+|-
+| [[Partido Andalucista]] (PA)
+| [[María del Mar Calderón]]
+| align="right" | 134&nbsp;800
+| align="right" | 0,54
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Confederación de Los Verdes|Los Verdes Europeos]] (LVE)
+| [[Ana Segura]]
+| align="right" | 61&nbsp;689
+| align="right" | 0,25
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Chunta Aragonesista]] (CHA)
+| [[José Antonio Labordeta]]
+| align="right" | 49&nbsp;739
+| align="right" | 0,2
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Centro Democrático y Social|Unión Centrista]] (UC)
+| [[Fernando García Fructuoso]]
+| align="right" | 44&nbsp;771
+| align="right" | 0,18
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unitat del Poble Valencià]]-[[Bloc Nacionalista Valencià|Bloc Nacionalista]] (UPV-BN)
+| [[Xavier Hervàs]]
+| align="right" | 26&nbsp;777
+| align="right" | 0,11
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[PSM - Entesa Nacionalista|Coalición PSM-ENE]] (PSM-ENE)
+| [[Maria Antònia Vadell]]
+| align="right" | 24&nbsp;644
+| align="right" | 0,1
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes-Grupo Verde]] (LV-GV)
+|
+| align="right" | 17&nbsp;177
+| align="right" | 0,07
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Convergencia de Demócratas de Navarra]] (CDN)
+|
+| align="right" | 17&nbsp;020
+| align="right" | 0,07
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Revolucionario de los Trabajadores (España)|Partido Revolucionario de los Trabajadores]] (PRT)
+|
+| align="right" | 14&nbsp;854
+| align="right" | 0,06
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Comunista de los Pueblos de España]] (PCPE)
+|
+| align="right" | 14&nbsp;513
+| align="right" | 0,06
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Humanista de España|Partido Humanista]] (PH)
+|
+| align="right" | 13&nbsp;482
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partíu Asturianista]] (PAS)
+|
+| align="right" | 12&nbsp;213
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Falange Española Auténtica]] (FEA)
+|
+| align="right" | 12&nbsp;114
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión del Pueblo Leonés]] (UPL)
+|
+| align="right" | 12&nbsp;049
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Iniciativa Ciudadana Vasca]] (ICV-GORORDO)
+|
+| align="right" | 11&nbsp;833
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes de Madrid]] (LV)
+|
+| align="right" | 8483
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Coalición Extremeña]] (CEX)
+|
+| align="right" | 7312
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unió Mallorquina]] (UM)
+|
+| align="right" | 6943
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Tierra Comunera-Partido Nacionalista Castellano]] (TC-PNC)
+|
+| align="right" | 6206
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Riojano]] (PR)
+|
+| align="right" | 6065
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partit Ecologista de Catalunya]] (PEC-Verdes)
+|
+| align="right" | 4305
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unidad Regionalista de Castilla y León]] (URCL)
+|
+| align="right" | 4061
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Nación Andaluza]] (NA)
+|
+| align="right" | 3505
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Alianza por la Unidad Nacional]] (AUN)
+|
+| align="right" | 3397
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Regionalista del País Leonés|Salamanca, Zamora, León]] (PREPAL)
+|
+| align="right" | 2762
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes de Aragón|SOS Naturaleza]] (SOS)
+|
+| align="right" | 2753
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Coalición Republicana]] (CR ([[Partido Obrero Socialista Internacionalista|POSI]])-[[Alianza Democrática Socialista|ADS]]))
+|
+| align="right" | 2744
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Frepic-Awañak|Frente por la Independencia de Canarias]] (FREPIC)
+|
+| align="right" | 2567
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Socialista del Pueblo de Ceuta]] (PSPC)
+|
+| align="right" | 2365
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Regionalista de Castilla-La Mancha]] (PRCM)
+|
+| align="right" | 2279
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Frente Popular Galega]] (FPG)
+|
+| align="right" | 2065
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Socialistas Independientes de Extremadura]] (SIEX)
+|
+| align="right" | 1678
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Regional Independiente Madrileño]] (PRIM)
+|
+| align="right" | 1671
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Roji-Verde]] (PRV)
+|
+| align="right" | 1656
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Falange Española Independiente]] (FE(I))
+|
+| align="right" | 1550
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Nueva Región]] (NR)
+|
+| align="right" | 1452
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Acción Republicana Democrática Española|Acción Republicana]] (AR)
+|
+| align="right" | 1237
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Plataforma Independent Ciutadana de Catalunya]] (PICC)
+|
+| align="right" | 1229
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Esquerra Nacionalista Valenciana]] (ENV)
+|
+| align="right" | 1023
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido de El Bierzo]] (PB)
+|
+| align="right" | 1000
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Canario Nacionalista]] (PCN)
+|
+| align="right" | 722
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión Provincial Alicantina]] (UPRA)
+|
+| align="right" | 651
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unidad Andaluza Democrática]] (UAD)
+|
+| align="right" | 627
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Acción Democrática Ciudadana]] (ADEC)
+|
+| align="right" | 598
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Voz del Pueblo Andaluz]] (VDPA)
+|
+| align="right" | 529
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Estado Nacional Europeo]] (N)
+|
+| align="right" | 495
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Agrupación Liberal Autonomista y Social]] (ALAS)
+|
+| align="right" | 402
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Aliança Balear]] (ABA)
+|
+| align="right" | 379
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Regionalista de Guadalajara]] (PRGU)
+|
+| align="right" | 338
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Liga Autónoma Española]] (LAE)
+|
+| align="right" | 296
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Dinámica Social Aragonesa]] (DSA)
+|
+| align="right" | 265
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido La Gente]] (LG)
+|
+| align="right" | 243
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Interzamorano]] (PIZ)
+|
+| align="right" | 215
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Nacionalista de Melilla]] (PNM)
+|
+| align="right" | 200
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Centristas de la Comunidad Valenciana]] (CCV)
+|
+| align="right" | 0
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+
+| [[Partido Obrero Revolucionario (España)|Partido Obrero Revolucionario]] (POR)
+|
+| align="right" | 0
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido de los Trabajadores Autónomos de España]] (PAE)
+|
+| align="right" | 0
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Agrupaciones Familiares Independientes Tinerfeñas]] (AFIT)
+|
+| align="right" | 0
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Aragonés Regionalista]] (PAR)
+|
+| align="right" | N/A
+| align="right" | N/A
+| align="right" | '''0'''
+| align="right" | -1
+|}
+
+<small>
+<sup>a</sup> Incluye al [[Partido Aragonés Regionalista]] (PAR) y a [[Unión del Pueblo Navarro]] (UPN).<br />
+<sup>b</sup> De ellos, 2 de UPN y 1 del PAR.<br />
+<sup>c</sup> Incluye al [[Partido de los Socialistas de Cataluña]] (PSC) y al [[Partido Socialista de Euskadi-Euskadiko Ezkerra]] (PSE-EE). ([[Federación Progresista]] y [[Partido Democrático de la Nueva Izquierda]] a partir de las municipales 1999 concurren siempre dentro o en coalición con [[Partido Socialista Obrero Español]] a todas las elecciones)<br />
+<sup>d</sup> De ellos, 19 del [[Partido de los Socialistas de Cataluña|PSC]].<br />
+<sup>e</sup> Incluye a [[Partido Comunista de España]] (PCE), el [[Partit Socialista Unificat de Catalunya]] (PSUC), el [[Partido de Acción Socialista]] (PASOC), [[Izquierda Republicana]] (IR), [[Federación Progresista]], [[Partido Democrático de la Nueva Izquierda]], el [[Colectivo de Unidad de los Trabajadores-Bloque Andaluz de Izquierdas]] (CUT-BAI) así como [[Iniciativa per Catalunya]], [[Esquerda Galega]], [[Los Verdes de Andalucía]], [[Los Verdes de la Región de Murcia]], [[Los Verdes de Extremadura]] y personas a nivel independiente. ([[Federación Progresista]] y [[Partido Democrático de la Nueva Izquierda]] a partir de las municipales 1999 concurren siempre dentro o en coalición con [[Partido Socialista Obrero Español]] a todas las elecciones)<br />
+<sup>f</sup> De ellos 12 del [[PCE]], 4 de [[Partido Democrático de la Nueva Izquierda]], 2 del [[PSUC]], 1 de [[PASOC]] y 2 independientes.<br />
+<sup>g</sup> De ellos 11 del [[Convergència Democràtica de Catalunya|CDC]] y 5 del [[Unió Democràtica de Catalunya|UDC]].<br />
+<sup>h</sup> De ellos 2 de [[Agrupaciones Independientes de Canarias|AIC]], 1 de [[Centro Canario Nacionalista|CCN]] y 1 de [[Iniciativa Canaria Nacionalista|ICAN]].<br />
+</small>
+
+==== Resultados por circunscripciones ====
+[[Archivo:SpainProvinceMapCongress1996.png|thumb|center|400px|Resultados al Congreso de los Diputados por circunscripción.]]
+
+<center>
+{| class="wikitable sortable" style="font-size: 75%;"
+|-
+! style="width:139px;" | Circunscripción
+! style="width:35px;"| PP
+! style="width:35px;"| PSOE
+! style="width:35px;"| IU
+! style="width:35px;"| CiU
+! style="width:35px;"| ERC
+! style="width:35px;"| PNV
+! style="width:35px;"| EA
+! style="width:35px;"| HB
+! style="width:35px;"| CC
+! style="width:35px;"| BNG
+! style="width:35px;"| UV
+! style="width:39px;" | Total
+|- align=center 
+| '''[[Circunscripción electoral de Álava|Álava]]'''
+|  2||  1||   ||   ||   ||  1||   ||   ||   ||   ||   ||  4
+|- align=center
+| '''[[Circunscripción electoral de Albacete|Albacete]]'''
+|  2||  2||   ||   ||   ||   ||   ||   ||   ||   ||   ||  4
+|- align=center
+| '''[[Circunscripción electoral de Alicante|Alicante]]'''
+|  5||  5||  1||   ||   ||   ||   ||   ||   ||   ||   || 11
+|- align=center
+| '''[[Circunscripción electoral de Almería|Almería]]'''
+|  2||  3||   ||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Asturias|Asturias]]'''
+|  4||  4||  1||   ||   ||   ||   ||   ||   ||   ||   ||  9
+|- align=center
+| '''[[Circunscripción electoral de Ávila|Ávila]]'''
+|  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  3
+|- align=center
+| '''[[Circunscripción electoral de Badajoz|Badajoz]]'''
+|  3||  3||   ||   ||   ||   ||   ||   ||   ||   ||   ||  6
+|- align=center
+| '''[[Circunscripción electoral de las Islas Baleares|Baleares, Islas]]'''
+|  4||  3||   ||   ||   ||   ||   ||   ||   ||   ||   ||  7
+|- align=center
+| '''[[Circunscripción electoral de Barcelona|Barcelona]]'''
+|  6|| 13||  2||  9||  1||   ||   ||   ||   ||   ||   || 31
+|- align=center
+| '''[[Circunscripción electoral de Burgos|Burgos]]'''
+|  3||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  4
+|- align=center
+| '''[[Circunscripción electoral de Cáceres|Cáceres]]'''
+|  2||  3||   ||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Cádiz|Cádiz]]'''
+|  4||  4||  1||   ||   ||   ||   ||   ||   ||   ||   ||  9
+|- align=center
+| '''[[Circunscripción electoral de Cantabria|Cantabria]]'''
+|  3||  2||   ||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Castellón|Castellón]]'''
+|  3||  2||   ||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Ceuta|Ceuta]]'''
+|  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||   ||  1
+|- align=center
+| '''[[Circunscripción electoral de Ciudad Real|Ciudad Real]]'''
+|  2||  3||   ||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Córdoba|Córdoba]]'''
+|  2||  4||  1||   ||   ||   ||   ||   ||   ||   ||   ||  7
+|- align=center
+| '''[[Circunscripción electoral de La Coruña|Coruña, La]]'''
+|  5||  3||   ||   ||   ||   ||   ||   ||   ||  1||   ||  9
+|- align=center
+| '''[[Circunscripción electoral de Cuenca|Cuenca]]'''
+|  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  3
+|- align=center
+| '''[[Circunscripción electoral de Gerona|Gerona]]'''
+|   ||  2||   ||  3||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Granada|Granada]]'''
+|  3||  3||  1||   ||   ||   ||   ||   ||   ||   ||   ||  7
+|- align=center
+| '''[[Circunscripción electoral de Guadalajara|Guadalajara]]'''
+|  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  3
+|- align=center
+| '''[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]'''
+|  1||  2||   ||   ||   ||  1||  1||  1||   ||   ||   ||  6
+|- align=center
+| '''[[Circunscripción electoral de Huelva|Huelva]]'''
+|  2||  3||   ||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Huesca|Huesca]]'''
+|  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  3
+|- align=center
+| '''[[Circunscripción electoral de Jaén|Jaén]]'''
+|  3||  3||   ||   ||   ||   ||   ||   ||   ||   ||   ||  6
+|- align=center
+| '''[[Circunscripción electoral de León|León]]'''
+|  3||  2||   ||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Lérida|Lérida]]'''
+|  1||  1||   ||  2||   ||   ||   ||   ||   ||   ||   ||  4
+|- align=center
+| '''[[Circunscripción electoral de Lugo|Lugo]]'''
+|  2||  2||   ||   ||   ||   ||   ||   ||   ||   ||   ||  4
+|- align=center
+| '''[[Circunscripción electoral de Madrid|Madrid]]'''
+| 17|| 11||  6||   ||   ||   ||   ||   ||   ||   ||   || 34
+|- align=center
+| '''[[Circunscripción electoral de Málaga|Málaga]]'''
+|  4||  5||  1||   ||   ||   ||   ||   ||   ||   ||   || 10
+|- align=center
+| '''[[Circunscripción electoral de Melilla|Melilla]]'''
+|  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||   ||  1
+|- align=center
+| '''[[Circunscripción electoral de Murcia|Murcia]]'''
+|  5||  3||  1||   ||   ||   ||   ||   ||   ||   ||   ||  9
+|- align=center
+| '''[[Circunscripción electoral de Navarra|Navarra]]'''
+|  2||  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Orense|Orense]]'''
+|  3||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  4
+|- align=center
+| '''[[Circunscripción electoral de Palencia|Palencia]]'''
+|  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  3
+|- align=center
+| '''[[Circunscripción electoral de Las Palmas|Palmas, Las]]'''
+|  3||  2||   ||   ||   ||   ||   ||   ||  2||   ||   ||  7
+|- align=center
+| '''[[Circunscripción electoral de Pontevedra|Pontevedra]]'''
+|  4||  3||   ||   ||   ||   ||   ||   ||   ||  1||   ||  8
+|- align=center
+| '''[[Circunscripción electoral de La Rioja|Rioja, La]]'''
+|  2||  2||   ||   ||   ||   ||   ||   ||   ||   ||   ||  4
+|- align=center
+| '''[[Circunscripción electoral de Salamanca|Salamanca]]'''
+|  3||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  4
+|- align=center
+| '''[[Circunscripción electoral de Santa Cruz de Tenerife|Santa Cruz de Tenerife]]'''
+|  2||  3||   ||   ||   ||   ||   ||   ||  2||   ||   ||  7
+|- align=center
+| '''[[Circunscripción electoral de Segovia|Segovia]]'''
+|  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  3
+|- align=center
+| '''[[Circunscripción electoral de Sevilla|Sevilla]]'''
+|  4||  7||  2||   ||   ||   ||   ||   ||   ||   ||   || 13
+|- align=center
+| '''[[Circunscripción electoral de Soria|Soria]]'''
+|  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  3
+|- align=center
+| '''[[Circunscripción electoral de Tarragona|Tarragona]]'''
+|  1||  3||   ||  2||   ||   ||   ||   ||   ||   ||   ||  6
+|- align=center
+| '''[[Circunscripción electoral de Teruel|Teruel]]'''
+|  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  3
+|- align=center
+| '''[[Circunscripción electoral de Toledo|Toledo]]'''
+|  3||  2||   ||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Valencia|Valencia]]'''
+|  7||  6||  2||   ||   ||   ||   ||   ||   ||   ||  1|| 16
+|- align=center
+| '''[[Circunscripción electoral de Valladolid|Valladolid]]'''
+|  3||  2||   ||   ||   ||   ||   ||   ||   ||   ||   ||  5
+|- align=center
+| '''[[Circunscripción electoral de Vizcaya|Vizcaya]]'''
+|  2||  2||  1||   ||   ||  3||   ||  1||   ||   ||   ||  9
+|- align=center
+| '''[[Circunscripción electoral de Zamora|Zamora]]'''
+|  2||  1||   ||   ||   ||   ||   ||   ||   ||   ||   ||  3
+|- align=center
+| '''[[Circunscripción electoral de Zaragoza|Zaragoza]]'''
+|  4||  3||   ||   ||   ||   ||   ||   ||   ||   ||   ||  7
+|- align=center class="sortbottom"
+! TOTAL 
+!155!!142!! 21!! 16!!  1!!  5!!  1!!  2!!  4!!  2!!  1!!350
+|}
+</center>
+
+=== Senado ===
+* Electorado: 32&nbsp;531&nbsp;833
+* Votantes: 25&nbsp;155&nbsp;510 (77,33&nbsp;%)
+* Abstención: 7&nbsp;376&nbsp;323 (22,67&nbsp;%)
+* Votos válidos: 24&nbsp;502&nbsp;854 (97,41&nbsp;%)
+* Votos nulos: 652&nbsp;656 (2,59&nbsp;%)
+* Votos a candidaturas: 24&nbsp;020&nbsp;253 (98,03&nbsp;%)
+* Votos en blanco: 482&nbsp;601 (1,97&nbsp;%)
+
+{| class="wikitable"
+| colspan="3" bgcolor="#BFCFFF" align="center" | [[Elecciones generales de España de 1993#Senado|←]] '''[[Elecciones generales de España]], 3 de marzo de 1996 [[Elecciones generales de España de 2000#Senado|→]] <br /> Senadores electos'''
+|- style="background:#BFCFFF; color:#000; font-size:100%"
+! Participación
+! Partido
+! Escaños
+|-----
+| bgcolor="#E6ECFF" rowspan = "7" |
+* Electorado: 29&nbsp;604&nbsp;055
+* Votantes: 20&nbsp;684&nbsp;212 (69,87&nbsp;%)
+* Abstención: 8&nbsp;919&nbsp;843 (30,13&nbsp;%)
+* Votos válidos: 19&nbsp;974&nbsp;111 (96,57&nbsp;%)
+* Votos nulos: 710&nbsp;101 (3,43&nbsp;%)
+* Votos a candidaturas: 19&nbsp;639&nbsp;993 (98,33&nbsp;%)
+* Votos en blanco: 334&nbsp;118 (1,67&nbsp;%)
+| bgcolor="#FFFFFF"|'''[[Partido Popular]] (PP)'''
+| bgcolor="#FFFFFF" align="right" | '''112'''
+|-----
+| bgcolor="#FFFFFF"|'''[[Partido Socialista Obrero Español]] (PSOE)'''
+| bgcolor="#FFFFFF" align="right" | '''81'''
+|-----
+| bgcolor="#FFFFFF"|'''[[Convergència i Unió]] (CiU)'''
+| bgcolor="#FFFFFF" align="right" | '''8'''
+|-----
+| bgcolor="#FFFFFF"|'''[[Partido Nacionalista Vasco]] (EAJ-PNV)'''
+| bgcolor="#FFFFFF" align="right" | '''4'''
+|-----
+| bgcolor="#FFFFFF"|'''[[Coalición Canaria]]  (CC)'''
+| bgcolor="#FFFFFF" align="right" | '''1'''
+|-----
+| bgcolor="#FFFFFF"|'''[[Partido Independiente de Lanzarote]] (PIL)'''
+| bgcolor="#FFFFFF" align="right" | '''1'''
+|-----
+| bgcolor="#FFFFFF"|'''Agrupación de Electores de Ibiza y Formentera al Senado (EFS)'''
+| bgcolor="#FFFFFF" align="right" | '''1'''
+|}
+
+== Votación de investidura ==
+{{AP|Pacto del Majestic|VI legislatura de España#Investidura}}
+
+El sábado 4 de mayo de 1996, el candidato del Partido Popular José María Aznar fue investido presidente del Gobierno por mayoría absoluta en la primera votación.<ref name=he>[http://www.historiaelectoral.com/inv.html Votaciones de investidura, mociones de confianza, mociones de censura desde 1979] - Historia Electoral</ref> [[Convergencia i Unió]], el [[Partido Nacionalista Vasco]] y [[Coalición Canaria]] apoyaron a Aznar después de dos meses de negociaciones con el Partido Popular, al que exigieron, entre otros compromisos, la eliminación del [[servicio militar (España)|servicio militar obligatorio]] para dar su voto positivo en la investidura.<ref>[http://www.eldebat.cat/cast/notices/2011/03/duran_dice_que_el_pacto_del_majestic_ha_sido_el_mejor_acuerdo__para_catalunya_45291.php Duran dice que el Pacto del Majestic ha sido "el mejor acuerdo" para Catalunya] {{Wayback|url=http://www.eldebat.cat/cast/notices/2011/03/duran_dice_que_el_pacto_del_majestic_ha_sido_el_mejor_acuerdo__para_catalunya_45291.php |date=20150427111438 }} - El Debat, diario digital de Cataluña</ref>
+
+El pacto con CiU se conoció como el ''[[Pacto del Majestic]]'', e incluía el desarrollo de la financiación [[comunidad autónoma|autonómica]] ya iniciada en la etapa socialista y el traspaso de competencias.<ref>{{Cita web
+ |url= http://elpais.com/diario/1999/08/25/catalunya/935543251_850215.html
+ |título= La legislatura de la pareja de hecho
+ |fechaacceso=23 de septiembre de 2012
+ |fecha=25 de septiembre de 1999
+ |editorial= [[El País]]
+}}</ref> Este pacto tenía también su contrapartida regional, puesto que tras las [[Elecciones al Parlamento de Cataluña de 1999|elecciones de 1999]] CiU no tenía mayoría absoluta en el Parlament, y supuso el apoyo del PP de Cataluña. Este pacto tuvo consecuencias drásticas para la línea política del [[Partido Popular de Cataluña]] (PPC) y su líder, [[Alejo Vidal-Quadras]], quien fue apartado de la presidencia del PPC, presentando su dimisión como presidente de este,<ref name="el pais">[http://www.elpais.com/articulo/espana/PP/Alejo/Vidal-Quadras/elpepuespcat/20090522elpepunac_4/Tes PP: Alejo Vidal-Quadras], ''El País'', 22 de mayo de 2009.</ref> cumpliéndose los deseos de [[Jordi Pujol]] de apartarlo de la vida política catalana.
+
+<center>
+{| class="wikitable" style="text-align:center; font-size:100%;"
+|-
+! style="width:125px;"| Candidato
+! style="width:100px;"| Fecha
+! style="width:50px;"| Voto
+! style="width:35px;"| [[Archivo:People's Party (Spain) Logo (1993-2000).svg|35px|link=Partido Popular]]
+! style="width:35px;"| [[Archivo:Logo PSOE, 1976-2001.svg|20px|link=Partido Socialista Obrero Español]]
+! style="width:35px;"|[[Archivo:Logo IU 1989-2008.svg|30px|link=Izquierda Unida (España)]]
+! style="width:35px;"| [[Archivo:Logo antic CiU.gif|40px|link=Convergència i Unió]]
+! style="width:35px;"|[[Archivo:Logo EAJ-PNV 1992-2012.jpg|40px|link=Partido Nacionalista Vasco]]
+! style="width:35px;"| [[Archivo:Logocoalicion.svg|30px|link=Coalición Canaria]]
+! style="width:35px;"| [[Archivo:Bloque Nacionalista Galego.svg|30px|link=Bloque Nacionalista Galego]]
+! style="width:35px;"| [[Archivo:Batasuna.svg|30px|link=Herri Batasuna]]
+! style="width:35px;"| [[Archivo:Logo de ERC (antiguo).svg|30px|link=Esquerra Republicana de Catalunya]]
+! style="width:35px;"| [[Archivo:Eusko Alkartasuna (1986-2008).svg|30px|link=Eusko Alkartasuna]]
+! style="width:35px;"| [[Archivo:Unió Valenciana.png|30px|link=Unión Valenciana]]
+! style="width:80px;"| Total
+|-
+| rowspan="3"| [[José María Aznar]]<br/>([[Partido Popular|PP]])
+| rowspan="3"| '''4 de mayo de 1996'''<br/><small>Mayoría requerida:<br/>Absoluta (176/350)</small>
+| align="left"| {{Tick|Sí}}
+|style="background:#A9F5BC"| 156
+|
+|
+| style="background:#A9F5BC"| 16
+| style="background:#A9F5BC"| 5
+| style="background:#A9F5BC"| 4
+|
+|
+|
+|
+|
+| {{Ficha de partido político/escaños|181|350|hex=green}}
+|-
+| align="left"| No
+| 
+| style="background:#F6CECE"| 141
+| style="background:#F6CECE"| 21
+|
+|
+|
+| style="background:#F6CECE"| 2
+|
+| style="background:#F6CECE"| 1
+| style="background:#F6CECE"| 1
+|
+| {{Ficha de partido político/escaños|166|350|hex=red}}
+|-
+| align="left"| Abs.
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#FFFF99"| 1
+| {{Ficha de partido político/escaños|1|350|hex=yellow}}
+|-
+| colspan="15" align="left"| Faltaron a la votación los 2 diputados de [[Herri Batasuna|HB]].
+|}</center>
+
+== Notas ==
+{{Listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+* [[Anexo:Elecciones en España]].
+* [[Consejo de Ministros de España (VI Legislatura)]].
+* [[VI Legislatura de España]].
+
+== Enlaces externos ==
+
+* [https://web.archive.org/web/20081003100904/http://www.elecciones.mir.es/MIR/jsp/resultados/comunes/detalleResultado.jsp?tipoAmbito=1&tipoEleccion=0&cdEleccion=2&anio=1996&mes=3&numVuelta=1&nombreEleccion=Congreso+de+los+Diputados&horaCierre=20:00&horaAvance1=14:00&horaAvance2=18:00&cdCCAA=99&cdProvincia=0&descripcion=total Datos completos del Ministerio del Interior]
+
+{{Control de autoridades}}
+[[Categoría:Elecciones generales en España durante el reinado de Juan Carlos I|1996]]
+[[Categoría:VI Legislatura de España]]
+[[Categoría:Elecciones en España de 1996| ]]

@@ -1,0 +1,1593 @@
+{{Ficha de elección
+| país                = España
+| fecha_elección      = Miércoles 15 de junio de 1977
+| nombre_elección     = Elecciones generales de 1977
+| ancho               = 53
+| variante            = 1977
+| elección_anterior   = Elecciones generales de España de 1936
+| fecha_anterior      = 1936
+| siguiente_elección  = Elecciones generales de España de 1979
+| siguiente_fecha     = 1979
+| tipo                = [[Anexo:Elecciones en España|Elecciones generales]]<br />{{Desplegable|1=* [[Escrutinio proporcional plurinominal]] mediante [[sistema d'Hondt]] con [[listas cerradas]] al [[Congreso de los Diputados]]{{refn|group="lower-alpha"|En las circunscripciones de Ceuta y Melilla, distritos uninominales, el escrutinio es en la práctica [[Escrutinio mayoritario uninominal|mayoritario]]}}
+* [[Escrutinio mayoritario plurinominal parcial]] con [[listas abiertas]] al [[Senado (España)|Senado]]}}
+| endisputa           = <small>[[Cortes Generales]] para la [[Legislatura constituyente de España|legislatura constituyente]]</small>
+| endisputa2          = 350 [[Congreso de los Diputados (España)|diputados]]<br />207 [[Senado de España|senadores]]{{refn|group=lower-alpha|Sobre un total de 248.}}
+| total_candidatos   =
+| habitantes         = {{Nts|36079654}}
+| registrados        = {{Nts|23583762}}
+| votantes           = Congreso: {{Nts|18590130}}<br />Senado: {{Nts|2423668}}
+| participación      = 78.83
+| válidos            = Congreso: {{Nts|18324333}}<br />Senado: {{Nts|2380421}}
+| blancos            = Congreso: {{Nts|46248}}<br />Senado: {{Nts|23875}}
+| nulos              = Congreso: {{Nts|265797}}<br />Senado: {{Nts|43247}}
+<!-- Partido 1 por número de votos -->
+| líder1             = [[Adolfo Suárez]]
+| imagen1            = Imagen:Union de Centro Democratico (logo).svg
+| color1             = #197E36
+| partido1           = [[Unión de Centro Democrático|UCD]]
+| partido1_coalición1= [[Partido Demócrata Cristiano (España)|PDC]] 
+| partido2_coalición1= [[Partido Socialdemócrata Independiente|PSI]]
+| partido3_coalición1= [[Partido Popular (España, 1976)|PP]]
+| partido4_coalición1= [[Partido Demócrata Popular (1974)|PDP]]
+| partido5_coalición1= [[Partido Progresista Liberal|PPL]]
+| partido6_coalición1= [[Acción Regional Extremeña|AREX]]
+| partido7_coalición1= [[Partido Social Liberal Andaluz|PSLA]]
+| partido8_coalición1= [[Unión Canaria|UC]] -->
+| votos1             = {{Nts|6310391}}
+| diputados1         = 165
+| porcentaje1        = 34.44
+<!-- Partido 2 por número de votos -->
+| líder2             = [[Felipe González]]
+| símbolo2           = Imagen:Logo PSOE, 1976-2001.svg
+| color2             = #cc0000
+| partido2           = [[Partido Socialista Obrero Español|PSOE]]
+| partido1_coalición2= PSOE
+| partido2_coalición2= [[Socialistes de Catalunya]]
+| votos2             = {{Nts|5371866}}
+| diputados2         = 118
+| porcentaje2        = 29.32
+<!-- Partido 3 por número de votos -->
+| líder3             = [[Santiago Carrillo]]
+| imagen3            = Imagen:Logo PCE, 1977-2018.svg
+| color3             = {{Color político|PCE}}
+| partido3           = [[Partido Comunista de España|PCE]]
+| partido1_coalición3= PCE
+| partido2_coalición3= [[Partido Socialista Unificado de Cataluña|PSUC]]
+| votos3             = {{Nts|1709890}}
+| diputados3         = 20
+| porcentaje3        = 9.33
+<!-- Partido 4 por número de votos -->
+| líder4             = [[Manuel Fraga]]
+| imagen4            = Imagen:Alianza Popular.svg
+| color4             = #FFCC00
+| partido4           = [[Alianza Popular|AP]]
+| votos4             = {{Nts|1504771}}
+| diputados4         = 16
+| porcentaje4        = 8.21
+<!-- Partido 5 por número de votos -->
+| líder5             = [[Enrique Tierno Galván]]
+| imagen5            =
+| color5             = #EB001F
+| partido5           = [[Unidad Socialista|PSP-US]]
+| partido1_coalición5= [[Partido Socialista Popular (España)|PSP]] 
+| partido2_coalición5= [[Federación de Partidos Socialistas|FPS]]
+| votos5             = {{Nts|816582}}
+| diputados5         = 6
+| porcentaje5        = 4.46
+<!-- Resto de partidos (obtienen menos de 750 000 votos) -->
+| imagen6            = Archivo:HSSamarbete.svg
+| color6             = Gray
+| partido6           = Otros partidos
+| diputados6         = 25
+| porcentaje6        = 6.86
+| votos6             = {{Nts|1256019}}
+<!-- Datos -->
+|mapa = File:1977 Spanish general election map.svg
+|mapa_título = Partido más votado por provincia
+|mapa_tamaño = 315px
+| diagrama_título    = Distribución de escaños en el Congreso de los Diputados
+| diagrama           = File:SpainCongressDiagram1977.svg
+| diagrama_tamaño    = 300px
+| leyenda1           = {{Lista de columnas|3|
+{{leyenda|#197E36|color2=white|texto2=165|[[Unión de Centro Democratico|UCD]]}}
+{{leyenda|#EF1C27|color2=white|texto2=118|[[Partido Socialista Obrero Español|PSOE]]}}
+{{leyenda|#971324|color2=white|texto2=20|[[Partido Comunista de España|PCE]]}}
+{{leyenda|#FFA519|color2=black|texto2=16|[[Alianza Popular|AP]]}}
+{{leyenda|#E6792B|color2=black|texto2=11|[[Pacte Democratic per Catalunya|PDC]]}}
+{{leyenda|#4AAE4A|color2=white|texto2=8|[[Partido Nacionalista Vasco|PNV]]}}
+{{leyenda|#FF7979|color2=black|texto2=6|[[Partido Socialista Popular (España)|PSP]]}}
+{{leyenda|#F8471B|color2=white|texto2=2|[[Unió del Centre i la Democràcia Cristiana de Catalunya|UC-DCC]]}}
+{{leyenda|#FFB232|color2=black|texto2=1|[[Esquerra Republicana de Catalunya|ERC]]}}
+{{leyenda|#80DF20|color2=black|texto2=1|[[Euskadiko Ezkerra|EE]]}}
+{{leyenda|#FFCD20|color2=black|texto2=1|[[Candidatura Aragonesa Independiente de Centro|CAIC]]}}
+{{leyenda|#DDDDDD|color2=black|texto2=1|[[Candidatura Independiente de Centro|CIC]]}}
+}}
+|diagrama2            = Archivo:Senado 1977.png
+|diagrama2_tamaño     = 300px
+|diagrama2_título     = Distribución de escaños electos en el Senado
+|leyenda1_2           = {{columnas}}{{leyenda|#FFA500|color2=white|texto2=124|[[Unión de Centro Democrático|UCD]]}}{{leyenda|#FF1234|color2=white|texto2=47|[[Partido Socialista Obrero Español|PSOE]]}}{{leyenda|#DD969C|color2=white|texto2=9|Coaliciones}}{{leyenda|#FFB232|color2=black|texto2=6|[[CiU]]}}{{leyenda|#80FF00|color2=white|texto2=6|[[Euskadiko Ezkerra]]}}{{leyenda|#FFB232|color2=white|texto2=6|[[Asamblea Majorera]]}}{{nueva columna}}
+{{leyenda|##FFB232|color2=white|texto2=4|[[CAUD]]}}{{leyenda|#0040FF|color2=white|texto2=2|[[Alianza Popular]]}}{{fin columnas}}
+
+<!-- Sucesión de presidente del Gobierno -->
+| cargo              = [[Presidente del Gobierno de España|Presidente del Gobierno]]
+| predecesor         = [[Adolfo Suárez]]
+| partido_predecesor = [[Imagen:Yoke and Arrows.svg|20px|link=Falange Española Tradicionalista y de las Juntas de Ofensiva Nacional Sindicalista]]
+| sucesor            = [[Adolfo Suárez]]
+| partido_sucesor    = [[Imagen:Union de Centro Democratico (logo).svg|20px|link=Unión de Centro Democrático]]
+| extra_encabezado   = &nbsp;
+| extra_contenido    = {{listaref|group=lower-alpha}}
+}}
+Las '''[[Anexo:Elecciones en España|elecciones generales]] de [[España]] de 1977''' se celebraron el miércoles 15 de junio para elegir a los miembros que iban a constituir las [[Cortes Generales|Cortes]] —el [[Congreso de los Diputados]] y el [[Senado (España)|Senado]]—. Fueron unos comicios de carácter histórico, ya que constituyeron las primeras elecciones libres que se celebraban en el país desde los tiempos de la [[Segunda República Española|Segunda República]], concretamente desde [[Elecciones generales de España de 1936|febrero de 1936]]. Fueron también las primeras elecciones libres que se celebraban tras la [[dictadura de Francisco Franco]].
+
+Las elecciones fueron convocadas por el [[Presidente del Gobierno de España|presidente del Gobierno]], [[Adolfo Suárez]], a través del [[Real Decreto]] 679/1977, de 15 de abril.<ref>{{Cita web|url=https://boe.es/boe/dias/1977/04/18/pdfs/A08345-08345.pdf|título=Real Decreto Ley 679/1977}}</ref> Las Cortes resultantes de estos comicios fueron las que aprobaron poco después la [[Constitución española de 1978|Constitución de 1978]].
+
+Los resultados de las elecciones marcaron una tendencia de signo moderado, ya que los votantes apostaron mayoritaria y claramente por partidos de centroderecha y centroizquierda. El presidente del gobierno, [[Adolfo Suárez]], nombrado el 3 de julio de 1976 por el rey para conducir la reforma política, desde el poder organizó una plataforma de «centro democrático» con la que agruparse junto una serie de partidos en la luego denominada [[Unión de Centro Democrático]]. Esta coalición electoral, que concentró a un gran número de pequeños y medianos partidos centristas o liberales, resultó la ganadora de las elecciones y se quedó a unos escaños de la mayoría absoluta.
+
+La otra gran sorpresa de la jornada fue el [[Partido Socialista Obrero Español]], que, liderado por el joven abogado [[Felipe González]] desde 1974, logró obtener un gran triunfo y obtuvo la segunda posición con casi 120 escaños, convirtiéndose además en el primer y principal partido de la oposición. Le arrebató así la hegemonía en la izquierda al [[Partido Comunista de España]] (PCE), formación política que durante los cuarenta años de dictadura se había distinguido por su lucha contra el franquismo y de hecho, hasta entonces, había sido el principal partido de la oposición antifranquista. Liderado por el histórico [[Santiago Carrillo]], el PCE obtuvo el tercer puesto con 20 diputados. El [[Partido Socialista Popular (España)|PSP]] de [[Enrique Tierno Galván]] concurrió a las elecciones en [[Unidad Socialista|coalición]] con varios formaciones que habían pertenecido a la [[Federación de Partidos Socialistas]], pero esta solo obtuvo 6 escaños.
+
+En posiciones más derechistas que las de UCD, [[Manuel Fraga]], que fue ministro durante los años del desarrollismo franquista y, posteriormente, vicepresidente y ministro de Gobernación del primer gobierno del rey, lideró la [[Alianza Popular|Federación de Partidos de Alianza Popular]] (AP), que, representando al [[franquismo sociológico]], obtuvo 16 diputados. Con ello, Fraga y AP quedaron a mucha distancia de la UCD, sin lograr capitalizar el voto conservador.
+
+Varios partidos nacionalistas, destacando los catalanistas y vasquistas, también obtuvieron representación parlamentaria.
+
+== Contexto histórico ==
+=== La reforma del sistema franquista ===
+En julio de 1976 [[Adolfo Suárez]] formó un gobierno de jóvenes «reformistas» franquistas, en el que no incluyó a ninguna figura prominente (Fraga y Areilza se negaron a participar).{{Harvnp|Ruiz|2002|p=30 }}{{Harvnp|Juliá|1999|p=218-219}}{{Harvnp|Tusell|1997|p=34 }} En su primera declaración pública el nuevo presidente presentó su proyecto «reformista», afirmando que su meta era conseguir «que los Gobiernos del futuro sean el resultado de la libre voluntad de la mayoría de los españoles»{{Harvnp|Tusell|1997|p=34 }} y anunció que el pueblo se expresaría libremente en unas elecciones generales que se convocarían para antes del 30 de junio del año siguiente.{{Harvnp|Tusell|1997|p=32 }}
+
+El proyecto de [[Ley para la Reforma Política]] era en esencia de planteamiento sencillo. Se creaban unas nuevas Cortes formadas por dos cámaras, el Congreso de Diputados y el Senado, compuestas de 350 y 204 miembros respectivamente y elegidas por [[sufragio universal]], excepto los senadores, designados por el rey.{{Harvnp|Tusell|1997|p=37 }} Y al mismo tiempo quedaban abolidas implícitamente todas las instituciones establecidas en las leyes fundamentales que no fueran esas Cortes, es decir, todas las instituciones franquistas sin excepción, por lo que la ley de reforma lo que hacía en realidad era liquidar lo que pretendía reformar.{{Harvnp|Juliá|1999|p=220}}{{Harvnp|Tusell|1997|p=36-37 }}
+
+El proyecto de Ley fue aprobado por las [[Cortes franquistas]] el 18 de noviembre de ese año,{{Harvnp|Ruiz|2002|p=31 |ps= }} después de que el gobierno Suárez hubiera maniobrado para que una mayoría de los procuradores franquistas votaran a favor. Entre otras cosas, se advirtió a los procuradores que desempeñaban altos cargos en la administración de que corrían el riesgo de perderlos si no apoyaban el proyecto, mientras que a otros se prometió que podrían renovar sus escaños en las nuevas Cortes que serían elegidas. Estas y otras artimañas explican por qué las Cortes franquistas decidieron «suicidarse».{{Harvnp|Juliá|1999|p=222}}{{Harvnp|Tusell|1997|p=38 }} A continuación, el gobierno convocó un [[referéndum sobre la Ley para la Reforma Política|referéndum popular]] para el día 15 de diciembre, aunque sin dar ninguna oportunidad a la oposición para que pudiera exponer su postura, la abstención, en los medios de comunicación que controlaba, televisión y radio, y desplegó una formidable campaña a favor del «Sí», por lo que el resultado del referéndum no deparó ninguna sorpresa: hubo una alta participación y el «Sí» ganó abrumadoramente con el 94,2&nbsp;% de los votos.{{Harvnp|Juliá|1999|p=220}}{{Harvnp|Tusell|1997|p=39 }}{{Harvnp|Ruiz|2002|p=31-32 |ps= }} La Reforma política, e implícitamente la Monarquía y el gobierno Suárez, quedaban así legitimados por el voto popular. A partir de ese momento, ya no tenía sentido la reivindicación de la oposición de que se formara un gobierno de «amplio consenso democrático». Será el gobierno de Suárez el que asumirá la tarea que la oposición había asignado a ese gobierno: convocar elecciones generales.{{Harvnp|Juliá|1999|p=222 |ps= }}{{Harvnp|Ruiz|2002|p=33 }}
+
+=== Campaña electoral ===
+Entre finales de 1976 y mediados de 1977 el gobierno procedió a la legalización de muchos de los partidos adscritos a la Oposición antifranquista, la coloquialmente denominada ''[[Platajunta]]'', especialmente el [[Partido Socialista Obrero Español]] (PSOE) y el Partido Socialista Popular. También se legalizaron nuevas formaciones políticas, como [[Alianza Popular (España)|Alianza Popular]], liderada por el exministro [[Manuel Fraga]]. Suárez continuó al frente del antiguo partido franquista, [[Falange Española Tradicionalista y de las Juntas de Ofensiva Nacional Sindicalista|FET y de las JONS]], aunque en abril de 1977 procedió a su disolución. Fue entonces cuando se dedicó a organizar una nueva plataforma electoral con la que presentarse a los comicios, la posteriormente denominada [[Unión de Centro Democrático]] (UCD), donde quedó integrado un gran número de pequeños y medianos partidos de ideología variada: socialdemócratas, democristianos, liberales, centristas, independientes, etc. 
+
+Sin embargo, el [[Partido Comunista de España]] continuaba siendo una formación ilegal, lo que constituía un escollo en los planes del gobierno Suárez. El 9 de abril el PCE fue finalmente legalizado,{{Harvnp|Ruiz|2002|p=35 }}{{Harvnp|Tusell|1997|p=42 }} medida que encontró con una fortísima oposición por parte de las Fuerzas Armadas. El gobierno logró reconducir la situación y los mandos del Ejército acabaron aceptando la legalización como un hecho consumado, no sin producirse la dimisión de algún militar de alto grado, como el ministro de Marina, [[Gabriel Pita da Veiga]]. Como contrapartida, el Partido Comunista tuvo que aceptar la monarquía como forma de gobierno y también la [[bandera rojigualda]],{{Harvnp|Juliá|1999|p=226-227 |ps= }} con lo que las banderas republicanas desaparecieron de sus mítines.{{Harvnp|Ruiz|2002|p=35-36}} 
+
+Otros partidos que mantuvieron sus aspiraciones republicanas no fueron legalizados, como [[Acción Republicana Democrática Española|Acción Republicana]] o [[Esquerra Republicana de Catalunya]], hasta el 2 de agosto de 1977, diecisiete días después de las elecciones. [[Izquierda Republicana (contemporánea)|Izquierda Republicana]], partido fundado por Manuel Azaña en [[Izquierda Republicana|1934]], no formalizó su situación hasta el 10 de noviembre de ese mismo año.<ref>{{Cita noticia|apellidos=Campelo|nombre=Patricia|título="Sin los partidos republicanos, las primeras elecciones generales carecieron de legitimidad"|url=http://www.publico.es/actualidad/partidos-republicanos-primeras-elecciones-generales.html|fecha=11 de junio de 2014|fechaacceso=18 de octubre de 2017|periódico=Público|página=}}</ref> Algunos miembros de este partido decidieron presentarse a los comicios bajo las siglas del [[Frente Democrático de Izquierdas]],<ref>{{Cita noticia|apellidos=|nombre=|título=Presentadas siete coaliciones a nivel estatal Frente Democrático de Izquierdas|url=https://elpais.com/diario/1977/05/04/espana/231544807_850215.html|fecha=4 de mayo de 1977|fechaacceso=18 de octubre de 2017|periódico=El País|página=}}</ref> coalición formada entre otros por el también ilegalizado [[Partido del Trabajo de España]] (PTE).
+
+La hostilidad de ciertos mandos militares hizo que el Gobierno y la oposición fueran prudentes al negociar la ley electoral. Sin embargo, la campaña transcurrió en un ambiente festivo. Durante la campaña, no obstante, se celebraron cerca de 22&nbsp;000 mítines.{{Harvnp|Martínez|1998|p=280 }} El PSOE y el PCE celebraron los mayores mítines, pero la constante presencia en los medios de comunicación estatales de la progubernamental UCD acabó revelándose decisiva. Además, Suárez se negó a debatir con ningún rival, explotó el control gubernamental de otros muchos medios de comunicación y realizó una aplastante campaña propagandística.{{Harvnp|Preston|2003|pp=408-410}}
+
+[[Alianza Popular]] (AP), pese a su abundancia de recursos económicos y de políticos conocidos, se vio perjudicada por la participación del expresidente Arias, quien volvió a expresar una postura inmovilista como ya había hecho en los últimos años de la dictadura franquista. También la presencia de [[Santiago Carrillo]] y otros políticos comunistas de avanzada edad evocaba en los electores el recuerdo de la [[Guerra Civil Española|Guerra Civil]], y el PCE se vio perjudicado por ello.{{Harvnp|Preston|2003|pp=408-410}} El Partido Comunista recurrió para sus listas electorales a un buen número de veteranos de la guerra, mientras que el PSOE llevó a cabo un mayor esfuerzo rejuvenecedor, promocionando más a políticos jóvenes.
+
+=== Día de las elecciones y resultados ===
+[[Archivo:ToledoElecciones15Jun77.jpg|miniatura|220px|derecha|[[Toledo]], durante las elecciones generales de 1977.]]
+
+Finalmente, el 15 de junio de 1977 se celebraron las elecciones sin que se produjera ningún incidente y con una participación muy alta, cercana al 80&nbsp;% del censo. La victoria fue para la Unión de Centro Democrático, liderada por Adolfo Suárez, que consiguió ser la primera fuerza política a nivel nacional a pesar de no lograr alcanzar la mayoría absoluta en el Congreso de Diputados, pues obtuvo el 34&nbsp;% de los votos y 165 escaños: le faltaron 11 parlamentarios para lograr la mayoría.{{Harvnp|Juliá|1999|p=230}}{{Harvnp|Ruiz|2002|p=37 }}
+
+El segundo triunfador de la jornada fue el PSOE, que se convirtió en el partido hegemónico de la izquierda al conseguir el 29,3&nbsp;% de los votos y 118 diputados, desbancando por amplio margen al PCE, que obtuvo el 9,4&nbsp;% de los votos y se quedó en 20 diputados, a pesar de que era el partido que había soportado el mayor peso en la lucha antifranquista. El fracaso del PCE causó un fuerte impacto, ya que no se preveía que sacara un resultado tan bajo, y de hecho los resultados no se correspondían ni con su organización ni con su papel durante la dictadura franquista. El tropiezo del PCE alejó completamente la posibilidad de que el comunismo en España tuviera la importancia que el [[Partido Comunista de Italia|PCI]] o el [[Partido Comunista Francés|PCF]] tuvieron en Italia y Francia, respectivamente.{{Harvnp|Martínez|1998|p=281 }} También quedó desbancado el [[Partido Socialista Popular (España)|Partido Socialista Popular]] (PSP) de [[Enrique Tierno Galván]], que concurrió a las elecciones junto varias pequeñas organizaciones que habían formado parte de la [[Federación de Partidos Socialistas]] bajo el nombre Unidad Socialista. A pesar de esta coalición, el PSP solo obtuvo 6 diputados y el 4&nbsp;% de los votos. 
+
+El otro gran derrotado de las elecciones, junto con el PCE, fue [[Alianza Popular]] (AP), de [[Manuel Fraga]], que solo obtuvo el 8,3&nbsp;% de los votos y 16 diputados —13 de los cuales habían sido ministros con Franco—.{{Harvnp|Tusell|1997|p=47 }} Fraga no logró rentabilizar el franquismo sociológico ni tampoco a los antiguos aperturistas del franquismo, que en buena medida habían ido a parar al partido del gobierno, es decir, a UCD.
+
+Pero el mayor descalabro lo padeció [[Federación de la Democracia Cristiana]], liderada por [[Joaquín Ruiz Giménez]] y [[José María Gil Robles]], el líder de la CEDA durante la [[Segunda República Española|Segunda República]], que, contra todo pronóstico, no obtuvo ningún diputado,{{Harvnp|Ruiz|2002|p=37-39 }}{{Harvnp|Tusell|1997|p=48 }} a pesar de que la coalición obtuvo 215&nbsp;841 votos (1,18&nbsp;%). El partido de Ruiz-Giménez, [[Izquierda Democrática (España)|Izquierda Democrática]] (ID), sí logró entrar en el Senado con cinco escaños, aunque este fracaso prácticamente eliminó a los democristianos de la vida política española. 
+
+Por otro lado, ni la extrema derecha ni la extrema izquierda consiguieron representación parlamentaria.{{Harvnp|Ruiz|2002|p=38 }} La ultraderecha se presentó a los comicios muy desunida y fuertemente enfrentada entre sí. La antigua [[Falange Española Tradicionalista y de las JONS]] había sido sucedida por numerosas organizaciones que reclamaban ser el sucesor del antiguo Movimiento Nacional.{{Refn|1=A las elecciones concurrieron varios partidos de extrema derecha por separado, como [[Falange Española de las JONS (1976)|Falange Española de las JONS]], [[Falange Española de las JONS (Auténtica)]], [[Falange Española Independiente]] y varias secciones independientes de [[Fuerza Nueva]] o los [[Círculos Doctrinales José Antonio]].|group="nota"}} Como consecuencia de esta división, ninguna formación de extrema derecha obtuvo algún escaño. El antiguo jerarca franquista [[Raimundo Fernández-Cuesta]] lideró [[Alianza Nacional 18 de Julio]], formada por varios grupos y partidos ultraderechistas, pero con 67&nbsp;336 votos (0,37&nbsp;%) tampoco consiguió obtener representación parlamentaria.
+
+También fue significativo que ninguno de los tradicionales partidos republicanos o sus herederos ([[Izquierda Republicana (contemporánea)|Izquierda Republicana]] o [[Acción Republicana Democrática Española]]) pudieran participar directamente en estas elecciones, pues no fueron legalizados por el Ministerio del Interior hasta unos meses después de las elecciones. El histórico [[Partido Carlista (1971)|Partido Carlista]], liderado [[Carlos Hugo de Borbón-Parma|Carlos Hugo]], tampoco pudo concurrir a los comicios por no estar autorizado, aunque también fue legalizado meses después.
+
+Tras las elecciones se dibujó un sistema de partidos llamado de «[[bipartidismo]] imperfecto», donde dos grandes partidos o coaliciones (UCD y PSOE), que se situaban hacia el «centro» político, habían recogido el 63&nbsp;% de los votos y se repartían más del 80&nbsp;% de los escaños (283 de 350), y otros dos partidos o coaliciones se situaban, con mucho menores apoyos, en los extremos: AP en la derecha y PCE en la izquierda. La excepción al bipartidismo imperfecto la constituyeron el País Vasco, donde el Partido Nacionalista Vasco consiguió 8 escaños y la coalición [[Euskadiko Ezkerra]] 1, y Cataluña, donde el [[Pacte Democràtic per Catalunya]] encabezado [[Jordi Pujol]] obtuvo 11 y la coalición [[Esquerra de Catalunya]], 1.{{Harvnp|Tusell|1997|p=52 }}
+
+== Resultados ==
+=== Congreso de los Diputados ===
+{| class="wikitable"
+| colspan="7" bgcolor="#BFCFFF" align="center" | [[Archivo:Flag of Spain (1977 - 1981).svg|borde|40px]] '''Elecciones generales de España de 1977''' [[Elecciones generales de España de 1979#Resultados|→]]
+|- style="background:#CFDFFF; color:#000; font-size:100%"
+! colspan=2|Lista electoral
+! Cabeza de lista
+! Votos
+! %
+! Escaños
+! Notas
+|-----
+| bgcolor=#197E36|
+| [[Unión de Centro Democrático (España)|Unión de Centro Democrático]] (UCD)
+| [[Adolfo Suárez]]
+| align="right" | 6&nbsp;310&nbsp;391
+| align="right" | 34,44
+| align="center" |'''165'''{{refn|group=lower-alpha|De ellos, 32 del [[Partido Popular (España, 1976)|PP]], 17 del [[Partido Demócrata Cristiano (España)|PDC]], 16 de [[Federación de Partidos Demócratas y Liberales|FPDL]], 14 del [[Partido Social Demócrata (España, 1976)|PSD]], 6 del [[Partido Demócrata Popular (1974)|PDP]], 6 del [[Partido Social Liberal Andaluz|PSLA]], 5 del [[Partido Gallego Independiente|PGI]], 4 de la [[Federación Social Demócrata|FSD]], 4 de [[Acción Regional Extremeña|AREX]], 2 de [[Unión Canaria|UC]], 2 de [[Unión Democrática Murciana|UDM]] y 4 del [[Partido Liberal (España, 1976)|PL]].}}
+| <small> UCD concurre como una coalición electoral. </small>
+|-----
+| bgcolor=red|
+| [[Partido Socialista Obrero Español]] (PSOE)
+| [[Felipe González]]
+| align="right" | 5&nbsp;371&nbsp;866
+| align="right" | 29,32
+| align="center" |'''118'''{{refn|group=lower-alpha|De ellos, 8 diputados del [[Partit Socialista de Catalunya-Congrés]] (PSC-C).}}
+| <small> En coalición con [[Socialistes de Catalunya]].</small>
+|-----
+| bgcolor=firebrick|
+| [[Partido Comunista de España]] (PCE)
+| [[Santiago Carrillo]]
+| align="right" | 1&nbsp;709&nbsp;890
+| align="right" | 9,33
+| align="center" |'''20'''{{refn|group=lower-alpha|De ellos, 8 diputados del [[Partido Socialista Unificado de Cataluña]] (PSUC).}}
+| <small>En coalición con el [[Partido Socialista Unificado de Cataluña|PSUC]].</small>
+|-----
+| bgcolor=#FFCC00|
+| [[Alianza Popular|Federación de Partidos de Alianza Popular]] (AP){{Refn|1=Incluye a [[Unión Nacional Española]], [[Acción Democrática Española]], [[Convivencia Catalana]] en [[Cataluña]] y [[Falange]] en [[Guipúzcoa]].|group="nota"}}
+| [[Manuel Fraga]]
+| align="right" | 1&nbsp;504&nbsp;771
+| align="right" | 8,21
+| align="center" |'''16'''
+| 
+|-----
+| bgcolor=firebrick|
+| [[Partido Socialista Popular (España)|Partido Socialista Popular]]-[[Unidad Socialista]] (PSP-US)
+| [[Enrique Tierno Galván]]
+| align="right" | 816&nbsp;582
+| align="right" | 4,46
+| align="center" |'''6'''{{refn|group=lower-alpha|De ellos, 5 del [[Partido Socialista Popular (España)|PSP]] y 1 del [[Partido Socialista de Aragón]] (PSA).}}
+| 
+|-----
+| bgcolor=#FFE14B|
+| [[Pacte Democràtic per Catalunya]] (PDPC)
+| [[Jordi Pujol]]
+| align="right" | 514&nbsp;647
+| align="right" | 2,81
+| align="center" |'''11'''{{refn|group=lower-alpha|De los cuales 5 diputados fueron para [[Convergència Democràtica de Catalunya]] (CDC), 4 de [[Partit Socialista de Catalunya-Reagrupament]] (PSC-R) y 2 de [[Esquerra Democràtica de Catalunya]] (EDC).}}
+| | <small> Coalición de varios partidos. </small>{{Refn|1=Coalición de [[Convergencia Democrática de Cataluña]] (CDC), [[Partit Socialista de Catalunya-Reagrupament]] (PSC-R), [[Izquierda Democrática de Cataluña]] (IDC), [[Frente Nacional de Cataluña (1940)|Frente Nacional de Cataluña]] (FNC) e independientes.|group="nota"}} 
+|-----
+| bgcolor=green|
+| [[Partido Nacionalista Vasco]] (PNV)
+| [[Juan de Ajuriaguerra]]
+| align="right" | 296&nbsp;193
+| align="right" | 1,62
+| align="center" |'''8'''
+| 
+|-----
+| bgcolor=orangered|
+| [[Equipo Demócrata Cristiano del Estado Español|Equipo de la Democracia Cristiana]] (FDC-EDC)
+| [[Joaquín Ruiz-Giménez]]
+| align="right" | 215&nbsp;841
+| align="right" | 1,18
+| align="center" |'''0'''
+| <small> Coalición de varios partidos.</small>{{Refn|1=Coalición de [[Federación de la Democracia Cristiana]], [[Unió Democràtica del País Valencià]], [[Unió del Centre i la Democràcia Cristiana de Catalunya]], [[Partido Popular Galego]] y [[Democracia Cristiana Vasca]].|group="nota"}} 
+|-----
+| bgcolor=orangered|
+| [[Unió del Centre i la Democràcia Cristiana de Catalunya]]
+| [[Antón Cañellas]]
+| align="right" | 172&nbsp;791
+| align="right" | 0,94
+| align="center" |'''2'''{{refn|group=lower-alpha|De los cuales 1 diputado fue de [[Unió Democràtica de Catalunya]] (UDC) y 1 de [[Centre Català (1976-1978)|Centre Català]] (CC).}}
+| <small> Coalición de varios partidos. </small>{{Refn|1=Coalición de [[Centre Català (1976-1978)|Centre Català]] y [[Unió Democràtica de Catalunya]] (UDC).|group="nota"}} 
+|-----
+| bgcolor=#FFA500|
+| [[Esquerra de Catalunya]] (EC-FED){{Refn|1=Coalición de [[Partit del Treball de Catalunya]] (PTC), [[Esquerra Republicana de Catalunya]] (ERC) y [[Estat Català]] (EC).|group="nota"}}
+| [[Heribert Barrera]]
+| align="right" | 143&nbsp;954
+| align="right" | 0,79
+| align="center" |'''1'''
+| <small>Asociado al [[Frente Democrático de Izquierdas]] (FDI).</small>
+|-----
+| bgcolor=#7F517C|
+| [[Frente Democrático de Izquierdas]] (FDI){{Refn|1=Coalición de [[Partido del Trabajo de España]], [[Partido Socialista Independiente (España)|Partido Socialista Independiente]], [[Bloque Socialista Independiente]] y [[Partido de Unificación Comunista de Canarias]].|group="nota"}} 
+| [[Lorenzo Bennássar]]
+| align="right" | 122&nbsp;608
+| align="right" | 0,67
+| align="center" |'''0'''
+| <small> Asociado a [[Esquerra de Catalunya]]. </small>
+|-----
+| bgcolor=red|
+| [[Alianza Socialista Democrática]] (ASDCI)
+| Manuel Murillo
+| align="right" | 101&nbsp;916
+| align="right" | 0,56
+| align="center" |'''0'''
+| <small> Coalición de varios partidos. </small>{{Refn|1=Coalición formada por [[Partido Socialista Obrero Español (Sector Histórico)]], [[Partido Socialista Democrático Español]], [[Partido Laborista de Valencia]] y sectores de [[Reforma Social Española]].|group="nota"}}
+|-----
+| bgcolor=firebrick|
+| [[Agrupación Electoral de Trabajadores]] (AET){{Refn|1=Candidatura de la [[Organización Revolucionaria de Trabajadores]] (ORT).|group="nota"}}
+| [[José Sanromá]]
+| align="right" | 77&nbsp;575
+| align="right" | 0,42
+| align="center" |'''0'''
+| 
+|-----
+| bgcolor=black|
+| [[Alianza Nacional 18 de Julio]] (AN18)
+| [[Raimundo Fernández-Cuesta]]
+| align="right" | 67&nbsp;336
+| align="right" | 0,37
+| align="center" |'''0'''
+| <small> Coalición de varias formaciones. </small>{{Refn|1=Coalición de [[Fuerza Nueva]] (FN), [[Círculos Doctrinales José Antonio]] y la [[Agrupación de Juventudes Tradicionalistas]]. Tenía el apoyo de la [[Confederación Nacional de ex Combatientes]] y la Comunión Tradicionalista.|group="nota"}}
+|-----
+| bgcolor=grey|
+| [[Reforma Social Española]] (RSE)
+| [[Manuel Cantarero]]
+| align="right" | 64&nbsp;241
+| align="right" | 0,35
+| align="center" |'''0'''
+| 
+|-----
+| bgcolor=#11DD00|
+| [[Euskadiko Ezkerra]] (EE)
+| [[Francisco Letamendia]]
+| align="right" | 61&nbsp;417
+| align="right" | 0,34
+| align="center" |'''1'''
+| <small> Coalición de [[Euskal Iraultzarako Alderdia|EIA]] y [[Euskadiko Mugimendu Komunista|EMK]] en el [[País Vasco]]. </small>
+|-----
+| bgcolor=#FFA500|
+| [[Candidatura Aragonesa Independiente de Centro]]
+| [[Hipólito Gómez de las Roces]]
+| align="right" | 37&nbsp;183
+| align="right" | 0,20
+| align="center" |'''1'''
+| 
+|-----
+| bgcolor=grey|
+| [[Candidatura Independiente de Centro]] (INDEP)
+| [[José Miguel Ortí Bordás]]
+| align="right" | 29&nbsp;834
+| align="right" | 0,16
+| align="center" |'''1'''
+| 
+|-----
+|
+| '''Otros partidos'''
+| 
+| align="right" | 723&nbsp;290
+| align="right" | 2,97
+| align="center" |'''0'''
+| 
+|-----
+|colspan="11" style="background: #C0C0C0"|
+|-----
+| colspan=3| Votos nulos
+| align="right" | 265&nbsp;797
+| align="right" | 1,43&nbsp;%
+| align="center" | —
+| align="center" | —
+|-----
+| colspan=3| Votos en blanco
+| align="right" | 46&nbsp;248
+| align="right" | 0,25&nbsp;%
+| align="center" | —
+| align="center" | —
+|----- bgcolor="#E9E9E9" |
+| colspan=3| '''Resultados globales'''
+| align="right" | '''18&nbsp;324&nbsp;333'''
+| align="right" | '''100&nbsp;%'''
+| align="center" | '''350'''
+| align="center" | —
+|}
+
+{{Listaref|group=lower-alpha}}
+
+==== Reparto de escaños ====
+{| class="wikitable"
+|- style="background:#BFCFFF; color:#000; font-size:100&nbsp;%"
+! Circunscripción
+! Partido
+! Votos
+! %
+! Escaños
+! Diputados
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" |'''[[Provincia de Almería|Almería]]'''<br />5 diputados<br />
+| bgcolor="#E6ECFF" |'''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 92&nbsp;019
+| bgcolor="#E6ECFF" | 49,69&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Juan Antonio Gómez Angulo (ingeniero de minas)|Juan Antonio Gómez Angulo]], [[Francisco Soler Valero]] y [[José Bernal Pérez]]
+|-----
+| bgcolor="#E6ECFF" |'''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 50&nbsp;723
+| bgcolor="#E6ECFF" | 27,39&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Bartolomé Zamora Zamora]] y [[Virtudes Castro García]]
+|-----
+| rowspan = "4" |'''[[Provincia de Cádiz|Cádiz]]'''<br />8 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 150&nbsp;896
+| 36,51&nbsp;%
+| align="right" | '''4'''
+| [[Manuel Chaves González]], [[Jerónimo Sánchez Blanco]], [[Ramón Arturo Vargas-Machuca Ortega]] y [[Pedro Jiménez Galán]]
+|-----
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 112&nbsp;927
+| 27,32&nbsp;%
+| align="right" | '''2'''
+| [[Fernando Jorge Portillo Scharfhausen]] y [[José Manuel Paredes Grosso]]
+|-----
+| '''[[Partido Comunista de España|PCE]]'''
+| 41&nbsp;809
+| 10,11&nbsp;%
+| align="right" | '''1'''
+| [[Rafael Alberti y Merello]]
+|-----
+| '''[[Partido Socialista Popular (España)|PSP]]-[[Unidad Socialista|US]]'''
+| 40&nbsp;232
+| 9,73&nbsp;%
+| align="right" | '''1'''
+| [[Esteban Caamaño Bernal]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" |'''[[Provincia de Córdoba (España)|Córdoba]]'''<br />7 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 122&nbsp;361
+| bgcolor="#E6ECFF" | 33,83&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Guillermo Galeote Jiménez]], [[Rafael Vallejo Rodríguez]] y [[Emilio Fernández Cruz]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 117&nbsp;482
+| bgcolor="#E6ECFF" | 32,48&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[José Javier Rodríguez Alcaide]], [[Carmelo Casaño Salido]] y [[Antonio José Delgado de Jesús]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Comunista de España|PCE]]'''
+| bgcolor="#E6ECFF" | 59&nbsp;668
+| bgcolor="#E6ECFF" | 16,50&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Ignacio Gallego Bezares]]
+|-----
+| rowspan = "2" |'''[[Provincia de Granada|Granada]]'''<br />7 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 152&nbsp;498
+| 43,77&nbsp;%
+| align="right" | '''4'''
+| [[Federico Mayor Zaragoza]], [[Arturo Moya Moreno]], [[Mercedes Moll de Miguel]] y [[Joaquín García-Romanillos Valverde]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 111&nbsp;746
+| 32,07&nbsp;%
+| align="right" | '''3'''
+| [[Manuel Fernández-Montesinos García]], [[María Izquierdo Rojo]] y [[Daniel Maldonado López]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" |'''[[Provincia de Huelva|Huelva]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 89&nbsp;494
+| bgcolor="#E6ECFF" | 47,79&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Félix Manuel Pérez Miyares]], [[Agustín Jiménez Puente]] y [[José Francisco Rodríguez Núñez]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 63&nbsp;172
+| bgcolor="#E6ECFF" | 33,74&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Carlos Navarrete Merino]] y [[Fernando Juan González Vila]]
+|-----
+| rowspan = "2" |'''[[Provincia de Jaén (España)|Jaén]]'''<br />7 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 123&nbsp;708
+| 39,38&nbsp;%
+| align="right" | '''4'''
+| [[Alfonso Fernández Torres]], [[Julián Jiménez Serrano]], [[Juan Díaz Torres]] y [[José Manuel Pedregosa Garrido]]
+|-----
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 103&nbsp;697
+| 33,01&nbsp;%
+| align="right" | '''3'''
+| [[José Antonio de Simón Calvo]], [[Emilio Muñoz Ibáñez]] y [[José Ramos Manzano]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" |'''[[Provincia de Málaga|Málaga]]'''<br />8 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 185&nbsp;095
+| bgcolor="#E6ECFF" | 42,60&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''4'''
+| bgcolor="#E6ECFF" | [[Rafael Ballesteros Durán]], [[Carlos Sanjuán de la Rocha]], [[Francisco Román Díaz]] y [[Ramón Germinal Bernal Soto]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 115&nbsp;390
+| bgcolor="#E6ECFF" | 26,56&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Francisco de la Torre Prados]], [[Ignacio Javier Huelín Vallejo]] y [[José García Pérez (político)|José García Pérez]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Comunista de España|PCE]]'''
+| bgcolor="#E6ECFF" | 50&nbsp;990
+| bgcolor="#E6ECFF" | 11,73&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Tomás García García]]
+|-----
+| rowspan="3" |'''[[Circunscripción electoral de Sevilla|Sevilla]]'''<br />12 diputados
+|'''[[Partido Socialista Obrero Español|PSOE]]'''
+| 251&nbsp;336
+| 36,72&nbsp;%
+| align="right" | '''5'''
+| [[Alfonso Guerra González]], [[Rafael Escuredo Rodríguez]], [[Alfonso Lazo Díaz]], [[Ana María Ruiz-Tagle Morales]] y [[Enrique Martínez Lagares]]
+|-----
+|'''[[Unión de Centro Democrático (España)|UCD]]'''
+| 223&nbsp;252
+| 32,62&nbsp;%
+| align="right" | '''5'''
+| [[Manuel Francisco Clavero Arévalo]], [[Jaime Julián García Añoveros]], [[José Manuel Tassara Llosent]], [[Eugenio Alés Pérez]] y [[Soledad Becerril Bustamante]]
+|-----
+|'''[[Partido Comunista de España|PCE]]'''
+| 91&nbsp;914
+| 13,43&nbsp;%
+| align="right" | '''2'''
+| [[Fernando Soto Martín]] y [[Manuel Benítez Rufo]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Huesca|Huesca]]'''<br />3 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 55&nbsp;837
+| bgcolor="#E6ECFF" | 45,57&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[León Buil Giral]] y [[Joaquín Ignacio Tejera Miró]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 33&nbsp;693
+| bgcolor="#E6ECFF" | 27,50&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Jaime Gaspar y Auría]]
+|-----
+| rowspan = "2" | '''[[Provincia de Teruel|Teruel]]'''<br />3 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 46&nbsp;820
+| 50,20&nbsp;%
+| align="right" | '''2'''
+| [[José Ramón Lasuén Sancho]] y [[José Ángel Biel Rivera]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 16&nbsp;423
+| 17,61&nbsp;%
+| align="right" | '''1'''
+| [[Carlos Zayas Mariategui]]
+|-----
+| bgcolor=#E6ECFF rowspan = "4" | '''[[Provincia de Zaragoza|Zaragoza]]'''<br />8 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 138&nbsp;575
+| bgcolor="#E6ECFF" | 31,77&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Juan Antonio Bolea Foradada]], [[Mariano Alierta Izuel]] y [[Luis del Val|Luis del Val Velilla]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 111&nbsp;293
+| bgcolor="#E6ECFF" | 25,51&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Ángel Cristóbal Montes]], [[Antonio Piazuelo Plou]] y [[Benito Rodrigo González]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista de Aragón|PSA]]-[[Unidad Socialista|US]]'''
+| bgcolor="#E6ECFF" | 46&nbsp;737
+| bgcolor="#E6ECFF" | 10,71&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Emilio Gastón Sanz]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Candidatura Aragonesa Independiente de Centro|CAIC]]'''
+| bgcolor="#E6ECFF" | 37&nbsp;183
+| bgcolor="#E6ECFF" | 8,52&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Hipólito Gómez de las Roces]]
+|-----
+| rowspan = "4" | '''[[Provincia de Oviedo|Oviedo]]'''<br />10 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 182&nbsp;850
+| 31,74&nbsp;%
+| align="right" | '''4'''
+| [[Luis Gómez Llorente]], [[Honorio Díaz Díaz]], [[José Manuel Palacio|José Manuel Palacio Álvarez]] y [[Emilio Barbón Martínez]]
+|-----
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 177&nbsp;843
+| 30,87&nbsp;%
+| align="right" | '''4'''
+| [[Luis Vega Escandón]], [[Emilio García-Pumarino Ramos]], [[Ricardo León Herrero]] y [[Alfredo Prieto Valiente]]
+|-----
+| '''[[Alianza Popular|AP]]'''
+| 77&nbsp;932
+| 13,53&nbsp;%
+| align="right" | '''1'''
+| [[Juan Luis de la Vallina Velarde]]
+|-----
+| '''[[Partido Comunista de España|PCE]]'''
+| 60&nbsp;297
+| 10,47&nbsp;%
+| align="right" | '''1'''
+| [[Dolores Ibárruri Gómez]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Palma de Mallorca|Palma de Mallorca]]'''<br />6 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 163&nbsp;536
+| bgcolor="#E6ECFF" | 51,89&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''4'''
+| bgcolor="#E6ECFF" | [[Raimundo Clar Garau]], [[Santiago Rodríguez-Miranda Gómez]], [[Miguel Durán Pastor]] y [[Francisco Gari Mir]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 73&nbsp;554
+| bgcolor="#E6ECFF" | 23,34&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Félix Pons Irazazábal]] y [[Emilio Alonso Sarmiento]]
+|-----
+| rowspan = "2" | '''[[Provincia de Las Palmas|Las Palmas]]'''<br />6 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 187&nbsp;254
+| 66,00&nbsp;%
+| align="right" | '''5'''
+| [[José Miguel Bravo de Laguna Bermúdez]], [[Fernando Bergasa Perdomo]], [[César Llorens Bargés]], [[Nicolás Díaz-Saavedra Morales]] y [[Rafael Martín Hernández]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 39&nbsp;616
+| 13,96&nbsp;%
+| align="right" | '''1'''
+| [[Jerónimo Saavedra Acevedo]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Santa Cruz de Tenerife|Santa Cruz de Tenerife]]'''<br />7 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 140&nbsp;237
+| bgcolor="#E6ECFF" | 53,23&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''5'''
+| bgcolor="#E6ECFF" | [[José Miguel Galván Bello]], [[Rubens Darío Henríquez Hernández]], [[Alfonso Soriano Benítez de Lugo]], [[Manuel Acevedo Bisshopp]] y [[Esther Beatriz Tellado Alfonso]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 50&nbsp;951
+| bgcolor="#E6ECFF" | 19,34&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Luis Fajardo Spínola]] y [[Néstor Padrón Delgado]]
+|-----
+| rowspan = "3" | '''[[Provincia de Santander (España)|Santander]]'''<br />5 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 102&nbsp;719
+| 40,06&nbsp;%
+| align="right" | '''3'''
+| [[Justo de las Cuevas González]], [[Francisco Lainz Gallo]] y [[José Miguel Álava Aguirre]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 67&nbsp;611
+| 26,37&nbsp;%
+| align="right" | '''1'''
+| [[Jaime Blanco García]]
+|-----
+| '''[[Alianza Popular (España)|AP]]'''
+| 36&nbsp;598
+| 14,27&nbsp;%
+| align="right" | '''1'''
+| [[Modesto Piñeiro Ceballos]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Albacete|Albacete]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 64&nbsp;603
+| bgcolor="#E6ECFF" | 38,1&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Francisco Ruiz Risueño]] y [[José Luis Moreno García]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 56&nbsp;332 	
+| bgcolor="#E6ECFF" | 33,22&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Antonio Peinado Moreno]] y [[Juan Francisco Delgado Ruiz]]
+|-----
+| rowspan = "2" | '''[[Provincia de Ciudad Real|Ciudad Real]]'''<br />5 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 102&nbsp;362
+| 41,25&nbsp;%
+| align="right" | '''3'''
+| [[Blas Camacho Zancada]], [[Antonio López-Casero García]] y [[Pedro Muñoz Arias]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 79&nbsp;715
+| 32,12&nbsp;%
+| align="right" | '''2'''
+| [[Miguel Ángel Martínez Martínez]] y [[Manuel Marín González]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Cuenca|Cuenca]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 70&nbsp;550
+| bgcolor="#E6ECFF" | 55,89&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Gervasio Martínez-Villaseñor García]], [[Manuel Sevilla Corella]] y [[Ángel Martínez Soriano]],
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 28&nbsp;350
+| bgcolor="#E6ECFF" | 22,46&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Virgilio Zapatero Gómez]]
+|-----
+| rowspan = "2" | '''[[Provincia de Guadalajara|Guadalajara]]'''<br />3 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 39&nbsp;321
+| 48,73&nbsp;%
+| align="right" | '''2'''
+| [[Luis de Grandes Pascual]] y [[Leandro Cros Palencia]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 17&nbsp;133
+| 21,23&nbsp;%
+| align="right" | '''1'''
+| [[Carlos de Luxán Meléndez]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" | '''[[Provincia de Toledo|Toledo]]'''<br />5 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 101&nbsp;891
+| bgcolor="#E6ECFF" | 38,32&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Rafael Arias-Salgado Montalvo]] y [[Gonzalo Payo Subiza]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 83&nbsp;956
+| bgcolor="#E6ECFF" | 31,57&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Jerónimo Ros Campillo]] y [[Manuel Lucio Díaz-Marta y Pinilla]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Alianza Popular|AP]]'''
+| bgcolor="#E6ECFF" | 44&nbsp;091
+| bgcolor="#E6ECFF" | 16,58&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Licinio de la Fuente y de la Fuente]]
+|-----
+| rowspan = "1" | '''[[Provincia de Ávila|Ávila]]'''<br />3 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 71&nbsp;650
+| 68,15&nbsp;%	
+| align="right" | '''3'''
+| [[Fernando Alcón Sáez]], [[José María Martín Oviedo]] y [[Daniel de Fernando Alonso]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Burgos|Burgos]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 89&nbsp;363 	
+| bgcolor="#E6ECFF" | 47,97&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Juan Manuel Reol Tejada]], [[José Antonio González García]]] y [[Manuel Fernández Manrique]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 44&nbsp;388 	
+| bgcolor="#E6ECFF" | 23,83&nbsp;% 	
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Esteban Granado Bombín]]
+|-----
+| rowspan = "3" | '''[[Provincia de León|León]]'''<br />6 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 137&nbsp;495
+| 50,88&nbsp;%	
+| align="right" | '''4'''
+| [[Manuel Núñez Pérez]], [[Emilio Martín Villa]], [[Baudilio Tomé Robla]] y [[Manuel Ángel Fernández Arias]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 64&nbsp;766
+| 23,97&nbsp;%	
+| align="right" | '''1'''
+| [[Baldomero Lozano Pérez]]
+|-----
+| '''[[Alianza Popular|AP]]'''
+| 33&nbsp;285
+| 12,32&nbsp;%	
+| align="right" | '''1'''
+| [[Antonio del Valle Menéndez]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Palencia|Palencia]]'''<br />3 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 51&nbsp;568
+| bgcolor="#E6ECFF" | 50,52&nbsp;% 	
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Fernando Álvarez de Miranda y Torres]] y [[Jesús Hervella García]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 25&nbsp;878
+| bgcolor="#E6ECFF" | 25,35&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Vicente Gutiérrez Pascual]]
+|-----
+| rowspan = "2" | '''[[Provincia de Salamanca|Salamanca]]'''<br />4 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 108&nbsp;862	
+| 56,09&nbsp;%	
+| align="right" | '''3'''
+| [[Jesús Esperabé de Arteaga González]], [[Salvador Sánchez Terán Hernández]] y [[Alberto Estella Goytre]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 44&nbsp;168
+| 22,76&nbsp;%
+| align="right" | '''1'''
+| [[José Luis González Marcos]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Segovia|Segovia]]'''<br />3 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 50&nbsp;270
+| bgcolor="#E6ECFF" | 58,76&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Modesto Fraile Poujade]] y [[Carlos Alfonso Gila González]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 18&nbsp;210
+| bgcolor="#E6ECFF" | 21,28&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Luis Solana Madariaga]]
+|-----
+| rowspan = "1" | '''[[Provincia de Soria|Soria]]'''<br />3 diputados<br />
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 35&nbsp;324
+| 58,6&nbsp;%
+| align="right" | '''3'''
+| [[Gabriel Cisneros Laborda]], [[José Luis Calvo Morales]] y [[Juan Ignacio Sáenz-Díez Gándara]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Valladolid (circunscripción electoral)|Valladolid]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 104&nbsp;145
+| bgcolor="#E6ECFF" | 42,42&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Adolfo Sánchez García]], [[Eduardo Moreno Díez]] y [[María Teresa Revilla López]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 76&nbsp;308	
+| bgcolor="#E6ECFF" | 31,08&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Gregorio Peces-Barba Martínez]] y [[Juan Luis Colino Salamanca]]
+|-----
+| rowspan = "3" | '''[[Provincia de Zamora|Zamora]]'''<br />4 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 60&nbsp;626
+| 46,59&nbsp;%	
+| align="right" | '''2'''
+| [[José Antonio Otero Madrigal]] y [[Modesto Alonso Pelayo]]
+|-----
+| '''[[Alianza Popular|AP]]'''
+| 30&nbsp;677
+| 23,57&nbsp;%	
+| align="right" | '''1'''
+| [[Federico Silva Muñoz]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 26&nbsp;225
+| 20,15&nbsp;%	
+| align="right" | '''1'''
+| [[Demetrio Madrid López]]
+|-----
+| bgcolor="#E6ECFF" rowspan="7" | '''[[Barcelona (circunscripción electoral)|Barcelona]]'''<br />33 diputados
+| bgcolor="#E6ECFF" | '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| bgcolor="#E6ECFF" | 721&nbsp;880
+| bgcolor="#E6ECFF" | 30,55&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''11'''
+| bgcolor="#E6ECFF" | [[Joan Reventós i Carner]], [[Josep María Triginer Fernández]], [[Josep Andreu i Abelló]], [[Josep María Obiols i Germá]], [[Luis Fuertes Fuertes]], [[Eduardo Martín Toval]], [[Juli Busquets Bragulat]], [[Francesc Ramos i Molins]], [[Marta Ángela Mata i Garriga]], [[Rodolfo Guerra Fontana]] y [[Carlos Cigarrán Rodil]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Unificado de Cataluña|PSUC-PCE]]'''
+| bgcolor="#E6ECFF" | 469&nbsp;361
+| bgcolor="#E6ECFF" | 19,86&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''7'''
+| bgcolor="#E6ECFF" | [[Gregorio López Raimundo]], [[Antoni Gutiérrez Díaz]], [[Cipriano García Sánchez]], [[Jordi Solé Tura]], [[Juan Ramos Camarero]], [[Josep María Riera Mercader]] y [[María Dolores Calvet Puig]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Pacte Democràtic per Catalunya|PDPC]]'''
+| bgcolor="#E6ECFF" | 364&nbsp;798
+| bgcolor="#E6ECFF" | 15,44&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''6'''
+| bgcolor="#E6ECFF" | [[Jordi Pujol i Soley]], [[Ramón Trías Fargas]], [[Josep Verde i Aldea]], [[Miquel Roca i Junyent]], [[Ángel Manuel Perera Calle]] y [[Maciá Alavedra i Moner]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 355&nbsp;857
+| bgcolor="#E6ECFF" | 15,06&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''5'''
+| bgcolor="#E6ECFF" | [[Carlos Sentís Anfruns]], [[Manuel Jiménez de Parga Cabrera]], [[José Espinet Chancho]], [[Vicente Capdevila Cardona]] y [[Juan de Dios Ramírez Heredia]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Unió del Centre i la Democràcia Cristiana de Catalunya|UDC-IDCC]]'''
+| bgcolor="#E6ECFF" | 127&nbsp;679
+| bgcolor="#E6ECFF" | 5,4&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Antón Cañellas Balcells]] y [[Carlos Güell de Sentmenat]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Esquerra de Catalunya ERC-PTE-EC-CSUT-ACD]]'''
+| bgcolor="#E6ECFF" | 112&nbsp;794
+| bgcolor="#E6ECFF" | 4,77&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Heribert Barrera Costa]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Alianza Popular (España)|CC-AP]]'''
+| bgcolor="#E6ECFF" | 75&nbsp;097
+| bgcolor="#E6ECFF" | 3,18&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Laureano López Rodó]]
+|-----
+| rowspan="3" | '''[[Provincia de Gerona|Gerona]]'''<br />5 diputados
+| '''[[Pacte Democràtic per Catalunya|PDPC]]'''
+| 67&nbsp;275 	
+| 27,31&nbsp;%	
+| align="right" | '''2'''
+| [[Joan Paredes Hernández]] y [[Ramón Sala Canadell]]
+|-----
+| '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| 60&nbsp;747	
+| 24,66&nbsp;%	
+| align="right" | '''2'''
+| [[Ernest Lluch Martín]] y [[Rosina Lajo Pérez]]
+|-----
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 45&nbsp;231 	
+| 18,36&nbsp;%	
+| align="right" | '''1'''
+| [[Juan Gich Bech de Careda]]
+|-----
+| bgcolor="#E6ECFF" rowspan="3" | '''[[Provincia de Lérida|Lérida]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Pacte Democràtic per Catalunya|PDPC]]'''
+| bgcolor="#E6ECFF" | 45&nbsp;428	
+| bgcolor="#E6ECFF" | 24,44&nbsp;% 	
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Joaquín Arana Pelegrí]] y [[Josep Pau i Pernau]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 45&nbsp;191 	
+| bgcolor="#E6ECFF" | 24,31&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Manuel de Sárraga Gómez]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| bgcolor="#E6ECFF" | 27&nbsp;809
+| bgcolor="#E6ECFF" | 14,96&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Felipe Lorda Alaiz]]
+|-----
+| rowspan="4" | '''[[Provincia de Tarragona|Tarragona]]'''<br />5 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 69&nbsp;014 	
+| 27,32&nbsp;%	
+| align="right" | '''2'''
+| [[Juan Sabater Escudé]] y [[Antonio Faura Sanmartín]]
+|-----
+| '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| 59&nbsp;926 	
+| 23,72&nbsp;%	
+| align="right" | '''1'''
+| [[José Vidal Riembau]]
+|-----
+| '''[[Partido Socialista Unificado de Cataluña|PSUC-PCE]]'''
+| 41&nbsp;345	
+| 16,37&nbsp;%
+| align="right" | '''1'''
+| [[José Solé Barberá]]
+|-----
+| '''[[Pacte Democràtic per Catalunya|PDPC]]'''
+| 37&nbsp;146
+| 14,70&nbsp;%
+| align="right" | '''1'''
+| [[Josep Sendra Navarro]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "1" | '''[[Ceuta]]'''<br />1 diputado
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 19&nbsp;902
+| bgcolor="#E6ECFF" | 55,45&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Antonio Domínguez García]]
+|-----
+| rowspan="3" | '''[[Circunscripción electoral de Alicante|Alicante]]'''<br />9 diputados<br />
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 213&nbsp;242	
+| 38,83&nbsp;%
+| align="right" | '''4'''
+| [[Antonio García Miralles]], [[Joaquín Fuster Pérez]], [[Asunción Cruañes Molina]] e [[Inmaculada Sabater Llorens]]
+|-----
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 197&nbsp;100
+| 35,89&nbsp;%
+| align="right" | '''4'''
+| [[Francisco Zaragoza Gomis]], [[Luis Gámir Casares]], [[Joaquín Galant Ruiz]] y [[José Luis Barceló Rodríguez]]
+|-----
+| '''[[Partido Comunista de España|PCE]]'''
+| 50&nbsp;444
+| 9,19&nbsp;%
+| align="right" | '''1'''
+| [[Pilar Brabo Castells]]
+|-----
+| bgcolor="#E6ECFF" rowspan="3" | '''[[Provincia de Castellón|Castellón]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 84&nbsp;115
+| bgcolor="#E6ECFF" | 35,32&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Enrique Monsonís Domingo]] y [[Enrique Beltrán Sanz]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 69&nbsp;976
+| bgcolor="#E6ECFF" | 29,38&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Vicente Antonio Sotillo Martí]] y [[Palmira Pla Pechovierto]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Candidatura Independiente de Centro|IND]]'''
+| bgcolor="#E6ECFF" | 29&nbsp;834
+| bgcolor="#E6ECFF" | 12,53&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[José Miguel Ortí Bordás]]
+|-----
+| rowspan="5" | '''[[Circunscripción electoral de Valencia|Valencia]]'''<br />15 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 395&nbsp;211	
+| 36,59&nbsp;%
+| align="right" | '''7'''
+| [[José Luis Albiñana Olmos]], [[Jaume Castells Ferrer]], [[Joaquín Ruiz Mendoza]], [[Enrique Sapena Granell]], [[Antonio Bisbal Iborra]], [[Manuel Santolaya Juesas]] y [[Juan Bautista Pastor Marco]]
+|-----
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 334&nbsp;705 	
+| 30,99&nbsp;%
+| align="right" | '''5'''
+| [[Emilio Attard Alonso]], [[Francisco de Paula Burguera Escrivá]], [[Joaquín Muñoz Peirats]], [[Francisco Javier Máximo Aguirre de la Hoz]] y [[José Ramón Pin Arboledas]]
+|-----
+| '''[[Partido Comunista de España|PCE]]'''
+| 106&nbsp;133 	
+| 9,83&nbsp;%
+| align="right" | '''1'''
+| [[Emérito Bono Martínez]]
+|-----
+| '''[[Alianza Popular|AP]]'''
+| 60&nbsp;410 	
+| 5,59&nbsp;%
+| align="right" | '''1'''
+| [[Alberto Jarabo Payá]]
+|-----
+| '''[[Partido Socialista Popular (España)|PSP]]-[[Unidad Socialista|US]]'''
+| 58&nbsp;654 	
+| 5,43&nbsp;%
+| align="right" | '''1'''
+| [[Manuel Sánchez Ayuso]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Badajoz|Badajoz]]'''<br />7 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 148&nbsp;697
+| bgcolor="#E6ECFF" | 46,61&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''4'''
+| bgcolor="#E6ECFF" | [[Enrique Sánchez de León Pérez]], [[Antonio Masa Godoy]], [[Manuel Jesús García Garrido]] y [[Dolores Blanca Morenas Aydillo]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 107&nbsp;797
+| bgcolor="#E6ECFF" | 33,79&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Luis Yáñez-Barnuevo García]], [[Salvador Soriano Pérez]] y [[Juan Carlos Rodríguez Ibarra]]
+|-----
+| rowspan = "2" | '''[[Provincia de Cáceres|Cáceres]]'''<br />5 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 115&nbsp;729
+| 55,28&nbsp;%
+| align="right" | '''4'''
+| [[Juan Rovira Tarazona]], [[Manuel Bermejo Hernández]], [[Santiago Parras Iglesias]] y [[Felipe Romero Morcillo]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 54&nbsp;827
+| 26,19&nbsp;%
+| align="right" | '''1'''
+| [[Pablo Castellano Cardalliaguet]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" | '''[[Provincia de La Coruña|La Coruña]]'''<br />9 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 221&nbsp;996
+| bgcolor="#E6ECFF" | 49,24&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''6'''
+| bgcolor="#E6ECFF" | [[José Luis Meilán Gil]], [[Perfecto Yebra Martul-Ortega]], [[Antonio Vázquez Guillén]], [[Nona Inés Vilariño Salgado]], [[José Manuel Couceiro Taboada]] y [[José Manuel Piñeiro Amigo]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 78&nbsp;598
+| bgcolor="#E6ECFF" | 17,43&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Francisco José Vázquez Vázquez]] y [[Andrés Eguíbar Rivas]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Alianza Popular|AP]]'''
+| bgcolor="#E6ECFF" | 50&nbsp;256
+| bgcolor="#E6ECFF" | 11,15&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[María Victoria Fernández-España y Fernández-Latorre]]
+|-----
+| rowspan = "2" | '''[[Provincia de Lugo|Lugo]]'''<br />5 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 87&nbsp;059
+| 51,84&nbsp;%
+| align="right" | '''4'''
+| [[Antonio Rosón Pérez]], [[José María Pardo Montero]], [[Antonio Díaz Fuentes]] y [[Luis González Vázquez]]
+|-----
+| '''[[Alianza Popular|AP]]'''
+| 36&nbsp;377	
+| 21,66&nbsp;%	
+| align="right" | '''1'''
+| [[Antonio Carro Martínez]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Orense|Orense]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 99&nbsp;440	
+| bgcolor="#E6ECFF" | 61,73&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''4'''
+| bgcolor="#E6ECFF" | [[Pío Cabanillas Gallas]], [[Eulogio Gómez Franqueira]], [[José Antonio Trillo Torres]] y [[Estanislao Reverter Sequeiros]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Alianza Popular (España)|AP]]'''
+| bgcolor="#E6ECFF" | 21&nbsp;502	
+| bgcolor="#E6ECFF" | 13,35&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Miguel Riestra Paris]]
+|-----
+| rowspan = "3" | '''[[Provincia de Pontevedra|Pontevedra]]'''<br />8 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 198&nbsp;231	
+| 56,85&nbsp;%	
+| align="right" | '''6'''
+| [[Víctor Moro Rodríguez]], [[Jesús Sancho Rof]], [[José Rivas Fontán]], [[José Antonio Gago Lorenzo]], [[Carlos Sueiro Pico]] y [[Elena María Moreno González]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 54&nbsp;642 	
+| 15,67&nbsp;%	
+| align="right" | '''1'''
+| [[Francisco Bustelo García del Real]]
+|-----
+| '''[[Alianza Popular|AP]]'''
+| 40&nbsp;104	
+| 11,50&nbsp;%
+| align="right" | '''1'''
+| [[Gonzalo Fernández de la Mora y Mon]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" | '''[[Provincia de Logroño|Logroño]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 56&nbsp;917
+| bgcolor="#E6ECFF" | 41,35&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Luis Apostua Palos]] y [[José María Gil-Albert Velarde]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 36&nbsp;186
+| bgcolor="#E6ECFF" | 26,29&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Javier Luis Sáenz Cosculluela]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Alianza Popular|AP]]'''
+| bgcolor="#E6ECFF" | 19&nbsp;925
+| bgcolor="#E6ECFF" | 14,47&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Álvaro de Lapuerta Quintero]]
+|-----
+| rowspan = "5" | '''[[Circunscripción electoral de Madrid|Madrid]]'''<br />32 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 737&nbsp;699
+| 31,95&nbsp;%
+| align="right" | '''11'''
+| [[Adolfo Suárez González]], [[Leopoldo Calvo-Sotelo Bustelo]], [[Juan Manuel Fanjul Sedeño]], [[Francisco Fernández Ordóñez]], [[Joaquín Garrigues Walker]], [[Íñigo Cavero Lataillade]], [[Ignacio Camuñas Solís]], [[José Luis Ruiz-Navarro Gimeno]], [[Fernando Benzo Mestre]], [[Miguel Herrero y Rodríguez de Miñón]] y [[José Pedro Pérez-Llorca Rodrigo]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 731&nbsp;380
+| 31,68&nbsp;%
+| align="right" | '''11'''
+| [[Felipe González Márquez]], [[Javier Solana Madariaga]], [[Enrique Barón Crespo]], [[Manuel Turrión de Eusebio]], [[Carmen García Bloise]], [[Sócrates Gómez Pérez]], [[León Máximo Rodríguez Valverde]], [[Alonso José Puerta Gutiérrez]], [[Cipriano García Rollán]], [[Juan Antonio Barranco Gallardo]] y [[Carlota Bustelo|Carlota Bustelo García del Real]]
+|-----
+| '''[[Partido Comunista de España|PCE]]'''
+| 247&nbsp;038
+| 10,70&nbsp;%
+| align="right" | '''4'''
+| [[Santiago Carrillo Solares]], [[Marcelino Camacho Abad]], [[Simón Sánchez Montero]] y [[Ramón Tamames Gómez]]
+|-----
+| '''[[Alianza Popular|AP]]'''
+| 242&nbsp;077
+| 10,48&nbsp;%
+| align="right" | '''3'''
+| [[Manuel Fraga Iribarne]], [[José Martínez Emperador]] y [[Gregorio López Bravo y de Castro]]
+|-----
+| '''[[Partido Socialista Popular (España)|PSP]]-[[Unidad Socialista|US]]'''
+| 211&nbsp;440
+| 9,16&nbsp;%
+| align="right" | '''3'''
+| [[Enrique Tierno Galván]], [[Raúl Morodo Leoncio]] y [[Donato Fuejo Lago]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "1" | '''[[Melilla]]'''<br />1 diputado
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 10&nbsp;723
+| bgcolor="#E6ECFF" | 56,21&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[José Manuel García-Margallo y Marfil]]
+|-----
+| rowspan = "2" | '''[[Provincia de Murcia|Murcia]]'''<br />8 diputados<br />
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 181&nbsp;633
+| 40,70&nbsp;%
+| align="right" | '''4'''
+| [[Joaquín Esteban Mompeán]], [[Antonio Pérez Crespo]], [[Mario Arnaldos Carreño]] y [[Jesús Roque Martínez-Pujalte López]]
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 155&nbsp;871
+| 34,93&nbsp;%
+| align="right" | '''4'''
+| [[Ciriaco de Vicente Martín]], [[José Antonio Bordés Vila]], [[Francisco Vivas Palazón]] y [[Francisco López Baeza]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Navarra|Navarra]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Unión de Centro Democrático (España)|UCD]]'''
+| bgcolor="#E6ECFF" | 75&nbsp;036
+| bgcolor="#E6ECFF" | 29,03&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Jesús Aizpún Tuero]], [[Jesús Ignacio Astrain Lasa]] y [[Pedro Pegenaute Garde]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 54&nbsp;720
+| bgcolor="#E6ECFF" | 21,17&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" | [[Gabriel Urralburu Tainta]] y [[Julio García Pérez]]
+|-----
+| rowspan = "3" | '''[[Álava]]'''<br />4 diputados
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 38&nbsp;338
+| 30,86&nbsp;%
+| align="right" | '''2'''
+| [[Jesús María Viana Santa Cruz]] y [[Pedro Morales Moya]]
+|-----
+| '''[[Partido Socialista de Euskadi|PSE-PSOE]]'''
+| 34&nbsp;244
+| 25,57&nbsp;%
+| align="right" | '''1'''
+| [[José Antonio Aguiriano Forniés]]
+|-----
+| '''[[Partido Nacionalista Vasco|EAJ-PNV]]'''
+| 21&nbsp;708
+| 17,48&nbsp;%
+| align="right" | '''1'''
+| [[José Ángel Cuerda Montoya]]
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" | '''[[Guipúzcoa]]'''<br />7 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Nacionalista Vasco|EAJ-PNV]]'''
+| bgcolor="#E6ECFF" | 102&nbsp;494
+| bgcolor="#E6ECFF" | 30,94&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Xabier Arzalluz Antía]], [[Andoni Monforte Arregui]] y [[Gerardo Bujanda Sarasola]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista de Euskadi|PSE-PSOE]]'''
+| bgcolor="#E6ECFF" | 93&nbsp;010
+| bgcolor="#E6ECFF" | 28,07&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" | [[Enrique Múgica Herzog]], [[José Antonio Maturana Plaza]] y [[Carlos Corcuera Orbegozo]]
+|-----
+| bgcolor="#E6ECFF" | '''[[Euskadiko Ezkerra|EE]]'''
+| bgcolor="#E6ECFF" | 31&nbsp;208
+| bgcolor="#E6ECFF" | 9,42&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" | [[Francisco Letamendía Belzunce]]
+|-----
+| rowspan = "4" | '''[[Vizcaya]]'''<br />10 diputados<br />
+| '''[[Partido Nacionalista Vasco|EAJ-PNV]]'''
+| 171&nbsp;991
+| 30,92&nbsp;%
+| align="right" | '''4'''
+| [[Juan Ajuriaguerra Ochandiano]], [[Íñigo Aguirre Kerexeta]], [[Pedro María Sodupe Corcuera]] y [[Marcos Vizcaya Retana]]
+|-----
+| '''[[Partido Socialista de Euskadi|PSE-PSOE]]'''
+| 140&nbsp;643
+| 25,28&nbsp;%
+| align="right" | '''3'''
+|[[Nicolás Redondo Urbieta]], [[José María Benegas Haddad]] y [[Eduardo López Albizu]]
+|-----
+| '''[[Unión de Centro Democrático (España)|UCD]]'''
+| 91&nbsp;262
+| 16,41&nbsp;%
+| align="right" | '''2'''
+| [[Juan Echevarría Gangoiti]] y [[Ricardo Echanove Tuero]]
+|-----
+| '''[[Alianza Popular|AP]]'''
+| 36&nbsp;934
+| 6,64&nbsp;%
+| align="right" | '''1'''
+| [[Pedro de Mendizábal y Uriarte]]
+|}
+
+=== Senado ===
+En la legislatura constituyente del [[Senado de España|Senado]] no hubo senadores por designación autonómica al no existir aún la [[Constitución española de 1978|Constitución de 1978]], figura creada por dicho texto. Así, todos los senadores lo fueron por elección directa, excepto 41 de ellos, que fueron nombrados por designación real en virtud a la [[Ley de Reforma Política]].
+
+* Electorado: 23&nbsp;583&nbsp;762
+* Votantes: 2&nbsp;423&nbsp;668 (10,28&nbsp;%)
+* Abstención: 21&nbsp;160&nbsp;094 (89,72&nbsp;%)
+* Votos válidos: 2&nbsp;380&nbsp;421 (98,22&nbsp;%)
+* Votos nulos: 43&nbsp;247 (1,78&nbsp;%)
+* Votos a candidaturas: 2&nbsp;356&nbsp;546 (99,00&nbsp;%)
+* Votos en blanco: 23&nbsp;875 (1,00&nbsp;%)
+
+{| class="wikitable"
+| colspan="6" bgcolor="#BFCFFF" align="center" | [[Archivo:Flag of Spain (1977 - 1981).svg|borde|40px]] '''Elecciones al Senado de España de 1977''' [[Elecciones generales de España de 1979#Senado|→]]
+|- style="background:#CFDFFF; color:#000; font-size:100%"
+! Candidatura
+! Cabeza/s de candidatura
+! Senadores
+! Por partidos
+|-----
+|'''[[Unión de Centro Democrático (España)|Unión de Centro Democrático]]''' (UCD)
+|[[Nemesio Fernández-Cuesta Illana|Nemesio Fernández-Cuesta]], [[Antonio Fontán]]
+| align="right" | '''106'''
+| 
+|-----
+|'''[[Partido Socialista Obrero Español]]''' (PSOE)
+|[[Rafael Fernández Álvarez]]
+| align="right" |'''35'''
+| 
+|-----
+|'''[[Senado Democrático]]'''
+|[[Joaquín Satrústegui]]
+| align="right" |'''16'''
+| [[PSOE]]: 6 <br> [[Izquierda Democrática (España)|ID]]: 3 <br> [[PCE]]: 1 <br> [[Alianza Liberal (España)|AL]]: 1 <br> Independientes: 5
+|-----
+|'''[[Entesa dels Catalans]]'''
+| [[Josep Benet]]
+| align="right" |'''12'''
+| [[PSUC]]: 4 <br> [[Partido de los Socialistas de Cataluña|Socialistas]]: 4 <br> [[Partit Socialista de Catalunya-Congrés|PSC-C]]: 3 <br> [[Esquerra Republicana de Catalunya|ERC]]: 1
+|-----
+|'''[[Frente Autonómico]]'''
+|[[Ramón Rubial]], [[Michel Unzueta]]
+| align="right" |'''10'''
+| [[Partido Nacionalista Vasco|PNV]]: 4 <br> [[Partido Socialista de Euskadi|PSE]]: 3 <br> [[Euskal Sozialistak Elkartzeko Indarra|ESEI]]: 1 <br> Independientes nacionalistas: 2
+|-----
+|'''[[Candidatura Democrática Gallega]]'''
+|
+| align="right" |'''3'''
+| [[PSOE]]: 1 <br> Independientes: 2
+|-----
+|'''[[Candidatura Aragonesa de Unidad Democrática]]'''
+| [[Ramón Sainz de Varanda]]
+| align="right" |'''3'''
+| [[PSOE]]: 1 <br> Independientes: 2
+|-----
+|'''[[Alianza Popular]]''' (AP)
+| [[Carlos Arias Navarro]]
+| align="right" |'''2'''
+| 
+|-----
+|'''[[Partido Socialista Popular (España)|Partido Socialista Popular]]''' (PSP)
+| [[José Alonso Pérez]]
+| align="right" |'''2'''
+| 
+|-----
+|'''[[Democràcia i Catalunya]]''' (DC)
+| [[Miquel Coll i Alentorn]]
+| align="right" |'''2'''
+| [[Convergència Democràtica de Catalunya|CDC]]: 2
+|-----
+|'''[[Euskadiko Ezkerra]]''' (EE)
+| [[Juan María Bandrés]]
+| align="right" |'''1'''
+| 
+|-----
+|'''[[Candidatura Aragonesa Independiente de Centro]]''' (CAIC)
+| [[Isaías Zarazaga]]
+| align="right" |'''1'''
+| 
+|-----
+|'''[[Rioja Democrática]]'''
+| [[Félix Palomo]]
+| align="right" |'''1'''
+| Independiente: 1
+|-----
+|'''[[Asamblea Majorera]]''' (AM)
+| [[Miguel Cabrera Cabrera]]
+| align="right" |'''1'''
+| 
+|-----
+|'''[[Fuerza Democrática de Santander]]'''
+| 
+| align="right" |'''1'''
+| [[Izquierda Democrática (España)|ID]]: 1
+|-----
+| Listas independientes
+| 
+| align="right" |'''11'''
+| [[PSOE]]: 1 <br> [[Partido Socialista Popular (España)|PSP]]: 2 <br> [[Izquierda Democrática (España)|ID]]: 1 <br> [[Agrupación de Electores Independientes de Soria|AEIS]]: 4 <br> [[Agrupación de Electores Democrática Independiente de Almería]]: 1 <br> Independientes: 2
+|-----
+| Senadores por designación real
+| 
+| align="right" |'''41'''
+| Adscritos a: <br> [[PSOE]]: 1 <br> [[Unión de Centro Democrático|UCD]]: 7 <br> [[Entesa dels Catalans]]: 1 <br> [[PNV]]: 1 <br> [[Alianza Popular|AP]]: 1 <br> Independientes: 31
+|}
+
+==== Senadores electos ====
+
+{| class="wikitable"
+|-
+| colspan="5" bgcolor="#BFCFFF" align="center" | Por partidos
+|- bgcolor="#E6ECFF"
+| '''Partido'''
+| align="right" | '''Senadores'''
+|-
+| [[Unión de Centro Democrático (España)|Unión de Centro Democrático]] (UCD)
+| align="right" | 106
+|-
+| [[Partido Socialista Obrero Español]] (PSOE)
+| align="right" | 47
+|-
+| Senadores por designación real
+| align="right" |  41
+|-
+| [[Candidato independiente|Independientes]]
+| align="right" |  16
+|-
+| [[Izquierda Democrática (España)|Izquierda Democrática]] (ID)
+| align="right" |  5
+|-
+| [[Partido Socialista Unificado de Cataluña]] (PSUC)
+| align="right" | 4
+|-
+| [[Partit Socialista de Catalunya|Socialistas catalanes]]
+| align="right" |  4
+|-
+| [[Partido Socialista Popular (España)|Partido Socialista Popular]] (PSP)
+| align="right" |  4
+|-
+| [[Partido Nacionalista Vasco]] (PNV)
+| align="right" |  4
+|-
+| [[Partit Socialista de Catalunya-Congrés]] (PSC-C)
+| align="right" |  3
+|-
+| [[Convergència Democràtica de Catalunya]] (CDC)
+| align="right" |  2
+|-
+| [[Alianza Popular]] (AP)
+| align="right" |  2
+|-
+| Independientes Nacionalistas Vascos
+| align="right" |  2
+|-
+| [[Alianza Liberal (España)|Alianza Liberal]] (AL)
+| align="right" |  1
+|-
+| [[Partido Comunista de España]] (PCE)
+| align="right" |  1
+|-
+| [[Esquerra Republicana de Catalunya]] (ERC)
+| align="right" |  1
+|-
+| [[Euskal Sozialistak Elkartzeko Indarra]] (ESEI)
+| align="right" |  1
+|-
+| [[Euskadiko Ezkerra]] (EE)
+| align="right" |  1
+|-
+| [[Candidatura Aragonesa Independiente de Centro]] (CAIC)
+| align="right" |  1
+|-
+| [[Asamblea Majorera]] (AM)
+| align="right" |  1
+|-
+| [[Agrupación de Electores Democrática Independiente de Almería]] (ADIA)
+|  align="right" |  1
+|-
+|}
+
+==== Senadores por designación real ====
+
+Según establecía la [[Ley de Reforma Política]], una quinta parte de los senadores debían ser designados directamente por el rey; así, 41 senadores fueron elegidos entre personalidades independientes, pese a militar algunos en diversos partidos políticos o adscribirse posteriormente a alguno de los grupos parlamentarios. Los senadores por designación real fueron:
+
+{| class="sortable wikitable"
+|+
+|-
+! style="background:#efefef;"| Senador!! style="background:#efefef;" width=250 px| Profesión
+|-
+| [[Justino de Azcárate]] (1903-1989)
+| align="right" |Abogado y político
+|-
+| [[Gloria Begué Cantón]] (1931-2016)
+| align="right" | Catedrática de Economía Política y Hacienda Pública
+|-
+| [[Jaime Carvajal y Urquijo]] (1939)
+| align="right" | Empresario
+|-
+| [[Camilo José Cela]] (1916-2002)
+| align="right" | Escritor
+|-
+| [[Enrique Fuentes Quintana]] (1924-2007)
+| align="right" | Economista
+|-
+| [[Domingo García Sabell]] (1908-2003)
+| align="right" | Médico y escritor
+|-
+| [[Antonio González y González (químico)|Antonio González]] (1917-2002)
+| align="right" | Químico
+|-
+| [[Julián Marías]] (1914-2005)
+| align="right" | Filósofo
+|-
+| [[Carlos Ollero]] (1912-1993)
+| align="right" | Jurista
+|-
+| [[José Ortega Spottorno]] (1918-2002)
+| align="right" | Ingeniero y editor
+|-
+| [[Martín de Riquer]] (1914-2013)
+| align="right" | Escritor
+|-
+| [[José Luis Sampedro]] (1917-2013)
+| align="right" | Economista y escritor
+|-
+| [[Víctor de la Serna Gutiérrez-Répide]] (1921-1983)
+| align="right" | Escritor y periodista
+|-
+| [[Luis Díez-Alegría Gutiérrez]] (1909-2001)
+| align="right" | General
+|-
+| [[Alfonso Escámez]] (1916-2010)
+| align="right" | Banquero
+|-
+| [[Guillermo Luca de Tena]] (1927-2010)
+| align="right" | Periodista y empresario
+|-
+| [[Luis Olarra]] (1932-1994)
+| align="right" | Empresario
+|-
+| [[Alfonso Osorio]] (1923-2018)
+| align="right" | Político y empresario
+|-
+| [[Manuel Prado y Colón de Carvajal]] (1931-2009)
+| align="right" | Diplomático
+|-
+| [[Miguel Primo de Rivera y Urquijo]] (1934-2018)
+| align="right" | Abogado y político
+|-
+| [[Andrés Ribera Rovira]] (1919-2002)
+| align="right" | Abogado
+|-
+| [[Luis Sánchez Agesta]] (1914-1997)
+| align="right" | Jurista, historiador y político
+|-
+| [[Fermín Zelada de Andrés]] (1912-1997)
+| align="right" | Abogado y político
+|-
+| [[Juan de Arespacochaga]] (1920-1999)
+| align="right" | Ingeniero y político
+|-
+| [[Marcial Gamboa]] (1906-1986)
+| align="right" | Almirante
+|-
+| [[Julio Gutiérrez Rubio]] (1923-2014)
+| align="right" | Abogado y político
+|-
+| [[Antonio Hernández Gil]] (1915-1994)
+| align="right" | Jurista
+|-
+| [[Belén Landáburu]] (1934)
+| align="right" | Abogada y política
+|-
+| [[Antonio Pedrol]] (1910-1992)
+| align="right" | Jurista
+|-
+| [[Ángel Salas Larrazábal]] (1906-1994)
+| align="right" | Teniente General
+|-
+| [[Valentín Silva Melero]] (1905-1982)
+| align="right" | Catedrático de Derecho Penal
+|-
+| [[José María Socías Humbert]] (1937-2008)
+| align="right" | Abogado y político
+|-
+| [[Fernando Abril Martorell]] (1936-1998)
+| align="right" | Político e ingeniero
+|-
+| [[Luis de Angulo Montes]] (1911-2001)
+| align="right" | Abogado y empresario
+|-
+| [[Torcuato Fernández-Miranda]] (1915-1980)
+| align="right" | Jurista y político
+|-
+| [[Ignacio García López]] (1925-2017)
+| align="right" | Político
+|-
+| [[Landelino Lavilla]] (1934-2020)
+| align="right" | Político y jurista
+|-
+| [[Rodolfo Martín Villa]] (1934)
+| align="right" | Político, ingeniero y empresario
+|-
+| [[Marcelino Oreja Aguirre|Marcelino Oreja]] (1935)
+| align="right" | Jurista y político
+|-
+| [[Maurici Serrahima]] (1902-1979)
+| align="right" | Político y escritor
+|-
+| [[Juan Ignacio de Uría]] (1929-2015)
+| align="right" | Político y abogado
+|}
+
+Pese a que la mayoría se adscribió a los Grupos Parlamentarios Mixto (9), Independiente (10) y la [[Agrupación Independiente]] (11), 7 de ellos se adhirieron al grupo de [[Unión de Centro Democrático (España)|UCD]] ([[Fernando Abril Martorell]], [[Luis de Angulo]], [[Torcuato Fernández-Miranda]], [[Ignacio García López]], [[Landelino Lavilla]], [[Rodolfo Martín Villa]], [[Marcelino Oreja Aguirre|Marcelino Oreja]]), 1 a [[Entesa dels Catalans]] ([[Maurici Serrahima]]) y 1 al [[PNV|Grupo Vasco]] ([[Juan Ignacio de Uría]]).
+
+==== Elecciones parciales de 1978 ====
+Durante la legislatura constituyente, el 17 de mayo de 1978 se celebraron unas [[Elecciones parciales al Senado de España de 1978|elecciones parciales al Senado]] para cubrir dos vacantes: la de [[Julián Andúgar]], senador del [[Partido Socialista Obrero Español|PSOE]] por [[Circunscripción electoral de Alicante|Alicante]], fallecido en septiembre de 1977, y la de [[Wenceslao Roces]], senador del [[Partido Comunista de España|PCE]] por [[Circunscripción electoral de Asturias|Asturias]], que había dimitido por motivos de salud en noviembre.<ref>{{Cita web|url=https://www.boe.es/buscar/doc.php?id=BOE-A-1978-6992|título=BOE-A-1978-6992 Real Decreto 425/1978, de 11 de marzo, por el que se convocan elecciones parciales para cubrir un escaño de Senador, en representación de la provincia de Oviedo.|fechaacceso=2024-04-20|sitioweb=www.boe.es}}</ref><ref>{{Cita web|url=https://www.boe.es/buscar/doc.php?id=BOE-A-1978-7838|título=BOE-A-1978-7838 Real Decreto 547/1978, de 25 de marzo, por el que se dictan normas complementarias para las elecciones parciales para cubrir un escaño de Senador en representación de las provincias de Alicante y Oviedo.|fechaacceso=2024-04-20|sitioweb=www.boe.es}}</ref> Resultaron vencedores los dos candidatos socialistas.<ref>{{Cita web|url=https://www.historiaelectoral.com/e1977s.html|título=Elecciones al Senado 1977|fechaacceso=2024-04-20|sitioweb=www.historiaelectoral.com}}</ref><ref>{{Cita noticia|título=El PSOE ganó las elecciones al Senado en Alicante y Asturias|url=https://elpais.com/diario/1978/05/18/portada/264290404_850215.html|periódico=El País|fecha=1978-05-18|fechaacceso=2024-04-20|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref>
+
+Se organizaron de acuerdo al régimen electoral preconstitucional y han sido las últimas elecciones parciales que se han convocado, pues la [[Legislación electoral española|ley electoral actual]] no las contempla al ser un sistema de listas cerradas.
+
+== Véase también ==
+* [[Anexo:Elecciones en España]]
+* [[Transición española]]
+* [[Ley para la Reforma Política]]
+* [[Legislatura Constituyente de España]]
+* [[Consejo de Ministros de España (Legislatura Constituyente)]]
+
+== Notas ==
+{{Listaref|group="nota"}}
+
+== Referencias ==
+=== Pie de página ===
+{{listaref|3}}
+
+=== Bibliografía ===
+*{{cita libro |apellido=Juliá |nombre=Santos |apellido2= |nombre2= |enlaceautor=Santos Juliá |título=Un siglo de España. Política y sociedad |url=https://archive.org/details/unsiglodeespanap0000juli|fechaacceso= |idioma= |otros= |edición= |año=1999 |editor= |editorial=Marcial Pons |ubicación=Madrid |isbn=84-9537903-1 |capítulo= |páginas= |cita= }}
+* {{cita libro|apellido=Martínez |nombre=Jesús|título=Historia de España. Siglo XX (1939-1996)|url=https://archive.org/details/historiadeespana0000unse_t8h9 |año=1998|editorial=Cátedra|ubicación=Madrid|isbn=9788437617039}}
+* {{cita libro|apellidos=Preston|nombre=Paul|título=Juan Carlos, el rey de un pueblo (volumen II)|año=2003|editorial=ABC, S.L.|enlaceautor=Paul Preston|isbn=84-413-2063-2|páginas=362-415|ubicación=Hospitalet}}
+*{{cita libro |apellido=Ruiz |nombre=David |apellido2= |nombre2= |enlaceautor= |título=La España democrática (1975-2000). Política y sociedad |url= |fechaacceso= |idioma= |otros= |edición= |año=2002 |editor= |editorial=Síntesis|ubicación=Madrid |isbn=84-9756-015-9 |capítulo= |páginas= |cita=}}
+*{{cita libro |apellido=Tusell |nombre=Javier |apellido2= |nombre2= |enlaceautor=Javier Tusell |título=La transición española. La recuperación de las libertades |url= |fechaacceso= |idioma= |otros= |edición= |año=1997 |editor= |editorial=Historia 16-Temas de Hoy|ubicación=Madrid |isbn=84-7679-327-8 |capítulo= |páginas= |cita=}}
+
+== Enlaces externos ==
+{{Commonscat|Spanish general election, 1977}}
+* [http://www.infoelectoral.mir.es/min/busquedaAvanzadaAction.html?codTipoEleccion=2&vuelta=1&isHome=1&codPeriodo=197706 Datos completos del Ministerio del Interior]
+* [http://www.elmundo.es/especiales/2007/06/espana/30aniversario_democracia/index.html 15-J: 30 años de democracia en España]
+* [https://web.archive.org/web/20111119034146/http://www.cincodias.com/comunes/2007/primeras_elecciones_democraticas/index.html Trigésimo aniversario de las primeras elecciones generales al Congreso de los Diputados]
+* [http://www.historiaelectoral.com/e1977.html Datos de las Elecciones generales de España de 1977 para el Congreso]
+* [http://www.historiaelectoral.com/e1977s.html Datos de las Elecciones generales de España de 1977 para el Senado]
+
+{{Control de autoridades}}
+[[Categoría:Elecciones generales en España durante el reinado de Juan Carlos I|1977]]
+[[Categoría:Transición española]]
+[[Categoría:España en 1977]]
+[[Categoría:Elecciones en Europa de 1977|España]]
+[[Categoría:Constitución española de 1978]]

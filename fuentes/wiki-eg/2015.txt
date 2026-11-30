@@ -1,0 +1,3360 @@
+{{Ficha de elección 
+| país                    = España
+| fecha_elección          = Domingo 20 de diciembre de 2015
+| nombre_elección         = Elecciones generales de 2015
+| ancho                   = 53
+| elección_anterior       = Elecciones generales de España de 2011
+| fecha_anterior          = 2011
+| variante                =
+| siguiente_elección      = Elecciones generales de España de 2016
+| siguiente_fecha         = 2016
+| tipo                    = [[Elecciones generales de España|Elecciones generales]]<br>{{Desplegable|1=* [[Escrutinio proporcional plurinominal]] mediante [[sistema d'Hondt]] con [[listas cerradas]] al [[Congreso de los Diputados]]{{refn|group="lower-alpha"|En las circunscripciones de Ceuta y Melilla, distritos uninominales, el escrutinio es en la práctica [[Escrutinio mayoritario uninominal|mayoritario]]}}
+* [[Escrutinio mayoritario plurinominal parcial]] con [[listas abiertas]] al [[Senado de España|Senado]]}}
+| escaños_para_elecciones = 350
+| endisputa               = <small>{{Nowrap|[[Cortes Generales]] para la [[XI legislatura de España|{{versalita|xi}} legislatura]]}}</small>
+| endisputa2              = 350 [[Congreso de los Diputados (España)|diputados]]{{refn|group=lower-alpha|Que a su vez eligen al [[Presidente del Gobierno de España|presidente del Gobierno]].{{refn|El presidente del Gobierno es elegido por el Congreso de los Diputados, de acuerdo a lo establecido en la Constitución:
+{{Cita|Artículo 99.
+# Después de cada renovación del Congreso de los Diputados, y en los demás supuestos constitucionales en que así proceda, el Rey, previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria, y a través del Presidente del Congreso, propondrá un candidato a la Presidencia del Gobierno.
+# El candidato propuesto conforme a lo previsto en el apartado anterior expondrá ante el Congreso de los Diputados el programa político del Gobierno que pretenda formar y solicitará la confianza de la Cámara.
+# Si el Congreso de los Diputados, por el voto de la mayoría absoluta de sus miembros, otorgare su confianza a dicho candidato, el Rey le nombrará Presidente. De no alcanzarse dicha mayoría, se someterá la misma propuesta a nueva votación cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviere la mayoría simple.
+# Si efectuadas las citadas votaciones no se otorgase la confianza para la investidura, se tramitarán sucesivas propuestas en la forma prevista en los apartados anteriores.
+# Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura, ningún candidato hubiere obtenido la confianza del Congreso, el Rey disolverá ambas Cámaras y convocará nuevas elecciones con el refrendo del Presidente del Congreso.
+Artículo 100.
+# Los demás miembros del Gobierno serán nombrados y separados por el Rey, a propuesta de su Presidente.|[[Constitución española de 1978]].<ref name="constitución" />}}|group="nota"}}}}<br>208 [[Senado de España|senadores]]{{refn|group=lower-alpha|Sobre un total de 266.}}
+| total_candidatos        = <Li> 4353 al Congreso<br><Li> 1543 al Senado<ref name="Cifras">{{Cita web |url=http://noticias.lainformacion.com/elecciones-generales-2015/36-5-millones-de-electores-210-000-urnas-las-elecciones-en-cifras_WnDiX1eYO06XVhEfGM2G47/ |título=36,5 millones de electores, 210.000 urnas... Las elecciones en cifras |obra=La información |fecha=19 de diciembre de 2015 |fechaacceso=19 de diciembre de 2015 |fechaarchivo=20 de diciembre de 2015 |urlarchivo=https://web.archive.org/web/20151220223040/http://noticias.lainformacion.com/elecciones-generales-2015/36-5-millones-de-electores-210-000-urnas-las-elecciones-en-cifras_WnDiX1eYO06XVhEfGM2G47/ |deadurl=yes }}</ref>
+| habitantes              = 46771341
+| registrados             = 36511848
+| votantes                = Congreso: 25438532<br>Senado: 24921656
+| participación           = 69.67
+| participación_ant       = 68.94
+| válidos                 = Congreso: 25211313<br>Senado: 24119913
+| blancos                 = Congreso: 188132 ({{esd|0,75|%}})<br>Senado: 979371 ({{esd|4,06|%}})
+| nulos                   = Congreso: 227219 ({{esd|0,89|%}})<br>Senado: 801743 ({{esd|3,22|%}})
+
+<!-- PP, PP-UPN, PP-PAR, PP-FAC y PP-AMF -->
+|color1              = #1E90FF
+|imagen1             = Imagen:People's Party (Spain) Logo 2015.svg
+|partido1            = [[Partido Popular|PP]]
+|partido1_coalición1 = [[Partido Popular]]
+|partido2_coalición1 = [[Unión del Pueblo Navarro]]{{Refn|1=En [[Circunscripción electoral de Navarra|Navarra]], el PP y la UPN concurrieron en coalición.<ref name="coaliciones 2" />|group="nota"}}
+|partido3_coalición1 = [[Partido Aragonés]]{{Refn|1=En [[Circunscripción electoral de Zaragoza|Zaragoza]], [[Circunscripción electoral de Huesca|Huesca]] y [[Circunscripción electoral de Teruel|Teruel]] el PP y el PAR concurrieron en la coalición ''Partido Popular en coalición con el Partido Aragonés''.<ref name="coaliciones" />|group="nota"}}
+|partido4_coalición1 = [[Foro Asturias]]{{Refn|1=En [[Circunscripción electoral de Asturias|Asturias]], el PP y el FAC concurrieron en coalición.<ref name="coaliciones 2" />|group="nota"}}
+|partido5_coalición1 = [[Asamblea Municipal de Fuerteventura]]{{Refn|1=En Canarias, el PP y la Asamblea Municipal de Fuerteventura concurrieron en coalición.<ref name="coaliciones 2">{{Cita web |url=http://www.elmundo.es/espana/2015/11/06/563bd080268e3ead1b8b4617.html |título=Rajoy reagrupa a la derecha por los votos |obra=El Mundo |fecha=6 de noviembre de 2015 |fechaacceso=21 de diciembre de 2015}}</ref>|group="nota"}}
+|diputados1          = 123
+|senadores1          = 124
+|porcentaje1         = 28.71
+|votos1              = 7236965
+|diputados1_ant      = 186
+|senadores1_ant      = 136
+|votos1_ant          = 10866566
+|porcentaje1_ant = 44.63
+
+<!-- PSOE (incluyendo PSC-PSOE) y PSOE-NCa -->
+|color2              = #ff0000
+|imagen2             = Imagen:PSOE (variante de imagen de marca, 2015).svg
+|partido2            = [[Partido Socialista Obrero Español|PSOE]]
+|partido1_coalición2 = [[Partido Socialista Obrero Español]]
+|partido2_coalición2 = [[Partido de los Socialistas de Cataluña]]{{Refn|1=En Cataluña se presenta como [[Partido de los Socialistas de Cataluña]] (PSC-PSOE).<ref name="boe">{{Cita publicación |url=http://www.boe.es/boe/dias/2015/11/24/pdfs/BOE-A-2015-12734.pdf |título=Candidaturas proclamadas para las elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 977/2015, de 26 de octubre |publicación=Boletín Oficial del Estado |número=281, de 24 de noviembre de 2015 |fecha=24 de noviembre de 2015 |autor={{versalita|Juntas Electorales Provinciales}} |id=BOE-A-2015-12734 |páginas=110592-110916 |issn=0212-033X}}</ref>|group="nota"}}
+|partido3_coalición2 = [[Nueva Canarias]]{{Refn|1=En Canarias, el PSOE y NCa concurrieron en la coalición ''Partido Socialista Obrero Español - Nueva Canarias''.<ref name="coaliciones">{{Cita web |url=http://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?packedargs=idacuerdoinstruccion=35480&idsesion=861&template=Doctrina%252FJEC_Detalle |título=Acuerdo 461/2015 del expediente 281/218: Constitución de coaliciones electorales para concurrir a las elecciones generales de 20 de diciembre de 2015 |editorial=[[Junta Electoral Central]] |fecha=11 de noviembre de 2015 |fechaacceso=6 de diciembre de 2015}}</ref>|group="nota"}}
+|partido4_coalición2 = [[Socialistas Independientes de Extremadura]]{{Refn|1=En Extremadura, el PSOE y SIEX alcanzaron un acuerdo electoral.<ref>{{Cita web |url=http://www.eldiario.es/eldiarioex/politica/Patricia-Sierra-PSOE-Badajoz-Caceres_0_434657480.html |obra=El Diario |fecha=25 de septiembre de 2015 |fechaacceso=21 de diciembre de 2015 |título=Patricia Sierra encabeza la lista del PSOE de Badajoz al Congreso y Pilar Lucio la de Cáceres}}</ref>|group="nota"}}
+|diputados2          = 90
+|senadores2          = 47
+|porcentaje2         = 22.00
+|votos2              = 5545315
+|diputados2_ant      = 110 
+|senadores2_ant      = 48
+|votos2_ant          = 7003511
+|porcentaje2_ant     = 28.76
+
+<!-- Podemos (coalición de Podemos y Equo) -->
+|color3              = #6E0A78
+|imagen3             = Imagen:Podemos (logo círculos).svg
+|partido3            = [[Podemos (partido político)|Podemos]]{{Refn|1=Podemos presentó candidaturas en todas las circunscripciones exceptuando las de Cataluña, Valencia y Galicia, donde concurrió en coalición con otras fuerzas (En Comú Podem, Podemos-Compromís y Podemos-En Marea-ANOVA-EU respectivamente). La suma de resultados fue: Podemos (42), En Comú Podem (12), Podemos-Compromís (9) y En Marea (6)|group="nota"}}
+|diputados3          = 69
+|senadores3          = 9
+|porcentaje3         = 20.66
+|votos3              = 5189333
+
+<!-- C's -->
+|color4              = #EB6109
+|imagen4             = Imagen:Ciudadanos (logotipo en las papeletas electorales).png
+|partido4            = [[Ciudadanos-Partido de la Ciudadanía|C's]]
+|diputados4          = 40
+|senadores4          = 0
+|porcentaje4         = 13.94
+|votos4              = 3500446
+
+<!-- IU-UPeC -->
+|color5              = FireBrick
+|imagen5             = Imagen:IU-UP.svg
+|partido5            = [[Unidad Popular (España)|IU-UP: UPeC]]
+|partido1_coalición5 = [[Izquierda Unida (España)|Izquierda Unida]]
+|partido2_coalición5 = [[Ahora en Común|Unidad Popular en Común]]
+|partido3_coalición5 = [[Chunta Aragonesista]]
+|partido4_coalición5 = [[Izquierda Asturiana]]
+|partido5_coalición5 = [[Batzarre]]
+|partido6_coalición5 = [[Construyendo la Izquierda-Alternativa Socialista]]
+|partido7_coalición5 = [[Segoviemos]]
+|partido8_coalición5 = [[Izquierda Castellana|IzCa]]
+|porcentaje5         = 3.69
+|diputados5          = 2
+|senadores5          = 0
+|votos5              = 926783
+|diputados5_ant      = 11
+|votos5_ant          = 1686040
+
+<!-- Resto de candidaturas -->
+|color10              = Gray
+|imagen10             = Imagen:HSSamarbete.svg
+|partido10            = Otras candidaturas
+|porcentaje10         = 15.31
+|votos10              = 3671126
+|diputados10          = 14
+|senadores10          = 28
+
+| mapa                    = Archivo:2015 Spanish general election map.svg
+| mapa_título             = Partido más votado por provincia
+| mapa_tamaño             = 315px
+
+| mapa2                   = Archivo:2015 Spanish election - AC results.svg
+| mapa2_título            = Partido más votado por comunidad autónoma
+| mapa2_tamaño            = 310px
+|cargo = [[Archivo:Escudo de España (mazonado).svg|link=Presidente del Gobierno de España|40px]]<br>[[Presidente del Gobierno de España|Presidente del Gobierno]]
+| predecesor              = [[Mariano Rajoy]]
+| partido_predecesor      = [[Archivo:People's Party (Spain) Logo 2015.svg|20px|link=Partido Popular]]
+| extra_encabezado        = Notas
+| extra_contenido         = {{listaref|group=lower-alpha}}
+| sucesor                 = ''Ninguno''{{refn|El Congreso de los Diputados no otorgó la confianza a ningún presidenciable, por lo que dos meses después de la primera votación de investidura, las Cortes quedaron disueltas automáticamente y se convocaron nuevas elecciones.|group="lower-alpha"}}
+| partido_sucesor         =
+| diagrama                = Archivo:Spanish Congress of Deputies election, 2015 result.svg
+| diagrama_título         = Distribución de escaños en el Congreso de los Diputados
+| diagrama_tamaño         = 250px
+| leyenda1                = {{columnas}}{{leyenda|{{Color político|PP}}|color2=white|texto2=123|[[Partido Popular|PP]]}}{{leyenda|{{Color político|PSOE}}|color2=white|texto2=89|[[Partido Socialista Obrero Español|PSOE]]}}{{leyenda|{{Color político|Podemos}}|color2=white|texto2=42|[[Podemos]]}}{{leyenda|{{Color político|Ciudadanos}}|color2=white|texto2=40|[[Ciudadanos (España)|C's]]}}{{leyenda|{{Color político|En Comú Podem2015}}|color2=white|texto2=12|[[En Comú Podem|ECP]]}}{{leyenda|{{Color político|Compromís}}|color2=white|texto2=9|[[Compromís-Podemos-És el moment|ÉeM]]}}{{leyenda|{{Color político|ERC}}|color2=black|texto2=9|[[Esquerra Republicana de Catalunya-Catalunya Sí|ERC-CatSí]]}}{{nueva columna}}{{leyenda|{{Color político|CiU}}|color2=white|texto2=8|[[Democràcia i Llibertat|DiL]]}}{{leyenda|{{Color político|En Marea}}|color2=white|texto2=6|[[En Marea|EM]]}}{{leyenda|{{Color político|PNV}}|color2=white|texto2=6|[[Partido Nacionalista Vasco|EAJ-PNV]]}}{{leyenda|{{Color político|Unidad Popular en Común}}|color2=white|texto2=2|[[Unidad Popular (España)|IU-UPeC]]}}{{leyenda|{{Color político|EH Bildu}}|color2=black|texto2=2|[[Euskal Herria Bildu|EH Bildu]]}}{{leyenda|{{Color político|Coalición Canaria}}|color2=black|texto2=1|[[Coalición Canaria|CCa]]-[[Partido Nacionalista Canario|PNC]]}}{{leyenda|{{Color político|Nueva Canarias}}|color2=black|texto2=1|[[Nueva Canarias|NC]]}}{{fin columnas}}
+| diagrama2               = Archivo:Elecciones al Senado de España (2015).svg
+| diagrama2_título        = Distribución de escaños electos en el Senado
+| diagrama2_tamaño        = 250px
+| leyenda1_2              = {{columnas}}{{leyenda|{{Color político|PP}}|color2=white|texto2=124|[[Partido Popular|PP]]}}{{leyenda|{{Color político|PSOE}}|color2=white|texto2=47|[[Partido Socialista Obrero Español|PSOE]]}}{{leyenda|{{Color político|Podemos}}|color2=white|texto2=9|[[Podemos]]}}{{leyenda|{{Color político|ERC}}|color2=black|texto2=6|[[Esquerra Republicana de Catalunya-Catalunya Sí|ERC-CatSí]]}}{{leyenda|{{Color político|CiU}}|color2=white|texto2=6|[[Democràcia i Llibertat|DiL]]}}{{leyenda|{{Color político|PNV}}|color2=white|texto2=6|[[Partido Nacionalista Vasco|EAJ-PNV]]}}{{nueva columna}}{{leyenda|{{Color político|En Comú Podem2015}}|color2=white|texto2=4|[[En Comú Podem|ECP]]}}{{leyenda|{{Color político|En Marea}}|color2=white|texto2=2|[[En Marea|EM]]}}{{leyenda|{{Color político|Compromís}}|color2=white|texto2=1|[[Compromís-Podemos-És el moment|ÉeM]]}}{{leyenda|{{Color político|EH Bildu}}|color2=black|texto2=1|[[Cambio-Aldaketa|C-A]]}}{{leyenda|{{Color político|Coalición Canaria}}|color2=black|texto2=1|[[Coalición Canaria|CCa]]-[[Partido Nacionalista Canario|PNC]]}}{{leyenda|{{Color político|Agrupación Socialista Gomera}}|color2=white|texto2=1|[[Agrupación Socialista Gomera|ASG]]}}{{fin columnas}}
+|líder1=[[Mariano Rajoy]]|líder2=[[Pedro Sánchez]]|líder3=[[Pablo Iglesias Turrión|Pablo Iglesias]]|líder4=[[Albert Rivera]]|líder5=[[Alberto Garzón]]}}
+
+El domingo 20 de diciembre de 2015 se celebraron '''[[Elecciones generales de España|elecciones generales]] en [[España]]'''.<ref name="politica.elpais_1">{{Cita web |url=http://politica.elpais.com/politica/2015/10/01/actualidad/1443726596_360140.html |título=Rajoy anuncia que las elecciones generales serán el 20 de diciembre |autor=El País |fecha=1 de octubre de 2015|fechaacceso=1 de octubre de 2015}}</ref> Fueron las decimosegundas desde la [[Transición española|transición a la democracia]] y las primeras con [[Felipe VI de España|Felipe VI]] como [[Rey de España|rey]]. 
+
+Hasta la fecha, estas han sido las únicas elecciones democráticas de la historia de España que se han celebrado en la última fecha posible permitida por la ley.
+
+Los 36&nbsp;510&nbsp;952 [[Electorado|ciudadanos con derecho al voto]], 34&nbsp;635&nbsp;680 residentes en el país y 1&nbsp;875&nbsp;272 en el extranjero,<ref name="Cifras" /> fueron llamados a decidir la renovación de 558 de los 616 [[Escaño (elecciones)|escaños]] que conforman las [[Cortes Generales]]: los 350 del [[Congreso de los Diputados]] y los 208 de elección directa del [[Senado de España|Senado]]. Tras estas elecciones comenzó la [[XI legislatura de España|{{versalita|xi}} legislatura]] de las Cortes Generales.
+
+Fueron convocadas por el rey, a propuesta del [[Presidente del Gobierno de España|presidente del Gobierno]], [[Mariano Rajoy]], y previa deliberación del [[Consejo de Ministros de España|Consejo de Ministros]], mediante la expedición del [[real decreto]] de disolución de las Cortes Generales y convocatoria de elecciones,<ref>{{Cita web |url=http://politica.elpais.com/politica/2015/10/26/actualidad/1445852162_083311.html |título=Rajoy se niega a hablar de pactos y lanza un aviso a los planes de Mas |obra=El País |fecha=26 de octubre de 2015 |fechaacceso=26 de octubre de 2015 |autor={{versalita|Casqueiro}}, Javier}}</ref><ref>{{Cita web |url=http://www.elmundo.es/espana/2015/10/26/562df52de2704e4b3f8b4571.html |título=Rajoy alerta a los españoles: 'Sería muy duro y muy triste dar marcha atrás' |obra=El Mundo |fecha=26 de octubre de 2015 |fechaacceso=26 de octubre de 2015}}</ref> que entró en vigor un día después mediante su publicación en el ''[[Boletín Oficial del Estado]]'', en cumplimiento del artículo 115 de la [[Constitución española de 1978|Constitución]]{{refn|Artículo 115 de la Constitución: {{Cita|El Presidente del Gobierno, previa deliberación del Consejo de Ministros, y bajo su exclusiva responsabilidad, podrá proponer la disolución del Congreso, del Senado o de las Cortes Generales, que será decretada por el Rey. El decreto de disolución fijará la fecha de las elecciones.<br>La propuesta de disolución no podrá presentarse cuando esté en trámite una moción de censura.<br>No procederá nueva disolución antes de que transcurra un año desde la anterior, salvo lo dispuesto en el artículo 99, apartado 5.|Constitución española.<ref name="constitución" />}}|group="nota"}} y del artículo 42, apartado primero, de la [[Legislación electoral española|Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General]].{{refn|Artículo 42, apartado primero, de la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General:
+{{Cita|1. En los supuestos de elecciones a Cortes Generales o de Asambleas Legislativas de las Comunidades Autónomas en las que el Presidente del Gobierno o los respectivos Presidentes de los Ejecutivos autonónomicos hagan uso de su facultad de disolución anticipada expresamente prevista en el ordenamiento jurídico, los decretos de convocatoria se publican, al día siguiente de su expedición, en el «Boletín Oficial del Estado» o, en su caso, en el «Boletín Oficial» de la Comunidad Autónoma correspondiente. Entran en vigor el mismo día de su publicación. Los decretos de convocatoria señalan la fecha de las elecciones que habrán de celebrarse el día quincuagésimo cuarto posterior a la convocatoria.|Ley Orgánica 5/1985.<ref name="LOREG" />}}|group="nota"}}<ref name="Real Decreto">{{Cita publicación |url=http://boe.es/boe/dias/2015/10/27/pdfs/BOE-A-2015-11505.pdf |título=Real Decreto 977/2015, de 26 de octubre, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones |publicación=Boletín Oficial del Estado |número=257, de 27 de octubre de 2015 |fecha=27 de octubre de 2015 |autor={{versalita|Jefatura del Estado}} |id=BOE-A-2015-11505 |páginas=100784-100786 |issn=0212-033X}}</ref>
+
+Ese mismo día se celebraron elecciones locales parciales en 30 [[Municipio de España|municipios]] y en 113 [[Entidad de ámbito territorial inferior al municipio|entidades de ámbito territorial inferior al municipio]] que tras las [[Elecciones municipales de España de 2015|elecciones del 24 de mayo]] tuvieron que ser repetidas por la falta de candidatos.<ref>{{Cita publicación |url=http://www.boe.es/boe/dias/2015/10/27/pdfs/BOE-A-2015-11508.pdf |título=Real Decreto 953/2015, de 26 de octubre, por el que se convocan elecciones locales parciales |publicación=Boletín Oficial del Estado |número=257, de 27 de octubre de 2015 |fecha=27 de octubre de 2015 |autor={{versalita|Ministerio de la Presidencia}} |id=BOE-A-2015-11508 |páginas=100849-100854 |issn=0212-033X}}</ref>
+
+La candidatura más votada fue la del [[Partido Popular]] (PP), liderado por el presidente [[Mariano Rajoy]], que obtuvo en el [[Congreso de los Diputados]] una [[mayoría simple]] de 123 escaños (63 menos que en 2011) y un {{esd|28,71|%}} de los sufragios.<ref>{{Cita noticia |url=http://politica.elpais.com/politica/2015/12/20/actualidad/1450627692_212116.html |título=Gana el PP, sin votos para gobernar |obra=El País |fecha=20 de diciembre de 2015 |fechaacceso=24 de diciembre de 2015 |autor={{versalita|Garea}}, Fernando}}</ref> 
+
+El segundo partido más votado fue el [[Partido Socialista Obrero Español]] (PSOE), liderado por [[Pedro Sánchez]], que obtuvo el {{esd|22,00|%}} de los votos, lo que se tradujo en 90 escaños (20 menos que en los anteriores comicios, su peor resultado en la actual democracia<ref>{{Cita noticia |url=http://www.antena3.com/especiales/noticias/elecciones-generales/2015/noticias/psoe-firma-peor-resultado-historia-queda-debajo-100-diputados_2015122000171.html |título=El PSOE firma su peor resultado desde la Transición y se queda por debajo de los 100 diputados |obra=Antena 3 Noticias |fecha=21 de diciembre de 2015 |fechaacceso=24 de diciembre de 2015 |autor={{versalita|Vázquez}}, M. |urlarchivo=https://web.archive.org/web/20151223104657/http://www.antena3.com/especiales/noticias/elecciones-generales/2015/noticias/psoe-firma-peor-resultado-historia-queda-debajo-100-diputados_2015122000171.html |fechaarchivo=23 de diciembre de 2015}}</ref>), si bien uno de ellos fue a parar a [[Nueva Canarias-Bloque Canarista|Nueva Canarias]], con el que se presentaba en coalición.<ref>{{Cita web|url=https://www.abc.es/espana/canarias/abci-psoe-tiene-89-diputados-y-no-90-como-esta-contando-desde-domingo-201512221859_noticia.html|título=Por qué el PSOE tiene 89 diputados y no 90 como se está contando desde el domingo|fechaacceso=2026-04-25|apellido=C|nombre=R.|fecha=2015-12-22|sitioweb=Diario ABC|idioma=es}}</ref> 
+
+[[Podemos]], partido liderado por [[Pablo Iglesias Turrión|Pablo Iglesias]], se presentó por primera vez a unas generales y obtuvo 42 diputados (un {{esd|12,69|%}} de los votos),<ref name=":0">{{Cita noticia |url=http://politica.elpais.com/politica/2015/12/20/actualidad/1450595514_074863.html |título=El escrutinio apunta a una Cámara con acuerdos muy complicados |obra=El País |fecha=21 de diciembre de 2015 |fechaacceso=24 de diciembre de 2015 |autor={{versalita|El País}}}}</ref> que, sumado a las [[Coalición electoral|coaliciones electorales]] autonómicas [[En Comú Podem]] (12 parlamentarios, {{esd|3,69|%}} de los votos), [[Compromís-Podemos-És el moment]] (9, {{esd|2,67|%}}) y [[En Marea]] (6, {{esd|1,63|%}}), todas ellas vinculadas a Podemos y otras formaciones de izquierda,<ref>{{Cita noticia |url=http://www.elmundo.es/espana/2015/12/22/5677df30e2704e5c158b460e.html |título=Las cuatro caras de Podemos en el Congreso |obra=El Mundo |fecha=22 de diciembre de 2015 |fechaacceso=24 de diciembre de 2015 |autor={{versalita|Carvajal}}, Álvaro}}</ref> dieron un total de 69 diputados y el {{esd|20,68|%}} de los votos.<ref>{{Cita noticia |título=Podemos celebra con euforia sus 69 diputados |url=http://www.abc.es/espana/abci-podemos-celebra-euforia-diputados-4669698984001-20151221085000_video.html |obra=ABC |fechaacceso=28 de diciembre de 2015 |fecha=21 de diciembre de 2015}}</ref> El otro partido emergente, [[Ciudadanos-Partido de la Ciudadanía]] (Cs), liderado por [[Albert Rivera]], obtuvo 40 diputados (un {{esd|13,94|%}} de los votos).<ref name=":0" /> 
+
+El resto del arco parlamentario quedó configurado por [[Esquerra Republicana de Catalunya-Catalunya Sí]] (9, {{esd|2,39|%}}), [[Democràcia i Llibertat]] (8, {{esd|2,25|%}}), el [[Partido Nacionalista Vasco]] (6, {{esd|1,20|%}}), [[Unidad Popular (España)|Unidad Popular: Izquierda Unida, Unidad Popular en Común]] (2, {{esd|3,68|%}}), [[Euskal Herria Bildu]] (2, {{esd|0,87|%}}) y [[Coalición Canaria]]-[[Partido Nacionalista Canario]] (1, {{esd|0,32|%}}).<ref>{{Cita web |url=http://resultadosgenerales2015.interior.es/congreso/#/ES201512-CON-ES/ES |título=Congreso. Total estatal |fechaacceso=24 de diciembre de 2015 |editorial=Ministerio del Interior |urlarchivo=https://web.archive.org/web/20151220210605/http://resultadosgenerales2015.interior.es/congreso/#/ES201512-CON-ES/ES |fechaarchivo=20 de diciembre de 2015 }}</ref> Por otra parte, [[Unión Progreso y Democracia]], [[Unión Democrática de Cataluña]], el [[Bloque Nacionalista Galego]] —que se presentaba en la candidatura Nós— y la coalición [[Geroa Bai]], que tuvieron representación en la {{versalita|x}} legislatura, no obtuvieron ningún escaño.<ref>{{Cita noticia |url=http://www.larazon.es/elecciones-generales-2015/upyd-unio-bng-y-geroa-bai-pierden-su-sitio-en-el-congreso-EH11525414#.Ttt1CDp3Qro19yC |título=UPyD, Unió, BNG y Geroa Bai pierden su sitio en el Congreso |obra=La Razón |fecha=20 de diciembre de 2015 |fechaacceso=24 de diciembre de 2015 |autor={{versalita|Montalbán}}, E.}}</ref>
+
+En el [[Senado de España|Senado]], el Partido Popular mantuvo la [[mayoría absoluta]], con 124 escaños de los 208 de designación libre en juego, aunque perdió 12. El Partido Socialista Obrero Español perdió uno, obteniendo 47, seguido de Podemos (9), Esquerra Republicana de Catalunya-Catalunya Sí (6, seis más que en 2011), Democràcia i Llibertat (6), el Partido Nacionalista Vasco (6), En Comú Podem (4), En Marea (2) y Compromís-Podemos-És el moment, [[Cambio-Aldaketa]], Coalición Canaria-Partido Nacionalista Canario y la [[Agrupación Socialista Gomera]] (todos ellos con un representante).<ref>{{Cita web |url=http://politica.elpais.com/politica/2015/12/20/actualidad/1450626559_784922.html |título=El PP mantiene la mayoría en el Senado, pero pierde 12 escaños |obra=El País |fecha=21 de diciembre de 2015 |fechaacceso=24 de diciembre de 2015 |autor={{versalita|Alberola}}, Miquel}}</ref>
+
+== Antecedentes ==
+{{AP|X legislatura de España}}
+=== Elecciones generales del 2011 ===
+{{AP|Elecciones generales de España de 2011}}
+<!--
+[[Archivo:Congreso de los Diputados de la X Legislatura de España.png|thumb|300px|Resultado de las [[Elecciones generales de España de 2011|elecciones de 2011]]:<br>
+{{columnas}}{{leyenda|{{Color político|IU}}|color2=white|texto2=11|[[La Izquierda Plural|IU-LV]]}}{{leyenda|{{Color político|Amaiur}}|color2=white|texto2=7|[[Amaiur]]}}{{leyenda|{{Color político|Geroa Bai}}|color2=black|texto2=1|[[Geroa Bai|GB]]}}{{nueva columna}}{{leyenda|{{Color político|PSOE}}|color2=white|texto2=110|[[Partido Socialista Obrero Español|PSOE]]}}{{leyenda|{{Color político|ERC}}|color2=black|texto2=3|[[Esquerra Republicana de Catalunya|ERC]]}}{{leyenda|{{Color político|BNG}}|color2=black|texto2=2|[[Bloque Nacionalista Galego|BNG]]}}{{leyenda|{{Color político|Compromís}}|color2=white|texto2=1|[[Coalició Compromís|C]]-[[Equo|Q]]}}{{nueva columna}}{{leyenda|{{Color político|CiU}}|color2=white|texto2=16|[[Convergència i Unió|CiU]]}}{{leyenda|{{Color político|UPyD}}|color2=white|texto2=5|[[Unión Progreso y Democracia|UPyD]]}}{{leyenda|{{Color político|Coalición Canaria}}|color2=black|texto2=1|[[Coalición Canaria|CC]]}}{{leyenda|{{Color político|Nueva Canarias}}|color2=black|texto2=1|[[Nueva Canarias|NC]]}}{{nueva columna}}{{leyenda|{{Color político|PP}}|color2=white|texto2=186|[[Partido Popular|PP]]}}{{leyenda|{{Color político|PNV}}|color2=white|texto2=5|[[Partido Nacionalista Vasco|PNV]]}} {{leyenda|{{Color político|FAC}}|color2=white|texto2=1|[[Foro de Ciudadanos|FAC]]}} {{final columnas}}]]
+El vencedor de las elecciones fue el [[Partido Popular]] (PP), presidido y liderado por [[Mariano Rajoy Brey]], que obtuvo en el [[Congreso de los Diputados de España|Congreso de los Diputados]] una considerable [[mayoría absoluta]] con 186 escaños (32 más que en 2008) y un {{esd|44,63|%}} de los votos frente al [[Partido Socialista Obrero Español]] (PSOE) que obtuvo 110 escaños (59 menos que 2008, su peor resultado desde la restauración de la democracia<ref>{{Cita web |url=http://www.lavanguardia.com/politica/20111120/54238368737/rubalcaba-asume-la-derrota-y-desea-suerte-a-rajoy.html |título=Rubalcaba asume la derrota y pide un congreso ordinario del PSOE |fechaacceso=29 de noviembre de 2011 |fecha=20 de noviembre de 2011 |editorial=La Vanguardia }}</ref>) y un {{esd|28,76|%}} de los votos. [[Izquierda Unida]] (IU) recuperó el grupo parlamentario obteniendo 11 representantes (nueve más que en 2008) con un {{esd|6,92|%}} de los votos. [[Unión Progreso y Democracia]] (UPyD) se convirtió en la cuarta fuerza en apoyo popular con un {{esd|4,70|%}} de los votos, que se tradujeron en cinco escaños. [[Convergencia i Unió]] (CiU) aumentó en seis sus escaños obteniendo 16. Por otra parte el [[Partido Nacionalista Vasco]] perdió un escaño obteniendo cinco. [[Esquerra Republicana de Catalunya]] (ERC), con tres diputados, [[Coalición Canaria]] (CC), con dos, y el [[Bloque Nacionalista Galego]] (BNG), también con dos, conservaron su representación. Entre las fuerzas no representadas anteriormente que entraron en el Congreso figuraron la coalición [[Amaiur]], que con siete representantes se convirtió en la sexta fuerza en votos y la quinta en escaños, y [[Coalició Compromís]]-[[Equo]],<ref>http://ccaa.elpais.com/ccaa/2013/12/23/valencia/1387816629_048093.html</ref> [[Foro de Ciudadanos]] (FAC) y [[Geroa Bai]], con un representante cada uno.<ref>{{Cita web |url=http://www.rtve.es/noticias/20111120/rotunda-mayoria-absoluta-del-pp-debacle-del-psoe/476868.shtml |título=Rajoy logra para el PP una mayoría histórica con 186 diputados y el PSOE se hunde con 110 |fechaacceso=24 de noviembre de 2011 |autor=Ana Martín Plaza |fecha=20 de noviembre de 2011 |obra=RTVE |cita=Rajoy logra para el PP una mayoría histórica con 186 diputados y el PSOE se hunde con 110}}</ref> El nuevo [[Congreso de los Diputados de España|Congreso]] era uno de los más heterogéneos tras la aprobación de la constitución de 1978, descendiendo el [[bipartidismo]].
+
+En el [[Senado de España|Senado]] el PP obtuvo 136 senadores (35 más que en 2008), mientras que el PSOE obtuvo 48 asientos (40 menos que en 2008). También obtuvieron representación CiU con nueve senadores (cinco más), [[Entesa pel Progrés de Catalunya]] (coalición entre el [[Partit dels Socialistes de Catalunya|PSC]], [[Iniciativa per Catalunya Verds|ICV]] y [[Esquerra Unida i Alternativa|EUiA]]) con siete senadores, PNV con cuatro senadores (2 más), Amaiur con tres y Coalición Canaria con uno.<ref>{{Cita web |url=http://www.rtve.es/noticias/20111120/pp-consigue-dos-cada-tres-escanos-del-senado/476863.shtml |título=El PP consigue dos de cada tres escaños del Senado |fechaacceso=24 de noviembre de 2011 |autor=José Á. Carpio |fecha=20 de noviembre de 2011 |obra=RTVE}}</ref>
+-->
+=== Elección de la fecha ===
+El 14 de mayo de 2014, un artículo publicado por el diario ''[[ABC (periódico)|ABC]]'' aseguró que [[Mariano Rajoy|Rajoy]] barajaba la posibilidad de retrasar la convocatoria de las elecciones generales de 2015 a enero de 2016, basándose en una interpretación laxa de la [[Ley Orgánica del Régimen Electoral General]] y la [[Constitución española de 1978|Constitución]], que permitiría el aplazamiento de la convocatoria de elecciones generales hasta el 20 de febrero de 2016. La idea de Rajoy sería que, cuanto más tiempo pasase hasta el día de las elecciones, mejor valoraría la ciudadanía los resultados económicos que se obtendrían por esas fechas.<ref>{{Cita web |url=http://www.abc.es/espana/20140513/abci-rajoy-elecciones-201405121049.html |título=Rajoy estudia agotar el plazo legal para que las elecciones sean en 2016 |fechaacceso=9 de noviembre de 2014 |apellido=Alcaraz |nombre=Mayte |fecha=14 de mayo de 2014 |obra=ABC}}</ref>
+
+En varias declaraciones posteriores a la prensa, Rajoy aseguró que tenía intención de «agotar la legislatura», dudando entre los días 13 y 20 de diciembre de 2015, siendo esta última fecha la opción «más probable».<ref>{{Cita web |url=http://www.europapress.es/nacional/noticia-rajoy-reafirma-intencion-agotar-legislatura-no-hacer-cambios-gobierno-20140801141831.html |título=Rajoy reafirma su intención de agotar la legislatura y de no hacer cambios en el Gobierno |fechaacceso=10 de enero de 2015 |fecha=1 de agosto de 2014 |editorial=Europa Press}}</ref><ref>{{Cita web |url=http://politica.elpais.com/politica/2015/09/03/actualidad/1441263982_350921.html |título=Rajoy: "Lo más probable es que el 20 de diciembre haya elecciones" |autor=Javier Casqueiro |fecha=3 de septiembre de 2015|fechaacceso=4 de septiembre de 2015}}</ref>
+
+Finalmente el 1 de octubre, Rajoy confirmó que las elecciones se celebrarían el día 20 de diciembre,<ref name="politica.elpais_1"/> que convirtieron a la [[X legislatura de España|{{versalita|x}} legislatura]] en el periodo más largo sin elecciones generales de la actual democracia española —cuatro años y un mes—.<ref>{{Cita web |url=http://politica.elpais.com/politica/2015/10/01/actualidad/1443726925_551877.html |título=Rajoy fija el periodo más largo de la democracia sin elecciones generales |autor=El País |fecha=1 de octubre de 2015|fechaacceso=5 de diciembre de 2015}}</ref> El 27 de octubre se publicó en el ''Boletín Oficial del Estado'' el decreto de disolución de las Cortes y de convocatoria de elecciones para el 20 de diciembre de 2015.
+
+== Sistema electoral ==
+{{AP|Legislación electoral española}}
+La legislación que actualmente regula los procesos electorales en España consiste en las siguientes normas:
+* La [[Constitución española de 1978|Constitución]].<ref name="constitución">{{Cita publicación |url=http://www.boe.es/buscar/pdf/1978/BOE-A-1978-31229-consolidado.pdf |título=Constitución Española |fecha=27 de diciembre de 1978 |publicación=Boletín Oficial del Estado |issn=0212-033X |id=BOE-A-1978-31229 |número=311, de 29 de diciembre de 1978 |autor={{versalita|Cortes Generales}} }} Texto consolidado. Última modificación: 27 de septiembre de 2011.</ref>
+* La Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General (LOREG).<ref name="LOREG">{{Cita publicación |url=http://www.boe.es/buscar/pdf/1985/BOE-A-1985-11672-consolidado.pdf |título=Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General |publicación=Boletín Oficial del Estado |número=147, de 20 de junio de 1985 |fecha=20 de junio de 1985 |autor={{versalita|Jefatura del Estado}} |id=BOE-A-1985-11672 |issn=0212-033X}} Texto consolidado. Última modificación: 31 de marzo de 2015.</ref>
+* ''Ley Orgánica 2/2011, de 28 de enero, por la que se modifica la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General''.<ref>{{Cita publicación |url=http://www.boe.es/boe/dias/2011/01/29/pdfs/BOE-A-2011-1639.pdf |título=Ley Orgánica 2/2011, de 28 de enero, por la que se modifica la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General |publicación=Boletín Oficial del Estado |fecha=29 de enero de 2011 |número=25, de 29 de enero de 2011 |id=BOE-A-2011-1639 |issn=0212-033X |autor={{versalita|Jefatura del Estado}} |páginas=9504-9523 }}</ref>
+
+=== Congreso de los Diputados ===
+La Constitución establece que el [[Congreso de los Diputados]], elegido cada cuatro años, se compone de un mínimo de 300 y de un máximo de 400 [[diputado]]s, elegidos por sufragio universal, libre, igual, directo y secreto. La circunscripción electoral del Congreso es la [[Provincia de España|provincia]] —[[Ceuta]] y [[Melilla]] son consideradas circunscripciones a todos los efectos—. El número total de diputados está fijado por la LOREG —350 diputados—, asignando una representación mínima inicial a cada circunscripción —2 diputados; 1 en el caso de Ceuta y Melilla— y distribuyendo los otros 248 en proporción a la población de derecho. La elección se verificará en cada circunscripción atendiendo a criterios de representación proporcional.<ref>Artículo 68.3 de la Constitución Española de 1978</ref>
+
+No se tienen en cuenta aquellas candidaturas que no hubieran obtenido, al menos, el {{esd|3|%}} de los votos válidos emitidos en la circunscripción. Los representantes se asignan según el [[sistema d'Hondt]].<ref name="LOREG" /> Se considera voto válido todo aquel dado a una candidatura o emitido [[Voto en blanco|en blanco]], pero no el [[voto nulo]].<ref name="LOREG" />
+
+Se acusa a la división en circunscripción provincial de perjudicar seriamente a los partidos pequeños y a los medianos cuya distribución no esté concentrada territorialmente.<ref name="hayalternativas_1">https://www.hayalternativas.es/el-sistema-electoral-en-espana-y-la-exclusion-de-las-minorias Reflexión sobre el sistema Electoral español</ref> El porcentaje mínimo de votos del {{esd|3|%}} para considerar una candidatura solo tiene implicaciones prácticas en las circunscripciones grandes en las que se eligen un gran número de diputados;<ref name="hayalternativas_1"/> en el resto, ese mínimo no influye en la adjudicación de escaños.
+
+La distribución y el número de diputados para las elecciones de 2015 quedaron fijados de la siguiente manera:<ref name="Real Decreto" />
+<center>
+{| class="wikitable"
+! Circunscripción !! Diputados !! Mapa
+|-
+| [[Circunscripción electoral de Madrid|Madrid]] || align=center |36
+| align=center rowspan=15 | [[Archivo:Diputados por circunscripción (elecciones al Congreso de los Diputados, 2015).svg|400px]]
+|-
+|-
+| [[Circunscripción electoral de Barcelona|Barcelona]] || align=center | 31
+|-
+| [[Circunscripción electoral de Valencia|Valencia]]<sup>'''{{color|rojo|(–1)}}'''</sup> ||align=center | 15
+|-
+| [[Circunscripción electoral de Alicante|Alicante]] y [[Circunscripción electoral de Sevilla|Sevilla]] ||align=center | 12
+|-
+| [[Circunscripción electoral de Málaga|Málaga]]<sup>'''{{color|verde|(+1)}}'''</sup> ||align=center | 11
+|-
+| [[Circunscripción electoral de Murcia|Murcia]] ||align=center | 10
+|-
+| [[Circunscripción electoral de Cádiz|Cádiz]]<sup>'''{{color|verde|(+1)}}'''</sup> ||align=center | 9
+|-
+| [[Circunscripción electoral de Asturias|Asturias]], [[Circunscripción electoral de las Islas Baleares|Baleares]], [[Circunscripción electoral de La Coruña|La Coruña]], [[Circunscripción electoral de Las Palmas|Las Palmas]] y [[Circunscripción electoral de Vizcaya|Vizcaya]] ||align=center | 8
+|-
+| [[Circunscripción electoral de Granada|Granada]], [[Circunscripción electoral de Pontevedra|Pontevedra]], [[Circunscripción electoral de Santa Cruz de Tenerife|Santa Cruz de Tenerife]] y [[Circunscripción electoral de Zaragoza|Zaragoza]] ||align=center | 7
+|-
+| [[Circunscripción electoral de Almería|Almería]], [[Circunscripción electoral de Badajoz|Badajoz]], [[Circunscripción electoral de Córdoba|Córdoba]], [[Circunscripción electoral de Gerona|Gerona]], [[Circunscripción electoral de Guipúzcoa|Guipúzcoa]], [[Circunscripción electoral de Tarragona|Tarragona]] y [[Circunscripción electoral de Toledo|Toledo]] ||align=center | 6
+|-
+| [[Circunscripción electoral de Cantabria|Cantabria]], [[Circunscripción electoral de Castellón|Castellón]], [[Circunscripción electoral de Ciudad Real|Ciudad Real]], [[Circunscripción electoral de Huelva|Huelva]], [[Circunscripción electoral de Jaén|Jaén]]<sup>'''{{color|rojo|(–1)}}'''</sup>, [[Circunscripción electoral de León|León]], [[Circunscripción electoral de Navarra|Navarra]] y [[Circunscripción electoral de Valladolid|Valladolid]] ||align=center | 5
+|-
+| [[Circunscripción electoral de Álava|Álava]], [[Circunscripción electoral de Albacete|Albacete]], [[Circunscripción electoral de Burgos|Burgos]], [[Circunscripción electoral de Cáceres|Cáceres]], [[Circunscripción electoral de Lérida|Lérida]], [[Circunscripción electoral de Lugo|Lugo]], [[Circunscripción electoral de Orense|Orense]], [[Circunscripción electoral de La Rioja|La Rioja]] y [[Circunscripción electoral de Salamanca|Salamanca]] ||align=center | 4
+|-
+| [[Circunscripción electoral de Ávila|Ávila]], [[Circunscripción electoral de Cuenca|Cuenca]], [[Circunscripción electoral de Guadalajara|Guadalajara]], [[Circunscripción electoral de Huesca|Huesca]], [[Circunscripción electoral de Palencia|Palencia]], [[Circunscripción electoral de Segovia|Segovia]], [[Circunscripción electoral de Teruel|Teruel]] y [[Circunscripción electoral de Zamora|Zamora]] ||align=center | 3
+|-
+| [[Circunscripción electoral de Soria|Soria]] ||align=center | 2
+|-
+|| [[Circunscripción de Ceuta|Ceuta]] y [[Circunscripción electoral de Melilla|Melilla]] ||align=center | 1
+|}</center>
+
+=== Senado ===
+De acuerdo con la Constitución, el [[Senado de España|Senado]] es una cámara de representación territorial. Además de los 206 senadores que son elegidos por sufragio universal, libre, igual, directo y secreto, los órganos legislativos de las comunidades autónomas designan un senador y otro por cada millón de habitantes, conformando así un total de 266 senadores. La distribución y el número de senadores para las elecciones de 2015 quedaron fijados de la siguiente manera:<ref name="Real Decreto" />
+<center>
+{| class="wikitable"
+! Circunscripción !! Senadores
+|-
+| Circunscripción provincial || align=center | 4
+|-
+|-
+| [[Gran Canaria]], [[Mallorca]] y [[Tenerife]] || align=center | 3
+|-
+| [[Ceuta]] y [[Melilla]] || align=center | 2
+|-
+| [[Fuerteventura]], [[La Gomera]], [[El Hierro]], [[Ibiza]]-[[Formentera]], [[Lanzarote]], [[Menorca]] y [[La Palma]] ||align=center | 1
+|}</center>
+
+== Calendario ==
+<center>
+{| class="wikitable"
+|+ Calendario electoral para las elecciones generales del 20 de diciembre de 2015<ref>{{Cita web |título=Hitos del calendario electoral para las generales del 20 de diciembre |url=http://www.elconfidencial.com/ultima-hora-en-vivo/2015-10-26/hitos-del-calendario-electoral-para-las-generales-del-20-de-diciembre_725699/ |sitioweb=El Confidencial |fecha=26 de octubre de 2015 |fechaacceso=17 de noviembre de 2015}}</ref>
+!width="160"| Fecha
+!Evento
+|-
+| 27 de octubre
+| Publicación en el ''Boletín Oficial del Estado'' del decreto de disolución de las Cortes y de convocatoria de elecciones.
+|-
+| 6 de noviembre
+| Fecha tope para que los partidos que quieren presentarse en coalición con otras formaciones lo comuniquen a la Junta Electoral.
+|-
+| 11-16 de noviembre
+| Plazo para presentar las candidaturas ante la Junta Electoral.
+|-
+| 18 de noviembre
+| Publicación en el ''Boletín Oficial del Estado'' de las candidaturas presentadas.
+|-
+| 21 de noviembre
+| Fin del plazo para que los españoles residentes en el extranjero soliciten el voto.
+|-
+| 21-25 de noviembre
+| Sorteos para designar a los miembros de las mesas electorales.
+|-
+| 24 de noviembre
+| Publicación en el ''Boletín Oficial de Estado'' de las candidaturas proclamadas una vez subsanadas las posibles irregularidades detectadas.
+|-
+| 4 de diciembre
+| Comienzo de la campaña electoral a las 00:00 horas.
+|-
+| 10 de diciembre
+| Fin del plazo para solicitar el voto por correo para los electores residentes en España.
+|-
+| 15 de diciembre
+| [[Veda electoral|Prohibición]] de publicar sondeos y encuestas electorales.
+|-
+| 18 de diciembre
+| Finalización de la campaña electoral a las 24:00 horas.
+|-
+| 19 de diciembre
+| [[Veda electoral|Jornada de reflexión]].
+|-
+| 20 de diciembre
+| Jornada electoral. El Gobierno pasa a estar [[Gobierno en funciones (España)|en funciones]] hasta la formación del nuevo Ejecutivo.
+|-
+| 23 de diciembre
+| Tiene lugar el escrutinio general, en el que también se cuentan los votos procedentes del extranjero.
+|-
+| 13 de enero
+| Constitución de las Cortes Generales.
+|}
+</center>
+
+== Proclamación de candidaturas == 
+{{AP|Anexo:Candidaturas proclamadas para las elecciones generales de España de 2015}}
+El 24 de noviembre se publicaron en el ''[[Boletín Oficial del Estado]]'' las listas definitivas con las candidaturas proclamadas para las elecciones generales.<ref>{{Cita web |url=http://boe.es/diario_boe/txt.php?id=BOE-A-2015-12734 |título=Candidaturas proclamadas para las elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 977/2015, de 26 de octubre |obra=[[BOE]] |fecha=24 de noviembre de 2015 |fechaacceso=20 de diciembre de 2015}}</ref> Unas setenta fuerzas políticas concurrieron finalmente a las elecciones, aunque solo ocho de ellas lo hicieron en todas las circunscripcionesː [[Partido Popular|PP]], [[Partido Socialista Obrero Español|PSOE]], [[Ciudadanos (España)|Ciudadanos]], [[Podemos]], [[Unidad Popular (España)|Unidad Popular]], [[Unión Progreso y Democracia|UPyD]], [[Recortes Cero]]-[[Los Verdes-Grupo Verde|Grupo Verde]] y [[Partido Animalista Contra el Maltrato Animal|PACMA]], que concurrieron en solitario o en coalición con otras fuerzas. Las candidaturas de una treintena de fuerzas fueron desestimadas, la mayoría de ellas por no presentar el número mínimo de avales por circunscripción a que les obligaba la ley electoral.<ref>{{Cita web |url=http://ecodiario.eleconomista.es/politica/noticias/7171862/11/15/Una-treintena-de-candidaturas-se-queda-fuera-de-las-elecciones-del-20D.html |título=Una treintena de candidaturas se queda fuera de las elecciones del 20D |obra=[[eleconomista.es]] |fecha=24 de noviembre de 2015 |fechaacceso=20 de diciembre de 2015}}</ref>
+
+== Campaña electoral ==
+La [[campaña electoral]] comenzó a las 0:00 horas del 4 de diciembre con la tradicional pegada de carteles.<ref>{{Cita web |url=http://www.abc.es/espana/abci-arranca-campana-pegada-carteles-4645065115001-20151204014000_video.html |título=Arranca la campaña del 20D con la pegada de carteles |obra=ABC |fecha=4 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015 |autor={{versalita|Europa Press}}}}</ref> El [[Partido Popular]], [[Ciudadanos (España)|Ciudadanos]], [[Unidad Popular (España)|Unidad Popular]] y [[Unión Progreso y Democracia|UPyD]] arrancaron la campaña en su sede de Madrid, en un hotel, en un teatro y en una sala de la capital, respectivamente.<ref>{{Cita web |url=http://www.elmundo.es/el-mundo-tv/2015/12/03/56607496268e3e4c048b45d8.html |título=En directo: Rajoy arranca su campaña con la pegada de carteles en la sede nacional del PP |obra=El Mundo |fecha=3 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015}}</ref><ref>{{Cita web |url=http://www.elmundo.es/espana/2015/12/04/5660a03e268e3e3a048b462f.html |título=PP y Ciudadanos pugnan por el legado político de Suárez en la campaña |obra=El Mundo |fecha=4 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015 |autor={{versalita|Hernández}}, Marisol}}</ref><ref name="inicio de Campaña">{{Cita web |url=http://www.expansion.com/economia/politica/elecciones-generales/2015/12/03/565fecceca4741c94e8b456d.html |título=PP, PSOE, Ciudadanos, IU y UPyD abren campaña en Madrid y Podemos elige un pueblo de Zamora |obra=Expansión |fecha=3 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015 |autor=Expansión}}</ref> El [[Partido Socialista Obrero Español|PSOE]] hizo lo mismo en [[Getafe]].<ref>{{Cita web |url=http://www.huffingtonpost.es/2015/12/04/pegada-carteles-elecciones-generales_n_8716476.html |título=Así ha sido la pegada de carteles que arranca la campaña del 20-D |obra=El Huffington Post |fecha=4 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015 |autor={{versalita|El Huffington Post / Agencias}}}}</ref> [[Podemos]], en la localidad zamorana de [[Villaralbo]].<ref>{{Cita web |url=http://www.laopiniondezamora.es/comarcas/2015/11/28/pablo-iglesias-abrira-campana-electoral/888027.html |título=Pablo Iglesias abrirá la campaña electoral en Villaralbo |obra=La Opinión de Zamora |fecha=28 de noviembre de 2015 |fechaacceso=7 de diciembre de 2015 |autor={{versalita|Ramos}}, S.}}</ref><ref name="inicio de Campaña" />
+
+Cinco días antes de las elecciones, la legislación electoral prohíbe «la publicación y difusión o reproducción de sondeos electorales por cualquier medio de comunicación».<ref name="LOREG" /> La campaña terminó a las 24:00 horas del 18 de diciembre.<ref name="Real Decreto" /> A partir de ese momento, la ley prohíbe difundir propaganda electoral y realizar cualquier acto de campaña.<ref name="LOREG" /> El día 19 fue la [[jornada de reflexión]].<ref>{{Cita web |url=http://elpais.com/elpais/2011/05/21/actualidad/1305965817_850215.html |título=Reflexione. Le obliga la ley |obra=El País |fecha=21 de mayo de 2011 |autor={{versalita|Gómez}}, Rosario G.; {{versalita|Morán}}, Carmen |fechaacceso=7 de diciembre de 2015}}</ref>
+
+El [[Partido Popular]], [[Ciudadanos (España)|Ciudadanos]] y [[Unión Progreso y Democracia|UPyD]] cerraron la campaña con respectivos mítines en la ciudad de [[Madrid]]; el [[Partido Socialista Obrero Español|PSOE]] optó por [[Fuenlabrada]]; [[Unidad Popular (España)|Unidad Popular]], por [[Getafe]]; [[Podemos]], por su parte, cerró campaña en [[Valencia]].<ref>{{Cita web |url=http://www.expansion.com/economia/politica/elecciones-generales/2015/12/18/5673b0b4268e3ee8718b468a.html |título=Fin de campaña electoral: Rajoy, Sánchez, Rivera y Garzón cierran en Madrid e Iglesias en Valencia |obra=Expansión |fecha=18 de diciembre de 2015 |fechaacceso=20 de diciembre de 2015 |autor=Expansión}}</ref>
+
+=== Lemas de campaña ===
+Los eslóganes de campaña utilizados por las distintas formaciones son los siguientes:
+{{Lista de columnas|2|
+* [[Partido Popular|PP]]: ''España en serio''.<ref>{{Cita web |url=http://www.huffingtonpost.es/2015/11/30/lema-pp-elecciones_n_8681142.html |título="España en serio", el lema del Partido Popular para la campaña del 20-D |obra=El Huffington Post |fecha=30 de noviembre de 2015 |fechaacceso=7 de diciembre de 2015 |autor={{versalita|El Huffington Post / Agencias}}}}</ref><ref name="lemas" />
+* [[Partido Socialista Obrero Español|PSOE]]: ''Un futuro para la mayoría''.<ref>{{Cita web |url=http://www.huffingtonpost.es/2015/12/01/lema-psoe-campana_n_8687188.html |título="Un futuro para la mayoría", el lema del PSOE para la campaña electoral |obra=El Huffington Post |fecha=1 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015 |autor={{versalita|El Huffington Post / Efe}}}}</ref><ref name="lemas" />
+* [[Podemos]]: ''Un país contigo, Podemos''.<ref name="lemas" />
+* [[Ciudadanos (España)|C's]]: ''Con ilusión''.<ref name="lemas">{{Cita web |url=http://www.lavanguardia.com/politica/20151201/30519549586/lemas-campana.html |título=Los lemas de la campaña |obra=La Vanguardia |fecha=2 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015 |autor={{versalita|Pi}}, Jaume}}</ref>
+* [[Compromís-Podemos-És el moment|ÉeM]]: ''Justament és el moment'' (‘Justamente es el momento’).<ref name="éselmoment">{{cita noticia|apellidos1=ALÓS |nombre1=CARLOS |título=Compromís-Podemos incluye en la cartelería electoral a Oltra y Ribó |url=http://www.levante-emv.com/elecciones/generales/2015/12/03/compromis-incluye-carteleria-electoral-oltra/1349829.html |fechaacceso=13 de febrero de 2016 |obra=www.levante-emv.com |editorial=EPI |fecha=3 de diciembre de 2015}}</ref>
+* [[Esquerra Republicana de Catalunya-Catalunya Sí|ERC-CatSí]]: {{cr|''Defensa el teu vot'' (‘Defiende tu voto’).}}
+* [[Democràcia i Llibertat|DiL]]: ''<s>Im</s>possible''<ref name="lemas" /> —‘<s>Im</s>posible’—.
+* [[Partido Nacionalista Vasco|EAJ-PNV]]: ''Lehenik Euskadi. Euskadi es lo que importa''<ref name="lemas" /> (‘Primero Euskadi. Euskadi es lo que importa’).
+* [[Unidad Popular (España)|IU-UPeC]]: ''Por un nuevo país''.<ref name="lemas" />
+* [[Euskal Herria Bildu|EH Bildu]]: ''Bildu erabakira''<ref>{{Cita web |url=http://www.expansion.com/pais-vasco/2015/12/03/5660294ee2704e62408b4594.html |título=PNV, EH Bildu y Podemos abren campaña en Vitoria, y PSE y PP en Bilbao |obra=Expansión |fecha=3 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015}}</ref> (‘Únete a la decisión’).
+* [[Unión Progreso y Democracia|UPyD]]: ''Más España''.<ref name="lemas" />
+* [[Unión Democrática de Cataluña|UDC]]: {{cr|''Solucions!'' (‘¡Soluciones!’).}}
+* [[Geroa Bai|GBai]]: ''Defiende Navarra. Nafarron Hitza Madrilen''<ref>{{Cita web |url=http://www.navarra.com/articulo/politica/uxue-barkos-escenifica-paso-testigo-koldo-martinez-inicio-campana/20151203203413014150.html |título=Uxue Barkos escenifica el paso del testigo a Koldo Martínez en el inicio de campaña |obra=Navarra.com |fecha=3 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015}}</ref> (‘Defiende Navarra. La voz de los navarros en Madrid’).}}
+
+=== Agresión a Rajoy ===
+El incidente más destacado de la campaña electoral fue la agresión recibida por Mariano Rajoy en un acto de campaña en [[Pontevedra]] el 16 de diciembre. A las siete menos diez de la tarde, mientras paseaba junto a la ministra [[Ana Pastor Julián|Ana Pastor]] por las inmediaciones de la [[Iglesia de la Virgen Peregrina|iglesia de la Peregrina]], Andrés de Vicente Fuentes, por entonces menor de diecisiete años, se le acercó y le propinó un puñetazo en la sien.<ref name="otrasagre">{{Cita web|título =El joven que agredió a Rajoy, detenido tras dar vivas a ETA y acuchillar a una persona en Ourense|url = https://www.lavozdegalicia.es/noticia/ourense/ourense/2020/12/11/joven-agredio-rajoy-detenido-tras-lanzar-salvas-eta-ourense/00031607679119139554840.htm |periódico =[[La Voz de Galicia]]|fechaacceso = 25 de diciembre de 2020}}</ref> El agresor fue reducido por el equipo de seguridad del presidente y posteriormente trasladado a la comisaría de la ciudad. Rajoy, que quedó aturdido durante unos segundos y con la cara enrojecida, continuó el paseo sin sus gafas, que se rompieron durante la agresión.<ref>{{Cita web |url=http://cadenaser.com/ser/2015/12/16/politica/1450289149_441640.html |título=Un joven propina un puñetazo a Mariano Rajoy en una calle de Pontevedra |obra=[[cadenaser.com]] |fecha=17 de diciembre de 2015 |fechaacceso=19 de diciembre de 2015}}</ref><ref>{{Cita web |url=http://www.lasexta.com/noticias/nacional/elecciones-generales/mariano-rajoy-agredido-ciudadano-paseo-pontevedra_2015121600369.html |título=Rajoy, agredido con un puñetazo en la cara por un menor durante un paseo en Pontevedra |obra=[[lasexta.com]] |fecha=17 de diciembre de 2015 |fechaacceso=20 de diciembre de 2015 |fechaarchivo=20 de diciembre de 2015 |urlarchivo=https://archive.today/20151220075350/http://www.lasexta.com/noticias/nacional/elecciones-generales/mariano-rajoy-agredido-ciudadano-paseo-pontevedra_2015121600369.html |deadurl=yes }}</ref> El agresor resultó estar emparentado con Rajoy, ya que era el hijo de una de las primas de su mujer, y su familia era conocida por simpatizar con el Partido Popular;<ref>{{Cita web |url=http://www.20minutos.es/noticia/2631189/0/joven-agresor-rajoy/hijo-prima-viri/mujer-presidente/ |título=El joven que agredió a Rajoy es hijo de una prima de Viri, la mujer del presidente |fechaacceso=21 de diciembre de 2015 |fecha=17 de diciembre de 2015 |sitioweb=20 Minutos}}</ref><ref>{{Cita web |url=http://www.lavozdegalicia.es/noticia/elecciones2015/2015/12/17/agresor-rajoy-siendo-sometido-examen-psiquiatrico/00031450347919521930223.htm |título=El agresor es hijo de una prima de Viri, la mujer de Rajoy |fechaacceso=21 de diciembre de 2015 |apellido=López Penide |nombre=Alfredo |fecha=17 de diciembre de 2015 |sitioweb=La voz de Galicia}}</ref> no obstante, ambas familias afirmaron que nunca habían mantenido relación.<ref>{{Cita web|título =Los padres del agresor piden disculpas a Rajoy|url = https://www.abc.es/espana/galicia/abci-padres-agresor-piden-disculpas-rajoy-201512171419_noticia.html |periódico =[[ABC (periódico)|ABC]]|fechaacceso = 25 de diciembre de 2020}}</ref> A pesar de que Rajoy descartó presentar cargos, el joven fue condenado a dos años de internamiento en régimen cerrado por un delito de atentado a la autoridad del subtipo agravado.<ref name="otrasagre" /> En 2019 volvió a agredir a un político, en este caso a Juan Manuel Rosales, coordinador local de [[Vox (partido político)|Vox]] en Pontevedra, agresión que se saldó en este caso con un acuerdo prejudicial.<ref>{{Cita web|título =El joven que pegó a Rajoy agrede a un dirigente de Vox en Pontevedra|url = https://www.elmundo.es/espana/2019/03/09/5c83e27ffdddffd7278b4584.html |periódico =[[El Mundo (España)|El Mundo]]|fechaacceso = 25 de diciembre de 2020}}</ref><ref name="otrasagre" /> En 2020 volvió a ser detenido tras lanzar consigas a favor de [[ETA]] y [[Bildu]] en un bar y tras agredir a unos clientes.<ref>{{Cita web|título =El joven que abofeteó a Rajoy, detenido por agredir a un hombre y jalear a ETA|url = https://www.abc.es/espana/galicia/abci-joven-abofeteo-rajoy-detenido-agredir-hombre-y-jalear-202012111225_noticia.html |periódico =[[ABC (periódico)|ABC]]|fechaacceso = 25 de diciembre de 2020}}</ref>
+
+=== Debates electorales ===
+{{multiple image |perrow = 2 |total_width=300
+ | image1 = Vicepresidenta Soraya Sáenz de Santamaría 2012 - La Moncloa (Recortada).jpg | alt1 = Soraya Sáenz de Santamaría
+ | height1 = 190 | width1 = 150
+ | image2 = Pedro_Sánchez_2015i_(cropped).jpg | alt2 = Pedro Sánchez
+ | height2 = 190 | width2 = 150
+ | image3 = Albert Rivera 2015 (cropped).jpg | alt3 = Albert Rivera
+ | height3 = 190 | width3 = 150
+ | image4 = Pablo_Iglesias_Ahora_Madrid_2015_-_05_(cropped).jpg | alt4 = Pablo Iglesias
+ | height4 = 190 | width4 = 150
+ | footer = [[Soraya Sáenz de Santamaría]] (PP), [[Pedro Sánchez]] (PSOE), [[Albert Rivera]] (Ciudadanos), y [[Pablo Iglesias Turrión|Pablo Iglesias]] (Podemos) protagonizaron el [[7D: El debate decisivo|debate a cuatro]] organizado por [[Atresmedia]].
+}}
+
+==== En precampaña ====
+* 21 de noviembre. Debate entre [[Javier Maroto]] (PP), [[Patxi López]] (PSOE), [[Juan Carlos Girauta]] (Cs), [[Íñigo Errejón]] (Podemos), [[Antonio Maíllo]] (IU-UP) y [[Andrés Herzog]] (UPyD) organizado por el programa ''[[Un tiempo nuevo]]''. Retransmitido en [[Cuatro (canal de televisión)|Cuatro]]. Moderado por [[Silvia Intxaurrondo]].<ref>{{Cita web |url=http://www.laopinioncoruna.es/sociedad/2015/11/21/tiempo-nuevo-emite-debate-seis/1016085.html |título=´Un tiempo nuevo´ emite un debate ´a seis´ entre los principales partidos |obra=La Opinión A Coruña |fecha=21 de noviembre de 2015 |fechaacceso=5 de diciembre de 2015 |autor=Redacción}}</ref>
+* 26 de noviembre. Debate entre Javier Maroto (PP), [[Íñigo Errejón]] (Podemos), [[María González Veracruz]] (PSOE), Andrés Herzog (UPyD), [[Sol Sánchez]] (IU-UP) y [[Fernando de Páramo]] (Cs) organizado por el capítulo español de [[Twitter]]. Con un enfoque juvenil, fue retransmitido en ''[[streaming]]''. Moderado por [[Ángel Carmona]].<ref>{{Cita web |url=http://www.europapress.es/nacional/noticia-seguir-hora-debate-140-caracteres-twitter-20151126055931.html |título=Cómo seguir y a qué hora es el 'Debate en 140 Caracteres' de Twitter |obra=Europa Press |fecha=26 de noviembre de 2015 |fechaacceso=5 de diciembre de 2015 |autor=Ediziones}}</ref>
+* 27 de noviembre. Debate entre [[Pablo Iglesias Turrión|Pablo Iglesias]] (Podemos) y [[Albert Rivera]] (Cs) en la [[Universidad Carlos III]], organizado por la Asociación Demos. Pedro Sánchez (PSOE) y Mariano Rajoy (PP), que también fueron invitados, no pudieron asistir, ya que tenían la agenda ocupada en otros actos. Retransmitido en ''streaming''. Moderado por [[Carlos Alsina Álvarez|Carlos Alsina]].<ref>{{Cita web |url=http://politica.elpais.com/politica/2015/11/27/actualidad/1448625016_454631.html |título=Aplausos para Rivera e Iglesias, abucheos para Rajoy y Sánchez |fechaacceso=4 de diciembre de 2015 |obra=El País}}</ref>
+* 30 de noviembre. Debate entre [[Pedro Sánchez]] (PSOE), Albert Rivera (Cs) y Pablo Iglesias (Podemos) organizado por el diario ''[[El País]]''. Moderado por [[Carlos de Vega]]. Mariano Rajoy (PP) fue invitado, pero no asistió; la opción de Soraya Sáenz de Santamaría fue rechazada por ''El País''.<ref>{{Cita web |url=http://politica.elpais.com/politica/2015/11/03/actualidad/1446574993_699900.html |título=EL PAÍS organizará el primer debate electoral |obra=El País |fecha=26 de noviembre de 2015 |fechaacceso=5 de diciembre de 2015 |autor=El País}}</ref> Retransmitido en ''streaming'' por 50 medios informativos de ámbito nacional e internacional.<ref>{{Cita web |url=http://politica.elpais.com/politica/2015/11/29/actualidad/1448829968_674806.html |título=Casi 50 medios informativos quieren la señal del debate |obra=El País |fecha=30 de noviembre de 2015 |fechaacceso=5 de diciembre de 2015 |autor=Gómez, Rosario G.}}</ref>
+* 1 de diciembre. Debate entre los cabezas de lista de Partido Popular, Partido Socialista Obrero Español, Unidad Popular, Podemos y Ciudadanos por Málaga organizado por el diario ''[[Sur (periódico)|Sur]]''. Moderado por Manuel Castillo.<ref>{{Cita web |url=http://www.diariosur.es/malaga-capital/201512/01/acogera-esta-noche-primer-20151130213417.html |título=Debate a cinco en SUR |obra=Sur |fecha=1 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015}}</ref>
+* 2 de diciembre. Debate entre los cabezas de lista de Partido Popular, Partido Socialista Obrero Español, Unidad Popular, Unión Progreso y Democracia, Podemos-Compromís y Ciudadanos por Valencia organizado por [[Radio Valencia]]. Moderado por Bernardo Guzmán.<ref>{{Cita web |url=http://cadenaser.com/emisora/2015/12/02/radio_valencia/1449083783_777466.html |título=Intenso debate electoral en la SER |obra=Cadena Ser |fecha=2 de diciembre de 2015 |fechaacceso=7 de diciembre de 2015|}}</ref>
+
+==== En campaña ====
+* 4 de diciembre. Debate entre los cabezas de lista de Partido Popular, Partido Socialista Obrero Español, Unidad Popular, Ciudadanos y Podemos por la circunscripción de Córdoba organizado por el club CDU (Córdoba Debate Universitario) en la sede del Círculo de la Amistad.<ref>{{Cita web |url=http://cordopolis.es/2015/11/30/cinco-candidatos-a-las-generales-en-cordoba-tendran-un-debate-el-viernes/ |título=Cinco candidatos a las generales en Córdoba tendrán un debate el viernes |obra=Cordópolis |fecha=30 de noviembre de 2015 |fechaacceso=13 de diciembre de 2015|}}</ref><ref>{{Cita web |url=http://cordopolis.es/2015/12/04/debate-de-argumentarios-nacionales-entre-los-candidatos-cordobeses/ |título=Debate de argumentarios entre los candidatos cordobeses |obra=Cordópolis |fecha=4 de diciembre de 2015 |fechaacceso=13 de diciembre de 2015|}}</ref>
+* 7 de diciembre. [[7D: El debate decisivo|Debate]] entre [[Soraya Sáenz de Santamaría]] (PP), [[Pedro Sánchez Pérez-Castejón|Pedro Sánchez]] (PSOE), Albert Rivera (Cs) y Pablo Iglesias (Podemos) organizado por [[Atresmedia]]. Mariano Rajoy (PP) fue invitado, pero rechazó asistir. Retransmitido por [[Antena 3]] y su [[Antena 3 Internacional|señal internacional]], [[La Sexta]], [[Onda Cero (España)|Onda Cero]] e internet a través de ''streaming''. Moderado por [[Ana Pastor García|Ana Pastor]] y [[Vicente Vallés]].<ref>{{Cita web |url=http://www.eldiario.es/politica/Junta-Electoral-autoriza-debate-Atresmedia_0_458455198.html |título=La Junta Electoral avala el debate a cuatro de Atresmedia |obra=El diario |fecha=2 de diciembre de 2015 |fechaacceso=5 de diciembre de 2015}}</ref>
+* 9 de diciembre. Debate entre [[Pablo Casado Blanco|Pablo Casado]] (PP), [[Antonio Hernando]] (PSOE), [[Alberto Garzón]] (IU-UP), Andrés Herzog (UPyD), [[Marta Rivera de la Cruz|Marta Rivera]] (Cs), Íñigo Errejón (Podemos), [[Montserrat Surroca]] (UDC), [[Aitor Esteban]] (PNV) y [[Miquel Puig]] (DiL) organizado por [[RTVE]]. Retransmitido en [[La 1]].<ref>{{Cita web |url=http://www.eltelevisero.com/2015/11/tve-emitira-un-debate-ocho-el-miercoles.html |título=TVE relega al late night el debate electoral entre nueve partidos políticos |obra=El televisero |fecha=2 de diciembre de 2015 |fechaacceso=5 de diciembre de 2015 |autor=M. Ramos, Juanfran |urlarchivo=https://web.archive.org/web/20151205214957/http://www.eltelevisero.com/2015/11/tve-emitira-un-debate-ocho-el-miercoles.html |fechaarchivo=5 de diciembre de 2015 }}</ref>
+* 10 de diciembre. Debate entre los cabezas de lista de Unión del Pueblo Navarro-Partido Popular, Partido Socialista de Navarra, Geroa Bai, Bildu, Podemos, Unidad Popular-Ahal Dugu y Ciudadanos, organizado por la AND (Asociación Navarra de Debate) en la Sala Polivalente del Parlamento de Navarra.
+* 14 de diciembre. Cara a cara entre [[Mariano Rajoy]] (PP) y Pedro Sánchez (PSOE) organizado por la [[Academia de las Ciencias y las Artes de Televisión de España|Academia de las Ciencias y las Artes de Televisión]].<ref>{{Cita web |url=http://www.lavozdegalicia.es/noticia/espana/2015/11/24/cara-cara-rajoy-pedro-sanchez-14-diciembre-academia-television/00031448375595272150458.htm |título=El cara a cara Rajoy-Pedro Sánchez, el 14 de diciembre en la Academia de Televisión |obra=La Voz de Galicia |fecha=5 de diciembre de 2015 |fechaacceso=5 de diciembre de 2015}}</ref>
+
+== Encuestas ==
+{{AP|Anexo:Sondeos de intención de voto para las elecciones generales de España de 2015}}
+[[Archivo:OpinionPollingSpainGeneralElection2015.png|thumb|center|700px|Evolución de la estimación de voto.]]
+
+== Jornada electoral ==
+[[Archivo:Papeletas electorales Cortes Generales 2015 Cádiz.jpg|thumb|right|Papeletas electorales para las elecciones a las Cortes Generales de 2015 por la circunscripción de Cádiz.]]
+
+=== Participación ===
+<center>
+{| class="wikitable" width = 45%
+|-
+| align="center" bgcolor="#bfcfff" colspan="5" | '''Participación'''<ref group="nota">Porcentaje de participación calculado sobre el total de electores residentes en España.</ref>
+|- style="background:#E6ECFF; color:#000; font-size:100%"
+| width = 15% align="center"| '''Hora'''
+| width = 35% align="center"| '''2015'''
+| width = 35% align="center"| '''[[Elecciones generales de España de 2011#Participación|2011]]'''
+| width = 15% align="center"| '''± [[Punto porcentual|pp]]'''
+|-
+| align="center"| 14:00
+| align="center"| {{porcentaje|37,01||F00000}}
+| align="center"| {{porcentaje|37,88||cccccc}}
+| align="center"| –0,87
+|-
+| align="center"| 18:00
+| align="center"| {{porcentaje|58,37||F00000}}
+| align="center"| {{porcentaje|57,65||cccccc}}
+| align="center"| +0,72
+|-
+| align="center"| 20:00
+| align="center"| {{porcentaje|73,20||008000}}
+| align="center"| {{porcentaje|71,71||cccccc}}
+| align="center"| +1,49
+|-
+| bgcolor="#bfcfff" colspan="7" |<center><small>Fuente: '''Ministerio del Interior'''<ref>{{Cita web |url=http://resultadosgenerales2015.interior.es/avances/#/ES201512-PAR-ES/ES |título=Participación. Total estatal |editorial=Ministerio del Interior |fechaacceso=20 de diciembre de 2015 |urlarchivo=https://web.archive.org/web/20151220173622/http://resultadosgenerales2015.interior.es/avances/#/ES201512-PAR-ES/ES |fechaarchivo=20 de diciembre de 2015 }}</ref>
+|}</center>
+
+=== Sondeos del día de las elecciones ===
+=== Escrutinio ===
+==== Congreso de los Diputados ====
+<center>
+{|class="wikitable" style="text-align:right; font-size:100%;"
+| align="center" bgcolor="#bfcfff" colspan="9" | '''Elecciones al Congreso de los Diputados'''
+|-
+|- align="center" bgcolor="#e9e9e9"
+! align="left" rowspan="2" colspan="2" width="300" | Lista electoral
+! colspan="3" | Votos
+! colspan="3" | Diputados
+|- align="center" bgcolor="#e9e9e9"
+! {{Renglóndoble|Votos|(sufragios)}}
+! Votos ([[Punto porcentual|pp]])
+! {{Renglóndoble|Diferencia|(± sufragios)}}
+! width="20" | {{Renglóndoble|Diputados|(escaños)}}
+! width="50" | Diputados (pp)
+! width="30" | {{Renglóndoble|Diferencia|(± escaños)}}
+|-
+| bgcolor="{{Color político|PP}}" |
+| align="left" | {{Renglóndoble|[[Partido Popular]] <small>(en coalición con [[Partido Aragonés]], [[Unión del Pueblo Navarro]] y [[Foro Asturias]])</small>|PP<small>-PAR-UPN-FORO</small>}}
+| align="right" | {{formatnum|7236965}}
+| align="left" | {{porcentaje|28,71||c={{Color político|PP}}}}
+| align="right" | –{{formatnum|3629601}}
+| align="right" | 123
+| align="left" | {{porcentaje|35,14||c={{Color político|PP}}}}
+| align="right" | –63
+|-
+| bgcolor="{{Color político|PSOE}}" |
+| align="left" | {{Renglóndoble|[[Partido Socialista Obrero Español]] <small>- [[Nueva Canarias]]</small>|PSOE<small>-NCa</small>}}
+| align="right" | {{formatnum|5545315}}
+| align="left" | {{porcentaje|22,00||c={{Color político|PSOE}}}}
+| align="right" | –{{formatnum|1458196}}
+| align="right" | 90
+| align="left" | {{porcentaje|25,71||c={{Color político|PSOE}}}}
+| align="right" | –20
+|-
+| bgcolor="{{Color político|Ciudadanos}}" |
+| align="left" | {{Renglóndoble|[[Ciudadanos-Partido de la Ciudadanía]]|C's}}
+| align="right" | {{formatnum|3514528}}
+| align="left" | {{porcentaje|13,94||c={{Color político|Ciudadanos}}}}
+| align="right" | 
+| align="right" | 40
+| align="left" | {{porcentaje|11,43||c={{Color político|Ciudadanos}}}}
+| align="right" | 
+|-
+| bgcolor="{{Color político|Podemos}}" |
+| align="left" | {{Renglóndoble|[[Podemos]]|Podemos}}
+| align="right" | {{formatnum|3198584}}
+| align="left" | {{porcentaje|12,67||c={{Color político|Podemos}}}}
+| align="right" | +{{formatnum|3198584}}
+| align="right" | 42
+| align="left" | {{porcentaje|12,00||c={{Color político|Podemos}}}}
+| align="right" | +42
+|-
+| bgcolor="{{Color político|En Comú Podem2015}}" |
+| align="left" | {{Renglóndoble|[[En Comú Podem]]|ECP}}
+| align="right" | {{formatnum|929880}}
+| align="left" | {{porcentaje|3,69||c={{Color político|En Comú Podem2015}}}}
+| align="right" | +{{formatnum|929880}}
+| align="right" | 12
+| align="left" | {{porcentaje|3,43||c={{Color político|En Comú Podem2015}}}}
+| align="right" | +12
+|-
+| bgcolor="{{Color político|Unidad Popular en Común}}" |
+| align="left" | {{Renglóndoble|[[Unidad Popular (España)|Unidad Popular: Izquierda Unida, Unidad Popular en Común]]|IU-UPeC}}
+| align="right" | {{formatnum|926783}}
+| align="left" | {{porcentaje|3,68||c={{Color político|Unidad Popular en Común}}}}
+| align="right" | –{{formatnum|759257}}
+| align="right" | 2
+| align="left" | {{porcentaje|0,57||c={{Color político|Unidad Popular en Común}}}}
+| align="right" | –9
+|-
+| bgcolor="{{Color político|Compromís}}" |
+| align="left" | {{Renglóndoble|[[Compromís-Podemos-És el moment]]|Podemos-Compromís}}
+| align="right" | {{formatnum|673549}}
+| align="left" | {{porcentaje|2,67||c={{Color político|Compromís}}}}
+| align="right" |
+| align="right" | 9
+| align="left" | {{porcentaje|2,57||c={{Color político|Compromís}}}}
+| align="right" | +8
+|-
+| bgcolor="{{Color político|ERC}}" |
+| align="left" | {{Renglóndoble|[[Esquerra Republicana de Catalunya-Catalunya Sí]]|ERC-CatSí}}
+| align="right" | {{formatnum|601782}}
+| align="left" | {{porcentaje|2,39||c={{Color político|ERC}}}}
+| align="right" | +{{formatnum|344797}}
+| align="right" | 9
+| align="left" | {{porcentaje|2,57||c={{Color político|ERC}}}}
+| align="right" | +6
+|-
+| bgcolor="{{Color político|CiU}}" |
+| align="left" | {{Renglóndoble|{{nowrap|[[Democràcia i Llibertat|Democràcia i Llibertat. Convergència. Demòcrates. Reagrupament]]}}|DiL}}
+| align="right" | {{formatnum|567253}}
+| align="left" | {{porcentaje|2,25||c={{Color político|CiU}}}}
+| align="right" | –{{formatnum|448438}}
+| align="right" | 8
+| align="left" | {{porcentaje|2,29||c={{Color político|CiU}}}}
+| align="right" | -8
+|-
+| bgcolor="{{Color político|En Marea}}" |
+| align="left" | {{Renglóndoble|[[En Marea]]|EM}}
+| align="right" | {{formatnum|410698}}
+| align="left" | {{porcentaje|1,63||c={{Color político|En Marea}}}}
+| align="right" |
+| align="right" | 6
+| align="left" | {{porcentaje|1,71||c={{Color político|En Marea}}}}
+| align="right" | +6
+|-
+| bgcolor="{{Color político|PNV}}" |
+| align="left" | {{Renglóndoble|[[Partido Nacionalista Vasco|Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco]]|EAJ-PNV}}
+| align="right" | {{formatnum|302316}}
+| align="left" | {{porcentaje|1,20||{{Color político|PNV}}}}
+| align="right" | –{{formatnum|22001}}
+| align="right" | 6
+| align="left" | {{porcentaje|1,71||{{Color político|PNV}}}}
+| align="right" | +1
+|-
+| bgcolor="{{Color político|PACMA}}" |
+| align="left" | {{Renglóndoble|[[Partido Animalista Contra el Maltrato Animal]]|PACMA}}
+| align="right" | {{formatnum|220369}}
+| align="left" | {{porcentaje|0,87||c={{Color político|PACMA}}}}
+| align="right" | +{{formatnum|118225}}
+| align="right" | 0
+| align="left" | {{porcentaje|0||c={{Color político|PACMA}}}}
+| align="right" |
+|-
+| bgcolor="{{Color político|EH Bildu}}" |
+| align="left" | {{Renglóndoble|[[Euskal Herria Bildu]]|EH Bildu}}
+| align="right" | {{formatnum|219125}}
+| align="left" | {{porcentaje|0,87||c={{Color político|EH Bildu}}}}
+| align="right" | –{{formatnum|115373}}
+| align="right" | 2
+| align="left" | {{porcentaje|0,57||c={{Color político|EH Bildu}}}}
+| align="right" | –5
+|-
+| bgcolor="{{Color político|UPyD}}" |
+| align="left" | {{Renglóndoble|[[Unión Progreso y Democracia]]|UPyD}}
+| align="right" | {{formatnum|155153}}
+| align="left" | {{porcentaje|0,62||c={{Color político|UPyD}}}}
+| align="right" | –{{formatnum|988072}}
+| align="right" | 0
+| align="left" | {{porcentaje|0||c={{Color político|UPyD}}}}
+| align="right" | –5
+|-
+| bgcolor="{{Color político|Coalición Canaria}}" |
+| align="left" | {{Renglóndoble|[[Coalición Canaria]]-[[Partido Nacionalista Canario]]|CCa-PNC}}
+| align="right" | {{formatnum|81917}}
+| align="left" | {{porcentaje|0,32||c={{Color político|Coalición Canaria}}}}
+| align="right" | –{{formatnum|61964}}
+| align="right" | 1
+| align="left" | {{porcentaje|0,29||c={{Color político|Coalición Canaria}}}}
+| align="right" | –1
+|-
+| bgcolor="{{Color político|BNG}}" |
+| align="left" | {{Renglóndoble|Nós-Candidatura Galega ([[BNG]]-CG-FOGA-PCPG-PG)|NÓS}}
+| align="right" | {{formatnum|70863}}
+| align="left" | {{porcentaje|0,28||c={{Color político|BNG}}}}
+| align="right" | –{{formatnum|113174}}
+| align="right" | 0
+| align="left" | {{porcentaje|0||c={{Color político|BNG}}}}
+| align="right" | –2
+|-
+| bgcolor="{{Color político|Unión Democrática de Cataluña}}" |
+| align="left" | {{Renglóndoble|[[Unión Democrática de Cataluña|Unió Democràtica de Catalunya]]|UDC}}
+| align="right" | {{formatnum|65388}}
+| align="left" | {{porcentaje|0,26||c={{Color político|Unión Democrática de Cataluña}}}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||c={{Color político|Unión Democrática de Cataluña}}}}
+| align="right" |
+|-
+| bgcolor="{{Color político|Vox}}" |
+| align="left" | {{Renglóndoble|[[Vox (partido político)|Vox]]|Vox}}
+| align="right" | {{formatnum|58114}}
+| align="left" | {{porcentaje|0,23||c={{Color político|Vox}}}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||c={{Color político|Vox}}}}
+| align="right" |
+|-
+| bgcolor="#ef2808" |
+| align="left" | {{Renglóndoble|[[Recortes Cero]]-[[Los Verdes-Grupo Verde|Grupo Verde]]|RC-GV}}
+| align="right" | {{formatnum|48675}}
+| align="left" | {{porcentaje|0,19||ef2808}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||ef2808}}
+| align="right" |
+|-
+| bgcolor="#d8de40" |
+| align="left" | {{Renglóndoble|[[Més per Mallorca|Més]]|Més}}
+| align="right" | {{formatnum|33877}}
+| align="left" | {{porcentaje|0,13||d8de40}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||d8de40}}
+| align="right" |
+|-
+| bgcolor="#c61400" |
+| align="left" | {{Renglóndoble|[[Partido Comunista de los Pueblos de España]]|PCPE}}
+| align="right" | {{formatnum|31179}}
+| align="left" | {{porcentaje|0,12||C61400}}
+| align="right" | +4923
+| align="right" | 0
+| align="left" | {{porcentaje|0||C61400}}
+| align="right" |
+|-
+| bgcolor="#f75e42" |
+| align="left" | {{Renglóndoble|[[Geroa Bai]]|GBai}}
+| align="right" | {{formatnum|30642}}
+| align="left" | {{porcentaje|0,12||F75E42}}
+| align="right" | –{{formatnum|11773}}
+| align="right" | 0
+| align="left" | {{porcentaje|0||F75E42}}
+| align="right" | –1
+|-
+| bgcolor="#590076" |
+| align="left" | {{Renglóndoble|[[El Pi-Proposta per les Illes]]|El Pi}}
+| align="right" | {{formatnum|12910}}
+| align="left" | {{porcentaje|0,05||590076}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||590076}}
+| align="right" |
+|-
+| bgcolor="#ff8417" |
+| align="left" | {{Renglóndoble|[[Ciudadanos de Centro Democrático]]|CCD}}
+| align="right" | {{formatnum|10827}}
+| align="left" | {{porcentaje|0,04||FF8417}}
+| align="right" | +9753
+| align="right" | 0
+| align="left" | {{porcentaje|0||FF8417}}
+| align="right" |
+|-
+| bgcolor="#dddddd" |
+| align="left" | {{Renglóndoble|[[Escaños en Blanco]]|EB}}
+| align="right" | {{formatnum|10084}}
+| align="left" | {{porcentaje|0,04||DDDDDD}}
+| align="right" | –{{formatnum|87589}}
+| align="right" | 0
+| align="left" | {{porcentaje|0||DDDDDD}}
+| align="right" |
+|-
+| bgcolor="#b93000" |
+| align="left" | {{Renglóndoble|[[Falange Española de las JONS (1976)|Falange Española de las JONS]]|FE de las JONS}}
+| align="right" | 7495
+| align="left" | {{porcentaje|0,03||B93000}}
+| align="right" | +4597
+| align="right" | 0
+| align="left" | {{porcentaje|0||B93000}}
+| align="right" |
+|-
+| bgcolor=#980101|
+| align="left" | {{Renglóndoble|[[X la Izquierda]]-[[Gira Madrid-Los Verdes|Los Verdes]]|X LA IZQUIERDA-LOS VERDES}}
+| align="right" | 7314
+| align="left" | {{porcentaje|0,03||#980101}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#980101}}
+| align="right" |
+|-
+| bgcolor="#0570ff" |
+| align="left" | {{Renglóndoble|[[Som Valencians]]|SOMVAL}}
+| align="right" | 6103
+| align="left" | {{porcentaje|0,02||#0570FF}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#0570FF}}
+| align="right" |
+|-
+| bgcolor="#4abeef" |
+| align="left" | {{Renglóndoble|[[Por un Mundo Más Justo]]|PUM+J}}
+| align="right" | 4586
+| align="left" | {{porcentaje|0,02||#4ABEEF}}
+| align="right" | –{{formatnum|22624}}
+| align="right" | 0
+| align="left" | {{porcentaje|0||#4ABEEF}}
+| align="right" |
+|-
+| bgcolor="#ce0021" |
+| align="left" | {{Renglóndoble|Solidaridad y Autogestión Internacionalista|SAIn}}
+| align="right" | 4400
+| align="left" | {{porcentaje|0,02||#CE0021}}
+| align="right" | –2463
+| align="right" | 0
+| align="left" | {{porcentaje|0||#CE0021}}
+| align="right" |
+|-
+| bgcolor=#299600|
+| align="left" | {{Renglóndoble|[[Los Verdes Ecopacifistas|Los Verdes-Ecopacifistas]]|CENTRO MODERADO}}
+| align="right" | 3278
+| align="left" | {{porcentaje|0,01||#299600}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#299600}}
+| align="right" |
+|-
+| bgcolor="#00a652" |
+| align="left" | {{Renglóndoble|Partido da Terra|PT}}
+| align="right" | 3026
+| align="left" | {{porcentaje|0,01||#00A652}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#00A652}}
+| align="right" |
+|-
+| bgcolor=#732021|
+| align="left" | {{Renglóndoble|Canarias Decide: [[Los Verdes de Canarias|Los Verdes]], [[Unidad del Pueblo]] y [[Alternativa Republicana]]|CANARIAS DECIDE}}
+| align="right" | 2883
+| align="left" | {{porcentaje|0,01||#732021}}
+| align="right" | +1745
+| align="right" | 0
+| align="left" | {{porcentaje|0||#732021}}
+| align="right" |
+|-
+| bgcolor=#676394|
+| align="left" | {{Renglóndoble|[[Partido Libertario (España)|Partido Libertario]]|P-LIB}}
+| align="right" | 2854
+| align="left" | {{porcentaje|0,01||#676394}}
+| align="right" | +789
+| align="right" | 0
+| align="left" | {{porcentaje|0||#676394}}
+| align="right" |
+|-
+| bgcolor="#ff7d18" |
+| align="left" | {{Renglóndoble|[[Partido Humanista (España)|Partido Humanista]]|PH}}
+| align="right" | 2846
+| align="left" | {{porcentaje|0,01||#FF7D18}}
+| align="right" | –7286
+| align="right" | 0
+| align="left" | {{porcentaje|0||#FF7D18}}
+| align="right" |
+|-
+| bgcolor="#ffb232" |
+| align="left" | {{Renglóndoble|[[Ara, País Valencià]]|ARAPV}}
+| align="right" | 2503
+| align="left" | {{porcentaje|0,01||#FFB232}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#FFB232}}
+| align="right" |
+|-
+| bgcolor="#cad508" |
+| align="left" | {{Renglóndoble|[[Extremadura Unida]]-[[Coalición Extremeña|Extremeños]]|EU-eX}}
+| align="right" | 2021
+| align="left" | {{porcentaje|0,01||#CAD508}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#CAD508}}
+| align="right" |
+|-
+| bgcolor="#ff4142" |
+| align="left" | {{Renglóndoble|[[Partido Comunista Obrero Español (1973)|Partido Comunista Obrero Español]]|PCOE}}
+| align="right" | 1909
+| align="left" | {{porcentaje|0,01||#FF4142}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#FF4142}}
+| align="right" |
+|-
+| bgcolor=#183463|
+| align="left" | {{Renglóndoble|[[Democracia Nacional]]|DN}}
+| align="right" | 1704
+| align="left" | {{porcentaje|0,01||#183463}}
+| align="right" | –163
+| align="right" | 0
+| align="left" | {{porcentaje|0||#183463}}
+| align="right" |
+|-
+| bgcolor="#c60c84" |
+| align="left" | {{Renglóndoble|Iniciativa Feminista|IFem}}
+| align="right" | 1604
+| align="left" | {{porcentaje|0,01||#C60C84}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#C60C84}}
+| align="right" |
+|-
+| bgcolor="#de3484" |
+| align="left" | {{Renglóndoble|[[Partido Regionalista del País Leonés]]|PREPAL}}
+| align="right" | 1419
+| align="left" | {{porcentaje|0,01||#DE3484}}
+| align="right" | –639
+| align="right" | 0
+| align="left" | {{porcentaje|0||#DE3484}}
+| align="right" |
+|-
+| bgcolor="#10597b" |
+| align="left" | {{Renglóndoble|En Positiu|EN POSITIU}}
+| align="right" | 1276
+| align="left" | {{porcentaje|0,01||#10597B}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#10597B}}
+| align="right" |
+|-
+| bgcolor="#ad1810" |
+| align="left" | {{Renglóndoble|Ciudadanos Libres Unidos|CILUS}}
+| align="right" | 1189
+| align="left" | {{porcentaje|0,00||#AD1810}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#AD1810}}
+| align="right" |
+|-
+| bgcolor=#019402|
+| align="left" | {{Renglóndoble|Ciudadanos Rurales Agrupados|CRA}}
+| align="right" | 1032
+| align="left" | {{porcentaje|0,00||#019402}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#019402}}
+| align="right" |
+|-
+| bgcolor="#e3001a" |
+| align="left" | {{Renglóndoble|Libertad Navarra, Libertate Nafarra|Ln}}
+| align="right" | 1026
+| align="left" | {{porcentaje|0,00||#E3001A}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#E3001A}}
+| align="right" |
+|-
+| bgcolor=#211473|
+| align="left" | {{Renglóndoble|Avant Valencians|AVANT}}
+| align="right" | 1003
+| align="left" | {{porcentaje|0,00||#211473}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#211473}}
+| align="right" |
+|-
+| bgcolor="#0c8ccb" |
+| align="left" | {{Renglóndoble|Málaga por sí|mlgXSÍ}}
+| align="right" | 934
+| align="left" | {{porcentaje|0,00||#0C8CCB}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#0C8CCB}}
+| align="right" |
+|-
+| bgcolor="#18205a" |
+| align="left" | {{Renglóndoble|Partido Familia y Vida|PFyV}}
+| align="right" | 714
+| align="left" | {{porcentaje|0,00||#18205A}}
+| align="right" | –115
+| align="right" | 0
+| align="left" | {{porcentaje|0||#18205A}}
+| align="right" |
+|-
+| bgcolor="#00ae2c" |
+| align="left" | {{Renglóndoble|Andaluces de Jaén Unidos|AJU}}
+| align="right" | 711
+| align="left" | {{porcentaje|0,00||#00AE2C}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#00AE2C}}
+| align="right" |
+|-
+| bgcolor="#dd0e00" |
+| align="left" | {{Renglóndoble|Independientes por Aragón|Independientes-FIA}}
+| align="right" | 676
+| align="left" | {{porcentaje|0,00||#DD0E00}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#DD0E00}}
+| align="right" |
+|-
+| bgcolor=#375635|
+| align="left" | {{Renglóndoble|Foro Demócrata|FDEE}}
+| align="right" | 456
+| align="left" | {{porcentaje|0,00||#375635}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#375635}}
+| align="right" |
+|-
+| bgcolor="#ff5925" |
+| align="left" | {{Renglóndoble|Soluciona|SOLUCIONA}}
+| align="right" | 409
+| align="left" | {{porcentaje|0,00||#FF5925}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#FF5925}}
+| align="right" |
+|-
+| bgcolor="#8e1f86" |
+| align="left" | {{Renglóndoble|Justizia Social, Participación Ciudadana|JS,PC}}
+| align="right" | 406
+| align="left" | {{porcentaje|0,00||#8E1F86}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||#8E1F86}}
+| align="right" |
+|-
+| bgcolor="#0a0a0a" |
+| align="left" | {{Renglóndoble|Muerte al Sistema|+MAS+}}
+| align="right" | 313
+| align="left" | {{porcentaje|0,00||grey}}
+| align="right" | –478
+| align="right" | 0
+| align="left" | {{porcentaje|0||grey}}
+| align="right" |
+|-
+| bgcolor=white|
+| align="left" | {{Renglóndoble|Partido Liberal de Derechas|PLD}}
+| align="right" | 205
+| align="left" | {{porcentaje|0,00||grey}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||grey}}
+| align="right" |
+|-
+| bgcolor=#000000|
+| align="left" | {{Renglóndoble|[[Ongi Etorri]]|OE}}
+| align="right" | 110
+| align="left" | {{porcentaje|0,00||grey}}
+| align="right" |
+| align="right" | 0
+| align="left" | {{porcentaje|0||grey}}
+| align="right" |
+|-
+| colspan=2 align="left" | '''Censo electoral'''
+| align="right" | {{formatnum|36511848}}
+| align="left" | {{porcentaje|100||909090}}
+| colspan=4 rowspan=7 |
+|-
+| colspan=2 align="left" | '''Votos emitidos'''
+| align="right" | {{formatnum|25438532}}
+| align="left" | {{porcentaje|69,67||909090}}
+|-
+| colspan=2 align="left" | Votos válidos
+| align="right" | {{formatnum|25211313}}
+| align="left" | {{porcentaje|99,11||909090}}
+|-
+| colspan=2 align="left" | Votos a candidatura
+| align="right" | {{formatnum|25023181}}
+| align="left" | {{porcentaje|98,37||909090}}
+|-
+| colspan=2 align="left" | [[Voto en blanco|Votos en blanco]]
+| align="right" | {{formatnum|188132}}
+| align="left" | {{porcentaje|0,75||909090}}
+|-
+| colspan=2 align="left" | [[Voto nulo|Votos nulos]]
+| align="right" | {{formatnum|227219}}
+| align="left" | {{porcentaje|0,89||909090}}
+|-
+| colspan=2 align="left" | '''Abstención'''
+| align="right" | {{formatnum|11073316}}
+| align="left" | {{porcentaje|30,33||909090}}
+|-
+| style="background:#EFEFEF;text-align:center;" colspan=8 | Fuente: '''Junta Electoral Central'''<ref name="resultados-oficiales">{{Cita publicación |url=http://www.boe.es/boe/dias/2016/01/29/pdfs/BOE-A-2016-867.pdf |título=Resolución de 26 de enero de 2016, de la Presidencia de la Junta Electoral Central, por la que se publica el resumen de los resultados de las elecciones al Congreso de los Diputados y al Senado convocadas por Real Decreto 977/2015, de 26 de octubre, y celebradas el 20 de diciembre de 2015, conforme a las actas de escrutinio general y de proclamación de electos remitidas por las correspondientes Juntas Electorales Provinciales y por las Juntas Electorales de Ceuta y de Melilla |publicación=Boletín Oficial del Estado |número=25, de 29 de enero de 2016 |fecha=29 de enero de 2016 |autor={{versalita|Junta Electoral Central}} |id=BOE-A-2016-867 |páginas=7917-7990 |issn=0212-033X}}</ref>
+|}
+</center>
+
+===== Resultados por autonomía =====
+<center>
+{| class="wikitable" style="text-align:center; font-size:85%; line-height:18px;"
+|-
+! style="width:139px;" | Autonomía
+! style="width:35px;"| [[Archivo:People's Party (Spain) Logo 2015.svg|30px|link=Partido Popular]]
+! style="width:35px;"| [[Archivo:PSOE (variante de imagen de marca, 2015).svg|30px|link=Partido Socialista Obrero Español]]
+! style="width:35px;"| [[Archivo:Ciudadanos (logotipo en las papeletas electorales).png|36px|link=Ciudadanos (España)]]
+! style="width:35px;"| [[Archivo:Podemos (logo círculos).svg|30px|link=Podemos]]
+! style="width:35px;"| [[Archivo:En Comú Podem (logo color).svg|36px|link=En Comú Podem]]
+! style="width:35px;"| [[Archivo:IU-UP.svg|30px|link=Unidad Popular (España)]]
+! style="width:35px;"|
+! style="width:35px;"| [[Archivo:ERC logotipo compacto.svg|30px|link=Esquerra Republicana de Catalunya-Catalunya Sí]]
+! style="width:35px;"| [[Archivo:Democracia i Llibertat.png|32px|link=Democràcia i Llibertat]]
+! style="width:35px;"| [[Archivo:En Marea Podemos.svg|30px|link=En Marea]]
+! style="width:35px;"| 
+! style="width:35px;"| [[Archivo:EHBilduLogoa.jpg|30px|link=Euskal Herria Bildu]]
+! style="width:35px;"| [[Archivo:Logocoalicion.svg|33px|link=Coalición Canaria]]
+! style="width:39px;" | <small>Dif.</small>
+! style="width:39px;" | <small>Part.</small>
+|- style="background:#EFEFEF;"
+| [[Andalucía]]
+| 29,10
+| style="background:#FCCBCD"| 31,53
+| 13,77
+| 16,86
+|style="background:#D0D0D0|
+| 5,77
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PSOE}}; color:white;"| +2,43
+| '''71,34'''
+|- style="background:#EFEFEF;"
+| [[Aragón]]
+| style="background:#C2E2F8"| 31,34
+| 23,06
+| 17,21
+| 18,56
+|style="background:#D0D0D0|
+| 6,16
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +8,28
+| '''74,71'''
+|- style="background:#EFEFEF;"
+| [[Asturias]]
+| style="background:#C2E2F8"| 30,14
+| 23,27
+| 13,56
+| 21,33
+|style="background:#D0D0D0|
+| 8,45
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +6,87
+| '''71,21'''
+|- style="background:#EFEFEF;"
+| [[Cantabria]]
+| style="background:#C2E2F8"| 36,94
+| 22,42
+| 15,25
+| 17,84
+|style="background:#D0D0D0|
+| 4,42
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +14,52
+| '''76,00'''
+|- style="background:#EFEFEF;"
+| [[Castilla-La Mancha]]
+| style="background:#C2E2F8"| 38,17
+| 28,38
+| 13,76
+| 13,62
+|style="background:#D0D0D0|
+| 3,58
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +9,79
+| '''76,49'''
+|- style="background:#EFEFEF;"
+| [[Castilla y León]]
+| style="background:#C2E2F8"| 39,15
+| 22,48
+| 15,36
+| 15,03
+|style="background:#D0D0D0|
+| 4,56
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +16,57
+| '''75,94'''
+|- style="background:#EFEFEF;"
+| [[Cataluña]]
+| 11,12
+| 15,70
+| 13,05
+|style="background:#D0D0D0|
+| style="background:#E0B6B1| 24,74
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| 15,98
+| 15,08
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:#D46153; color:white;"| +8,76
+| '''70,98'''
+|- style="background:#EFEFEF;"
+| [[Comunidad de Madrid]]
+| style="background:#C2E2F8"|33,46
+| 17,88
+| 18,80
+| 20,86
+|style="background:#D0D0D0|
+| 5,26
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +12,60
+| '''77,75'''
+|- style="background:#EFEFEF;"
+| [[Comunidad Valenciana]]
+| style="background:#C2E2F8"| 31,30
+| 19,84
+| 15,84
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| 4,17
+| 25,09
+| 0,09
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +6,27
+| '''76,58'''
+|- style="background:#EFEFEF;"
+| [[Extremadura]]
+| 34,82
+| style="background:#FCCBCD"| 36,00
+| 11,37
+| 12,64
+|style="background:#D0D0D0|
+| 3,01
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PSOE}}; color:white;"| +1,18
+| '''74,11'''
+|- style="background:#EFEFEF;"
+| [[Galicia]]
+| style="background:#C2E2F8"|37,10
+| 21,33
+| 9,07
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| 25,04
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +12,60
+| '''73,00'''
+|- style="background:#EFEFEF;"
+| [[Islas Baleares]]
+| style="background:#C2E2F8"| 29,07
+| 18,31
+| 14,78
+| 23,05
+|style="background:#D0D0D0|
+| 2,37
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +6,02
+| '''65,21'''
+|- style="background:#EFEFEF;"
+| [[Canarias]]
+| style="background:#C2E2F8"| 28,54
+| 21,99
+| 11,42
+| 23,28
+|style="background:#D0D0D0|
+| 3,12
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| 8,24
+| style="background:{{Color político|PP}}; color:white;"| +5,26
+| '''65,66'''
+|- style="background:#EFEFEF;"
+| [[La Rioja (España)|La Rioja]]
+| style="background:#C2E2F8"| 38,35
+| 23,71
+| 15,13
+| 15,82
+|style="background:#D0D0D0|
+| 4,19
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +14,64
+| '''76,65'''
+|- style="background:#EFEFEF;"
+| [[Región de Murcia|Murcia]]
+| style="background:#C2E2F8"| 40,44
+| 20,32
+| 17,67
+| 15,16
+|style="background:#D0D0D0|
+| 3,13
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +20,12
+| '''72,96'''
+|- style="background:#EFEFEF;"
+| [[Navarra]]
+| style="background:#C2E2F8"| 28,93
+| 15,53
+| 7,05
+| 22,99
+|style="background:#D0D0D0|
+| 4,11
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| 9,90
+|style="background:#D0D0D0|
+| style="background:{{Color político|PP}}; color:white;"| +5,94
+| '''74,28'''
+|- style="background:#EFEFEF;"
+| [[País Vasco]]
+| 11,62
+| 13,25
+| 4,09
+|style="background:#D29CD6"| 25,97
+|style="background:#D0D0D0|
+| 2,94
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+| 24,75
+| 15,07
+|style="background:#D0D0D0|
+|style="background:{{Color político|Podemos}}; color:white;"| +1,22
+| '''71,45'''
+|- style="background:#EFEFEF;"
+| [[Ceuta]]
+| style="background:#C2E2F8"| 44,89
+| 23,07
+| 13,29
+| 14,06
+|style="background:#D0D0D0|
+| 1,30
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:{{Color político|PP}}; color:white;"| +21,82
+| '''56,46'''
+|- style="background:#EFEFEF;"
+| [[Melilla]]
+| style="background:#C2E2F8"| 43,93
+| 24,59
+| 15,55
+| 11,44
+|style="background:#D0D0D0|
+| 1,29
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:#D0D0D0|
+|style="background:{{Color político|PP}}; color:white;"| +19,34
+| '''53,30'''
+|-
+| '''Total'''
+| style="background:#C2E2F8"|'''28,72'''
+| '''22,01'''
+| '''13,93'''
+| '''12,76'''
+| '''3,72'''
+| '''3,67'''
+| '''2,69'''
+| '''2,39'''
+| '''2,25'''
+| '''1,64'''
+| '''1,20'''
+| '''0,87'''
+| '''0,33'''
+| style="background:{{Color político|PP}}; color:white;"| '''+6,71'''
+| 73,21
+|- style="background:#EFEFEF;"
+| colspan="16" | Fuente: '''''El País'''''<ref>{{Cita web |url=http://resultados.elpais.com/elecciones/2015/generales/congreso/ |título=Elecciones generales 2015 |editorial=El País |fechaacceso=21 de diciembre de 2015}}</ref>
+|}</center>
+
+===== Resultados por circunscripciones =====
+[[Archivo:SpainProvinceMapCongress2015.png|750px|center]]
+<center>
+{| class="wikitable sortable" style="font-size: 75%;"
+|-
+! style="width:139px;" | Circunscripción
+! style="width:35px;"| [[Archivo:People's Party (Spain) Logo 2015.svg|30px|link=Partido Popular]]
+! style="width:35px;"| [[Archivo:PSOE (variante de imagen de marca, 2015).svg|30px|link=Partido Socialista Obrero Español]]
+! style="width:35px;"| [[Archivo:Podemos (logo círculos).svg|30px|link=Podemos (partido político)]]
+! style="width:35px;"| [[Archivo:Ciudadanos-icono.svg|36px|link=Ciudadanos-Partido de la Ciudadanía]]
+! style="width:35px;"| [[Archivo:En Comú Podem.svg|33px|link=En Comú Podem]]
+! style="width:35px;"| [[Archivo:ÉselmomentLogo.png|38px|link=Compromís-Podemos-És el moment]]
+! style="width:35px;"| [[Archivo:ERC logotipo compacto.svg|30px|link=Esquerra Republicana de Catalunya-Catalunya Sí]]
+! style="width:35px;"| [[Archivo:Democracia i Llibertat.png|32px|link=Democràcia i Llibertat]]
+! style="width:35px;"| [[Archivo:En Marea Podemos.svg|30px|link=En Marea]]
+! style="width:35px;"| 
+! style="width:35px;"| [[Archivo:Unidad Popular.svg|30px|link=Unidad Popular (España)]]
+! style="width:35px;"| [[Archivo:EHBilduLogoa.jpg|30px|link=Euskal Herria Bildu]]
+! style="width:35px;"| [[Archivo:Logocoalicion.svg|30px|link=Coalición Canaria]]
+! style="width:39px;" | Total
+|-align=center
+| '''[[Circunscripción electoral de Álava|Álava]]'''
+| '''1'''
+| '''1'''
+| '''1'''
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| '''1'''
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 4
+|-align=center
+| '''[[Circunscripción electoral de Albacete|Albacete]]'''
+| '''2'''
+| 1
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|-align=center
+| '''[[Circunscripción electoral de Alicante|Alicante]]'''
+| '''4'''
+| 3
+| bgcolor="#bcbcbc" |
+| 2
+| bgcolor="#bcbcbc" |
+| 3
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 12
+|-align=center
+| '''[[Circunscripción electoral de Almería|Almería]]'''
+| '''2'''
+| '''2'''
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|-align=center
+| '''[[Circunscripción electoral de Asturias|Asturias]]'''
+| '''3'''
+| 2
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 8
+|-align=center
+| '''[[Circunscripción electoral de Ávila|Ávila]]'''
+| '''2'''
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|-align=center
+| '''[[Circunscripción electoral de Badajoz|Badajoz]]'''
+| 2
+| '''3'''
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|-align=center
+| '''[[Circunscripción electoral de las Islas Baleares|Baleares, Islas]]'''
+| '''3'''
+| 2
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 8
+|-align=center
+| '''[[Circunscripción electoral de Barcelona|Barcelona]]'''
+| 4
+| 5
+| bgcolor="#bcbcbc" |
+| 4
+| '''9'''
+| bgcolor="#bcbcbc" |
+| 5
+| 4
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 31
+|-align=center
+| '''[[Circunscripción electoral de Burgos|Burgos]]'''
+| '''2'''
+| 1
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|-align=center
+| '''[[Circunscripción electoral de Cáceres|Cáceres]]'''
+| '''2'''
+| '''2'''
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|-align=center
+| '''[[Circunscripción electoral de Cádiz|Cádiz]]'''
+| '''3'''
+| '''3'''
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 9
+|-align=center
+| '''[[Circunscripción electoral de Cantabria|Cantabria]]'''
+| '''2'''
+| 1
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|-align=center
+| '''[[Circunscripción electoral de Castellón|Castellón]]'''
+| '''2'''
+| 1
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|-align=center
+| '''[[Circunscripción electoral de Ceuta|Ceuta]]'''
+| '''1'''
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|-align=center
+| '''[[Circunscripción electoral de Ciudad Real|Ciudad Real]]'''
+| '''3'''
+| 2
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|-align=center
+| '''[[Circunscripción electoral de Córdoba|Córdoba]]'''
+| '''2'''
+| '''2'''
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|-align=center
+| '''[[Circunscripción electoral de La Coruña|Coruña, La]]'''
+| '''3'''
+| 2
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 8
+|-align=center
+| '''[[Circunscripción electoral de Cuenca|Cuenca]]'''
+| '''2'''
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|-align=center
+| '''[[Circunscripción electoral de Gerona|Gerona]]'''
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| '''2'''
+| '''2'''
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|-align=center
+| '''[[Circunscripción electoral de Granada|Granada]]'''
+| '''3'''
+| 2
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 7
+|-align=center
+| '''[[Circunscripción electoral de Guadalajara|Guadalajara]]'''
+| '''1'''
+| '''1'''
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|-align=center
+| '''[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]'''
+| 0
+| 1
+| '''2'''
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| '''2'''
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| 6
+|-align=center
+| '''[[Circunscripción electoral de Huelva|Huelva]]'''
+| '''2'''
+| '''2'''
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|-align=center
+| '''[[Circunscripción electoral de Huesca|Huesca]]'''
+| '''1'''
+| '''1'''
+| '''1'''
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|-align=center
+| '''[[Circunscripción electoral de Jaén|Jaén]]'''
+| 2
+| '''3'''
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|-align=center
+| '''[[Circunscripción electoral de León|León]]'''
+| '''2'''
+| 1
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|-align=center
+| '''[[Circunscripción electoral de Lérida|Lérida]]'''
+| 0
+| '''1'''
+| bgcolor="#bcbcbc" |
+| 0
+| '''1'''
+| bgcolor="#bcbcbc" |
+| '''1'''
+| '''1'''
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|-align=center
+| '''[[Circunscripción electoral de Lugo|Lugo]]'''
+| '''2'''
+| 1
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|-align=center
+| '''[[Circunscripción electoral de Madrid|Madrid]]'''
+| '''13'''
+| 6
+| 8
+| 7
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 36
+|-align=center
+| '''[[Circunscripción electoral de Málaga|Málaga]]'''
+| '''4'''
+| 3
+| 2
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 11
+|-align=center
+| '''[[Circunscripción electoral de Melilla|Melilla]]'''
+| '''1'''
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|-align=center
+| '''[[Circunscripción electoral de Murcia|Murcia]]'''
+| '''5'''
+| 2
+| 1
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 10
+|-align=center
+| '''[[Circunscripción electoral de Navarra|Navarra]]'''
+| '''2'''
+| 1
+| '''2'''
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 5
+|-align=center
+| '''[[Circunscripción electoral de Orense|Orense]]'''
+| '''2'''
+| 1
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|-align=center
+| '''[[Circunscripción electoral de Palencia|Palencia]]'''
+| '''2'''
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|-align=center
+| '''[[Circunscripción electoral de Las Palmas|Palmas, Las]]'''
+| '''3'''
+| 2
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| 8
+|-align=center
+| '''[[Circunscripción electoral de Pontevedra|Pontevedra]]'''
+| '''3'''
+| 2
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 7
+|-align=center
+| '''[[Circunscripción electoral de La Rioja|Rioja, La]]'''
+| '''2'''
+| 1
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|-align=center
+| '''[[Circunscripción electoral de Salamanca|Salamanca]]'''
+| '''2'''
+| 1
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|-align=center
+| '''[[Circunscripción electoral de Santa Cruz de Tenerife|Santa Cruz de Tenerife]]'''
+| '''2'''
+| '''2'''
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 1
+| 7
+|-align=center
+| '''[[Circunscripción electoral de Segovia|Segovia]]'''
+| '''2'''
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|-align=center
+| '''[[Circunscripción electoral de Sevilla|Sevilla]]'''
+| 3
+| '''5'''
+| 2
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 12
+|-align=center
+| '''[[Circunscripción electoral de Soria|Soria]]'''
+| '''1'''
+| '''1'''
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+|-align=center
+| '''[[Circunscripción electoral de Tarragona|Tarragona]]'''
+| '''1'''
+| '''1'''
+| bgcolor="#bcbcbc" |
+| '''1'''
+| '''1'''
+| bgcolor="#bcbcbc" |
+| '''1'''
+| '''1'''
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|-align=center
+| '''[[Circunscripción electoral de Teruel|Teruel]]'''
+| '''2'''
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|-align=center
+| '''[[Circunscripción electoral de Toledo|Toledo]]'''
+| '''2'''
+| '''2'''
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|-align=center
+| '''[[Circunscripción electoral de Valencia|Valencia]]'''
+| '''5'''
+| 3
+| bgcolor="#bcbcbc" |
+| 2
+| bgcolor="#bcbcbc" |
+| '''5'''
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 15
+|-align=center
+| '''[[Circunscripción electoral de Valladolid|Valladolid]]'''
+| '''2'''
+| 1
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|-align=center
+| '''[[Circunscripción electoral de Vizcaya|Vizcaya]]'''
+| 1
+| 1
+| 2
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| '''3'''
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| 8
+|-align=center
+| '''[[Circunscripción electoral de Zamora|Zamora]]'''
+| '''2'''
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|-align=center
+| '''[[Circunscripción electoral de Zaragoza|Zaragoza]]'''
+| '''3'''
+| 2
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 7
+|-align=center class="sortbottom"
+| bgcolor="#f5f5f5" | '''TOTAL'''
+| bgcolor="#f5f5f5" | '''123'''
+| bgcolor="#f5f5f5" | '''90'''
+| bgcolor="#f5f5f5" | '''42'''
+| bgcolor="#f5f5f5" | '''40'''
+| bgcolor="#f5f5f5" | '''12'''
+| bgcolor="#f5f5f5" | '''9'''
+| bgcolor="#f5f5f5" | '''9'''
+| bgcolor="#f5f5f5" | '''8'''
+| bgcolor="#f5f5f5" | '''6'''
+| bgcolor="#f5f5f5" | '''6'''
+| bgcolor="#f5f5f5" | '''2'''
+| bgcolor="#f5f5f5" | '''2'''
+| bgcolor="#f5f5f5" | '''1'''
+| bgcolor="#f5f5f5" | '''350'''
+|- class="sortbottom"
+| style="background:#EFEFEF;text-align:center;" colspan=15 | Fuente: '''Junta Electoral Central'''<ref name="resultados-oficiales" />
+|}
+</center>
+
+{{imagen múltiple
+| posición_tabla    = center
+| dirección         = horizontal
+| foto1             = pp2015.svg
+| texto1            = <small>Distribución del voto al PP (entre el {{esd|8|%}} y el {{esd|47|%}})</small>
+| foto2             = Psoe2015.svg
+| texto2            = <small>Distribución del voto al PSOE (entre el {{esd|12|%}} y el {{esd|39|%}})</small>
+| foto3             = Podemos2015.svg
+| texto3            = <small>Distribución del voto a Podemos, En Comú (Cataluña), És el moment (Comunidad Valenciana) y En Marea (Galicia); entre el {{esd|11|%}} y el {{esd|28|%}}</small>
+| foto4             = Ciudadanos2015.svg
+| texto4            = <small>Distribución del voto a Cs; entre el {{esd|3|%}} y el {{esd|19|%}}.</small>
+}}
+
+==== Senado ====
+<center>
+{|class="wikitable" style="text-align:right; font-size:100%;"
+|+ Resultado de escaños del [[Senado de España|Senado]]
+|-
+|- align="center" bgcolor="#e9e9e9"
+! align="left" colspan="2" width="350" | Lista electoral
+! align="left" width="100" | {{Renglóndoble|Senadores|(escaños)}}
+! align="left" width="100" | {{Renglóndoble|Diferencia|(± escaños)}}
+|-
+| bgcolor="{{Color político|PP}}" |
+| align="left" | {{Renglóndoble|[[Partido Popular]] <small>(en coalición con [[Partido Aragonés]], [[Unión del Pueblo Navarro]] y [[Foro Asturias]])</small>|PP<small>-PAR-UPN-FORO</small>}}
+| align="left" | 124
+| align="left" | –12
+|-
+| bgcolor="{{Color político|PSOE}}" |
+| align="left" | {{Renglóndoble|[[Partido Socialista Obrero Español]] <small>- [[Nueva Canarias]]</small>|PSOE<small>-NCa</small>}}
+| align="left" | 47
+| align="left" | –1
+|-
+| bgcolor="{{Color político|Podemos}}" |
+| align="left" | {{Renglóndoble|[[Podemos]]|Podemos}}
+| align="left" | 9
+| align="left" |
+|-
+| bgcolor="{{Color político|ERC}}" |
+| align="left" | {{Renglóndoble|[[Esquerra Republicana de Catalunya-Catalunya Sí]]|ERC-CatSí}}
+| align="left" | 6
+| align="left" | +6
+|-
+| bgcolor="{{Color político|CiU}}" |
+| align="left" | {{Renglóndoble|[[Democràcia i Llibertat|Democràcia i Llibertat. Convergència. Demòcrates. Reagrupament]]|DiL}}
+| align="left" | 6
+| align="left" |
+|-
+| bgcolor="{{Color político|PNV}}" |
+| align="left" | {{Renglóndoble|[[Partido Nacionalista Vasco|Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco]]|EAJ-PNV}}
+| align="left" | 6
+| align="left" | +2
+|-
+| bgcolor="{{Color político|En Comú Podem2015}}" |
+| align="left" | {{Renglóndoble|[[En Comú Podem]]|ECP}}
+| align="left" | 4
+| align="left" |
+|-
+| bgcolor="{{Color político|En Marea}}" |
+| align="left" | {{Renglóndoble|[[En Marea]]|EM}}
+| align="left" | 2
+| align="left" |
+|-
+| bgcolor="{{Color político|Compromís}}" |
+| align="left" | {{Renglóndoble|[[Compromís-Podemos-És el moment]]|Podemos-Compromís}}
+| align="left" | 1
+| align="left" |
+|-
+| bgcolor="{{Color político|Cambio-Aldaketa}}" |
+| align="left" | {{Renglóndoble|[[Cambio-Aldaketa]]|Cambio-Aldaketa}}
+| align="left" | 1
+| align="left" |
+|-
+| bgcolor="{{Color político|Coalición Canaria}}" |
+| align="left" | {{Renglóndoble|[[Coalición Canaria]]-[[Partido Nacionalista Canario]]|CCa-PNC}}
+| align="left" | 1
+| align="left" | =
+|-
+| bgcolor="{{Color político|Agrupación Socialista Gomera}}" |
+| align="left" | {{Renglóndoble|[[Agrupación Socialista Gomera]]|ASG}}
+| align="left" | 1
+| align="left" |
+|-
+| style="background:#EFEFEF;text-align:center;" colspan=8 | Fuente: '''Junta Electoral Central'''<ref name="resultados-oficiales" />
+|}
+</center>
+
+===== Resultado por circunscripciones =====
+
+{| class="wikitable sortable" style="font-size: 75%;"
+|-
+! style="width:139px;" | Circunscripción
+! style="width:35px;" | [[Archivo:People's Party (Spain) Logo 2015.svg|30px|link=Partido Popular]]
+! style="width:35px;" | [[Archivo:PSOE (variante de imagen de marca, 2015).svg|30px|link=Partido Socialista Obrero Español]]
+! style="width:35px;" | [[Archivo:Podemos (logo círculos).svg|30px|link=Podemos (partido político)]]
+! style="width:35px;" | [[Archivo:Ciudadanos-icono.svg|36px|link=Ciudadanos-Partido de la Ciudadanía]]
+! style="width:35px;" | [[Archivo:En Comú Podem.svg|33px|link=En Comú Podem]]
+! style="width:35px;" | [[Archivo:ÉselmomentLogo.png|38px|link=Compromís-Podemos-És el moment]]
+! style="width:35px;" | [[Archivo:ERC logotipo compacto.svg|30px|link=Esquerra Republicana de Catalunya-Catalunya Sí]]
+! style="width:35px;" | [[Archivo:Democracia i Llibertat.png|32px|link=Democràcia i Llibertat]]
+! style="width:35px;" | [[Archivo:En Marea Podemos.svg|30px|link=En Marea]]
+! style="width:35px;" | 
+! style="width:35px;" | [[Archivo:Unidad Popular.svg|30px|link=Unidad Popular (España)]]
+! style="width:35px;" | [[Archivo:Cambio-Aldaketa.svg|30px|link=Cambio-Aldaketa]]
+! style="width:35px;" | [[Archivo:Logocoalicion.svg|30px|link=Coalición Canaria]]
+! style="width:35px;" | [[Archivo:Agrupación Socialista Gomera (logo).svg|30px|link=Agrupación Socialista Gomera]]
+! style="width:39px;" | Total
+|- align="center"
+| '''[[Circunscripción electoral de Álava|Álava]]'''
+|1
+|0
+|3
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Albacete|Albacete]]'''
+|3
+| 1
+| 0
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Alicante|Alicante]]'''
+|3
+|1
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Almería|Almería]]'''
+|3
+|1
+|0
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Asturias|Asturias]]'''
+|3
+|1
+|0
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Ávila|Ávila]]'''
+|3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Badajoz|Badajoz]]'''
+| 1
+| 3
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Barcelona|Barcelona]]'''
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| 3
+| bgcolor="#bcbcbc" |
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Burgos|Burgos]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Cáceres|Cáceres]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Cádiz|Cádiz]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Cantabria|Cantabria]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Castellón|Castellón]]'''
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Ceuta|Ceuta]]'''
+| 2
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+| '''[[Circunscripción electoral de Ciudad Real|Ciudad Real]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Córdoba|Córdoba]]'''
+| 1
+| 3
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de La Coruña|Coruña, La]]'''
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Cuenca|Cuenca]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Ibiza-Formentera|Ibiza-Formentera]]'''
+| 1
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+| '''[[Circunscripción electoral de El Hierro|El Hierro]]'''
+| 0
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+| '''[[Circunscripción electoral de Fuerteventura|Fuerteventura]]'''
+| 1
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+| '''[[Circunscripción electoral de Gerona|Gerona]]'''
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 2
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Gran Canaria|Gran Canaria]]'''
+| 2
+| 0
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+| '''[[Circunscripción electoral de Granada|Granada]]'''
+| 2
+| 2
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Guadalajara|Guadalajara]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]'''
+| 0
+| 0
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Huelva|Huelva]]'''
+| 1
+| 3
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Huesca|Huesca]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Jaén|Jaén]]'''
+| 1
+| 3
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de La Gomera|La Gomera]]'''
+| 0
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| 1
+|- align="center"
+| '''[[Circunscripción electoral de Lanzarote|Lanzarote]]'''
+| 0
+| 0
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+| '''[[Circunscripción electoral de León|León]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Lérida|Lérida]]'''
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 1
+| 3
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Lugo|Lugo]]'''
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Madrid|Madrid]]'''
+| 3
+| 0
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Málaga|Málaga]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Mallorca|Mallorca]]'''
+| 2
+| 0
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+| '''[[Circunscripción electoral de Menorca|Menorca]]'''
+| 1
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+| '''[[Circunscripción electoral de Melilla|Melilla]]'''
+| 2
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+|- align="center"
+| '''[[Circunscripción electoral de Murcia|Murcia]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Navarra|Navarra]]'''
+| 3
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Orense|Orense]]'''
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Palencia|Palencia]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de La Palma|Palma, La]]'''
+| 1
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+| '''[[Circunscripción electoral de Pontevedra|Pontevedra]]'''
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de La Rioja|Rioja, La]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Salamanca|Salamanca]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Segovia|Segovia]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Sevilla|Sevilla]]'''
+| 1
+| 3
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Soria|Soria]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+|- align="center"
+| '''[[Circunscripción electoral de Tarragona|Tarragona]]'''
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|- align="center"
+| '''[[Circunscripción electoral de Teruel|Teruel]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Tenerife|Tenerife]]'''
+| 2
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+| '''[[Circunscripción electoral de Toledo|Toledo]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Valencia|Valencia]]'''
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Valladolid|Valladolid]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Vizcaya|Vizcaya]]'''
+| 0
+| 0
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Zamora|Zamora]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+| '''[[Circunscripción electoral de Zaragoza|Zaragoza]]'''
+| 3
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center" class="sortbottom"
+| '''Total'''
+| 124
+| 47
+| 9
+| 0
+| 4
+| 1
+| 6
+| 6
+| 2
+| 6
+| 0
+| 1
+| 1
+| 1
+| 208
+|- class="sortbottom"
+| style="background:#EFEFEF;text-align:center;" colspan=16 | Fuente: '''Junta Electoral Central'''<ref name="resultados-oficiales" />
+|}
+</center>
+
+==== Cargos electos por circunscripciones ====
+
+===== Diputados =====
+{{AP|Anexo:Diputados de la XI legislatura de España}}
+{{AP|Categoría:Elecciones generales de España de 2015}}
+
+===== Senadores =====
+{{AP|Anexo:Senadores de la XI legislatura de España}}
+
+== Constitución de las Cortes ==
+{{AP|XI legislatura de España}}
+Las Cortes Generales se constituyeron el 13 de enero de 2016 a las diez de la mañana.<ref>{{Cita noticia |url=http://politica.elpais.com/politica/2015/12/21/actualidad/1450735155_110577.html |título=El proceso de investidura se abre el 13 de enero |periódico=El País |apellido={{versalita|Pérez}} |nombre=Fernando J. |fecha=22 de diciembre de 2015 |fechaacceso=22 de diciembre de 2015}}</ref> Ese mismo día se eligió a los miembros de la mesa de ambas cámaras.<ref>{{Cita noticia |título=Villalobos y Romero (PP), Navarro (PSOE) y Elizo (Podemos), vicepresidentas del Congreso |url=http://www.europapress.es/nacional/noticia-villalobos-romero-pp-navarro-psoe-elizo-podemos-vicepresidentas-congreso-20160113130259.html |agencia=Europa Press |fecha=13 de enero de 2016 |fechaacceso=13 de enero de 2016}}</ref><ref>{{Cita noticia |título=Podemos se queda sin puestos en la Mesa del Senado |url=http://www.elplural.com/2016/01/13/podemos-se-queda-sin-puestos-en-la-mesa-del-senado/ |periódico=El Plural |agencia=Agencias |fecha=13 de enero de 2016 |fechaacceso=13 de enero de 2016}}</ref>
+
+=== Investidura ===
+{{AP|XI legislatura de España#Investidura}}
+
+== Véase también ==
+* [[Junta Electoral Central]]
+* [[Elecciones generales de España]]
+* [[Anexo:España en 2015|España en 2015]]
+* [[Elecciones al Parlamento Europeo de 2014 (España)]]
+* [[Elecciones autonómicas de España de 2015]]
+* [[Elecciones municipales de España de 2015]]
+
+== Referencias y notas ==
+=== Notas ===
+{{listaref|group="nota"}}
+
+=== Referencias ===
+{{listaref|2}}
+
+== Enlaces externos ==
+{{Commonscat|Spanish general election, 2015}}
+* [https://web.archive.org/web/20151205062313/http://generales2015.interior.es/ Sitio web oficial]
+* [http://www.juntaelectoralcentral.es/cs/jec/inicio Junta Electoral Central]
+* [https://web.archive.org/web/20150518065937/http://www.interior.gob.es/web/interior/informacion-electoral Información electoral del Ministerio del Interior]
+* [https://web.archive.org/web/20150506201200/http://www.exteriores.gob.es/portal/es/serviciosalciudadano/siestasenelextranjero/paginas/participaenlaselecciones.aspx Ministerio de Asuntos Exteriores y de Cooperación]
+* [http://www.ine.es/ss/Satellite?L=0&c=Page&cid=1254735788988&p=1254735788988&pagename=CensoElectoral%2FINELayout Oficina del censo electoral del Instituto Nacional de Estadística]
+
+{{control de autoridades}}
+[[Categoría:Elecciones generales de España de 2015| ]]

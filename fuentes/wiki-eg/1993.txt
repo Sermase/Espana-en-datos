@@ -1,0 +1,1721 @@
+{{Ficha de elección
+|país=España
+|fecha_elección=Domingo {{fecha|6|6|1993}}
+|nombre_elección=Elecciones generales de 1993
+|ancho=53
+|elección_anterior=Elecciones generales de España de 1989
+|fecha_anterior=1989
+|variante=
+|tamaño_bandera=50px
+|siguiente_elección=Elecciones generales de España de 1996
+|siguiente_fecha=1996
+|tipo                = [[Elecciones generales de España|Elecciones generales]]<br />{{Desplegable|1=* [[Escrutinio proporcional plurinominal]] mediante [[sistema d'Hondt]] con [[listas cerradas]] al [[Congreso de los Diputados]]{{refn|group="lower-alpha"|En las circunscripciones de Ceuta y Melilla, distritos uninominales, el escrutinio es en la práctica [[Escrutinio mayoritario uninominal|mayoritario]]}}
+* [[Escrutinio mayoritario plurinominal parcial]] con [[listas abiertas]] al [[Senado (España)|Senado]]}}
+|escaños_para_elecciones = 350
+|endisputa           = <small>[[Cortes Generales]] para la [[V legislatura de España|{{versalita|v}} legislatura]]</small>
+|endisputa2          = 350 [[Congreso de los Diputados (España)|diputados]]{{refn|group=lower-alpha|Que a su vez eligen al [[Presidente del Gobierno de España|presidente del Gobierno]].{{Refn|1=El presidente del Gobierno es elegido por el Congreso de los Diputados, de acuerdo con lo establecido en la Constitución:
+{{Cita|Artículo 99.
+# Después de cada renovación del Congreso de los Diputados, y en los demás supuestos constitucionales en que así proceda, el Rey, previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria, y a través del Presidente del Congreso, propondrá un candidato a la Presidencia del Gobierno.
+# El candidato propuesto conforme a lo previsto en el apartado anterior expondrá ante el Congreso de los Diputados el programa político del Gobierno que pretenda formar y solicitará la confianza de la Cámara.
+# Si el Congreso de los Diputados, por el voto de la mayoría absoluta de sus miembros, otorgare su confianza a dicho candidato, el Rey le nombrará Presidente. De no alcanzarse dicha mayoría, se someterá la misma propuesta a nueva votación cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviere la mayoría simple.
+# Si efectuadas las citadas votaciones no se otorgase la confianza para la investidura, se tramitarán sucesivas propuestas en la forma prevista en los apartados anteriores.
+# Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura, ningún candidato hubiere obtenido la confianza del Congreso, el Rey disolverá ambas Cámaras y convocará nuevas elecciones con el refrendo del Presidente del Congreso.
+Artículo 100.
+# Los demás miembros del Gobierno serán nombrados y separados por el Rey, a propuesta de su Presidente.|[[Constitución española de 1978]].<ref name="constitución">{{Cita web|url=http://www.boe.es/buscar/pdf/1978/BOE-A-1978-31229-consolidado.pdf|título=Constitución Española|editorial=[[Agencia Estatal Boletín Oficial del Estado]]|fecha=27 de diciembre de 1978|fechaacceso=5 de marzo de 2015}}</ref>}}|group="nota"}}}}<br />208 [[Senado de España|senadores]]{{refn|group=lower-alpha|Sobre un total de 264.}}
+|cargo=[[Presidente del Gobierno de España|Presidente del Gobierno]]
+|habitantes= 38869700
+|registrados= 31030511
+|votantes= Congreso: {{Nts|23718816}}<br />Senado: {{Nts|23735995}}
+|participación= 76.44
+|participación_ant= 69.74
+|válidos= Congreso: {{Nts|23591864}}<br />Senado: {{Nts|23189174}}
+|blancos= Congreso: {{Nts|188679}}<br />Senado: {{Nts|376829}}
+|nulos= Congreso: {{Nts|126952}}<br />Senado: {{Nts|546821}}
+|imagen1=Imagen:Logo PSOE, 1976-2001.svg
+|símbolo1=
+|color1=#EE1C25
+|partido1=[[Partido Socialista Obrero Español|PSOE]]
+|líder1=[[Felipe González]]
+|diputados1=159
+|porcentaje1=38.78
+|votos1=9150083
+|votos1_ant=8115568
+|diputados1_ant=175
+|imagen2=Imagen:People's Party (Spain) Logo (1993-2000).svg
+|símbolo2=
+|color2={{Color político|Partido Popular}}
+|partido2=[[Partido Popular|PP]]
+|líder2=[[José María Aznar]]
+|diputados2=141
+|porcentaje2=34.76
+|votos2=8201463
+|votos2_ant=5285972
+|diputados2_ant=107
+|imagen3=Imagen:Logo IU 1989-2008.svg
+|símbolo3=
+|color3=darkred
+|partido3=[[Izquierda Unida (España)|IU]]
+|líder3=[[Julio Anguita]]
+|diputados3=18
+|porcentaje3=9.55
+|votos3=2253722
+|votos3_ant=1858588
+|diputados3_ant=17
+|imagen4=Imagen:CiU logo 1980.svg
+|símbolo4=
+|color4=navy
+|partido4=[[Convergència i Unió|CiU]]
+|líder4=[[Miquel Roca]]
+|diputados4=17
+|porcentaje4=4.94
+|votos4=1165783
+|votos4_ant=1032243
+|diputados4_ant=18
+|imagen6=Archivo:HSSamarbete.svg
+|color6=Gray
+|partido6=Otros partidos
+|diputados6=15
+|porcentaje6=5.64
+|votos6=1281211
+|diagrama_título     = Distribución de escaños en el Congreso de los Diputados
+|diagrama            = Imagen:SpainCongressDiagram1993.svg
+|diagrama_tamaño     = 300px
+|leyenda1            = {{Lista de columnas|3|
+{{leyenda|#EF1C27|color2=white|texto2=159|[[Partido Socialista Obrero Español|PSOE]]}}
+{{leyenda|#3282A8|color2=white|texto2=141|[[Partido Popular|PP]]}}
+{{leyenda|#732021|color2=white|texto2=18|[[Izquierda Unida (España)|IU]]}}
+{{leyenda|#18307B|color2=white|texto2=17|[[Convergència i Unió|CiU]]}}
+{{leyenda|#4AAE4A|color2=white|texto2=5|[[Partido Nacionalista Vasco|PNV]]}}
+{{leyenda|#FFD700|color2=black|texto2=4|[[Coalición Canaria|CC]]}}
+{{leyenda|#633000|color2=white|texto2=2|[[Herri Batasuna|HB]]}}
+{{leyenda|#FFB232|color2=black|texto2=1|[[Esquerra Republicana de Catalunya|ERC]]}}
+{{leyenda|#FFCD20|color2=black|texto2=1|[[Partido Aragonés Regionalista|PAR]]}}
+{{leyenda|#77AC1C|color2=white|texto2=1|[[Eusko Alkartasuna|EA]]}}
+{{leyenda|#3333CD|color1=white|texto2=1|[[Unió Valenciana|UV]]}}
+}}
+
+|mapa = File:1993 Spanish general election map.svg
+|mapa_título = Partido más votado por provincia
+|mapa_tamaño = 315px
+
+|mapa2 = File:1993 Spanish election - AC results.svg
+|mapa2_título = Partido más votado por comunidad autónoma
+|mapa2_tamaño = 315px
+
+|predecesor=[[Felipe González]]
+|partido_predecesor=[[Imagen:Logo PSOE, 1976-2001.svg|17px|link=Partido Socialista Obrero Español]]
+|sucesor=[[Felipe González]]
+|partido_sucesor=[[Imagen:Logo PSOE, 1976-2001.svg|17px|link=Partido Socialista Obrero Español]]
+|extra_encabezado = Notas
+|extra_contenido = {{Listaref|group="lower-alpha"}}
+}}
+
+El domingo 6 de junio de 1993 se celebraron '''[[Elecciones generales de España|elecciones generales]] en [[España]]'''. Serían las sextas elecciones realizadas desde la [[Transición española|Transición]] y sirvieron para renovar los 350 escaños del [[Congreso de los Diputados de España|Congreso de los Diputados]] y 208 de los 264 escaños del [[Senado de España|Senado]]. Fueron convocadas algunos meses antes de lo previsto, puesto que en principio el [[Presidente del Gobierno de España|presidente del Gobierno]], [[Felipe González]], debía haber llamado a las urnas para el 28 de noviembre de ese año. El Gobierno argumentó la [[Crisis económica en España de 1993|crisis económica que vivía el país]] como la causa del adelanto electoral, aunque la oposición en bloque e incluso algunos miembros del propio [[Partido Socialista Obrero Español|PSOE]] coincidieron en señalar la crisis política interna del PSOE y el [[caso Filesa]] de corrupción gubernamental como las causas únicas de que se llamara anticipadamente a los españoles a las urnas.
+
+En los comicios, la hegemonía del [[Partido Socialista Obrero Español]] (PSOE) entró en crisis por primera vez desde su llegada al poder en [[Elecciones generales de España de 1982|1982]]. Efectivamente, el PSOE volvió a ganar con un 38.78% de los votos. En general, el PSOE no experimentó una caída porcentual tan severa como la sufrida en los dos anteriores comicios ([[Elecciones generales de España de 1986|1986]] y [[Elecciones generales de España de 1989|1989]]), en los que había perdido casi 4 puntos de porcentaje. Aunque perdió menos de un punto porcentual con respecto a la elección anterior, e incluso logró obtener más de un millón de votos más, la repentina irrupción del [[Partido Popular]] (PP) como un contrapeso coherente al recibir el 34.76% de los votos significó una dramática pérdida de escaños para el partido gobernante, recibiendo el PSOE tan solo una [[mayoría simple]] de 159 bancas contra 141 del PP.
+
+A pesar del bloqueo parlamentario inicial, González logró un pacto de investidura con los partidos nacionalistas de [[Cataluña]] y el [[País Vasco]] ([[Convergència i Unió|CiU]] y el [[Partido Nacionalista Vasco|PNV]] respectivamente) por lo que fue reelegido [[Presidente del Gobierno]] por cuarta vez consecutiva y el candidato por el [[Partido Popular]], [[José María Aznar]], repitió por segunda vez como [[Líder de la oposición (España)|líder de la oposición]].
+
+Respecto a [[elecciones generales españolas de 1989|1989]] el [[PSOE]] ganó [[provincia de Guipúzcoa|Guipúzcoa]] a costa de [[Herri Batasuna|HB]] aunque perdió [[provincia de La Coruña|La Coruña]], [[provincia de León|León]], [[provincia de Cuenca|Cuenca]], [[provincia de Castellón|Castellón]], [[provincia de Valencia|Valencia]], [[provincia de Alicante|Alicante]], [[provincia de Murcia|Murcia]], [[provincia de Las Palmas|Las Palmas]] y la ciudad autónoma de [[Ceuta]], que pasaron a manos del [[Partido Popular]].
+
+Las elecciones se celebraron con casi seis meses de anticipación, ya que debían haberse celebrado el domingo 28 de noviembre.
+
+== Contexto ==
+[[w:en:Opinion polling for the Spanish general election, 1993|Las encuestas]] habían predicho un empate técnico entre los dos grandes partidos, y también entre dos hipotéticos bloques izquierda-derecha, lo cual dificultaría la formación de gobierno y abocaría a España al bloqueo parlamentario. Aunque el PP logró el éxito esperado de evitar que el PSOE obtuviera [[mayoría absoluta]] y formara gobierno de inmediato por tercera vez, se vio nuevamente derrotado y Felipe González obtuvo la iniciativa en las negociaciones. Aunque [[Izquierda Unida (España)|Izquierda Unida]] (IU) se presentaba como un rival del PSOE a los comicios y no como un posible aliado, la unificación entre los dos bloques parlamentarios de izquierdas habría dado como resultado una mayoría de 177, imposibilitando de plano una investidura de derechas y privando al PP de arrebatar a González el gobierno, teniendo este la posibilidad de decidir entre IU y los partidos nacionalistas catalanes y vascos ([[Convergència i Unió|CiU]] y [[Partido Nacionalista Vasco|PNV]]) para volver a ser investido. Sin embargo, la posición de Aznar como líder de la oposición y del PP en general se vio consolidada. Finalmente, el PSOE resolvió pactar con CiU, rompiendo definitivamente con Izquierda Unida, y resultando González investido para el que sería su cuarto y último mandato.<ref>[http://elpais.com/diario/1993/07/03/espana/741650423_850215.html CiU votará a González sin contrapartidas]</ref>
+
+== Resultados ==
+=== Congreso de los Diputados ===
+* Electorado: 31&nbsp;030&nbsp;511 
+** 30&nbsp;648&nbsp;780 residentes en España
+** 381&nbsp;731 residentes en el extranjero
+* Votantes: 23&nbsp;718&nbsp;816 (76,44&nbsp;%) 
+** 23&nbsp;581&nbsp;698 (76,94&nbsp;%) residentes en España
+** 137&nbsp;118 (35,92&nbsp;%) residentes en el extranjero
+* Abstención: 7&nbsp;311&nbsp;695 (23,56&nbsp;%)
+* Votos válidos: 23&nbsp;591&nbsp;864 (99,46&nbsp;%)
+* Votos nulos: 126&nbsp;952 (0,54&nbsp;%)
+* Votos a candidaturas: 23&nbsp;403&nbsp;185 (99,20&nbsp;%)
+* Votos en blanco: 188&nbsp;679 (0,80&nbsp;%)
+
+{| class="wikitable"
+| colspan="6" bgcolor="#BFCFFF" align="center" | [[Archivo:Flag of Spain.svg|border|40px]] [[Elecciones generales de España de 1989#Resultados|←]] '''[[Elecciones generales de España]], 6 de junio de 1993''' [[Elecciones generales de España de 1996#Resultados|→]]
+|- style="background:#CFDFFF; color:#000; font-size:100%"
+! Partido
+! Cabeza de lista
+! Votos
+! %
+! Escaños
+! +/-
+|-----
+| '''[[Partido Socialista Obrero Español]] (PSOE)'''<sup>a</sup>
+| [[Felipe González]]
+| align="right" | 9&nbsp;150&nbsp;083
+| align="right" | 38,78
+| align="right" | '''159'''  <sup>b</sup>
+| align="right" | -16
+|-
+| '''[[Partido Popular]] (PP)'''<sup>c</sup> 
+| [[José María Aznar]]
+| align="right" | 8&nbsp;201&nbsp;463
+| align="right" | 34,76
+| align="right" | '''141''' <sup>d</sup>
+| align="right" | +34 
+|-
+| '''[[Izquierda Unida (España)|Izquierda Unida]] (IU)''' <sup>e</sup>
+| [[Julio Anguita]]
+| align="right" | 2&nbsp;253&nbsp;722
+| align="right" | 9,55
+| align="right" | '''18''' <sup>f</sup>
+| align="right" | +1
+|-
+| '''[[Convergència i Unió]] (CiU)'''
+| [[Miquel Roca]]
+| align="right" | 1&nbsp;165&nbsp;783
+| align="right" | 4,94
+| align="right" | '''17''' <sup>g</sup>
+| align="right" | -1
+|-
+| [[Centro Democrático y Social]] (CDS)
+| [[Rafael Calvo Ortega]]
+| align="right" | 414&nbsp;740
+| align="right" | 1,76
+| align="right" | '''-'''
+| align="right" | -14
+|-
+| '''[[Partido Nacionalista Vasco]] (EAJ-PNV)'''
+| [[Iñaki Anasagasti]]
+| align="right" | 291&nbsp;448
+| align="right" | 1,24
+| align="right" | '''5'''
+| align="right" | =
+|-
+| '''[[Coalición Canaria]] (CC)''' 
+| [[Lorenzo Olarte]]
+| align="right" | 207&nbsp;077
+| align="right" | 0,88
+| align="right" | '''4''' <sup>h</sup>
+| align="right" | +3 <sup>i</sup>
+|-
+| '''[[Herri Batasuna]] (HB)'''
+| [[Jon Idigoras]]
+| align="right" | 206&nbsp;876
+| align="right" | 0,88
+| align="right" | '''2'''
+| align="right" | -2
+|-
+| '''[[Esquerra Republicana de Catalunya]] (ERC)'''
+| [[Pilar Rahola]]
+| align="right" | 189&nbsp;632
+| align="right" | 0,80
+| align="right" | '''1'''
+| align="right" | +1
+|-
+| [[Confederación de Los Verdes|Los Verdes-Lista Verde]] (LV-LV)	
+| 
+| align="right" | 185&nbsp;940
+| align="right" | 0,79
+| align="right" | '''-'''
+| align="right" | =
+|-
+| '''[[Partido Aragonés Regionalista]] (PAR)'''
+| [[José María Mur]]
+| align="right" | 144&nbsp;544
+| align="right" | 0,61
+| align="right" | '''1'''
+| align="right" | =
+|-
+| '''[[Eusko Alkartasuna]]-[[Euskal Ezkerra]] (EA)'''
+| [[Xabier Albistur]]
+| align="right" | 129&nbsp;293
+| align="right" | 0,55
+| align="right" | '''1'''
+| align="right" | -1
+|-
+| [[Bloque Nacionalista Galego]] (BNG)	
+| 
+| align="right" | 126&nbsp;965
+| align="right" | 0,54
+| align="right" | '''-'''
+| align="right" | =
+|-
+| '''[[Unió Valenciana]] (UV)'''
+| [[Vicente González Lizondo]]
+| align="right" | 112&nbsp;341
+| align="right" | 0,48
+| align="right" | '''1'''
+| align="right" | -1
+|-
+| [[Partido Andalucista]] (PA)
+| [[Salvador Pérez Bueno]]
+| align="right" | 96&nbsp;513
+| align="right" | 0,41
+| align="right" | '''-'''
+| align="right" | -2
+|-
+| [[Los Ecologistas]] (LE)	
+| 
+| align="right" | 68&nbsp;851
+| align="right" | 0,29
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Agrupación Ruiz-Mateos]]-Alianza Demócrata Europea (ARM-ADE)
+| [[José María Ruiz-Mateos]]
+| align="right" | 54&nbsp;518
+| align="right" | 0,23
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Andaluz del Progreso]] (PAP)
+| 
+| align="right" | 43&nbsp;169
+| align="right" | 0,18
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unitat del Poble Valencià]] (UPV)	
+| 
+| align="right" | 41&nbsp;052
+| align="right" | 0,17
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Socialista de los Trabajadores (España)|Partido Socialista de los Trabajadores]] (PST)
+| 
+| align="right" | 30&nbsp;068
+| align="right" | 0,13
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión para el Progreso de Cantabria]] (UPCA)
+| 
+| align="right" | 27&nbsp;005
+| align="right" | 0,11
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[PSM - Entesa Nacionalista|PSM-ENE Nacionalistes de les Illes Balerars]] (PSM-ENE)	
+| 
+| align="right" | 20&nbsp;118
+| align="right" | 0,09
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Regionalista de Cantabria]] (PRC)	
+| 
+| align="right" | 18&nbsp;608
+| align="right" | 0,08
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unidad Alavesa]] (UA)	
+| 
+| align="right" | 16&nbsp;623
+| align="right" | 0,07
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Grupo Independiente Liberal]] (GIL)	
+| 
+| align="right" | 16&nbsp;452
+| align="right" | 0,07
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido de Gran Canaria]] (PGC)	
+| 
+| align="right" | 15&nbsp;246
+| align="right" | 0,06
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión del Pueblo Leonés]] (UPL)	
+| 
+| align="right" | 13&nbsp;097
+| align="right" | 0,06
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido de la Ley Natural]] (PLN)	
+| 
+| align="right" | 11&nbsp;392
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partíu Asturianista]] (PAS)	
+| 
+| align="right" | 11.088
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Extremadura Unida]] (EU)
+| 
+| align="right" | 10&nbsp;653
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Comunista de los Pueblos de España]] (PCPE)
+| 
+| align="right" | 10&nbsp;233
+| align="right" | 0,04
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unió Mallorquina|Unió Malloquina, Menorquina i Pitiusa]] (UMMP)
+| 
+| align="right" | 10&nbsp;053
+| align="right" | 0,04
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partit Ecologista de Catalunya]] (PEC-Verdes)
+| 
+| align="right" | 9249	
+| align="right" | 0,04
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Humanista de España|Partido Humanista]] (PH)	
+| 
+| align="right" | 8834	
+| align="right" | 0,04
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Obrero Revolucionario (España)|Partido Obrero Revolucionario]] (POR)	
+| 
+| align="right" | 8667	
+| align="right" | 0,04
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Falange Española de las JONS (1977)|Falange Española de las JONS]] (FE-JONS)
+| [[Diego Márquez Horrillo]]
+| align="right" | 8000	
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Coalición por un Nuevo Partido Socialista]] (NPS) 
+| 
+| align="right" | 7991	
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Riojano]] (PR) 
+| 
+| align="right" | 7532	
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Chunta Aragonesista|Unión Aragonesista-Chunta Aragonesista]] (CHA)	
+| [[Chesús Yuste]]
+| align="right" | 6344	
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Converxencia Nacionalista Galega (partido)|Converxencia Nacionalista Galega]] (CNG)	
+| 
+| align="right" | 4663	
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Tierra Comunera-Partido Nacionalista Castellano]] (TC-PNC)	
+| 
+| align="right" | 4647	
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Alternativa Galega]] (AG)	
+| 
+| align="right" | 3286	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Acción Republicana Democrática Española]] (ARDE)	
+| 
+| align="right" | 3063	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Salud y Ecología en Solidaridad]] (SEES)	
+| 
+| align="right" | 1959	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Regional Independiente Madrileño]] (PRIM)	
+| 
+| align="right" | 1917	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[ACI Panteras Grises de España]] (ACI)	
+| 
+| align="right" | 1917	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Esquerra Nacionalista Valenciana]] (ENV)	
+| 
+| align="right" | 1517	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Falange Española Independiente]] (FE(I))	
+| 
+| align="right" | 1415	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Agrupación Palentina Popular]] (APP)	
+| 
+| align="right" | 1410	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Arco Iris (partido)|Arco Iris]] (ARCOIRIS)	
+| 
+| align="right" | 1407	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes del País Alicantino]] (PVPA)
+| 
+| align="right" | 1375	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | 
+|-
+| [[Partido Cantonalista]] (PC)
+| 
+| align="right" | 1300	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | 
+|-
+| [[Partido Regionalista del País Leonés]] (PREPAL)	
+| 
+| align="right" | 1193
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Movimiento Católico Español]] (MCE)	
+| 
+| align="right" | 1178	
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Asamblea Tinerfeña]] (ATF)	
+| 
+| align="right" | 1159	
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Socialista del Pueblo de Ceuta]] (PSPC)
+| 
+| align="right" | 1155	
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Agrupación Insular de Gran Canaria]] (AIGRANC)
+| 
+| align="right" | 1009	
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión Castellanista]] (UC) 
+| 
+| align="right" | 949
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Andecha Astur]] (AA) 
+| 
+| align="right" | 787
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Falange Española Auténtica]] (FE(A))	
+| 
+| align="right" | 747
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión Democrática Alicantina]] (UNI.D.A)	
+| 
+| align="right" | 715
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Frente Progresista de España]] (FPE)	
+| 
+| align="right" | 641
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión de Autonomías]] (UDLA)	
+| 
+| align="right" | 594
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Octubre Socialista]] (OS)	
+| 
+| align="right" | 540
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Conceyu Independiente d'Asturies]] (CONCEYU)	
+| 
+| align="right" | 528
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido de Integración por Almería y sus Pueblos]] (PIAP)	
+| 
+| align="right" | 466
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Alternativa Balear Española]] (ABE)	
+| 
+| align="right" | 416
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Político Independiente Tolerante Referendata]] (PITRCG)	
+| 
+| align="right" | 408
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[La Gente]] (LG)	
+| 
+| align="right" | 385
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Nacionalista de Cantabria]] (PNC)	
+| 
+| align="right" | 383
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Independientes Federados de Aragón]] (IF)	
+| 
+| align="right" | 303
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Radical Balear]] (PRB)	
+| 
+| align="right" | 282
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Tagoror]] (P.TAGOROR)	
+| 
+| align="right" | 278
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Regionalista de Guadalajara]] (PRGU)	
+| 
+| align="right" | 267
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Monarquía Cristiana Española Socialdemócrara]] (MCES)	
+| 
+| align="right" | 244
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión Progresista Soriana]] (UP)	
+| 
+| align="right" | 98
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Autonómico Nacionalista de Castilla y León]] (PANCAL)	
+| 
+| align="right" | 70
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Iniciativa por Ceuta]] (INCE)	
+| 
+| align="right" | 42
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Coalición por Canarias Libre]] (CCL)	
+| 
+| align="right" | 0
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Grupo Independiente Freixes]] (FREIXES)	
+| 
+| align="right" | 0
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unidad Centrista-Partido Español Democrático]] (PDE)
+| 
+| align="right" | 0
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unificación Comunista de España]] (UCE)
+| 
+| align="right" | 0
+| align="right" | 0,00
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Euskadiko Ezkerra]] (EE)
+| 
+| align="right" | N/A	
+| align="right" | N/A
+| align="right" | '''0'''
+| align="right" | -2
+|}
+
+<small>
+<sup>a</sup> Incluye al [[Partido de los Socialistas de Cataluña]] (PSC) y al [[Partido Socialista de Euskadi-Euskadiko Ezkerra]] (PSE-EE).<br />
+<sup>b</sup> De ellos, 18 del PSC.<br />
+<sup>c</sup> Incluye a [[Unión del Pueblo Navarro]].<br />
+<sup>d</sup> De ellos, 3 del UPN.<br />
+<sup>e</sup> Incluye a [[Partido Comunista de España]] (PCE), el [[Partit Socialista Unificat de Catalunya]] (PSUC), el [[Partido de Acción Socialista]] (PASOC), [[Izquierda Republicana]] (IR), [[Federación Progresista]] (FP), el [[Colectivo de Unidad de los Trabajadores-Bloque Andaluz de Izquierdas]] (CUT-BAI), [[Partido Democrático de la Nueva Izquierda]] así como [[Iniciativa per Catalunya]] y [[Unidade Galega (partido)|Unidade Galega]] y personas a nivel independiente.<br />
+<sup>f</sup> De ellos 13 del [[PCE]], 3 del [[PSUC]], 1 de [[PASOC]] y 1 independiente.<br />
+<sup>g</sup> De ellos 12 del [[Convergència Democràtica de Catalunya|CDC]] y 5 del [[Unió Democràtica de Catalunya|UDC]].<br />
+<sup>h</sup> Respecto a [[Agrupaciones Independientes de Canarias]].<br />
+<sup>i</sup> De ellos 2 de [[Agrupación Tinerfeña de Independientes|ATI]], 1 de [[Centro Canario Nacionalista|CCN]] y 1 de [[Iniciativa Canaria Nacionalista|ICAN]].<br />
+</small>
+
+==== Por provincias ====
+[[Archivo:SpainProvinceMapCongress1993.png|thumb|center|750px|Resultados por provincia.]]
+
+{| class="wikitable"
+|- style="background:#BFCFFF; color:#000; font-size:100%"
+! Comunidad o ciudad autónoma
+! Circunscripción
+! Partido
+! Votos
+! %
+! Escaños
+! + / -
+|-----
+| bgcolor="#E6ECFF" rowspan = "20" | <center>[[Archivo:Flag of Andalusia.svg|border|50px]]<br />'''[[Andalucía|ANDALUCÍA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" |'''[[Provincia de Almería|Almería]]'''<br />5 diputados<br />
+| bgcolor="#E6ECFF" |'''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 126&nbsp;242
+| bgcolor="#E6ECFF" align="right" | 47,93&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" |'''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 98&nbsp;341
+| bgcolor="#E6ECFF" align="right" | 37,34&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| rowspan = "3" |'''[[Provincia de Cádiz|Cádiz]]'''<br />9 diputados<br />
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right"  | 280&nbsp;715
+| align="right" | 49,97&nbsp;%
+| align="right" | '''5'''
+| align="right" | -1 
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 155&nbsp;785
+| align="right" | 27,73&nbsp;%
+| align="right" | '''3'''
+| align="right" | +2
+|-----
+| '''[[Izquierda Unida (España)|IU-CA]]'''
+| align="right" | 61&nbsp;604
+| align="right" | 10,97&nbsp;%
+| align="right" | '''1'''
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" |'''[[Provincia de Córdoba (España)|Córdoba]]'''<br />7 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 230&nbsp;258
+| bgcolor="#E6ECFF" align="right" | 49,24&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''4'''
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 128&nbsp;898
+| bgcolor="#E6ECFF" align="right" | 27,57&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" | '''[[Izquierda Unida (España)|IU-CA]]'''
+| bgcolor="#E6ECFF" align="right" | 77&nbsp;106
+| bgcolor="#E6ECFF" align="right" | 17,32&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan = "2" |'''[[Provincia de Granada|Granada]]'''<br />7 diputados<br />
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 229&nbsp;537
+| align="right" | 49,40&nbsp;%
+| align="right" | '''4'''
+| align="right" | =
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 160&nbsp;965
+| align="right" | 34,64&nbsp;%
+| align="right" | '''3'''
+| align="right" | +1
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" |'''[[Provincia de Huelva|Huelva]]'''<br />5 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 138&nbsp;445
+| bgcolor="#E6ECFF" align="right" | 55,86&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 72&nbsp;640
+| bgcolor="#E6ECFF" align="right" | 29,31&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| rowspan = "2" |'''[[Provincia de Jaén (España)|Jaén]]'''<br />6 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 210&nbsp;306
+| align="right" | 52,59&nbsp;%
+| align="right" | '''4'''
+| align="right" | =
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 129&nbsp;705
+| align="right" | 32,43&nbsp;%
+| align="right" | '''2'''
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" |'''[[Provincia de Málaga|Málaga]]'''<br />10 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 304&nbsp;745
+| bgcolor="#E6ECFF" align="right" | 48,00&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''6''' 
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 196&nbsp;911
+| bgcolor="#E6ECFF" align="right" | 31,01&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" | '''[[Izquierda Unida (España)|IU-CA]]'''
+| bgcolor="#E6ECFF" align="right" | 89&nbsp;498
+| bgcolor="#E6ECFF" align="right" | 14,10&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan="3" |'''[[Circunscripción electoral de Sevilla|Sevilla]]'''<br />12 diputados<br />
+|'''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 543&nbsp;651
+| align="right" | 56,03%
+| align="right" | '''8''' 
+| align="right" | =
+|-----
+|'''[[Partido Popular|PP]]'''
+| align="right" | 252&nbsp;241
+| align="right" | 26,00&nbsp;%
+| align="right" | '''3''' 
+| align="right" | +1
+|-----
+|'''[[Izquierda Unida (España)|IU-CA]]'''
+| align="right" | 113&nbsp;316
+| align="right" | 11,68&nbsp;%
+| align="right" | '''1''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "8" | <center>[[Archivo:Flag of Aragon.svg|border|50px]]<br />'''[[Aragón|ARAGÓN]]'''</center>
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Huesca|Huesca]]''' <br />3 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 50&nbsp;720
+| bgcolor="#E6ECFF" align="right" | 38,05&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 43&nbsp;059
+| bgcolor="#E6ECFF" align="right" | 32,30&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan="2" | '''[[Provincia de Teruel|Teruel]]'''<br />3 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 36&nbsp;327
+| align="right" | 40,33&nbsp;%
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 34&nbsp;293
+| align="right" | 38,07&nbsp;%
+| align="right" | '''1''' 
+| align="right" | =
+|-----
+| bgcolor=#E6ECFF rowspan="4" | '''[[Provincia de Zaragoza|Zaragoza]]'''<br />7 diputados<br /> 
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 174&nbsp;061
+| bgcolor="#E6ECFF" align="right" | 32,40&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 172&nbsp;753
+| bgcolor="#E6ECFF" align="right" | 32,16&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Aragonés Regionalista|PAR]]'''
+| bgcolor="#E6ECFF" align="right" | 108&nbsp;690
+| bgcolor="#E6ECFF" align="right" | 20,23&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Izquierda Unida (España)|IU]]'''
+| bgcolor="#E6ECFF" align="right" | 60&nbsp;074
+| bgcolor="#E6ECFF" align="right" | 11,18&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" | <center>[[Archivo:Flag of Asturias.svg|border|50px]]<br />'''[[Asturias|ASTURIAS]]'''</center>
+| rowspan = "3" | '''[[Asturias]]'''<br />9 diputados<br />
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 271&nbsp;877
+| align="right" | 39,32&nbsp;%
+| align="right" | '''4''' 
+| align="right" | =
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 258&nbsp;355
+| align="right" | 37,37&nbsp;%
+| align="right" | '''4'''
+| align="right" | +1
+|-----
+| '''[[Izquierda Unida (España)|IU]]'''
+| align="right" | 106&nbsp;757
+| align="right" | 15,44&nbsp;%
+| align="right" | '''1'''
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | <center>[[Archivo:Flag of the Balearic Islands.svg|border|50px]]<br />'''[[Baleares|BALEARES]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Baleares]]'''<br />7 diputados<br /> <small>(1 más que en las [[Elecciones generales de España de 1989|elecciones de 1989]])</small>
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 191&nbsp;461
+| bgcolor="#E6ECFF" align="right" | 46,41&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''4''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 140&nbsp;415
+| bgcolor="#E6ECFF" align="right" | 33,97&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "6" | <center>[[Archivo:Flag_of_the_Canary_Islands_(simple).svg|border|50px]]<br />'''[[Canarias|CANARIAS]]'''</center>
+| rowspan = "3" | '''[[Provincia de Las Palmas|Las Palmas]]'''<br />7 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| align="right" | 160&nbsp;131
+| align="right" | 38,11&nbsp;%
+| align="right" | '''3''' 
+| align="right" | +1
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 104&nbsp;367
+| align="right" | 24,84&nbsp;%
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| '''[[Coalición Canaria|CC]]'''
+| align="right" | 102&nbsp;913
+| align="right" | 24,49&nbsp;%
+| align="right" | '''2''' 
+| align="right" | +2
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" | '''[[Provincia de Santa Cruz de Tenerife|Santa Cruz de Tenerife]]'''<br />7 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 137&nbsp;281
+| bgcolor="#E6ECFF" align="right" | 35,26&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3''' 
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 114&nbsp;535
+| bgcolor="#E6ECFF" align="right" | 29,42&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" | '''[[Coalición Canaria|CC]]'''
+| bgcolor="#E6ECFF" align="right" | 104&nbsp;164
+| bgcolor="#E6ECFF" align="right" | 26,75&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | <center>[[Archivo:Flag of Cantabria.svg|border|50px]]<br />'''[[Cantabria|CANTABRIA]]'''</center>
+| rowspan = "2" | '''[[Cantabria]]'''<br />5 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 122&nbsp;418
+| align="right" | 37,17&nbsp;%
+| align="right" | '''3''' 
+| align="right" | =
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 121&nbsp;967
+| align="right" | 37,03&nbsp;%
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "10" | <center>[[Archivo:Flag of Castile-La Mancha.svg|border|50px]]<br />'''[[Castilla-La Mancha|CASTILLA-LA MANCHA]]'''</center>
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Albacete|Albacete]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 103&nbsp;057
+| bgcolor="#E6ECFF" align="right" | 46,14&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 90&nbsp;453	
+| bgcolor="#E6ECFF" align="right" | 40,50&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| rowspan="2" | '''[[Provincia de Ciudad Real|Ciudad Real]]'''<br />5 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 146&nbsp;867
+| align="right" | 49,01&nbsp;%
+| align="right" | '''3''' 
+| align="right" | =
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 119&nbsp;123
+| align="right" | 39,75&nbsp;%
+| align="right" | '''2'''
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Cuenca|Cuenca]]'''<br />3 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 64&nbsp;408
+| bgcolor="#E6ECFF" align="right" | 46,96&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 59&nbsp;763
+| bgcolor="#E6ECFF" align="right" | 43,58&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| rowspan="2" | '''[[Provincia de Guadalajara|Guadalajara]]'''<br />3 diputados
+| '''[[Partido Popular|PP]]'''
+| align="right" | 46&nbsp;908
+| align="right" | 48,82&nbsp;%
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 35&nbsp;163
+| align="right" | 36,59&nbsp;%
+| align="right" | '''1''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Toledo|Toledo]]'''<br />5 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 142&nbsp;960
+| bgcolor="#E6ECFF" align="right" | 44,60&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 142&nbsp;403
+| bgcolor="#E6ECFF" align="right" | 44,43&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "18" | <center>[[Archivo:Flag_of_Castile_and_León.svg|border|50px]]<br />'''[[Castilla y León|CASTILLA Y LEÓN]]'''</center>
+| rowspan = "2" | '''[[Provincia de Ávila|Ávila]]'''<br />3 diputados
+| '''[[Partido Popular|PP]]'''
+| align="right" | 57&nbsp;324
+| align="right" | 50,19&nbsp;%
+| align="right" | '''2''' 
+| align="right" | +1
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 34&nbsp;806
+| align="right" | 30,46&nbsp;%
+| align="right" | '''1''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Burgos|Burgos]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 111&nbsp;439	
+| bgcolor="#E6ECFF" align="right" | 49,57&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 76&nbsp;863 	
+| bgcolor="#E6ECFF" align="right" | 34,19&nbsp;% 	
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan = "2" | '''[[Provincia de León|León]]'''<br />5 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| align="right" | 142&nbsp;574
+| align="right" | 44,18&nbsp;%
+| align="right" | '''3''' 
+| align="right" | +1
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 130&nbsp;241
+| align="right" | 40,35&nbsp;%
+| align="right" | '''2''' 
+| align="right" | -1
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Palencia|Palencia]]'''<br />3 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 57&nbsp;744
+| bgcolor="#E6ECFF" align="right" | 47,62&nbsp;% 	
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 46&nbsp;448
+| bgcolor="#E6ECFF" align="right" | 38,30&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan = "2" | '''[[Provincia de Salamanca|Salamanca]]'''<br />4 diputados
+| '''[[Partido Popular|PP]]'''
+| align="right" | 114&nbsp;031	
+| align="right" | 48,59&nbsp;%
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 87&nbsp;578
+| align="right" | 37,32&nbsp;%
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Segovia|Segovia]]'''<br />3 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 46&nbsp;001
+| bgcolor="#E6ECFF" align="right" | 48,00&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 30&nbsp;945
+| bgcolor="#E6ECFF" align="right" | 32,29&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan = "2" | '''[[Provincia de Soria|Soria]]'''<br />3 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| align="right" | 29&nbsp;627
+| align="right" | 50,71&nbsp;%
+| align="right" | '''2'''
+| align="right" | =
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 21&nbsp;498
+| align="right" | 36,80&nbsp;%
+| align="right" | '''1'''
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Valladolid (circunscripción electoral)|Valladolid]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 145&nbsp;368
+| bgcolor="#E6ECFF" align="right" | 45,36&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 115&nbsp;617	
+| bgcolor="#E6ECFF" align="right" | 36,08&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan = "2" | '''[[Provincia de Zamora|Zamora]]'''<br />3 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| align="right" | 67&nbsp;597
+| align="right" | 49,49&nbsp;%
+| align="right" | '''2'''
+| align="right" | =
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 53&nbsp;965
+| align="right" | 39,51&nbsp;%
+| align="right" | '''1''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "13" | <center>[[Archivo:Flag of Catalonia.svg|border|50px]]<br />'''[[Cataluña|CATALUÑA]]'''</center>
+| bgcolor="#E6ECFF" rowspan="5" | '''[[Barcelona (circunscripción electoral)|Barcelona]]'''<br />32 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 1&nbsp;030&nbsp;053
+| bgcolor="#E6ECFF" align="right" | 36,37&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''12''' 
+| bgcolor="#E6ECFF" align="right" | -2
+|-----
+| bgcolor="#E6ECFF" | '''[[Convergència i Unió|CiU]]'''
+| bgcolor="#E6ECFF" align="right" | 851&nbsp;105
+| bgcolor="#E6ECFF" align="right" | 30,05&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''10''' 
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 480&nbsp;204
+| bgcolor="#E6ECFF" align="right" | 16,95&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''6''' 
+| bgcolor="#E6ECFF" align="right" | +3
+|-----
+| bgcolor="#E6ECFF" | '''[[Izquierda Unida (España)|IU]]'''-'''[[Iniciativa per Catalunya Verds|IC]]'''
+| bgcolor="#E6ECFF" align="right" | 240&nbsp;019
+| bgcolor="#E6ECFF" align="right" | 8,47&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3'''
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Esquerra Republicana de Catalunya|ERC]]'''
+| bgcolor="#E6ECFF" align="right" | 122&nbsp;530
+| bgcolor="#E6ECFF" align="right" | 4,33&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| rowspan="2" | '''[[Provincia de Gerona|Gerona]]'''<br />5 diputados
+| '''[[Convergència i Unió|CiU]]'''
+| align="right" | 128&nbsp;957 	
+| align="right" | 42,91&nbsp;%
+| align="right" | '''3''' 
+| align="right" | =
+|-----
+| '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| align="right" | 84&nbsp;586	
+| align="right" | 28,15&nbsp;%
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan="3" | '''[[Provincia de Lérida|Lérida]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Convergència i Unió|CiU]]'''
+| bgcolor="#E6ECFF" align="right" | 83&nbsp;092	
+| bgcolor="#E6ECFF" align="right" | 39,34&nbsp;% 	
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]''' 
+| bgcolor="#E6ECFF" align="right" | 57&nbsp;218 	
+| bgcolor="#E6ECFF" align="right" | 27,09&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]''' 
+| bgcolor="#E6ECFF" align="right" | 41&nbsp;744 	
+| bgcolor="#E6ECFF" align="right" | 19,76&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''1'''
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| rowspan="3" | '''[[Provincia de Tarragona|Tarragona]]'''<br />6 diputados<br /> <small>(1 más que en las [[Elecciones generales de España de 1989|elecciones de 1989]])</small>
+| '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| align="right" | 105&nbsp;981 	
+| align="right" | 33,09&nbsp;%
+| align="right" | '''3''' 
+| align="right" | +1
+|-----
+| '''[[Convergència i Unió|CiU]]'''
+| align="right" | 102&nbsp;629 	
+| align="right" | 32,05&nbsp;%	
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 63&nbsp;433	
+| align="right" | 19,81%
+| align="right" | '''1''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "1" | <center>[[Archivo:Flag Ceuta.svg|border|50px]]<br />'''[[Ceuta|CEUTA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "1" | '''[[Ceuta]]'''<br />1 diputado
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 15&nbsp;276
+| bgcolor="#E6ECFF" align="right" | 50,93&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" rowspan = "9" | <center>[[Archivo:Flag of the Land of Valencia %28official%29.svg|border|50px]]<br />'''[[Comunidad Valenciana|COMUNIDAD VALENCIANA]]'''</center>
+| rowspan="3" | '''[[Circunscripción electoral de Alicante|Alicante]]'''<br />10 diputados<br /> 
+| '''[[Partido Popular|PP]]'''
+| align="right" | 340&nbsp;312	
+| align="right" | 43,47&nbsp;%
+| align="right" | '''5''' 
+| align="right" | +2
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 312&nbsp;754
+| align="right" | 39,95&nbsp;%
+| align="right" | '''4''' 
+| align="right" | -1
+|-----
+| '''[[Izquierda Unida (España)|IU]]'''
+| align="right" | 80&nbsp;339
+| align="right" | 10,26&nbsp;%
+| align="right" | '''1''' 
+| align="right" | +1
+|-----
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Castellón|Castellón]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 128&nbsp;916
+| bgcolor="#E6ECFF" align="right" | 44,87&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 113&nbsp;752
+| bgcolor="#E6ECFF" align="right" | 39,59&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| rowspan="4" | '''[[Circunscripción electoral de Valencia|Valencia]]'''<br />16 diputados<br /> 
+| '''[[Partido Popular|PP]]'''
+| align="right" | 518&nbsp;089	
+| align="right" | 37,85&nbsp;%
+| align="right" | '''7''' 
+| align="right" | +3
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 508&nbsp;819 	
+| align="right" | 37,17&nbsp;%
+| align="right" | '''6''' 
+| align="right" | -2
+|-----
+| '''[[Izquierda Unida (España)|IU]]'''
+| align="right" | 156&nbsp;340
+| align="right" | 11,42&nbsp;%
+| align="right" | '''2''' 
+| align="right" | +1
+|-----
+| '''[[Unión Valenciana|UV]]'''
+| align="right" | 102&nbsp;999
+| align="right" | 7,53&nbsp;%
+| align="right" | '''1''' 
+| align="right" | -1
+|-----
+| bgcolor="#E6ECFF" rowspan = "4" | <center>[[Archivo:Flag of Extremadura, Spain.svg|border|50px]]<br />'''[[Extremadura|EXTREMADURA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Badajoz|Badajoz]]'''<br />6 diputados <br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 211&nbsp;124
+| bgcolor="#E6ECFF" align="right" | 51,95&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''4''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 142&nbsp;563
+| bgcolor="#E6ECFF" align="right" | 35,08&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan = "2" | '''[[Provincia de Cáceres|Cáceres]]'''<br />5 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 131&nbsp;853
+| align="right" | 50,81&nbsp;%
+| align="right" | '''3''' 
+| align="right" | =
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 95&nbsp;628
+| align="right" | 36,85&nbsp;%
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "8" | <center>[[Archivo:Flag of Galicia (civil).svg|border|50px]]<br />'''[[Galicia|GALICIA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de La Coruña|La Coruña]]'''<br />9 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 281&nbsp;077
+| bgcolor="#E6ECFF" align="right" | 44,23&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''5''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 236&nbsp;812
+| bgcolor="#E6ECFF" align="right" | 37,27&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''4''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan = "2" | '''[[Provincia de Lugo|Lugo]]'''<br />5 diputados
+| '''[[Partido Popular|PP]]'''
+| align="right" | 120&nbsp;130
+| align="right" | 53,18&nbsp;%
+| align="right" | '''3''' 
+| align="right" | =
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 72&nbsp;745	
+| align="right" | 32,20&nbsp;%
+| align="right" | '''2''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Orense|Orense]]'''<br />4 diputados<br /> <small>(1 menos que en las [[elecciones generales de España de 1989|elecciones de 1989]])</small>
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 106&nbsp;471	
+| bgcolor="#E6ECFF" align="right" | 49,12&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 85&nbsp;035	
+| bgcolor="#E6ECFF" align="right" | 39,23&nbsp;%	
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| rowspan = "2" | '''[[Provincia de Pontevedra|Pontevedra]]'''<br />8 diputados
+| '''[[Partido Popular|PP]]'''
+| align="right" | 239&nbsp;286	
+| align="right" | 47,19&nbsp;%
+| align="right" | '''5''' 
+| align="right" | +1
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 175&nbsp;307	
+| align="right" | 34,57&nbsp;%
+| align="right" | '''3''' 
+| align="right" | -1
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | <center>[[Archivo:Bandera de La Rioja.svg|border|50px]]<br />'''[[La Rioja (España)|LA RIOJA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[La Rioja (España)|La Rioja]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 78&nbsp;792
+| bgcolor="#E6ECFF" align="right" | 46,26&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 64&nbsp;037
+| bgcolor="#E6ECFF" align="right" | 37,60&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" | <center>[[Archivo:Flag of the Community of Madrid.svg|border|50px]]<br />'''[[Comunidad de Madrid|MADRID]]'''</center>
+| rowspan = "3" | '''[[Circunscripción electoral de Madrid|Madrid]]'''<br />34 diputados <br /> <small>(1 más que en las [[elecciones generales de España de 1989|elecciones de 1989]])</small>
+| '''[[Partido Popular|PP]]'''
+| align="right" | 1&nbsp;373&nbsp;042
+| align="right" | 43,92&nbsp;%
+| align="right" | '''16''' 
+| align="right" | +4
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 1&nbsp;093&nbsp;015
+| align="right" | 34,96&nbsp;%
+| align="right" | '''13'''
+| align="right" | +1
+|-----
+| '''[[Izquierda Unida (España)|IU]]'''
+| align="right" | 455&nbsp;685
+| align="right" | 14,58&nbsp;%
+| align="right" | '''5''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "1" | <center>[[Archivo:Flag of Melilla.svg|border|50px]]<br />'''[[Melilla|MELILLA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "1" | '''[[Melilla]]'''<br />1 diputado
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 12&nbsp;885
+| bgcolor="#E6ECFF" align="right" | 48,79&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" rowspan = "3" | <center>[[Archivo:Flag of the Region of Murcia.svg|50px|Bandera de la Región de Murcia]]<br />'''[[Región de Murcia|REGIÓN DE MURCIA]]'''</center>
+| rowspan = "3" | '''[[Región de Murcia|Murcia]]'''<br />9 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| align="right" | 310&nbsp;507
+| align="right" | 47,29&nbsp;%
+| align="right" | '''4'''
+| align="right" | +1
+|-----
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| align="right" | 253&nbsp;324
+| align="right" | 38,59&nbsp;%
+| align="right" | '''4''' 
+| align="right" | -1
+|-----
+| '''[[Izquierda Unida (España)|IU]]'''
+| align="right" | 63&nbsp;717
+| align="right" | 9,71&nbsp;%
+| align="right" | '''1''' 
+| align="right" | +1
+|-----
+| bgcolor="#E6ECFF" rowspan = "2" | <center>[[Archivo:Bandera de Navarra.svg|border|50px]]<br />'''[[Navarra|NAVARRA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Circunscripción electoral de Navarra|Navarra]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Unión del Pueblo Navarro|UPN]]'''-'''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 112&nbsp;228
+| bgcolor="#E6ECFF" align="right" | 36,13&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''3''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 108&nbsp;305
+| bgcolor="#E6ECFF" align="right" | 34,87&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2'''
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "14" | <center>[[Archivo:Flag of the Basque Country.svg|border|50px]]<br />'''[[País Vasco|PAÍS VASCO]]'''</center>
+| rowspan = "3" | '''[[Álava]]'''<br />4 diputados
+| '''[[Partido Socialista de Euskadi|PSE-PSOE]]'''
+| align="right" | 40&nbsp;860
+| align="right" | 26,08&nbsp;%
+| align="right" | '''2'''
+| align="right" | =
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 30&nbsp;652
+| align="right" | 19,56&nbsp;%
+| align="right" | '''1''' 
+| align="right" | =
+|-----
+| '''[[Partido Nacionalista Vasco|EAJ-PNV]]'''
+| align="right" | 26&nbsp;321
+| align="right" | 16,80&nbsp;%
+| align="right" | '''1''' 
+| align="right" | =
+|-----
+| bgcolor="#E6ECFF" rowspan = "5" | '''[[Guipúzcoa]]'''<br />6 diputados<br /> <small>(1 menos que en las [[elecciones generales de España de 1989|elecciones de 1989]])</small>
+| bgcolor="#E6ECFF" | '''[[Partido Socialista de Euskadi|PSE-PSOE]]'''
+| bgcolor="#E6ECFF" align="right" | 86&nbsp;410
+| bgcolor="#E6ECFF" align="right" | 23,23&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''2''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| bgcolor="#E6ECFF" | '''[[Herri Batasuna|HB]]'''
+| bgcolor="#E6ECFF" align="right" | 76&nbsp;309
+| bgcolor="#E6ECFF" align="right" | 20,51&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Eusko Alkartasuna|EA]]'''-'''[[Euskal Ezkerra|EUE]]'''
+| bgcolor="#E6ECFF" align="right" | 66&nbsp;645
+| bgcolor="#E6ECFF" align="right" | 17,91&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | -1
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Nacionalista Vasco|EAJ-PNV]]'''
+| bgcolor="#E6ECFF" align="right" | 64&nbsp;195
+| bgcolor="#E6ECFF" align="right" | 17,26&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | =
+|-----
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" align="right" | 42&nbsp;934
+| bgcolor="#E6ECFF" align="right" | 11,54&nbsp;%
+| bgcolor="#E6ECFF" align="right" | '''1''' 
+| bgcolor="#E6ECFF" align="right" | +1
+|-----
+| rowspan = "4" | '''[[Vizcaya]]'''<br />9 diputados<br /> <small>(1 menos que en las [[elecciones generales de España de 1989|elecciones de 1989]])</small>
+| '''[[Partido Nacionalista Vasco|EAJ-PNV]]'''
+| align="right" | 197&nbsp;392
+| align="right" | 29,54&nbsp;%
+| align="right" | '''3''' 
+| align="right" | =
+|-----
+| '''[[Partido Socialista de Euskadi|PSE-PSOE]]'''
+| align="right" | 166&nbsp;172
+| align="right" | 24,87&nbsp;%
+| align="right" | '''3''' 
+| align="right" | +1
+|-----
+| '''[[Partido Popular|PP]]'''
+| align="right" | 102&nbsp;172
+| align="right" | 15,29&nbsp;%
+| align="right" | '''2'''
+| align="right" | +1
+|-----
+| '''[[Herri Batasuna|HB]]'''
+| align="right" | 83&nbsp;644
+| align="right" | 12,52&nbsp;%
+| align="right" | '''1''' 
+| align="right" | -1
+|}
+
+=== Senado ===
+
+En estas elecciones el PSOE perdió la mayoría absoluta de la que gozaba en el Senado hasta entonces.
+
+{| class="wikitable"
+| colspan="11" bgcolor="#BFCFFF" align="center" | [[Elecciones generales de España de 1989#Senado|←]] '''[[Elecciones generales de España]], 6 de junio de 1993 [[Elecciones generales de España de 1996#Senado|→]] <br /> Senadores electos'''
+|- style="background:#BFCFFF; color:#000; font-size:100%"
+! Participación
+! Partido
+! Escaños
+|-----
+| bgcolor="#E6ECFF" rowspan = "6"|
+* Electorado: 30&nbsp;919&nbsp;466
+* Votantes: 23&nbsp;735&nbsp;995 (76,77&nbsp;%) 
+* Abstención: 7&nbsp;183&nbsp;471 (23,23&nbsp;%)
+* Votos válidos: 23&nbsp;189&nbsp;174 (97,70&nbsp;%)
+* Votos nulos: 546&nbsp;821 (2,30&nbsp;%)
+* Votos a candidaturas: 22&nbsp;812&nbsp;345 (98,37&nbsp;%)
+* Votos en blanco: 376&nbsp;829 (1,63&nbsp;%)
+| bgcolor="#FFFFFF"|'''[[Partido Socialista Obrero Español]] (PSOE)'''
+| bgcolor="#FFFFFF" align="right" | '''96'''  
+|-----
+| bgcolor="#FFFFFF"|'''[[Partido Popular]] (PP)'''
+| bgcolor="#FFFFFF" align="right" | '''93''' 
+|-----
+| bgcolor="#FFFFFF"|'''[[Convergència i Unió]] (CiU)'''
+| bgcolor="#FFFFFF" align="right" | '''10'''
+|-----
+| bgcolor="#FFFFFF"|'''[[Coalición Canaria]] (CC)'''
+| bgcolor="#FFFFFF" align="right" | '''5''' 
+|-----
+| bgcolor="#FFFFFF"|'''[[Partido Nacionalista Vasco]]  (EAJ-PNV)'''
+| bgcolor="#FFFFFF" align="right" | '''3'''
+|-----
+| bgcolor="#FFFFFF"|'''[[Herri Batasuna]] (HB)'''
+| bgcolor="#FFFFFF" align="right" | '''1'''
+|-----
+|}
+
+== Votación de investidura ==
+{{AP|V legislatura de España#Investidura}}
+
+El viernes 9 de julio de 1993, Felipe González fue investido Presidente del Gobierno por cuarta vez, manteniéndose su registro de cuatro mandatos consecutivos como el mayor hasta la fecha. El candidato socialista alcanzó la mayoría absoluta en la primera votación gracias al apoyo de los nacionalistas catalanes y vascos.<ref name=he>[http://www.historiaelectoral.com/inv.html Votaciones de investidura, mociones de confianza, mociones de censura desde 1979] - Historia Electoral</ref>
+
+<center>
+{| class="wikitable" style="text-align:center; font-size:100%;"
+|-
+! style="width:125px;"| Candidato
+! style="width:100px;"| Fecha
+! style="width:50px;"| Voto
+! style="width:35px;"| [[Archivo:Logo PSOE, 1976-2001.svg|20px|link=Partido Socialista Obrero Español]]
+! style="width:35px;"| [[Archivo:People's Party (Spain) Logo (1993-2000).svg|35px|link=Partido Popular]]
+! style="width:35px;"|[[Archivo:Logo IU 1989-2008.svg|alt=|30x30px]]
+! style="width:35px;"| [[Archivo:CiU logo 1980.svg|35px|link=Convergència i Unió]]
+! style="width:35px;"| [[Archivo:Logo EAJ-PNV (1992).svg|30px|link=Partido Nacionalista Vasco]]
+! style="width:35px;"| [[Archivo:Logocoalicion.svg|30px|link=Coalición Canaria]]
+! style="width:35px;"| [[Archivo:Batasuna.svg|30px|link=Herri Batasuna]]
+! style="width:35px;"| [[Archivo:Logo de ERC (antiguo).svg|30px|link=Esquerra Republicana de Catalunya]]
+! style="width:35px;"| [[Archivo:Partido Aragones.png|30px|link=Partido Aragonés]]
+! style="width:35px;"| [[Archivo:Eusko Alkartasuna (1986-2008).svg|30px|link=Eusko Alkartasuna]]
+! style="width:35px;"| [[Archivo:Unió Valenciana.png|30px|link=Unión Valenciana]]
+! style="width:80px;"| Total
+|-
+| rowspan="3"| [[Felipe González]]<br />([[Partido Socialista Obrero Español|PSOE]])
+| rowspan="3"| '''9 de julio de 1993'''<br /><small>Mayoría requerida:<br />Absoluta (176/350)</small>
+| align="left"| {{Tick|Sí}}
+| style="background:#A9F5BC"| 159
+| 
+| 
+| style="background:#A9F5BC"| 17
+| style="background:#A9F5BC"| 5
+| 
+| 
+| 
+| 
+| 
+| 
+| {{Ficha de partido político/escaños|181|350|hex=green}}
+|-
+| align="left"| No
+| 
+| style="background:#F6CECE"| 141
+| style="background:#F6CECE"| 17
+| 
+| 
+| style="background:#F6CECE"| 4
+| 
+| style="background:#F6CECE"| 1
+| 
+| style="background:#F6CECE"| 1
+| style="background:#F6CECE"| 1
+| {{Ficha de partido político/escaños|165|350|hex=red}}
+|-
+| align="left"| Abs.
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| style="background:#FFFF99"| 1
+| 
+| 
+| {{Ficha de partido político/escaños|1|350|hex=yellow}}
+|-
+| colspan="15" align="left"| Faltaron a la votación los 2 diputados de [[Herri Batasuna|HB]] y uno de [[Izquierda Unida (España)|IU]].
+|}</center>
+
+== Notas ==
+{{Listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+* [http://www.infoelectoral.mir.es/ Acceso a todos los datos de todos los procesos electorales de España]. Ministerio del Interior.
+
+== Véase también ==
+* [[Anexo:Elecciones en España]]
+* [[Consejo de Ministros de España (V Legislatura)]]
+* [[V Legislatura de España]]
+
+== Enlaces externos ==
+* [https://www.youtube.com/watch?v=54RYb1yatZM Debate electoral televisivo entre Felipe González y José María Aznar]
+
+{{Control de autoridades}}
+[[Categoría:V Legislatura de España]]
+[[Categoría:Elecciones generales en España durante el reinado de Juan Carlos I|1993]]
+[[Categoría:Elecciones en España de 1993| ]]
+[[Categoría:Elecciones en Europa de 1993]]
+[[Categoría:España en 1993]]

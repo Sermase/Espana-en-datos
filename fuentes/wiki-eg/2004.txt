@@ -1,0 +1,1983 @@
+{{Ficha de elección
+|país=España
+|fecha_elección=Domingo 14 de marzo de 2004
+|nombre_elección=Elecciones generales de 2004
+|ancho=53
+|elección_anterior=Elecciones generales de España de 2000
+|fecha_anterior=2000
+|variante=
+|tamaño_bandera=50px
+|siguiente_elección=Elecciones generales de España de 2008
+|siguiente_fecha=2008
+|tipo                = [[Elecciones generales de España|Elecciones generales]]<br />{{Desplegable|1=* [[Escrutinio proporcional plurinominal]] mediante [[sistema d'Hondt]] con [[listas cerradas]] al [[Congreso de los Diputados]]{{refn|group="lower-alpha"|En las circunscripciones de Ceuta y Melilla, distritos uninominales, el escrutinio es en la práctica [[Escrutinio mayoritario uninominal|mayoritario]]}}
+* [[Escrutinio mayoritario plurinominal parcial]] con [[listas abiertas]] al [[Senado (España)|Senado]]}}
+|escaños_para_elecciones = 350
+|endisputa           = <small>[[Cortes Generales]] para la [[VIII legislatura de España|{{versalita|viii}} legislatura]]</small>
+|endisputa2          = 350 [[Congreso de los Diputados (España)|diputados]]{{refn|group=lower-alpha|Que a su vez eligen al [[Presidente del Gobierno de España|presidente del Gobierno]].{{Refn|1=El presidente del Gobierno es elegido por el Congreso de los Diputados, de acuerdo a lo establecido en la Constitución:
+{{Cita|Artículo 99.
+# Después de cada renovación del Congreso de los Diputados, y en los demás supuestos constitucionales en que así proceda, el Rey, previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria, y a través del Presidente del Congreso, propondrá un candidato a la Presidencia del Gobierno.
+# El candidato propuesto conforme a lo previsto en el apartado anterior expondrá ante el Congreso de los Diputados el programa político del Gobierno que pretenda formar y solicitará la confianza de la Cámara.
+# Si el Congreso de los Diputados, por el voto de la mayoría absoluta de sus miembros, otorgare su confianza a dicho candidato, el Rey le nombrará Presidente. De no alcanzarse dicha mayoría, se someterá la misma propuesta a nueva votación cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviere la mayoría simple.
+# Si efectuadas las citadas votaciones no se otorgase la confianza para la investidura, se tramitarán sucesivas propuestas en la forma prevista en los apartados anteriores.
+# Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura, ningún candidato hubiere obtenido la confianza del Congreso, el Rey disolverá ambas Cámaras y convocará nuevas elecciones con el refrendo del Presidente del Congreso.
+Artículo 100.
+# Los demás miembros del Gobierno serán nombrados y separados por el Rey, a propuesta de su Presidente.|[[Constitución española de 1978]].<ref name="constitución">{{Cita web|url=http://www.boe.es/buscar/pdf/1978/BOE-A-1978-31229-consolidado.pdf|título=Constitución Española|editorial=[[Agencia Estatal Boletín Oficial del Estado]]|fecha=27 de diciembre de 1978|fechaacceso=5 de marzo de 2015}}</ref>}}|group="nota"}}}}<br />208 [[Senado de España|senadores]]{{refn|group=lower-alpha|Sobre un total de 264.}}
+|cargo=[[Presidente del Gobierno de España|Presidente del Gobierno]]
+|habitantes= 42717064
+|registrados= 34571831
+|votantes= Congreso: {{Nts|26155436}}<br />Senado: {{Nts|26187162}}
+|participación= 75.66
+|participación_ant= 68.71
+|válidos= Congreso: {{Nts|25891299}}<br />Senado: {{Nts|25426107}}
+|blancos= Congreso: {{Nts|407795}}<br />Senado: {{Nts|679816}}
+|nulos= Congreso: {{Nts|264137}}<br />Senado: {{Nts|761055}}
+|imagen1=Imagen:Logotipo electoral del PSOE.png
+|símbolo1=
+|color1=#FF0000
+|partido1=[[Partido Socialista Obrero Español|PSOE]]
+|diputados1=164
+|porcentaje1=42.59
+|votos1=11026163
+|diputados1_ant=125
+|votos1_ant=7918752
+|imagen2=Archivo:People&#039;s Party (Spain) Logo (2000-2007).svg
+|símbolo2=
+|color2={{Color político|PP}}
+|partido2=[[Partido Popular|PP]]
+|diputados2=148
+|porcentaje2=37.71
+|votos2=9763144
+|diputados2_ant=183
+|votos2_ant=10321178
+|imagen3=Imagen:Logo IU 1989-2008.svg
+|símbolo3=
+|color3=FireBrick
+|partido3=[[Izquierda Unida (España)|IU]]+[[Iniciativa per Catalunya Verds|ICV]]
+|diputados3=5
+|porcentaje3=4.96
+|votos3=1284081
+|diputados3_ant=8
+|votos3_ant=1263043
+|imagen4=Imagen:Convergència_i_Unió_(logo).jpg
+|símbolo4=
+|color4=darkblue
+|partido4=[[Convergència i Unió|CiU]]
+|diputados4=10
+|porcentaje4=3.23
+|votos4=835471
+|diputados4_ant=15
+|votos4_ant=970421
+|imagen5=Archivo:HSSamarbete.svg
+|color5=Gray
+|partido5=Otros partidos
+|diputados5=23
+|porcentaje5=6.78
+|votos5= 1753287
+|diputados5_ant=19
+|votos5_ant=1604840
+|diagrama_título     = Distribución de escaños en el Congreso de los Diputados
+|diagrama            = Imagen:Elecciones al Congreso de España (2004).svg
+|diagrama_tamaño     = 300px
+|leyenda1            = {{columnas}}
+{{leyenda|#EF1C27|color2=white|texto2=164|[[Partido Socialista Obrero Español|PSOE]]}}{{leyenda|#1D84CE|color2=white|texto2=148|[[Partido Popular|PP]]}}{{leyenda|#18307B|color2=white|texto2=10|[[Convergència i Unió|CiU]]}}{{leyenda|#FFB232|color2=black|texto2=8|[[Esquerra Republicana de Catalunya|ERC]]}}{{nueva columna}}
+{{leyenda|#008000|color2=white|texto2=7|[[Partido Nacionalista Vasco|PNV]]}}{{leyenda|#800000|color2=white|texto2=5|[[Izquierda Unida (España)|IU-ICV]]}}{{leyenda|#FFD700|color2=black|texto2=3|[[Coalición Canaria|CC]]}}{{leyenda|#8DD6FF|color2=black|texto2=2|[[Bloque Nacionalista Gallego|BNG]]}}{{nueva columna}}{{leyenda|#99CC66|color2=black|texto2=1|[[Chunta Aragonesista|CHA]]}}{{leyenda|#00A550|color2=white|texto2=1|[[Eusko Alkartasuna|EA]]}}{{leyenda|#FF0000|color2=white|texto2=1|[[Nafarroa Bai|NaBai]]}}{{final columnas}}
+|mapa = File:2004 Spanish general election map.svg
+|mapa_título = Partido más votado por provincia
+|mapa_tamaño = 315px
+
+|mapa2 = File:2004 Spanish election - AC results.svg
+|mapa2_título = Partido más votado por comunidad autónoma
+|mapa2_tamaño = 315px
+|predecesor=[[José María Aznar]]
+|partido_predecesor=[[Imagen:People's Party (Spain) Logo (2000-2007).svg|25px|link=Partido Popular]]
+|sucesor=[[José Luis Rodríguez Zapatero|J. L. Rodríguez Zapatero]]
+|partido_sucesor=[[Imagen:Logotipo electoral del PSOE.png|20px|link=Partido Socialista Obrero Español]]
+|extra_encabezado = Notas
+|extra_contenido = {{Listaref|group="lower-alpha"}}
+|diagrama2=Imagen:Elecciones al Senado de España (2004).svg|diagrama2_tamaño=300px|diagrama2_título=Distribución de escaños electos en el Senado|leyenda1_2={{columnas}}{{leyenda|#1D84CE|color2=white|texto2=102|[[Partido Popular|PP]]}}{{leyenda|#EF1C27|color2=white|texto2=81|[[Partido Socialista Obrero Español|PSOE]]}}{{leyenda|darkred|color2=white|texto2=12|[[Entesa Catalana de Progrés|Entesa]]}}{{nueva columna}}{{leyenda|#008000|color2=white|texto2=6|[[Partido Nacionalista Vasco|PNV]]}}{{leyenda|#18307B|color2=white|texto2=4|[[Convergència i Unió|CiU]]}}{{leyenda|#FFD700|color2=black|texto2=3|[[Coalición Canaria|CC-PNC]]}}{{final columnas}}|líder1=[[José Luis Rodríguez Zapatero]]|líder2=[[Mariano Rajoy]]|líder3=[[Gaspar Llamazares]]|líder4=[[Josep Antoni Duran i Lleida]]}}
+
+El domingo 14 de marzo de 2004 se celebraron '''[[Elecciones generales de España|elecciones generales]] en [[España]]'''. Los [[Nación española|españoles]] fueron [[democracia|llamados a las urnas]] por novena vez desde la [[Transición española|Transición]] para renovar las [[Cortes Generales]]. La participación se elevó al 75,66 %.<ref>{{Cita libro|apellidos=Cabrera, Mercedes|nombre=|enlaceautor=Mercedes Cabrera|título=11 marzo 2004. El día del mayor atentado de la historia de España|url=https://www.cervantes.com/libro/9788430622771/11-marzo-2004-el-dia-del-mayor-atentado-de-la-historia-de-espana/|fechaacceso=18 diciembre 2020|año=2020|editorial=Taurus|isbn=978-84-306-2277-1|editor=|ubicación=|página=78|idioma=|capítulo=3}}</ref> Tuvieron lugar tres días después de los [[Atentados del 11 de marzo de 2004|atentados en la red de Cercanías de Madrid]], el mayor [[Terrorismo|acto terrorista]] en la [[Historia de España|historia del país]], en los que 193 personas murieron, hecho que marcó los resultados electorales.
+
+El [[PSOE]] liderado por [[José Luis Rodríguez Zapatero]] ganó con una ventaja del 4,9 % al [[PP]] liderado por [[Mariano Rajoy]], relevándolos así del Gobierno presidido por [[José María Aznar]] en su [[VII Legislatura de España|anterior legislatura]] de [[España]].
+
+Las elecciones habían sido [[Elección anticipada|adelantadas]] cuatro semanas por el presidente saliente [[José María Aznar]], ya que debían haberse celebrado el 11 de abril. Esto se hizo con el objetivo de que la [[campaña electoral]] no se solapase con la [[Semana Santa]] (de forma similar a lo sucedido en el año [[Elecciones generales de España de 2000|2000]]).
+
+== Candidatos ==
+'''Los principales aspirantes a la presidencia del Gobierno''' :
+* [[José Luis Rodríguez Zapatero]], secretario general del [[Partido Socialista Obrero Español]] (PSOE).
+* [[Mariano Rajoy]], líder del [[Partido Popular]] (PP) y sucesor del entonces presidente del Gobierno [[José María Aznar]].
+
+''Ambos concurrían por primera vez como candidatos a la presidencia del Gobierno.''
+
+'''Otros candidatos con representación parlamentaria''' :
+* [[Gaspar Llamazares]], coordinador general de [[Izquierda Unida (España)|Izquierda Unida]] (IU)
+* [[Josep Antoni Duran i Lleida]], por [[Convergència i Unió]] (CiU), es presidente del Comité de Gobierno de [[Unió Democràtica de Catalunya]] (UDC).
+* [[Josep Lluís Carod-Rovira]], presidente de [[Esquerra Republicana de Cataluña]] (ERC); nunca llegó a ejercer como diputado en Madrid. Al final lo fue [[Joan Puigcercós]], secretario general del partido.
+* [[Josu Erkoreka]] por el [[Partido Nacionalista Vasco]] (PNV).
+* [[Paulino Rivero]] por [[Coalición Canaria]] (CC).
+* [[Francisco Rodríguez Sánchez|Francisco Rodríguez]] por el [[Bloque Nacionalista Galego]] (BNG)
+* [[José Antonio Labordeta]] por la [[Chunta Aragonesista]] (CHA).
+* [[Begoña Lasagabaster]] por [[Eusko Alkartasuna]] (EA).
+* [[Uxue Barkos]] por [[Nafarroa Bai]] (NaBai).
+
+== Campaña electoral y sondeos ==
+=== Partido Popular ===
+El presidente del Gobierno, [[José María Aznar]], había anunciado en su debate de investidura del año 2000 que no se presentaría como candidato para un tercer mandato. El 1 de septiembre de 2003, Aznar eligió a [[Mariano Rajoy]] como su sucesor al frente del partido, descartando a [[Rodrigo Rato]] y [[Jaime Mayor Oreja]], sus otras dos opciones.<ref>[http://www.elmundo.es/elmundo/2003/08/30/espana/1062248894.html Aznar y Rajoy preparan el relevo] - El Mundo</ref> Al día siguiente, la decisión de Aznar fue ratificada por la Junta Directiva Nacional del PP.<ref>[http://elpais.com/elpais/2003/09/02/actualidad/1062490617_850215.html Rajoy asume el legado de Aznar tras ser ratificado como candidato del PP a La Moncloa] - El País</ref> Al igual que en las anteriores elecciones, el programa del Partido Popular era de continuidad: se mantendrían las mismas políticas y los mismos protagonistas, exceptuando a Aznar. La campaña electoral incidía en el empleo creado durante los gobiernos de Aznar, así como las rebajas de impuestos y las ayudas a los emprendedores. En su primer intento de llegar a la Moncloa, Rajoy se comprometió a situar a España entre los países más prósperos de Europa.<ref>[http://www.youtube.com/watch?v=05piSokiVpU Vídeo de campaña del PP] en YouTube</ref>
+
+El Partido Popular esperaba seguir en el poder cuatro años más, a la vista de los buenos resultados económicos —el desempleo se redujo hasta el 11,5 %— y de convergencia con Europa, así como el avance de las relaciones internacionales de España. Rajoy, en aquella época, también destacó la inexistencia de casos de corrupción en el Gobierno durante los mandatos del Partido Popular, pero años más tarde se demostró lo contrario.
+
+=== Partido Socialista Obrero Español ===
+El PSOE, que había sufrido un mal resultado en las anteriores elecciones, eligió en su congreso de 2000 al diputado [[José Luis Rodríguez Zapatero]], que se impuso por un estrecho margen al presidente de [[Castilla-La Mancha]], [[José Bono]]. El partido aspiraba a volver al gobierno con un candidato hasta entonces desconocido, con un perfil joven y renovador, abriendo una nueva etapa y pasando página de la época de [[Felipe González]]. Los ejes de campaña de Zapatero fueron una política internacional diferente a la de Aznar, aumentar la calidad del empleo y aprovechar el crecimiento económico para mejorar los servicios públicos, como la educación, la sanidad, la justicia y las pensiones. Sus principales promesas fueron dos: retirar inmediatamente las tropas españolas de la [[guerra de Irak]] y subir el [[salario mínimo]] a 600 euros (100 000 [[peseta]]s) mensuales.<ref>[http://www.diariodeleon.es/noticias/economia/zapatero-subira-de-451-a-600-euros-salario-minimo-interprofesional_113357.html Zapatero subirá de 451 a 600 euros el salario mínimo interprofesional] {{Wayback|url=http://www.diariodeleon.es/noticias/economia/zapatero-subira-de-451-a-600-euros-salario-minimo-interprofesional_113357.html |date=20170305035225 }} - Diario de León</ref>
+
+El PSOE esperaba que el hartazgo de la población con Aznar sirviera para forzar el cambio político en España. El periodo 2000-2004 estuvo lleno de episodios que desgastaron al Gobierno de Aznar: [[Redondeuro|redondeo de los precios]] por la entrada del [[euro]], la [[Burbuja inmobiliaria en España|fuerte subida de los precios de la vivienda]], el «[[decretazo|decretazo»]] (que llevó a una [[Huelgas generales en España#Huelga general en Espa.C3.B1a de 2002|huelga general]]), el [[desastre del Prestige]], la reforma educativa ([[Ley Orgánica de Calidad de la Educación|LOCE]]), la participación de España en la [[guerra de Irak]], el [[Accidente del Yak-42 en Turquía|accidente del Yak-42]]... fueron algunos de los percances que socavaron la popularidad del Gobierno del PP en sus últimos años. Muchos de ellos provocaron manifestaciones masivas. Los socialistas ganaron por cuatro décimas las elecciones municipales de 2003, celebradas el 25 de mayo.<ref>[http://www.elmundo.es/especiales/2003/05/espana/25m/ev_municipales.html Total de votos en elecciones municipales] - El Mundo</ref>
+
+=== Sondeos ===
+Durante gran parte de la legislatura 2000-2004, los sondeos dieron la victoria al Partido Popular (exceptuando entre finales de 2002 y mediados de 2003, cuando el PSOE se impuso al PP en las encuestas).
+
+[[Archivo:OpinionPollingSpainGeneralElection2004.png|760x760px]]
+
+=== Campaña ===
+Una semana antes de los [[Atentados del 11 de marzo de 2004|atentados del 11-M]] los sondeos daban al PP una ligera ventaja en las elecciones, aunque se daba por poco probable que repitiera su [[mayoría absoluta]] de 2000, en donde consiguió 183 escaños.
+
+A lo largo de la campaña electoral, el PSOE había ido recortando distancia con el PP, según los sondeos que se fueron realizando. Aun así, los sondeos daban una mayoría para el PP, sin llegar a la mayoría absoluta del año 2000, pero con una mayoría de entre 15 y 20 escaños. Una semana antes de las elecciones, debido a la ley electoral que lo prohíbe, se dejaron de publicar sondeos electorales; en ese momento, con un elevado porcentaje de encuestados que se declaraban «indecisos» (en torno al 40 %), algunos hablaban de un empate técnico.
+
+La campaña estuvo muy marcada por el pacto de gobierno tripartito en [[Cataluña]], y por la reunión entre [[Josep-Lluís Carod-Rovira]] y dirigentes de [[ETA]] en [[Perpiñán]] a principios de 2004.
+José Luis Rodríguez Zapatero prometió no formar Gobierno a menos que su partido fuese el más votado. Mariano Rajoy pidió una mayoría cómoda, para no tener que depender de pactos.
+
+{| class="wikitable" border="1"
+|- bgcolor="#D8D8D8"
+| bgcolor="#C0C0C0" |
+| align="center" bgcolor="#C0C0C0" | Resultado<br />2000
+| IPSOS-ECO
+| SIGMA-DOS
+| Instituto Opina
+| Demoscopia
+| align="center" bgcolor="#C0C0C0" |  Resultado<br />2004
+|-
+| bgcolor="#D8D8D8" | Partido Popular
+| align="center" | 183
+| align="center" | 150-154
+| align="center" | 153-161
+| align="center" | 161-166
+| align="center" | 169
+| align="center" |'''148'''
+|-
+| bgcolor="#D8D8D8" | Partido Socialista Obrero Español
+| align="center" | 125
+| align="center" | 154-158
+| align="center" | 152-159
+| align="center" | 140-145
+| align="center" | 141
+| align="center" |'''164'''
+|-
+| bgcolor="#D8D8D8" | Convergència i Unió
+| align="center" | 15
+| align="center" | 10-12
+| align="center" | 10-11
+| align="center" | 10-11
+| align="center" | 11
+| align="center" |'''10'''
+|-
+| bgcolor="#D8D8D8" | Esquerra Republicana de Cataluña
+| align="center" | 1
+| align="center" | 7-8
+| align="center" | 6
+| align="center" | 7-8
+| align="center" | 6
+| align="center" |'''8'''
+|-
+| bgcolor="#D8D8D8" | Partido Nacionalista Vasco
+| align="center" | 7
+| align="center" | 6-7
+| align="center" | 7
+| align="center" | 7-8
+| align="center" | 7
+| align="center" |'''7'''
+|-
+| bgcolor="#D8D8D8" | Izquierda Unida
+| align="center" | 8
+| align="center" | 9-11
+| align="center" | 6-7
+| align="center" | 11-12
+| align="center" | 9
+| align="center" |'''5'''
+|-
+| bgcolor="#D8D8D8" | Coalición Canaria
+| align="center" | 4
+| align="center" | 3-4
+| align="center" | 3
+| align="center" | 3-4
+| align="center" | 3
+| align="center" |'''3'''
+|-
+| bgcolor="#D8D8D8" | Bloque Nacionalista Galego
+| align="center" | 3
+| align="center" | 2
+| align="center" | 3
+| align="center" | 3
+| align="center" | 2
+| align="center" |'''2'''
+|-
+| bgcolor="#D8D8D8" | Chunta Aragonesista
+| align="center" | 1
+| align="center" | 1
+| align="center" | 1
+| align="center" | -
+| align="center" | 1
+| align="center" |'''1'''
+|-
+| bgcolor="#D8D8D8" | Eusko Alkartasuna
+| align="center" | 1
+| align="center" | 0-1
+| align="center" | 1
+| align="center" | -
+| align="center" | 0-1
+| align="center" |'''1'''
+|}
+''Ipsos-Eco Consulting (TVE), Sigma Dos (Antena 3), * [https://web.archive.org/web/20170914171757/https://www.opina.es/ Instituto Opina](SER) (7 de marzo de 2004) [https://web.archive.org/web/20111104110102/http://www.cadenaser.com/static/pulsometro/anteriores/encuesta_040308.htm], Demoscopia (Telecinco)''
+
+=== 11-M: atentados en Madrid ===
+{{AP|Atentados del 11 de marzo de 2004|Reacciones políticas a los atentados del 11 de marzo de 2004}}
+
+El 11 de marzo, tres días antes de las elecciones, tuvo lugar el [[Atentados del 11 de marzo de 2004|mayor atentado terrorista]] de la historia de España. Como consecuencia, los partidos políticos suspendieron sus actos electorales.
+
+La sombra de los atentados estuvo presente y quizás fue un factor relevante para que cada partido obtuviese los votos de los anteriormente indecisos o abstencionistas. Algunos expertos en esta área concluyen que, sin los atentados del 11-M, el PP habría ganado las elecciones con la mayoría que le daban las encuestas una semana antes de los comicios. En las sedes del PP, la noche previa a la apertura de los colegios electorales, se concentraron miles de personas para mostrar su descontento con la política informativa del [[Ministerio del Interior de España|Ministerio del Interior]] sobre la autoría de los atentados, en el que el ministerio apuntaba como principal sospechosa a [[ETA]], a pesar de que había otra línea de investigación abierta que cobraba más fuerza apuntando al terrorismo islámico y que toda la prensa internacional daba como más probable.<ref>{{Cita libro|apellidos=|nombre=|enlaceautor=|título=Las bombas del 11 M. Relato de los hechos en primera persona,   pag.  50  y  344|url=https://dialnet.unirioja.es/servlet/libro?codigo=561602|fechaacceso=|año=|editorial=|isbn=978-1-493797-31-8|editor=|ubicación=|página=|idioma=|capítulo=|cita=3.1. Una política de comunicación anormal
+Con independencia del interés lógico del Gobierno por ofrecer a los ciudadanos información puntual dada la cercanía de las elecciones, en mi opinión los partidos políticos quisieron conocer, interpretar y comunicar los datos que se generaban con demasiada rapidez.}}</ref> Esta controversia sobre la autoría de los atentados dio lugar a las [[Teorías de la conspiración del 11M|teorías de la conspiración del 11M.]] 
+
+La tarde del día 13, [[jornada de reflexión]], debido al desarrollo de manifestaciones no autorizadas que desde el Gobierno se calificaron como tendentes a alterar el resultado electoral, el Gobierno estudió solicitar la celebración de una sesión extraordinaria y urgente del Congreso de los Diputados que, en su caso, autorizase al Gobierno a la declaración del [[estado de excepción]], lo que hubiese supuesto el inmediato aplazamiento de las elecciones. Finalmente, ya avanzada la madrugada del día 13 al domingo 14 (día de las elecciones), el presidente [[José María Aznar]] descartó esa posibilidad, debido a la dificultad de que el Congreso de los Diputados concluyese el debate pertinente antes del inicio de las votaciones a las 09:00 horas, y para evitar el agravamiento de los disturbios del día anterior.{{cr}}
+
+=== Lemas electorales ===
+
+* [[Partido Popular]] : ''Juntos vamos a más''. Prácticamente el mismo lema de campaña que el que utilizó en las [[elecciones generales españolas (2000)|elecciones generales de 2000]] (''Vamos a más''). Es el partido que más invirtió oficialmente en la campaña, con 11,42 millones de euros.
+* [[Partido Socialista Obrero Español]] : ''Merecemos una España mejor'' y ''[[ZP]], Zapatero Presidente''. El lema de ZP se dirigía sobre todo a los jóvenes, y acabó cuajando de tal forma que muchos medios informativos apodan a [[José Luis Rodríguez Zapatero|Zapatero]] como ZP. Su presupuesto para la campaña fue de 10,5 millones de euros.
+* [[Izquierda Unida (España)|Izquierda Unida]] : ''Con tu voto, es posible. Palabra''. Apostó por el voto joven. Gastó unos 5,7 millones de euros para la campaña.
+* [[Convergència i Unió]] : ''Josep Antoni Duran i Lleida. Duran por Cataluña. Sentido común. (Josep Antoni Duran i Lleida. Duran per Catalunya. Sentit comú.)''
+* [[Bloque Nacionalista Galego]] : ''2 veces útil: Útil para Galiza, útil para ti''
+* [[Esquerra Republicana de Catalunya]] : ''Parlant la gent s'entén (Hablando se entiende la gente)''.
+* [[Partido Nacionalista Vasco]] : ''Sí, quiero más (Bai, gehiago nahi dut)''
+* [[Chunta Aragonesista]] : ''[[Labordeta]], Gente como tú''
+
+== Resultados ==
+[[Archivo:Escaños congreso de España 1977-2008.png|300px|thumb|Histórico de número de escaños de [[PSOE]], [[PP]], [[Izquierda Unida (España)|IU]] y [[Unión de Centro Democrático (España)|UCD]] en la democracia (1977-2008).]]
+Los sondeos a pie de urna realizados el día de las elecciones, que encuestaban a los votantes que ya habían depositado su voto, ya arrojaban diferencias significativas con los publicados una semana antes por las respectivas fuentes. La mayoría de estos sondeos daban como vencedor al Partido Socialista por una ligera ventaja.
+
+El recuento dio la victoria al PSOE, que obtuvo el 42,59 % de los votos, superando claramente al Partido Popular, que recibió el 37,71 %. El PSOE se convertía así en el partido mayoritario en el [[Congreso de los Diputados de España|Congreso]], aunque a 12 escaños de distancia de la mayoría absoluta. El PP fue el partido mayoritario en el [[Senado de España|Senado]], pero perdió su anterior mayoría absoluta. Izquierda Unida fue la tercera fuerza más votada, aunque con menor número de escaños que Convergència i Unió, Partido Nacionalista Vasco y [[Esquerra Republicana de Catalunya]], que experimentó el ascenso que le pronosticaban los sondeos. En las elecciones autonómicas andaluzas celebradas ese mismo día, el PSOE mantenía la mayoría absoluta por quinta vez consecutiva, con el 50,24 % de los votos<ref>{{Cita libro|apellidos=Cabrera, Mercedes|nombre=|enlaceautor=Mercedes Cabrera|título=11 marzo 2004. El día del mayor atentado de la historia de España|url=https://www.cervantes.com/libro/9788430622771/11-marzo-2004-el-dia-del-mayor-atentado-de-la-historia-de-espana/|fechaacceso=|año=2020|editorial=Taurus|isbn=978-84-306-2277-1|editor=|ubicación=|página=79|idioma=español|capítulo=3}}</ref> 
+
+Cientos de militantes y simpatizantes socialistas celebraban la victoria de su partido en la [[calle Ferraz]] de [[Madrid]]. Zapatero honró la memoria de los fallecidos en los atentados y, ante una audiencia en la que destacaba la presencia de jóvenes, se comprometió con estos pronunciando las palabras «No os fallaré». Mariano Rajoy felicitó a Zapatero por su victoria, y afirmó que el Partido Popular se despedía del poder «con la tranquilidad del trabajo bien hecho», y «con las cuentas claras».
+
+=== Congreso de los Diputados ===
+[[Archivo:SpainProvinceMapCongress2004.png|thumb|center|750px|Resultados por provincia.]]
+* Electorado: 34 571 831
+** 33 458 077 residentes en España
+** 1 113 754 residentes en el extranjero
+* Votantes: 26 155 436 (75,66 %)
+** 25 850 751 (77,26 %) residentes en España
+** 304 685 (27,36 %) residentes en el extranjero
+* Abstención: 8 416 395 (24,34 %)
+* Votos válidos: 25 891 299 (98,99 %)
+* Votos nulos: 264 137 (1,01 %)
+* Votos a candidaturas: 25 483 504 (98,42 %)
+* Votos en blanco: 407 795 (1,58 %)
+
+{| class="wikitable"
+| colspan="6" bgcolor="#BFCFFF" align="center" | [[Archivo:Flag of Spain.svg|border|40px]] [[Elecciones generales de España de 2000#Resultados|←]] '''[[Elecciones generales de España]], 14 de marzo del 2004''' [[Elecciones generales de España de 2008#Resultados|→]]
+|- style="background:#CFDFFF; color:#000; font-size:100%"
+! Partido
+! Cabeza de lista
+! Votos
+! %
+! Escaños
+! +/-
+|-----
+| '''[[Partido Socialista Obrero Español]] (PSOE)''' <sup>a</sup>
+| [[José Luis Rodríguez Zapatero]]
+| align="right" | 11.026.163
+| align="right" | 42,59
+| align="right" | '''164''' <sup>b</sup>
+| align="right" | +39
+|-
+| '''[[Partido Popular]] (PP)''' <sup>c</sup>
+| [[Mariano Rajoy]]
+| align="right" | 9.763.144
+| align="right" | 37,71
+| align="right" | '''148''' <sup>d</sup>
+| align="right" | -35
+|-
+| '''[[Izquierda Unida (España)|Izquierda Unida]] (IU)''' <sup>e</sup>
+| [[Gaspar Llamazares]]
+| align="right" | 1.284.081	
+| align="right" | 4,96
+| align="right" | '''5''' <sup>f</sup>
+| align="right" | -4 <sup>g</sup>
+|-
+| '''[[Convergència i Unió]] (CiU)'''
+| [[Josep Antoni Durán i Lleida]]
+| align="right" | 835.471
+| align="right" | 3,23
+| align="right" | '''10''' <sup>h</sup>
+| align="right" | -5
+|-
+| '''[[Esquerra Republicana de Catalunya]] (ERC)'''
+| [[Josep-Lluís Carod-Rovira]]
+| align="right" | 652.196	
+| align="right" | 2,52
+| align="right" | '''8'''
+| align="right" | +7
+|-
+| '''[[Partido Nacionalista Vasco]] (EAJ-PNV)'''
+| [[Josu Erkoreka]]
+| align="right" | 420.980		
+| align="right" | 1,63
+| align="right" | '''7'''
+| align="right" | =
+|-
+| '''[[Coalición Canaria]] (CC)'''  <sup>i</sup>
+| [[Paulino Rivero]]
+| align="right" | 235.221
+| align="right" | 0,91
+| align="right" | '''3'''  <sup>j</sup>
+| align="right" | -1
+|-
+| '''[[Bloque Nacionalista Galego]] (BNG)'''	
+| [[Francisco Rodríguez Sánchez]]
+| align="right" | 208.688
+| align="right" | 0,81
+| align="right" | '''2'''
+| align="right" | -1
+|-
+| '''[[Chunta Aragonesista]] (CHA)'''
+| [[José Antonio Labordeta]]
+| align="right" | 94.252
+| align="right" | 0,36
+| align="right" | '''1'''
+| align="right" | =
+|-
+| '''[[Eusko Alkartasuna]] (EA)'''
+| [[Begoña Lasagabaster]]
+| align="right" | 80.905	
+| align="right" | 0,31
+| align="right" | '''1'''
+| align="right" | =
+|-
+| '''[[Nafarroa Bai]] (NaBai)'''
+| [[Uxue Barkos]]
+| align="right" | 61.045
+| align="right" | 0,24
+| align="right" | '''1'''
+| align="right" | +1
+|-
+| [[Partido Andalucista]] (PA)
+| José Antonio González
+| align="right" | 181.868
+| align="right" | 0,70
+| align="right" | '''0'''
+| align="right" | -1
+|-
+| [[Bloc Nacionalista Valencià]]-[[Esquerra Verda - Iniciativa pel País Valencià|Esquerra Verda]] (BLOC-EV)	
+| [[Enric Morera i Català|Enric Morera]]
+| align="right" | 40.759
+| align="right" | 0,16
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Progressistes per les Illes Balears]] ([[PSM - Entesa Nacionalista|PSM-EN]]-[[Esquerra Unida de les Illes Balears|EU]]-[[Els Verds de Mallorca|EV]]-[[Esquerra Republicana de Catalunya|ERC]])
+| [[Fernanda Ramón]]
+| align="right" | 40.289	
+| align="right" | 0,16
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Ciudadanos en Blanco]] (CENB)
+| [[Félix Díaz Rubio]]
+| align="right" | 40.208
+| align="right" | 0,16
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Aralar]]-[[Zutik]]
+| [[Xabier Sarasua]]
+| align="right" | 38.560
+| align="right" | 0,15
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes Ecopacifistas]] (LVE)	
+| [[Montserrat Moreno]]
+| align="right" | 37.499		
+| align="right" | 0,14
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Aragonés]] (PAR)
+| [[Manuel Lorenzo Blasco]]
+| align="right" | 36.540
+| align="right" | 0,14
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Centro Democrático y Social]] (CDS)	
+| [[Teresa Gómez-Limón]]
+| align="right" | 34.101
+| align="right" | 0,13
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Els Verds - L'Alternativa Ecologista]] (EV-AV)	
+| 
+| align="right" | 30.528
+| align="right" | 0,12
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Socialista de Andalucía (2001-2011)|Partido Socialista de Andalucía]] (PSA)	
+| Carmen García
+| align="right" | 24.127
+| align="right" | 0,09
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Humanista de España|Partido Humanista]] (PH)	
+| 
+| align="right" | 21.758		
+| align="right" | 0,08
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes de la Comunidad de Madrid]] (LV-CM)	
+| 
+| align="right" | 19.600
+| align="right" | 0,08
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Izquierda Republicana (contemporánea)|Izquierda Republicana]] (IR)	
+| 
+| align="right" | 16.993
+| align="right" | 0,07
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Cannabis por la Legalización y Normalización]] (P.CANNABIS)	
+| 
+| align="right" | 16.918
+| align="right" | 0,07
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Familia y Vida]] (PFyV)	
+| 
+| align="right" | 16.699
+| align="right" | 0,06
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Democracia Nacional]] (DN)	
+| 
+| align="right" | 15.180
+| align="right" | 0,06
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión del Pueblo Leonés]] (UPL)	
+| 
+| align="right" | 14.160	
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Comunista de los Pueblos de España]] (PCPE)
+| 
+| align="right" | 12.979	
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes-Grupo Verde]] (LV-GV)
+| 
+| align="right" | 12.749
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Falange Española de las JONS (1977)|Falange Española de las JONS]] (FE-JONS)
+| [[Diego Márquez Horrillo]]
+| align="right" | 12.266
+| align="right" | 0,05
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unió Mallorquina]] (UM)
+| 
+| align="right" | 10.558
+| align="right" | 0,04
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[La Falange (partido)|La Falange]] (FE)	
+| 
+| align="right" | 10.311
+| align="right" | 0,04
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Tierra Comunera-Partido Nacionalista Castellano]] (TC-PNC)	
+| 
+| align="right" | 8.866
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Obrero Socialista Internacionalista]] (POSI)	
+| 
+| align="right" | 8.003
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes de la Región de Murcia|Los Verdes]] (LVRM)	
+| 
+| align="right" | 7.074
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Movimiento Social Republicano]] (MSR)	
+| 
+| align="right" | 6.768
+| align="right" | 0,03
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Demócrata Español]] (PADE)	
+| 
+| align="right" | 5.677
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Convergencia de Demócratas de Navarra]] (CDN)
+| 
+| align="right" | 5.573
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes de Asturias]] (VERDES)
+| 
+| align="right" | 5.013
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Falange Auténtica]] (FA)
+| 
+| align="right" | 4.589
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partíu Asturianista]] (PAS)	
+| 
+| align="right" | 4.292
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[España 2000]] (ES2000)	
+| 
+| align="right" | 4.231	
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Nacionalista Canario]] (PNC)	
+| 
+| align="right" | 4.092	
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Extremadura Unida]] (EU)	
+| 
+| align="right" | 3.916	
+| align="right" | 0,02
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Los Verdes de Extremadura]] (LV)	
+| 
+| align="right" | 3.133	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido de los Autónomos y Profesionales]] (AUTONOMOS)	
+| 
+| align="right" | 3.124
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Iniciativa por el Desarrollo de Soria]] (IDES)	
+| 
+| align="right" | 2.934
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Asamblea de Andalucía]] (A)	
+| 
+| align="right" | 2.930
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Alternativa Popular Canaria]] (APCa)	
+| 
+| align="right" | 2.715
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Grupo Verde Europeo]] (GVE)	
+| 
+| align="right" | 2.662
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Candidatura Independiente|Candidatura Independiente-El Partido de Castilla y León]] (CI)	
+| 
+| align="right" | 2.421
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Escons Insubmisos-Alternativa]] (Ei)	
+| 
+| align="right" | 2.332
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido del Karma Democrático]] (PKD)	
+| 
+| align="right" | 2.300
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Frente Popular Galega]] (FPG)	
+| 
+| align="right" | 2.257
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Coalición Galega]] (CG)	
+| 
+| align="right" | 2.235
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Alianza para el desarrollo y la naturaleza]] (ADN)	
+| 
+| align="right" | 2.215
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+
+| [[Partido de los Trabajadores en Precario]] (PTPRE)
+| 
+| align="right" | 2.115
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+
+| [[Identidad del Reino de Valencia]] (IRV)
+| 
+| align="right" | 2.111
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido de los Autónomos, Jubilados y Viudas]] (PAE)
+| 
+| align="right" | 2.082	
+| align="right" | 0,31
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Andecha Astur]] (AA)	
+| 
+| align="right" | 1.970
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión del Pueblo Salmantino]] (UPSa)	
+| 
+| align="right" | 1.871	
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Els Verds-Alternativa Verda]] (EV-AV)	
+| 
+| align="right" | 1.836
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Carlista (1970)|Partido Carlista]] (PC)	
+| 
+| align="right" | 1.813
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido del Mutuo Apoyo Romántico]] (PMAR)	
+| 
+| align="right" | 1.561
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Conceju Nacionaliegu Cántabru]] (CNC)	
+| 
+| align="right" | 1.431
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Regionalista del País Leonés|Salamanca, Zamora, León PREPAL]] (PREPAL)	
+| 
+| align="right" | 1.322
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Otra Democracia es Posible]] (OtraDem)	
+| 
+| align="right" | 1.302			
+| align="right" | 0,01
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Agrupación Social Independiente]] (ASI)	
+| 
+| align="right" | 1.237		
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Socialdemócrata Independiente de la Comunitat Valenciana]] (PSICV)	
+| 
+| align="right" | 1.096		
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Republicano]] (PRF)	
+| 
+| align="right" | 1.051		
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Alternativa por Gran Canaria]] (AxGC)	
+| 
+| align="right" | 957		
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Alianza por la Unidad Nacional]] (AUN)	
+| 
+| align="right" | 923
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Asamblea de Izquierdas-Iniciativa por Andalucía]] (A-IZ)	
+| 
+| align="right" | 901
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Positivista Cristiano]] (PPCr)	
+| 
+| align="right" | 892
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Izquierda Asturiana]] (IAS)	
+| 
+| align="right" | 854
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Socialista del Pueblo de Ceuta]] (PSPC)	
+| 
+| align="right" | 807
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión Centrista Liberal]] (UCL)	
+| 
+| align="right" | 798
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Nacionalista Caló]] (PNC)	
+| 
+| align="right" | 757
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Zamora Unida]] (ZU)	
+| 
+| align="right" | 754
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unió Centristes de Menorca]] (UCM)	
+| 
+| align="right" | 751
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Lucha Internacionalista]] (LI-CI)	
+| 
+| align="right" | 668
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Frente Democrático Español]] (FDE)	
+| 
+| align="right" | 619
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unidad Castellana]] (UdCa)	
+| 
+| align="right" | 601
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Social-Demócrata Andaluz]] (PSDA)	
+| 
+| align="right" | 583
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Alternativa Maga Nacionalista]] (AMAGA)	
+| 
+| align="right" | 468			
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión del Pueblo Balear]] (UPB)	
+| 
+| align="right" | 411
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Estado Nacional Europeo]] 	
+| 
+| align="right" | 410
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Treballadors per la Democràcia|Coalició Treballadors per la Democràcia]] (TD)
+| 
+| align="right" | 407		
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Nacional de los Trabajadores]] (PNT)	
+| 
+| align="right" | 379			
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido de la Gente (España)|Partido de la Gente]] (LG)
+| 
+| align="right" | 378
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Regionalista de Guadalajara]] (PRGU)	
+| 
+| align="right" | 330
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Unión Nacional]] (UN)	
+| 
+| align="right" | 318
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Convergencia Ciudadana del Sureste]] (CCSE)
+| 
+| align="right" | 308
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Partido Demócrata Nacional Español]] (PDN)
+| 
+| align="right" | 232
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|-
+| [[Grupo Político Honradez Absoluta Española]] (GPHAE )	
+| 
+| align="right" | 52
+| align="right" | 0,0
+| align="right" | '''-'''
+| align="right" | =
+|}
+<small>
+<sup>a</sup> Incluye a la [[Confederación de Los Verdes]] (LV) y [[Coalición Extremeña]] (PREx-CREx), y el apoyo de [[Unión Demócrata Ceutí]] (UDC).<br />
+<sup>b</sup> De ellos, 47 del [[Partido de los Socialistas de Cataluña|PSC]], 1 de LV y, desde noviembre de 2006, 1 de [[Els Verds-Opció Verda|EV-OV]].<br />
+<sup>c</sup> Incluye a [[Unión del Pueblo Navarro]] (UPN), [[Unión del Pueblo Melillense]] (UPM), [[Unión Valenciana]] (UV) e [[Independientes de Fuerteventura]].<br />
+<sup>d</sup> De ellos, 2 de UPN.<br />
+<sup>e</sup> Incluye a [[Iniciativa per Catalunya-Verds]] (ICV), [[Esquerra Unida i Alternativa]] (EUiA), [[Los Verdes de Aragón]], [[Los Verdes de Canarias]], [[Alternativa Ciudadana 25 de Mayo]], [[Els Verds del País Valencià]] (EVPV), [[Socialistas Independientes de Extremadura]] (SIEX), [[Bloque por Asturies]] (BA), [[Izquierda Republicana (contemporánea)|Izquierda Republicana]] (IR) en la [[Comunidad Valenciana]], [[Partido Revolucionario de los Trabajadores-Izquierda Revolucionaria]] (PRT), [[Partido Obrero Revolucionario (España)|Partido Obrero Revolucionario]] (POR), [[Corriente Roja]] y [[Espacio Alternativo]], y el apoyo de [[Red Verde]].<br />
+<sup>f</sup> De ellos 2 del [[PCE]], 2 de ICV y 1 independiente.<br />
+<sup>g</sup> Respecto a los resultados de IU e ICV en el 2000.<br />
+<sup>h</sup> De ellos 6 del [[Convergència Democràtica de Catalunya|CDC]] y 4 del [[Unió Democràtica de Catalunya|UDC]].<br />
+<sup>i</sup> Incluye al [[Partido Nacionalista de Lanzarote]] (PNL).<br />
+<sup>j</sup> De ellos 2 de [[Agrupaciones Independientes de Canarias|AIC]] y 1 de [[Iniciativa Canaria Nacionalista|ICAN]].<br />
+</small>
+
+==== Resultados por circunscripciones ====
+
+{| class="wikitable"
+|- style="background:#BFCFFF; color:#000; font-size:100%"
+! Comunidad o ciudad autónoma
+! Circunscripción
+! Partido
+! Votos
+! %
+! Escaños
+! + / -
+|-
+| bgcolor="#E6ECFF" rowspan = "20" | <center>[[Archivo:Flag of Andalusia.svg|border|50px]]<br />'''[[Andalucía|ANDALUCÍA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" |'''[[Provincia de Almería|Almería]]'''<br />5 diputados<br />
+| bgcolor="#E6ECFF" |'''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 145.868
+| bgcolor="#E6ECFF" | 47,69%
+| bgcolor="#E6ECFF" | '''3''' ([[Francisco Contreras]], [[María Consuelo Rumi]] y [[Carmen Ortiz]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" |'''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 135.434
+| bgcolor="#E6ECFF" | 44,28%
+| bgcolor="#E6ECFF" | '''2''' ([[Rafael Hernando Fraile|Rafael Hernando]] y [[Juan José Matari]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| rowspan = "3" |'''[[Provincia de Cádiz|Cádiz]]'''<br />9 diputados<br />
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 326.152
+| 50,67%
+| '''6''' ([[Alfonso Perales]], [[Mamen Sánchez Díaz]], [[Rafael Román Guerrero|Rafael Román]], [[Salvador de la Encina]], [[Encarnación Niño]] y [[María Isabel Fuentes]])
+| align="right" | +2
+|-
+| '''[[Partido Popular|PP]]'''
+| 216.416
+| 33,62%
+| '''3''' ([[Miguel Arias Cañete]], [[Pedro Antonio Sánchez]] y [[Jesús Mancha]])
+| align="right" | -1
+|-
+| '''[[Partido Andalucista|PA]]'''
+| 33.592
+| 5,22%
+| ---
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "3" |'''[[Provincia de Córdoba (España)|Córdoba]]'''<br />7 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 246.324
+| bgcolor="#E6ECFF" | 49,86%
+| bgcolor="#E6ECFF" | '''4''' ([[Carmen Calvo]], [[Miguel Ángel Moratinos]], [[Juan Luis Rascón]] y [[Rosa Lucía Polonio]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 166.665
+| bgcolor="#E6ECFF" | 33,74%
+| bgcolor="#E6ECFF" | '''3''' ([[Rafael Merino]], [[María Teresa de Lara]] y [[Amelia Caracuel]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Izquierda Unida (España)|IULV-CA]]'''
+| bgcolor="#E6ECFF" | 47.908
+| bgcolor="#E6ECFF" | 9,7%
+| bgcolor="#E6ECFF" | ---
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| rowspan = "2" |'''[[Provincia de Granada|Granada]]'''<br />7 diputados<br />
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 268.870
+| 51,47%
+| '''4''' ([[Javier Torres Vela]], [[María José Sánchez Rubio]], [[Rafael Estrella]] y [[María Escuredo]])
+| align="right" | =
+|-
+| '''[[Partido Popular|PP]]'''
+| 193.484
+| 37,04%
+| '''3''' ([[Pilar del Castillo]], [[Blanca Fernández Capel]] y [[Juan María Santaella]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "2" |'''[[Provincia de Huelva|Huelva]]'''<br />5 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 154.579
+| bgcolor="#E6ECFF" | 56,19%
+| bgcolor="#E6ECFF" | '''3''' ([[Javier Barrero]], [[María del Rosario Fátima Aburto Baselga]] y [[José Oria]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 84.173
+| bgcolor="#E6ECFF" | 30,59%
+| bgcolor="#E6ECFF" | '''2''' ([[Fátima Báñez]] y [[Francisco Luis Marquínez]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan = "2" |'''[[Provincia de Jaén (España)|Jaén]]'''<br />6 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 228.611
+| 54,41%
+| '''4''' [[Micaela Navarro]], [[José Pliego]], [[Dolores Pérez Anguita]] y [[Sebastián Quirós]])
+| align="right" | +1
+|-
+| '''[[Partido Popular|PP]]'''
+| 143.288
+| 34,11%
+| '''2''' ([[Cristóbal Montoro]] y [[Gabino Puche]])
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "3" |'''[[Provincia de Málaga|Málaga]]'''<br />10 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 367.758
+| bgcolor="#E6ECFF" | 49,77%
+| bgcolor="#E6ECFF" | '''6''' ([[Magdalena Álvarez]], [[Miguel Ángel Heredia]], [[Ana Fuentes]], [[José Andrés Torres]], [[Luis Juan Tomás]] y [[María Remedios Martel]])
+| bgcolor="#E6ECFF" align="right" | +2
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 269.063
+| bgcolor="#E6ECFF" | 36,41%
+| bgcolor="#E6ECFF" | '''4''' ([[Celia Villalobos]], [[Manuel Atance]], [[María Ángeles Muñoz]] y [[Federico Souvirón]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" | '''[[Izquierda Unida (España)|IULV-CA]]'''
+| bgcolor="#E6ECFF" | 47.182
+| bgcolor="#E6ECFF" | 6,38%
+| bgcolor="#E6ECFF" | ---
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| rowspan="3" |'''[[Circunscripción electoral de Sevilla|Sevilla]]'''<br />12 diputados<br /><small>(uno menos que en las [[Elecciones generales de España de 2000|elecciones de 2000]])</small>
+|'''[[Partido Socialista Obrero Español|PSOE]]'''
+| 639.293
+| 58,27%
+| '''8''' ([[Alfonso Guerra]], [[Carmen Hermosín]], [[María Isabel Pozuelo]], [[Antonio Cuevas]], [[Emilio Amuedo]], [[Luis Ángel Hierro]], [[Susana Díaz Pacheco]] y [[Francisco Antonio Garrido]])
+| align="right" | +1
+|-
+|'''[[Partido Popular|PP]]'''
+| 306.464
+| 27,93%
+| '''4''' ([[Francisco Javier Arenas Bocanegra|Javier Arenas]], [[Soledad Becerril]], [[Juan Manuel Albendea]], [[Manuel Seco]] y [[María Dolores Rodríguez]])
+| align="right" | -1
+|-
+|'''[[Izquierda Unida (España)|IULV-CA]]'''
+| 73.344
+| 6,68%
+| ---
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "7" | <center>[[Archivo:Flag of Aragon.svg|border|50px]]<br />'''[[Aragón|ARAGÓN]]'''</center>
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Huesca|Huesca]]''' <br />3 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 61.500
+| bgcolor="#E6ECFF" | 45,66%
+| bgcolor="#E6ECFF" | '''2''' ([[Víctor Morlán]] y [[Teresa Villagrasa]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 50.493
+| bgcolor="#E6ECFF" | 37,49%
+| bgcolor="#E6ECFF" | '''1''' ([[Ángel Pintado]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| rowspan="2" | '''[[Provincia de Teruel|Teruel]]'''<br />3 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 36.152
+| 41,09%
+| '''2''' ([[Gerardo Torres Sahuquillo]] y [[Yolanda Casaus]])
+| align="right" | +1
+|-
+| '''[[Partido Popular|PP]]'''
+| 35.920
+| 40,83%
+| '''1''' ([[Santiago Lanzuela]])
+| align="right" | -1
+|-
+| bgcolor=#E6ECFF rowspan="3" | '''[[Provincia de Zaragoza|Zaragoza]]'''<br />7 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 224.776
+| bgcolor="#E6ECFF" | 40,26%
+| bgcolor="#E6ECFF" | '''3''' ([[Jesús Membrado]], [[Alfredo Arola]] y [[Eva Sánez Royo]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 198.480
+| bgcolor="#E6ECFF" | 35,55%
+| bgcolor="#E6ECFF" | '''3''' ([[Luisa Fernanda Rudi]], [[Gabriel Cisneros]] y [[Ramón Moreno Bustos]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" | '''[[Chunta Aragonesista|CHA]]'''
+| bgcolor="#E6ECFF" | 81.160
+| bgcolor="#E6ECFF" | 14,54%
+| bgcolor="#E6ECFF" | '''1''' ([[José Antonio Labordeta]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "3" | <center>[[Archivo:Flag of Asturias.svg|border|50px]]<br />'''[[ASTURIAS]]'''</center>
+| rowspan = "3" | '''[[Asturias]]'''<br />8 diputados<br /><small>(uno menos que en las [[Elecciones generales de España de 2000|elecciones de 2000]])</small>
+| '''[[Partido Popular|PP]]'''
+| 307.977
+| 43,77%
+| '''4''' ([[Alicia Castro]], [[Isidro Fernández Rozada]], [[Leopoldo Bertrand]] y [[José Avelino Sánchez]])
+| align="right" | -1
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 305.240
+| 43,38%
+| '''4''' ([[Álvaro Narciso Cuesta]], [[María Luisa Carcedo]], [[Celestino Suárez]] y [[María Virtudes Monteserín]])
+| align="right" | +1
+|-
+| '''[[Izquierda Unida (España)|IU]]'''
+| 59.253
+| 8,42%
+| ---
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "2" | <center>[[Archivo:Flag of the Balearic Islands.svg|border|50px]]<br>'''[[BALEARES]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Baleares]]'''<br />8 diputados<br /><small>(uno más que en las [[Elecciones generales de España de 2000|elecciones de 2000]])</small>
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 215.737
+| bgcolor="#E6ECFF" | 45,89%
+| bgcolor="#E6ECFF" | '''4''' ([[María Salom]], [[Enrique Fajarnes]], [[Juan Salord]] y [[Miguel Ángel Martín Soledad]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 185.623
+| bgcolor="#E6ECFF" | 39,48%
+| bgcolor="#E6ECFF" | '''4''' ([[Francesc Antich]], [[María García Muñoz]], [[José Ramón Mateos]] e [[Isabel Maria Oliver Sagreras]])
+| bgcolor="#E6ECFF" align="right" | +2
+|-
+| bgcolor="#E6ECFF" rowspan = "6" | <center>[[Archivo:Flag_of_the_Canary_Islands_(simple).svg|border|50px]]<br>'''[[CANARIAS]]'''</center>
+| rowspan = "3" | '''[[Provincia de Las Palmas|Las Palmas]]'''<br />8 diputados<br /><small>(uno más que en las [[Elecciones generales de España de 2000|elecciones de 2000]])</small>
+| '''[[Partido Popular|PP]]'''
+| 208.995
+| 42,21%
+| '''4''' ([[María Mercedes Roldós]], [[María del Carmen Castellano]], [[Pilar González]] y [[Cándido Reguera]])
+| align="right" | =
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 167.926
+| 33,92%
+| '''3''' ([[Juan Fernando López Aguilar]], [[Pilar Grande]] y [[Olivia Cedres]])
+| align="right" | +2
+|-
+| '''[[Coalición Canaria|CC]]'''
+| 89.420
+| 18,06%
+| '''1''' ([[Román Rodríguez]])
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "3" | '''[[Provincia de Santa Cruz de Tenerife|Santa Cruz de Tenerife]]'''<br />7 diputados<br>
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 165.158
+| bgcolor="#E6ECFF" | 35,01%
+| bgcolor="#E6ECFF" | '''3''' ([[José Segura]], [[María Elena Rivera]] y [[María de las Mercedes Coello]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" | '''[[Coalición Canaria|CC]]'''
+| bgcolor="#E6ECFF" | 145.801
+| bgcolor="#E6ECFF" | 30,91%
+| bgcolor="#E6ECFF" | '''2''' ([[Paulino Rivero]] y [[Luis Mardones]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 133.677
+| bgcolor="#E6ECFF" | 28,34%
+| bgcolor="#E6ECFF" | '''2''' ([[Pablo Matos|Pablo Matos Mascareño]] y [[Carlos Javier Cabrera]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "2" | <center>[[Archivo:Flag of Cantabria.svg|border|50px]]<br>'''[[CANTABRIA]]'''</center>
+| rowspan = "2" | '''[[Cantabria]]'''<br />5 diputados
+| '''[[Partido Popular|PP]]'''
+| 190.383
+| 51,90%
+| '''3''' ([[José Joaquín Martínez-Sieso]], [[Ana María Madrazo]] y [[José María Lassalle]])
+| align="right" | =
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 149.906
+| 40,87%
+| '''2''' ([[Alfredo Pérez Rubalcaba]] y [[María Gloria Gómez]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "10" | <center>[[Archivo:Flag of Castile-La Mancha.svg|border|50px]]<br />'''[[CASTILLA-LA MANCHA]]'''</center>
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Albacete|Albacete]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 110.338
+| bgcolor="#E6ECFF" | 46,95%
+| bgcolor="#E6ECFF" | '''2''' ([[Encarnación Naharro]] y [[Héctor Esteve]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 108.715
+| bgcolor="#E6ECFF" | 46,26%
+| bgcolor="#E6ECFF" | '''2''' ([[Siro Torres García]] y [[María Pilar López Rodríguez]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan="2" | '''[[Provincia de Ciudad Real|Ciudad Real]]'''<br />5 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 147.271
+| 48,12%
+| '''3''' ([[Celestina Díez de Baldeón]], [[Manuel Marín]] y [[Sebastián Fuentes]])
+| align="right" | +1
+|-
+| '''[[Partido Popular|PP]]'''
+| 142.508
+| 46,57%
+| '''2''' ([[Gustavo de Aristegui]] y [[Carmen Quintanilla]])
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Cuenca|Cuenca]]'''<br />3 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 66.515
+| bgcolor="#E6ECFF" | 49,73%
+| bgcolor="#E6ECFF" | '''2''' ([[José Madero]] y [[Francisco Utrera]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 60.697
+| bgcolor="#E6ECFF" | 45,38%
+| bgcolor="#E6ECFF" | '''1''' ([[Máximo Díaz Cano]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan="2" | '''[[Provincia de Guadalajara|Guadalajara]]'''<br />3 diputados
+| '''[[Partido Popular|PP]]'''
+| 57.078
+| 47,58%
+| '''2''' ([[Luis de Grandes]] y [[José Ignacio Echániz]])
+| align="right" | =
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 52.915
+| 44,11%
+| '''1''' ([[Javier García Breva]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Toledo|Toledo]]'''<br />5 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 171.325
+| bgcolor="#E6ECFF" | 47,47%
+| bgcolor="#E6ECFF" | '''3''' ([[Ana Palacio]], [[Alejandro Ballestero]] y [[Francisco Vañó]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 167.807
+| bgcolor="#E6ECFF" | 46,5%
+| bgcolor="#E6ECFF" | '''2''' ([[Alejandro Alonso Núñez]] y [[Raquel de la Cruz]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "18" | <center>[[Archivo:Flag_of_Castile_and_León.svg|border|50px]]<br />'''[[Castilla y León|CASTILLA Y LEÓN]]'''</center>
+| rowspan = "2" | '''[[Provincia de Ávila|Ávila]]'''<br />3 diputados
+| '''[[Partido Popular|PP]]'''
+| 67.622
+| 59,54%
+| '''2''' ([[Ángel Acebes]] y [[Feliciano Blázquez]])
+| align="right" | =
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 38.640
+| 34,02%
+| '''1''' ([[Pedro José Muñoz]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Burgos|Burgos]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 122.415
+| bgcolor="#E6ECFF" | 51,96%
+| bgcolor="#E6ECFF" | '''2''' ([[César Antonio Rico]] y [[María Sandra Moneo Díez|María Sandra Moneo]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 91.727
+| bgcolor="#E6ECFF" | 38,93%
+| bgcolor="#E6ECFF" | '''2''' ([[Julián Simón de la Torre]] y [[María del Mar Arnáiz]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| rowspan = "2" | '''[[Provincia de León|León]]'''<br />5 diputados<br />
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 156.786
+| 46,78%
+| '''3''' ([[José Antonio Alonso Suárez|José Antonio Alonso]], [[María Amparo Valcárcel]] y [[Rosario Velasco]])
+| align="right" | +1
+|-
+| '''[[Partido Popular|PP]]'''
+| 150.688
+| 44,96%
+| '''2''' ([[Juan Morano]] y [[Baudilio Tomé]])
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Palencia|Palencia]]'''<br />3 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 60.449
+| bgcolor="#E6ECFF" | 50,25%
+| bgcolor="#E6ECFF" | '''2''' ([[María Jesús Sánchez]] y [[Juan Carlos Guerra Zunzunegui]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 51.824 	
+| bgcolor="#E6ECFF" | 43,08%
+| bgcolor="#E6ECFF" | '''1''' ([[Julio Villarubia]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan = "2" | '''[[Provincia de Salamanca|Salamanca]]'''<br />4 diputados
+| '''[[Partido Popular|PP]]'''
+| 128.932
+| 54,25%
+| '''2''' ([[Gonzalo Robles Orozco]] y [[José Antonio Bermúdez de Castro]])
+| align="right" | -1
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 94.655
+| 39,83%
+| '''2''' ([[Jesús Caldera]] y [[Francisco Javier Iglesias]])
+| align="right" | +1
+|-
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Segovia|Segovia]]'''<br />3 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 52.500
+| bgcolor="#E6ECFF" | 52,45%
+| bgcolor="#E6ECFF" | '''2''' ([[Jesús Merino Delgado]] y [[Javier Gómez Darmendrail]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 39.976 	
+| bgcolor="#E6ECFF" | 39,94%
+| bgcolor="#E6ECFF" | '''1''' ([[Óscar López Águeda]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan = "2" | '''[[Provincia de Soria|Soria]]'''<br />3 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| 29.187
+| 50,8%
+| '''2''' ([[Jesús Posada Moreno|Jesús Posada]] y [[Elías Arriba]])
+| align="right" | =
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 22.287
+| 38,79%
+| '''1''' ([[María Eloisa Álvarez Oteo]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Valladolid (circunscripción electoral)|Valladolid]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 163.009
+| bgcolor="#E6ECFF" | 46,79%
+| bgcolor="#E6ECFF" | '''3''' ([[Miguel Ángel Cortés Martín|Miguel Ángel Cortés]], [[Tomás Burgos]] y [[Ana María Torme]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 155.401
+| bgcolor="#E6ECFF" | 44,60%
+| bgcolor="#E6ECFF" | '''2''' ([[Soraya Rodríguez Ramos]] y [[Mario Badera]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan = "2" | '''[[Provincia de Zamora|Zamora]]'''<br />3 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| 71.821
+| 53,35%
+| '''2''' ([[Jesús Folgado]] y [[Elvira Velasco]])
+| align="right" | =
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 53.757
+| 39,93%
+| '''1''' ([[Jesús Cuadrado]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "17" | <center>[[Archivo:Flag of Catalonia.svg|border|50px]]<br>'''[[Cataluña|CATALUÑA]]'''</center>
+| bgcolor="#E6ECFF" rowspan="5" | '''[[Barcelona (circunscripción electoral)|Barcelona]]'''<br />31 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| bgcolor="#E6ECFF" | 1.268.028
+| bgcolor="#E6ECFF" | 41,66%
+| bgcolor="#E6ECFF" | '''14''' ([[José Montilla]], [[Carmen Chacón Piqueras]], [[Elisenda Malaret García]], [[Manuel Mas Estela]], [[Lourdes Muñoz]], [[Montserrat Colldeforns Sol]], [[Isabel López Chamosa]], [[Daniel Fernández González]], [[Meritxell Ballet]], [[Jordi Pedret Grenzner]], [[Jordi Marsal]], [[Esperança Esteve Ortega]], [[Juan Carlos Corcuera Plaza]] y [[María Dolores Puig Gasol]])
+| bgcolor="#E6ECFF" align="right" | +2
+|-
+| bgcolor="#E6ECFF" | '''[[Convergència i Unió|CiU]]'''
+| bgcolor="#E6ECFF" | 586.854
+| bgcolor="#E6ECFF" | 19,28%
+| bgcolor="#E6ECFF" | '''6''' ([[Josep Antoni Durán i Lleida]], [[Jordi Vilajoana]], [[María Mercè Pigem]], [[Carles Campuzano]], [[Josep Sánchez Llibre]] y [[Jordi Jané]])
+| bgcolor="#E6ECFF" align="right" | -3
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 485.504
+| bgcolor="#E6ECFF" | 15,95%
+| bgcolor="#E6ECFF" | '''5''' ([[Dolors Nadal]], [[Jorge Fernández Díaz]], [[Julia García-Valdecasas]], [[Alicia Sánchez-Camacho]] y [[Jorge Moragas]])
+| bgcolor="#E6ECFF" align="right" | -3
+|-
+| bgcolor="#E6ECFF" | '''[[Esquerra Republicana de Catalunya|ERC]]'''
+| bgcolor="#E6ECFF" | 428.986
+| bgcolor="#E6ECFF" | 14,09%
+| bgcolor="#E6ECFF" | '''4''' ([[Josep Lluís Carod-Rovira]], [[Joan Puigcercós]], [[Joan Tardà]] y [[Rosa María Bonàs]])
+| bgcolor="#E6ECFF" align="right" | +3
+|-
+| bgcolor="#E6ECFF" | '''[[Izquierda Unida (España)|IU]]'''-'''[[Iniciativa per Catalunya Verds|ICV]]'''
+| bgcolor="#E6ECFF" | 198.116
+| bgcolor="#E6ECFF" | 6,51%
+| bgcolor="#E6ECFF" | '''2''' ([[Joan Herrera]] y [[María Carme García]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| rowspan="4" | '''[[Provincia de Gerona|Gerona]]'''<br />6 diputados<br /><small>(uno más que en las [[Elecciones generales de España de 2000|elecciones de 2000]])</small>
+| '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| 113.089 	
+| 31,62%
+| '''2''' ([[Montserrat Palma]] y [[Álex Sáez Jubero]])
+| align="right" | =
+|-
+| '''[[Convergència i Unió|CiU]]'''
+| 96.928
+| 27,10%
+| '''2''' ([[Jordi Xuclà]] y [[Josep María Guinart]])
+| align="right" | =
+|-
+|'''[[Esquerra Republicana de Catalunya|ERC]]'''
+| 83.482
+| 23,34%
+| '''2''' ([[Francesc Canet]] y [[Joan Puig]])
+| align="right" | +2
+|-
+| '''[[Partido Popular|PP]]'''
+| 40.959
+| 11,45%
+| ---
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan="4" | '''[[Provincia de Lérida|Lérida]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| bgcolor="#E6ECFF" | 68.971
+| bgcolor="#E6ECFF" | 29,57%
+| bgcolor="#E6ECFF" | '''2''' ([[Teresa Cunillera]] y [[Esperança Farrera]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" | '''[[Convergència i Unió|CiU]]'''
+| bgcolor="#E6ECFF" | 68.735
+| bgcolor="#E6ECFF" | 29,46%
+| bgcolor="#E6ECFF" | '''1''' ([[Pere Grau]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" | '''[[Esquerra Republicana de Catalunya|ERC]]'''
+| bgcolor="#E6ECFF" | 50.104
+| bgcolor="#E6ECFF" | 21,48%
+| bgcolor="#E6ECFF" | '''1''' ([[Jordi Ramón]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 34.116
+| bgcolor="#E6ECFF" | 14,62%
+| bgcolor="#E6ECFF" | ---
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| rowspan="4" | '''[[Provincia de Tarragona|Tarragona]]'''<br />6 diputados
+| '''[[Partit dels Socialistes de Catalunya|PSC-PSOE]]'''
+| 136.660
+| 35,49%
+| '''3''' ([[Francesc Vallès]], [[María LLuïsa Lizárraga]] y [[Ernest Benito]])
+| align="right" | +1
+|-
+| '''[[Convergència i Unió|CiU]]'''
+| 82.954
+| 21,55%
+| '''1''' ([[Josep Maldonado]])
+| align="right" | -1
+|-
+|'''[[Esquerra Republicana de Catalunya|ERC]]'''
+| 76.330
+| 19,83%
+| '''1''' ([[Josep Andreu Domingo]])
+| align="right" | +1
+|-
+| '''[[Partido Popular|PP]]'''
+| 65.528
+| 17,02%
+| '''1''' ([[Frances Ricomà]])
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "1" | <center>[[Archivo:Flag Ceuta.svg|border|50px]]<br />'''[[CEUTA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "1" | '''[[Ceuta]]'''<br />1 diputado
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 21.142
+| bgcolor="#E6ECFF" | 59,24%
+| bgcolor="#E6ECFF" | '''1''' ([[Francisco Antonio González Pérez]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "7" | <center>[[Archivo:Flag of the Land of Valencia %28official%29.svg|border|50px]]<br>'''[[COMUNIDAD VALENCIANA]]'''</center>
+| rowspan="2" | '''[[Circunscripción electoral de Alicante|Alicante]]'''<br />11 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| 434.812 	
+| 48,88%
+| '''6''' ([[Federico Trillo-Figueroa]], [[Macarena Montesinos de Miguel]], [[Francisco Vicente Murcia]], [[María Enriqueta Seller Roca de Togores]], [[Íñigo Herrera]] y [[Miguel Campoy]])
+| align="right" | -1
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 374.631
+| 42,12%
+| '''5''' ([[Leire Pajín]], [[Carlos González Serna]], [[Juana Serna]], [[Agustín Jiménez]] y [[Herick Campos]])
+| align="right" | +1
+|-
+| bgcolor="#E6ECFF" rowspan="2" | '''[[Provincia de Castellón|Castellón]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 142.462
+| bgcolor="#E6ECFF" | 45,64%
+| bgcolor="#E6ECFF" | '''3''' ([[Juan Costa]], [[Fernando Castelló]] y [[Miguel Barrachina]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 139.236
+| bgcolor="#E6ECFF" | 44,6%
+| bgcolor="#E6ECFF" | '''2''' ([[Jordi Sevilla]] y [[Antonia García Valls]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan="3" | '''[[Circunscripción electoral de Valencia|Valencia]]'''<br />16 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| 665.526
+| 45,75%
+| '''8''' ([[Eduardo Zaplana]], [[José María Michavila]], [[Maria Àngels Ramón-Llin Martínez]], [[Ignacio Gil Lázaro]], [[Vicente Martínez-Pujalte]], [[Susana Camarero]], [[Asunción Oltra]] y [[Joaquín Calomarde]])
+| align="right" | -1
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 613.833
+| 42,19%
+| '''7''' ([[Carmen Alborch]], [[Ricard Torres]], [[Carmen Montón]], [[Ciprià Ciscar]], [[María Antònia Armengol]], [[Josep Antoni Santamaría]] y [[Margarita Pin]])
+| align="right" | +1
+|-
+| '''[[Izquierda Unida (España)|IU]]'''
+| 78.515
+| 5,4%
+| '''1''' ([[Isaura Navarro]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "4" | <center>[[Archivo:Flag of Extremadura, Spain.svg|border|50px]]<br>'''[[EXTREMADURA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Badajoz|Badajoz]]'''<br />6 diputados <br />
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 219.172
+| bgcolor="#E6ECFF" | 51,66%
+| bgcolor="#E6ECFF" | '''3''' ([[José Luis Galache]], [[Francisco Fernández Marugán]] y [[Soledad Pérez Domínguez|Soledad Pérez]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 176.699
+| bgcolor="#E6ECFF" | 41,65%
+| bgcolor="#E6ECFF" | '''3''' ([[María Pía Sánchez]], [[Germán López Iglesias]] y [[Carmen Matador]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan = "2" | '''[[Provincia de Cáceres|Cáceres]]'''<br />4 diputados<br /><small>(uno menos que en las [[Elecciones generales de España de 2000|elecciones de 2000]])</small>
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 137.654
+| 50,53%
+| '''2''' ([[Victorino Mayoral]] y [[Manuela Holgado]])
+| align="right" | =
+|-
+| '''[[Partido Popular|PP]]'''
+| 118.627
+| 43,54%
+| '''2''' ([[Amador Álvarez]] y [[Concepción González]])
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "10" | <center>[[Archivo:Flag of Galicia (civil).svg|border|50px]]<br>'''[[GALICIA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "3" | '''[[Provincia de La Coruña|La Coruña]]'''<br />9 diputados<br />
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 329.389
+| bgcolor="#E6ECFF" | 44,59%
+| bgcolor="#E6ECFF" | '''4''' ([[Antonio Eiras]], [[María Jesús Sáinz]], [[Antonio Fernández de Mesa]] y [[José Domingo Oreiro]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 287.324
+| bgcolor="#E6ECFF" | 38,9%
+| bgcolor="#E6ECFF" | '''4''' ([[Carmen Marón]], [[Manuel Ceferino Díaz Díaz]], [[Francisco Xavier Carro]] y [[María Esther Couto]])
+| bgcolor="#E6ECFF" align="right" | +2
+|-
+| bgcolor="#E6ECFF" | '''[[Bloque Nacionalista Galego|BNG]]'''
+| bgcolor="#E6ECFF" | 86.459
+| bgcolor="#E6ECFF" | 11,7%
+| bgcolor="#E6ECFF" | '''1''' ([[Francisco Rodríguez Sánchez]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| rowspan = "2" | '''[[Provincia de Lugo|Lugo]]'''<br />4 diputados
+| '''[[Partido Popular|PP]]'''
+| 123.986
+| 49,71%
+| '''2''' ([[Julio Padilla]] y [[Joaquín García Díez]])
+| align="right" | -1
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 92.708
+| 37,17%
+| '''2''' ([[José Blanco López]] e [[Isabel Salazar]])
+| align="right" | +1
+|-
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[Provincia de Orense|Orense]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 132.631
+| bgcolor="#E6ECFF" | 55,27%
+| bgcolor="#E6ECFF" | '''3''' ([[Celso Luis Delgado]], [[Ana Belén Vázquez]] y [[Armando González]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 74.636
+| bgcolor="#E6ECFF" | 31,1%
+| bgcolor="#E6ECFF" | '''1''' ([[Alberto Fidalgo]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan = "3" | '''[[Provincia de Pontevedra|Pontevedra]]'''<br />7 diputados<br /><small>(uno menos que en las [[Elecciones generales de España de 2000|elecciones de 2000]])</small>
+| '''[[Partido Popular|PP]]'''
+| 279.454
+| 45,99%
+| '''3''' ([[Ana Pastor Julián]], [[Carlos Mantilla]] y [[María Dolores Pan]])
+| align="right" | -2
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 228.016
+| 37,53%
+| '''3''' ([[Antón Louro]], [[María José Poteiro]] y [[Domingo Tabuyo]])
+| align="right" | +1
+|-
+| '''[[Bloque Nacionalista Galego|BNG]]'''
+| 70.763
+| 11,65%
+| '''1''' ([[María Olaia Fernández Dávila]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "2" | <center>[[Archivo:Bandera de La Rioja.svg|border|50px]]<br />'''[[La Rioja (España)|LA
+RIOJA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "2" | '''[[La Rioja (España)|La Rioja]]'''<br />4 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 92.441
+| bgcolor="#E6ECFF" | 49,94%
+| bgcolor="#E6ECFF" | '''2''' ([[José Luis Bermejo]] y [[José Félix Vadillo]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 81.390
+| bgcolor="#E6ECFF" | 43,97%
+| bgcolor="#E6ECFF" | '''2''' ([[Ángel Martínez Sanjuán]] y [[Remedios Elías]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" rowspan = "3" | <center>[[Archivo:Flag of the Community of Madrid.svg|border|50px]]<br />'''[[Comunidad de Madrid|MADRID]]'''</center>
+| rowspan = "3" | '''[[Circunscripción electoral de Madrid|Madrid]]'''<br />35 diputados<br /><small>(uno más que en las [[Elecciones generales de España de 2000|elecciones de 2000]])</small>
+| '''[[Partido Popular|PP]]'''
+| 1.576.636
+| 45,02%
+| '''17''' ([[Mariano Rajoy]], [[Rodrigo Rato]], [[Ana Mato]], [[Gabriel Elorriaga Pisarik|Gabriel Elorriaga]], [[Juan Carlos Vera]], [[Carlos Aragonés]], [[Eugenio Nasarre]], [[Mercedes de la Merced]], [[Beatriz Rodríguez-Salmones]], [[Javier Fernández-Lasquetty]], [[Teófilo de Luis]], [[Francisco Javier Villar]], [[Rogelio Baón]], [[María Mingo]], [[José María López-Medel]], [[Fernando López-Amor]] y [[Luis Gámir]])
+| align="right" | -2
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 1.544.676
+| 44,11%
+| '''16''' ([[José Luis Rodríguez Zapatero]], [[Mercedes Cabrera]], [[Joaquín Almunia]], [[María Teresa Fernández de la Vega]], [[Antonio Gutiérrez]], [[Cristina Narbona]], [[Diego López Garrido]], [[Joaquín Leguina]], [[Rosa Delia Blanco]], [[José Acosta Cubero]], [[Jaime Lissavetzky]], [[Dolores García Hierro]], [[Elviro Aranda]], [[Juan Antonio Barrio]], [[Lucía Corral]] y [[Juan Elola]])
+| align="right" | +4
+|-
+| '''[[Izquierda Unida (España)|IU]]'''
+| 225.109
+| 6,43%
+| '''2''' ([[Gaspar Llamazares]] y [[Ángel Pérez Martínez|Ángel Pérez]])
+| align="right" | -1
+|-
+| bgcolor="#E6ECFF" rowspan = "1" | <center>[[Archivo:Flag of Melilla.svg|border|50px]]<br>'''[[MELILLA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "1" | '''[[Melilla]]'''<br />1 diputado
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 14.856
+| bgcolor="#E6ECFF" | 54,6%
+| bgcolor="#E6ECFF" | '''1''' ([[Antonio Gutiérrez Molina]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "2" | <center>[[Archivo:Flag of the Region of Murcia.svg|50px|Bandera de la Región de Murcia]]
+<br />'''[[Región de Murcia|REGIÓN DE MURCIA]]'''</center>
+| rowspan = "2" | '''[[Región de Murcia|Murcia]]'''<br />9 diputados<br />
+| '''[[Partido Popular|PP]]'''
+| 413.902
+| 57,42%
+| '''6''' ([[Elvira Rodríguez]], [[Andrés Ayala]], [[Lourdes Méndez]], [[Alberto Garre]], [[Adolfo Fernández Aguilar]]  y [[Pío Pérez Laserna]])
+| align="right" | =
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 252.246
+| 35,00%
+| '''3''' ([[Pedro Saura García|Pedro Saura]], [[Raimundo Benzal]] y [[María Rosario Juaneda]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "3" | <center>[[Archivo:Bandera de Navarra.svg|border|50px]]<br>'''[[NAVARRA]]'''</center>
+| bgcolor="#E6ECFF" rowspan = "3" | '''[[Circunscripción electoral de Navarra|Navarra]]'''<br />5 diputados
+| bgcolor="#E6ECFF" | '''[[Unión del Pueblo Navarro|UPN]]'''-'''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 127.653
+| bgcolor="#E6ECFF" | 37,6%
+| bgcolor="#E6ECFF" | '''2''' ([[Jaime Ignacio del Burgo]] y [[Carlos Salvador]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 113.906
+| bgcolor="#E6ECFF" | 33,55%
+| bgcolor="#E6ECFF" | '''2''' ([[Vicente Ripa]] y [[Carolina Castillejo]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Nafarroa Bai|NaBai]]'''
+| bgcolor="#E6ECFF" | 61.045
+| bgcolor="#E6ECFF" | 17,98%
+| bgcolor="#E6ECFF" | '''1''' ([[Uxue Barkos]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" rowspan = "10" | <center>[[Archivo:Flag of the Basque Country.svg|border|50px]]<br />'''[[País Vasco|PAÍS VASCO]]'''</center>
+| rowspan = "3" | '''[[Álava]]'''<br />4 diputados
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 56.137
+| 30,79%
+| '''2''' ([[Ramón Jáuregui]] y [[Pilar Unzalu]])
+| align="right" | +1
+|-
+| '''[[Partido Popular|PP]]'''
+| 48.992
+| 26,87%
+| '''1''' ([[Jaime Mayor Oreja]])
+| align="right" | -1
+|-
+| '''[[Partido Nacionalista Vasco|EAJ-PNV]]'''
+| 47.090
+| 25,83%
+| '''1''' ([[Emilio Olabarria]])
+| align="right" | =
+|-
+| bgcolor="#E6ECFF" rowspan = "4" | '''[[Guipúzcoa]]'''<br />6 diputados
+| bgcolor="#E6ECFF" | '''[[Partido Nacionalista Vasco|EAJ-PNV]]'''
+| bgcolor="#E6ECFF" | 115.402
+| bgcolor="#E6ECFF" | 30,96%
+| bgcolor="#E6ECFF" | '''2''' ([[José Ramón Beloki]] e [[Iñaki Txueka]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Socialista Obrero Español|PSOE]]'''
+| bgcolor="#E6ECFF" | 98.100
+| bgcolor="#E6ECFF" | 26,31%
+| bgcolor="#E6ECFF" | '''2''' ([[Manuel Huertas Vicente]] y [[Elvira Cortajarena Iturrioz]])
+| bgcolor="#E6ECFF" align="right" | +1
+|-
+| bgcolor="#E6ECFF" | '''[[Partido Popular|PP]]'''
+| bgcolor="#E6ECFF" | 56.904
+| bgcolor="#E6ECFF" | 15,26%
+| bgcolor="#E6ECFF" | '''1''' ([[José Eugenio Azpiroz]])
+| bgcolor="#E6ECFF" align="right" | -1
+|-
+| bgcolor="#E6ECFF" | '''[[Eusko Alkartasuna|EA]]'''
+| bgcolor="#E6ECFF" | 42.971
+| bgcolor="#E6ECFF" | 11,53%
+| bgcolor="#E6ECFF" | '''1''' ([[Begoña Lasagabaster]])
+| bgcolor="#E6ECFF" align="right" | =
+|-
+| rowspan = "3" | '''[[Vizcaya]]'''<br />9 diputados
+| '''[[Partido Nacionalista Vasco|EAJ-PNV]]'''
+| 258.488
+| 37,29%
+| '''4''' ([[Pedro Azpiazu]], [[Josu Erkoreka]], [[Margarita Uria]] y [[Aitor Esteban]])
+| align="right" | =
+|-
+| '''[[Partido Socialista Obrero Español|PSOE]]'''
+| 185.514
+| 26,76%
+| '''3''' ([[Arantza Mendizábal]], [[José María Benegas]] y [[Eduardo Madina]])
+| align="right" | +1
+|-
+| '''[[Partido Popular|PP]]'''
+| 129.889
+| 18,74%
+| '''2''' ([[Ignacio Astarloa]] y [[Marisa Arrúe]])
+| align="right" | -1
+|-
+|}
+
+=== Senado ===
+El [[Partido Popular]] perdió 25 senadores, aunque consiguió una mayoría relativa en el [[Senado de España|Senado]], al borde de la mayoría absoluta. Por su parte, el [[Partido Socialista Obrero Español]] aumentó su representación en 28 senadores. Los resultados totales fueron estos:
+
+{| class="wikitable"
+| colspan="8" bgcolor="#BFCFFF" align="center" | [[Elecciones generales de España de 2000#Senado|←]] '''[[Elecciones generales de España]], 14 de marzo de 2004 <br /> Senadores electos'''  [[Elecciones generales de España de 2008#Senado|→]]
+|- style="background:#BFCFFF; color:#000; font-size:100%"
+! Participación
+! Candidatura
+! Escaños
+! +/-
+! Notas
+|-----
+| bgcolor="#E6ECFF" rowspan = "7" |
+* Censo: 34.571.831
+** Votantes: 26.187.162 (75,75%)
+*** Votos a candidaturas: 24.746.291 (97,33%)
+*** Votos válidos: 25.426.107 (97,09%)
+** Abstención: 8.384.669 (24,25%)
+*** Votos nulos:  761.055 (2,91%)
+*** Votos blancos: 679.816 (2,67%)
+| bgcolor="#FFFFFF"|'''[[Partido Popular]] (PP)'''
+| bgcolor="#FFFFFF"| '''102''' <sup>a</sup>
+| bgcolor="#FFFFFF"| -25
+| bgcolor="#FFFFFF"|  <small> <sup>a</sup> De ellos, 97 del [[PP]], 3 de [[Unión del Pueblo Navarro|UPN]], 1 de [[Unión del Pueblo Melillense|UPM]] y 1 de [[Unión Valenciana|UV]].<br /> </small>
+|-----
+| bgcolor="#FFFFFF"|'''[[Partido Socialista Obrero Español]] (PSOE)'''
+| bgcolor="#FFFFFF"| '''81'''
+| bgcolor="#FFFFFF"| +28
+| bgcolor="#FFFFFF"|
+|-----
+| bgcolor="#FFFFFF"|'''[[Entesa Catalana de Progrés]]'''
+| bgcolor="#FFFFFF"| '''12''' <sup>b</sup>
+| bgcolor="#FFFFFF"| +4
+| bgcolor="#FFFFFF"| <small> <sup>b</sup> De ellos, 8 del [[Partit dels Socialistes de Catalunya|PSC]], 3 de [[Esquerra Republicana de Catalunya|ERC]] y 1 de [[Iniciativa per Catalunya Verds|ICV]].<br />  .<br /> </small>
+|-----
+
+| bgcolor="#FFFFFF"|'''[[Convergència i Unió]] (CiU)'''
+| bgcolor="#FFFFFF"| '''4''' <sup>c</sup>
+| bgcolor="#FFFFFF"| -4
+| bgcolor="#FFFFFF"| <small> <sup>c</sup> De ellos, los 4 de [[Convergència Democràtica de Catalunya|CDC]].<br /> </small>
+
+|-----
+| bgcolor="#FFFFFF"|'''[[Partido Nacionalista Vasco]] (EAJ-PNV)'''
+| bgcolor="#FFFFFF"| '''6'''
+| bgcolor="#FFFFFF"| =
+| bgcolor="#FFFFFF"|
+|-----
+| bgcolor="#FFFFFF"|'''[[Coalición Canaria]] (CC)'''
+| bgcolor="#FFFFFF"| '''3''' <sup>d</sup>
+| bgcolor="#FFFFFF"| -2
+| bgcolor="#FFFFFF"| <small> <sup>d</sup> De ellos, 2 de la [[Agrupaciones Independientes de Canarias|AIC]] y 1 de [[Agrupación Herreña Independiente|AHI]].<br /> </small>
+|-----
+| bgcolor="#FFFFFF"|[[Partido de Independientes de Lanzarote]] (PIL)
+| bgcolor="#FFFFFF"| '''0'''
+| bgcolor="#FFFFFF"| -1
+| bgcolor="#FFFFFF"|
+|}
+
+== Votación de investidura ==
+{{AP|VIII legislatura de España#Investidura}}
+El 16 de abril de 2004, el candidato del PSOE José Luis Rodríguez Zapatero fue investido presidente del Gobierno en la primera votación, con 183 votos. Seis fuerzas parlamentarias dieron su apoyo al candidato socialista, el mayor registro hasta la fecha. También ha sido esta la única votación de investidura en la que solo un partido, en este caso el PP, votó en contra del candidato electo.<ref name=he>[http://www.historiaelectoral.com/inv.html Votaciones de investidura, mociones de confianza, mociones de censura desde 1979] - Historia Electoral</ref>
+
+<center>
+{| class="wikitable" style="text-align:center; font-size:100%;"
+|-
+! style="width:125px;"| Candidato
+! style="width:100px;"| Fecha
+! style="width:50px;"| Voto
+! style="width:35px;"| [[Archivo:Logotipo electoral del PSOE.png|30px|link=Partido Socialista Obrero Español]]
+! style="width:35px;"| [[Archivo:People's Party (Spain) Logo (2000-2007).svg|30px|link=Partido Popular]]
+! style="width:35px;"|[[Archivo:Logo IU 1989-2008.svg|alt=|30px|link=Izquierda Unida (España)]]
+! style="width:35px;"| [[Archivo:Convergència i Unió (logo).jpg|30px|link=Convergència i Unió]]
+! style="width:35px;"| [[Archivo:Logo de ERC (antiguo).svg|30px|link=Esquerra Republicana de Catalunya]]
+! style="width:35px;"| [[Archivo:Logo_EAJ-PNV_1992-2012.jpg|30px|link=Partido Nacionalista Vasco]]
+! style="width:35px;"| [[Archivo:Logocoalicion.svg|30px|link=Coalición Canaria]]
+! style="width:35px;"| [[Archivo:Bloque Nacionalista Galego.svg|30px|link=Bloque Nacionalista Galego]]
+! style="width:35px;"| [[Archivo:Logo-cha.jpg|30px|link=Chunta Aragonesista]]
+! style="width:35px;"| [[Archivo:Eusko Alkartasuna (1986-2008).svg|30px|link=Eusko Alkartasuna]]
+! style="width:35px;"| [[Archivo:NaBai.gif|30px|link=Nafarroa Bai]]
+! style="width:80px;"| Total
+|-
+| rowspan="3"|[[Archivo:José Luis Rodríguez Zapatero 2004 (cropped).jpg|100x100px]]
+
+[[José Luis Rodríguez Zapatero]]<br />[[Archivo:Logotipo electoral del PSOE.png|35x35px]]
+| rowspan="3"| '''16 de abril de 2004'''<br/><small>Mayoría requerida:<br/>Absoluta (176/350)</small>
+| align="left"| {{Tick|Sí}}
+| style="background:#A9F5BC"| 164
+| 
+| style="background:#A9F5BC"| 5
+| 
+| style="background:#A9F5BC"| 8
+| 
+| style="background:#A9F5BC"| 3
+| style="background:#A9F5BC"| 2
+| style="background:#A9F5BC"| 1
+| 
+| 
+| {{Ficha de partido político/escaños|183|350|hex=green}}
+|-
+| align="left"| No
+| 
+| style="background:#F6CECE"| 148
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| {{Ficha de partido político/escaños|148|350|hex=red}}
+|-
+| align="left"| Abs.
+| 
+| 
+| 
+| style="background:#FFFF99"| 10
+| 
+| style="background:#FFFF99"| 7
+| 
+| 
+| 
+| style="background:#FFFF99"| 1
+| style="background:#FFFF99"| 1
+| {{Ficha de partido político/escaños|19|350|hex=yellow}}
+|}</center>
+
+== Notas ==
+{{Listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+
+* [[Consejo de Ministros de España (VIII Legislatura)]]
+* [[VIII Legislatura de España]]
+* [[Elecciones en España]]
+* [[Ley electoral española]]
+
+== Enlaces externos ==
+* [https://web.archive.org/web/20080317002702/http://www.elecciones.mir.es/MIR/jsp/resultados/comunes/detalleResultado.jsp?tipoAmbito=1&tipoEleccion=0&cdEleccion=2&anio=2004&mes=3&numVuelta=1&nombreEleccion=Congreso+de+los+Diputados&horaCierre=20:00&horaAvance1=14:00&horaAvance2=18:00&cdCCAA=99&cdProvincia=0&descripcion=total Datos completos del Ministerio del Interior]
+* [https://web.archive.org/web/20070824110501/http://www.elecciones.mir.es/MIR/jsp/resultados/comunes/detalleEleccion.jsp?tipoEleccion=0&cdEleccion=2&numVuelta=1&anio=2004&mes=3&nombreEleccion=Congreso+de+los+Diputados&horaCierre=20:00&horaAvance1=14:00&horaAvance2=18:00&tipoambito=N Datos del Ministerio del Interior por categorías].
+* [https://web.archive.org/web/20020608164716/http://www.pre.gva.es/argos/archivo/index.html Archivo Histórico Electoral de la Generalidad Valenciana]
+* [https://web.archive.org/web/20080208232202/http://www.elecciones.mir.es/MIR/jsp/resultados/index.htm Base histórica de resultados electorales del Ministerio del Interior]
+
+{{Control de autoridades}}
+[[Categoría:Elecciones generales en España durante el reinado de Juan Carlos I|2004]]
+[[Categoría:Elecciones en España de 2004| ]]

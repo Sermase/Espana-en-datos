@@ -1,0 +1,3315 @@
+{{Ficha de elección
+|país                = España
+|fecha_elección      = Domingo 28 de abril de 2019
+|nombre_elección     = Elecciones generales de abril de 2019
+|ancho               = 53
+|elección_anterior   = Elecciones generales de España de 2016
+|fecha_anterior      = 2016
+|variante            =
+|siguiente_elección  = Elecciones generales de España de noviembre de 2019
+|siguiente_fecha     = 2019 (II)
+|tipo                = [[Elecciones generales de España|Elecciones generales]]<br />{{Desplegable|1=* [[Escrutinio proporcional plurinominal|Escrutinio plurinominal, proporcional]] dentro de circunscripciones de representatividad desigual, mediante [[sistema d'Hondt]] con [[listas cerradas]] al [[Congreso de los Diputados]]{{refn|group="nota"|En las circunscripciones de Ceuta y Melilla, distritos uninominales, el escrutinio es en la práctica [[Escrutinio mayoritario uninominal|mayoritario]].}}
+* [[Escrutinio mayoritario plurinominal parcial]] con [[listas abiertas]] al [[Senado (España)|Senado]]}}
+|escaños_para_elecciones = 350
+|endisputa           = <small>{{Nowrap|[[Cortes Generales]] para la [[XIII legislatura de España|{{versalita|xiii}} legislatura]]}}</small>
+|endisputa2          = 350 [[Congreso de los Diputados (España)|diputados]]{{refn|group="nota"|Que a su vez eligen al [[presidente del Gobierno de España]].{{Refn|1=Sin candidato , de acuerdo a lo establecido en la Constitución:
+{{Cita|Artículo 99.
+# Después de cada renovación del Congreso de los Diputados, y en los demás supuestos constitucionales en que así proceda, el rey, previa consulta con los representantes designados por los grupos políticos con representación parlamentaria, y a través del presidente del Congreso, propondrá un candidato a la presidencia del Gobierno.
+# El candidato propuesto conforme a lo previsto en el apartado anterior expondrá ante el Congreso de los Diputados el programa político del Gobierno que pretenda formar y solicitará la confianza de la Cámara.
+# Si el Congreso de los Diputados, por el voto de la mayoría absoluta de sus miembros, otorgare su confianza a dicho candidato, el rey le nombrará presidente. De no alcanzarse dicha mayoría, se someterá la misma propuesta a nueva votación cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviere la mayoría simple.
+# Si efectuadas las citadas votaciones no se otorgase la confianza para la investidura, se tramitarán sucesivas propuestas en la forma prevista en los apartados anteriores.
+# Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura, ningún candidato hubiere obtenido la confianza del Congreso, el rey disolverá ambas Cámaras y convocará nuevas elecciones con el refrendo del presidente del Congreso.
+Artículo 100.
+# Los demás miembros del Gobierno serán nombrados y separados por el rey, a propuesta de su presidente.|[[Constitución española de 1978]].{{harvnp|Cortes Generales|1978|texto=Constitución española, 1978|loc=art. 99 y 100}}}}|group="nota"}}}}<br />208 [[Senado de España|senadores]]{{refn|group="nota"|Sobre un total de 256.}}<nowiki></nowiki><br><small>de 265 senadores</small>
+|habitantes          = {{Nts|46722980}}{{refn|group="nota"|A fecha 1 de enero de 2018<ref name="Instituto Nacional de Estadística">{{Cita web|url=https://www.ine.es/jaxiT3/Datos.htm?t=2852|título=Población Nacional|editorial=[[Instituto Nacional de Estadística (España)|Instituto Nacional de Estadística]]}}</ref>}}
+|total_candidatos    = 
+|registrados         = 36898883<ref>{{Cita web|url=http://www.juntaelectoralcentral.es/cs/jec/documentos/GENERALES_2019_Resultados.pdf|título=BOLETÍN OFICIAL DEL ESTADO|fechaacceso=1 de mayo de 2019|sitioweb=www.juntaelectoralcentral.es|idioma=es}}</ref>
+|votantes            = 26478140
+|participación       = 71.76
+|participación_ref   = 
+|participación_ant   = 66.48
+|válidos             ='''Congreso''': 26 201 371<br />'''Senado''': 25 637 370
+|blancos             ='''Congreso''': 199 836 (0.76%)<br />'''Senado''': 439 543 (1.71%) 
+|nulos               ='''Congreso''': 276 769 (1.05%)<br>'''Senado''': 680 156 (2.58%)
+
+<!-- PSOE (incluyendo PSC-PSOE) -->
+|símbolo1            = Archivo:Logotipo electoral del PSOE.png
+|color1              = #FF0000
+|partido1            = [[Partido Socialista Obrero Español|PSOE]]{{Refn|1=El [[Partido Socialista Obrero Español|PSOE]] se presentó en todas las circunscripciones al Congreso de los Diputados y al Senado, excepto en las catalanas, donde se presentó su partido federado, el [[Partido de los Socialistas de Cataluña|PSC]], como «PSC-PSOE».|group="nota"}}
+|partido1_coalición1 = [[Partido Socialista Obrero Español]]
+|partido2_coalición1 = [[Partido de los Socialistas de Cataluña]]
+|votos1              = 7513142
+|votos1_ant          = 5443846
+|porcentaje1         = 28.67
+|diputados1          = 123
+|diputados1_ant      = 85
+|senadores1          = 123
+|senadores1_ant      = 43
+
+<!-- PP, PP-FAC y Navarra Suma -->
+|símbolo2            = Archivo:PP icono 2019.svg
+|color2              = #0056a3
+|partido2            = [[Partido Popular|PP]]{{Refn|1=El [[Partido Popular|PP]] se presentó en todas las circunscripciones al Congreso de los Diputados y al Senado, excepto en la asturiana, donde se presentó en coalición con [[Foro Asturias]] (PP-FORO), y en la navarra, donde se presentó conjuntamente con [[Ciudadanos (España)|Ciudadanos]] y [[Unión del Pueblo Navarro|UPN]] bajo la coalición [[Navarra Suma]]|group="nota"}}
+|partido1_coalición2 = [[Partido Popular]]
+|partido2_coalición2 = [[Foro Asturias]]
+|partido3_coalición2 = [[Navarra Suma]]
+|porcentaje2         = 16.69
+|votos2              = 4373653
+|votos2_ant          = 7941236
+|diputados2          = 66
+|diputados2_ant      = 137
+|senadores2          = 54
+|senadores2_ant      = 130
+
+<!-- C's -->
+|símbolo3            = Archivo:Ciudadanos icono 2017.svg
+|color3              = #EB6109
+|partido3            = [[Ciudadanos (España)|Cs]]{{Refn|1=[[Ciudadanos (España)|Ciudadanos]] se presentó en todas las circunscripciones al Congreso de los Diputados y al Senado, excepto en la navarra, donde se presentó conjuntamente con el [[Partido Popular|PP]] y [[Unión del Pueblo Navarro|UPN]] bajo la coalición [[Navarra Suma]]|group="nota"}}
+|partido1_coalición3 = [[Ciudadanos (España)|Ciudadanos-Partido de la Ciudadanía]]
+|partido2_coalición3 = [[Navarra Suma]]
+|votos3              = 4155665
+|votos3_ant          = 3141570
+|porcentaje3         = 15.86
+|diputados3          = 57
+|diputados3_ant      = 32
+|senadores3          = 4
+|senadores3_ant      = 0
+
+<!-- Unidas Podemos y confluencias -->
+|símbolo4            = Archivo:UPsimbol.svg
+|color4              = #612D62 
+|partido4            = [[Unidas Podemos|UP]]{{Refn|1=[[Unidas Podemos]] se presentó en todas las circunscripciones al Congreso de los Diputados y al Senado, excepto en las catalanas, donde se presentó dentro de la coalición [[En Comú Podem]], y en las gallegas, donde se presentó con la coalición [[En Común]].|group="nota"}}
+|partido1_coalición4 = [[Podemos]]
+|partido2_coalición4 = [[Izquierda Unida (España)|Izquierda Unida]]
+|partido3_coalición4 = [[Partido Verde (España)|EQUO]]
+|votos4              = 2897419
+|votos4_ant          = 3227123
+|porcentaje4         = 11.06
+|diputados4          = 33
+|diputados4_ant      = 45
+|senadores4          = 0
+|senadores4_ant      = 8
+
+<!-- Vox -->
+|símbolo5            = Archivo:VOX logo.svg
+|color5              = #63BE21
+|partido5            = [[Vox (partido político)|Vox]]
+|votos5              = 2688092
+|votos5_ant          = 47182
+|porcentaje5         = 10.26
+|diputados5          = 24
+|diputados5_ant      = 0
+|senadores5          = 0
+|senadores5_ant      = 0
+
+<!-- ERC -->
+|símbolo6            = Archivo:Esquerra Republicana de Catalunya-Sobiranistes icono.svg
+|color6              = #FFB232
+|partido6            = [[Esquerra Republicana de Catalunya-Sobiranistes|ERC-Sob]]
+|partido1_coalición6 = [[Esquerra Republicana de Catalunya]]
+|partido2_coalición6 = [[Sobiranistes]]
+|votos6              = 1020392
+|votos6_ant          = 632234
+|porcentaje6         = 3.89
+|diputados6          = 15
+|diputados6_ant      = 9
+|senadores6          = 11
+|senadores6_ant      = 10
+
+<!-- En Comú Podem -->
+|color7              = #D42B16
+|símbolo7            = Imagen:En Comú Podem.svg
+|partido7            = [[En Comú Podem-Guanyem el Canvi|ECP]]{{Refn|1=En Comú Podem-Guanyem el Canvi presentó candidaturas únicamente en las cuatro circunscripciones catalanas.|group="nota"}}
+|partido1_coalición7 = [[Barcelona en Comú]]
+|partido2_coalición7 = [[En Comú Podem]]
+|partido3_coalición7 = [[Esquerra Unida i Alternativa]]
+|partido4_coalición7 = [[Iniciativa per Catalunya Verds]]
+|partido5_coalición7 = [[Podem Catalunya]]
+|porcentaje7         = 2.35
+|votos7              = 615665
+|diputados7          = 7
+|votos7_ant          = 853102
+|diputados7_ant      = 12
+|porcentaje7_ant     = 3.55
+|senadores7          = 0
+|senadores7_ant      = 4
+
+<!-- Junts -->
+|símbolo8            = Archivo:Junts per Catalunya.svg
+|color8              = #ED5975
+|partido8            = [[Junts per Catalunya (coalición)|JxCat]]
+|partido1_coalición8 = [[Partido Demócrata Europeo Catalán|Partit Demòcrata Europeu Català]]
+|partido2_coalición8 = [[Convergencia Democrática de Cataluña|Convergència Democràtica de Catalunya]]
+|partido3_coalición8 = [[Junts per Catalunya (partido político)|Junts per Catalunya]]
+|votos8              = 500787
+|porcentaje8         = 1.91
+|diputados8          = 7
+|senadores8          = 2
+
+<!-- Resto de candidaturas -->
+|color10             = Gray
+|imagen10            = Imagen:HSSamarbete.svg
+|partido10           = Otras candidaturas
+|porcentaje10        = 9.31
+|votos10             = 2436556
+|diputados10         = 18        
+|senadores10         = 14
+
+|mapa = File:April 2019 Spanish general election map.svg
+|mapa_título         = Partido más votado por provincia
+|mapa_tamaño         = 315px
+
+|mapa2 = File:2019 Spanish election - AC results.svg
+|mapa2_título        = Partido más votado por comunidad autónoma
+|mapa2_tamaño        = 315px
+|diagrama            = Imagen:Spanish Congress of Deputies election, 2019 result.svg
+|diagrama_título     = Distribución de escaños en el Congreso de los Diputados
+|diagrama_tamaño     = 250px
+|leyenda1            = {{columnas}}
+{{leyenda|#FF0000|color2=white|texto2=123|[[Partido Socialista Obrero Español|PSOE]]}}
+{{leyenda|#1D84CE|color2=white|texto2=66|[[Partido Popular|PP]]}}
+{{leyenda|#EB6109|color2=white|texto2=57|[[Ciudadanos (España)|Cs]]}}
+{{leyenda|#612D62|color2=white|texto2=33|[[Unidas Podemos|UP]]}}
+{{leyenda|#63BE21|color2=black|texto2=24|[[Vox (partido político)|Vox]]}}
+{{leyenda|#FFB232|color2=black|texto2=15|[[Esquerra Republicana de Catalunya-Sobiranistes|ERC-Sob]]}}
+{{leyenda|#D42B16|color2=white|texto2=7|[[En Comú Podem|ECP]]}}
+{{leyenda|#ED5975|color2=white|texto2=7|[[Junts per Catalunya (coalición)|JxCat]]}}
+{{nueva columna}}
+{{leyenda|#008000|color2=white|texto2=6|[[Partido Nacionalista Vasco|EAJ-PNV]]}}
+{{leyenda|#B0D136|color2=black|texto2=4|[[Euskal Herria Bildu|EH Bildu]]}}
+{{leyenda|#0b0682|color2=white|texto2=2|[[En Común|EC]]}}
+{{leyenda|#FFD700|color2=black|texto2=2|[[Coalición Canaria|CCa]]-[[Partido Nacionalista Canario|PNC]]}}
+{{leyenda|#2a52be|color2=white|texto2=2|[[Navarra Suma|NA+]]}}
+{{leyenda|#E65F00|color2=white|texto2=1|[[Compromís]]}}
+{{leyenda|#B7BF10|color2=black|texto2=1|[[Partido Regionalista de Cantabria|PRC]]}}
+{{fin columnas}}
+
+|diagrama2           = Imagen:Elecciones al Senado de España (abril 2019).svg
+|diagrama2_título    = Distribución de escaños electos en el Senado
+|diagrama2_tamaño    = 250px
+|leyenda1_2          = {{columnas}}
+{{leyenda|#FF0000|color2=white|texto2=122|[[Partido Socialista Obrero Español|PSOE]]}}
+{{leyenda|#1D84CE|color2=white|texto2=55|[[Partido Popular|PP]]}}
+{{leyenda|#FFAA00|color2=black|texto2=11|[[Esquerra Republicana de Catalunya-Sobiranistes|ERC-Sob]]}}
+{{leyenda|#008000|color2=white|texto2=9|[[Partido Nacionalista Vasco|EAJ-PNV]]}}
+{{leyenda|#EB6109|color2=white|texto2=4|[[Ciudadanos (España)|Cs]]}}
+{{nueva columna}}
+{{leyenda|#2a52be|color2=white|texto2=3|[[Navarra Suma|NA+]]}}
+{{leyenda|#ED5975|color2=white|texto2=2|[[Junts per Catalunya (coalición)|JxCat]]}}
+{{leyenda|#550000|color2=white|texto2=1|[[Agrupación Socialista Gomera|ASG]]}}
+{{leyenda|#B0D136|color2=black|texto2=1|[[Euskal Herria Bildu|EH Bildu]]}}
+{{fin columnas}}
+
+|cargo = [[Archivo:Escudo de España (mazonado).svg|link=Presidente del Gobierno de España|40px]]<br>[[Presidente del Gobierno de España|Presidente del Gobierno]]
+|predecesor          = [[Pedro Sánchez]]
+|partido_predecesor  = [[Imagen:Logotipo electoral del PSOE.png|20px|link=Partido Socialista Obrero Español]]
+|sucesor= ''Ninguno''<ref>El Congreso de los Diputados no otorgó la confianza a ningún presidenciable, por lo que dos meses después de la primera votación de investidura, las Cortes quedaron disueltas automáticamente y se convocaron nuevas elecciones.</ref>
+|partido_sucesor     = 
+
+|sitio_web           = 
+|votos8_ant=483488|diputados8_ant=8|senadores8_ant=2|líder1=[[Pedro Sánchez]]|líder2=[[Pablo Casado]]|líder3=[[Albert Rivera]]|líder4=[[Pablo Iglesias Turrión|Pablo Iglesias]]|líder5=[[Santiago Abascal]]|líder6=[[Oriol Junqueras]]|líder7=[[Jaume Asens]]|líder8=[[Jordi Sànchez Picanyol|Jordi Sànchez]]}}
+
+El domingo 28 de abril de 2019 se celebraron '''[[Elecciones generales de España|elecciones generales]] en [[España]]'''. Fueron las decimocuartas [[elecciones]] desde la [[Transición española|transición a la democracia]] y las terceras con [[Felipe VI de España|Felipe VI]] como [[Rey de España|rey]]. 
+
+Tras las [[Elecciones generales de España de 2016|elecciones generales del 26 de junio de 2016]], el [[Partido Popular]] (PP) pudo formar un [[Gobierno en minoría|Gobierno minoritario]] con el apoyo de los partidos [[Ciudadanos (España)|Ciudadanos]] (Cs) y [[Coalición Canaria]]. Después de que una [[Crisis del PSOE de 2016|crisis]] en el seno del [[Partido Socialista Obrero Español]] (PSOE) resultara en el derrocamiento de [[Pedro Sánchez]] como su [[Secretaría General del Partido Socialista Obrero Español|líder]], la [[abstención]] de este partido permitió la [[Investidura (España)|investidura]] de [[Mariano Rajoy]] como [[presidente del Gobierno de España]]. 
+
+La posición de Rajoy y el PP en el poder se vería socavada por la [[Proceso soberanista de Cataluña de 2012-2022|crisis constitucional sobre la cuestión catalana]], el resultado de las [[Elecciones al Parlamento de Cataluña de 2017|elecciones autónomas en Cataluña]], los escándalos de [[Corrupción política|corrupción]] y las protestas masivas de grupos de jubilados que demandaban aumentos en las [[Pensión|pensiones]]. Las encuestas de opinión realizadas a principios de 2018 sugerían un colapso electoral del PP. 
+
+El 24 de mayo de 2018 la [[Audiencia Nacional]] determinó como resultado de las investigaciones del llamado [[caso Gürtel]] la existencia, desde la fundación del partido en 1989, de una estructura de contabilidad y financiamiento ilegal en las finanzas del PP, que se desarrollaba en paralelo a lo que el propio partido informaba oficialmente. El 25 de mayo el PSOE registró en el [[Congreso de los Diputados]] una [[Moción de censura contra Mariano Rajoy de 2018|moción de censura al Gobierno de Rajoy]], y Ciudadanos (Cs) certificó el final de su apoyo al Gobierno y pidió que se convocasen [[Elección anticipada|elecciones anticipadas]], pero expresando su desvinculación con la acción de Sánchez. El día 1 de junio de 2018 se votó la moción de censura, resultando ganadora con 180 votos a favor, 169 votos en contra y una abstención, por lo que Rajoy renunció como líder del PP, siendo reemplazado por [[Pablo Casado]].
+
+El 13 de febrero de 2019 el Congreso de los Diputados rechazó los [[Presupuestos Generales del Estado|presupuestos generales del Estado]] propuestos para 2019, por lo que Sánchez convocó a elecciones anticipadas para abril, y la fecha específica se anunció tras una reunión del [[Consejo de Ministros de España|Consejo de Ministros]] el 15 de febrero.<ref>{{Cita web|url=https://www.20minutos.es/noticia/3561569/0/pedro-sanchez-convoca-elecciones-generales/|título=Pedro Sánchez convoca las próximas elecciones generales 2019|fechaacceso=16 de febrero de 2019|apellido=20Minutos|fecha=15 de febrero de 2019|sitioweb=20minutos.es - Últimas Noticias|idioma=es}}</ref><ref>{{Cita noticia|título=Pedro Sánchez convoca elecciones generales el 28 de abril|url=https://elpais.com/politica/2019/02/15/actualidad/1550216540_890788.html|periódico=El País|fecha=15 de febrero de 2019|fechaacceso=16 de febrero de 2019|issn=1134-6582|idioma=es|nombre=Carlos E.|apellidos=Cué}}</ref><ref>{{Cita noticia|título=Pedro Sánchez convoca a elecciones anticipadas en España para el próximo 28 de abril|url=https://www.bbc.com/mundo/noticias-internacional-47252084|fecha=15 de febrero de 2019|fechaacceso=16 de febrero de 2019|idioma=en-GB|apellidos=Redacción}}</ref> Se celebraron finalmente el 28 de abril junto con las [[Elecciones a las Cortes Valencianas de 2019|elecciones valencianas]], y a un mes de las elecciones [[Elecciones al Parlamento Europeo de 2019|europeas]], [[Elecciones autonómicas de España de 2019|autonómicas]] y [[Elecciones municipales de España de 2019|municipales]] del 26 de mayo.
+
+== Antecedentes ==
+{{AP|XII legislatura de España}}
+
+== Sistema electoral ==
+{{AP|Elecciones generales de España}}
+
+Las [[Cortes Generales|Cortes Generales españolas]] están previstas como un [[Bicameralidad|sistema bicameral imperfecto]]. El [[Congreso de los Diputados]] tiene mayor poder legislativo que el [[Senado de España|Senado]], tiene la capacidad de votar con confianza o retirarlo a un [[Presidente del Gobierno de España|presidente del Gobierno]] y anular los vetos del Senado por mayoría absoluta de votos. No obstante, el Senado posee algunas funciones exclusivas, aunque limitadas en número —como su función en la enmienda constitucional— que no están sujetas a la anulación del Congreso.<ref>{{Cita web|url=http://www.congreso.es/consti/constitucion/indice/sinopsis/sinopsis.jsp?art=66&tipo=2|título=Sinopsis artículo 66 - Constitución Española|fechaacceso=16 de febrero de 2019|sitioweb=www.congreso.es}}</ref><ref name=":0">{{Cita web|url=http://www.senado.es/web/conocersenado/normas/constitucion/index.html|título=Constitución Española|fechaacceso=16 de febrero de 2019|apellido=España|nombre=Senado de|sitioweb=www.senado.es|idioma=es}}</ref> La votación para las Cortes Generales se basa en el sufragio universal, que comprende a todos los ciudadanos mayores de dieciocho años y en pleno disfrute de sus derechos políticos.<ref>{{Cita web|url=https://www.europapress.es/nacional/noticia-quien-puede-votar-elecciones-generales-otras-preguntas-20160620135727.html|título=Quién puede votar en las Elecciones Generales y otras preguntas|fechaacceso=16 de febrero de 2019|apellido=Press|nombre=Europa|fecha=20 de junio de 2016|sitioweb=www.europapress.es}}</ref> Además, los españoles en el extranjero deben solicitar votar antes de que se les permita votar, un sistema conocido como «[[voto rogado]]» o voto de expatriados.<ref>{{Cita web|url=https://www.europapress.es/nacional/noticia-electores-extranjero-tendran-volver-pasar-voto-rogado-disolverse-cortes-20190215131740.html|título=Los electores del extranjero tendrán que volver a pasar por el voto rogado al disolverse las Cortes|fechaacceso=16 de febrero de 2019|apellido=Press|nombre=Europa|fecha=15 de febrero de 2019|sitioweb=www.europapress.es}}</ref>
+
+Para el [[Congreso de los Diputados]], se eligen 350 escaños utilizando el [[Sistema d'Hondt|método D'Hondt]] y una [[Listas cerradas|representación proporcional de lista cerrada]], con un umbral del 3 por ciento de votos válidos, que incluye votos en blanco, que se aplican en cada distrito electoral. Las partes que no alcanzan el umbral no se toman en cuenta para la distribución de asientos. Además, el uso del método D'Hondt puede resultar en un umbral efectivo de más del tres por ciento, dependiendo de la magnitud del distrito.<ref>{{Cita web|url=http://www.tcd.ie/Political_Science/staff/michael_gallagher/ElSystems/Docts/effthresh.php|título=Electoral systems: effective threshold - Political Science - Trinity College Dublin|fechaacceso=16 de febrero de 2019|fecha=30 de julio de 2017|sitioweb=web.archive.org|fechaarchivo=30 de julio de 2017|urlarchivo=https://web.archive.org/web/20170730092518/http://www.tcd.ie/Political_Science/staff/michael_gallagher/ElSystems/Docts/effthresh.php|deadurl=}}</ref> Los asientos están asignados a circunscripciones, correspondientes a las [[Provincia (España)|provincias de España]]. Cada distrito electoral tiene derecho a un mínimo inicial de dos escaños, con los restantes 248 asignados entre los grupos en proporción a sus poblaciones. A [[Ceuta]] y [[Melilla]] se les asigna un escaño a cada una, que se eligen por [[Listas cerradas|representación proporcional de lista cerrada]]; pero, al repartir solo un escaño, la votación se vuelve [[Escrutinio mayoritario uninominal|mayoritaria uninominal]] ''[[de facto]]'' votación.<ref name=":0" /><ref name=":1">{{Cita web|url=https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672&tn=1&p=20180117|título=BOE.es - Documento consolidado BOE-A-1985-11672|fechaacceso=16 de febrero de 2019|sitioweb=www.boe.es}}</ref>
+
+Para el [[Senado de España|Senado]], 208 escaños son elegidos usando una lista abierta de votación de bloque parcial, con electores que votan por candidatos individuales en lugar de partidos. En los distritos electorales que eligen cuatro asientos, los electores pueden votar por hasta tres candidatos; en aquellos con dos o tres escaños, hasta dos candidatos, y por un candidato en distritos uninominales. A cada una de las 47 provincias peninsulares se les asignan cuatro escaños, mientras que para las provincias insulares, como las [[Islas Baleares]] y [[Canarias]], los distritos son las islas en sí mismas, y las más grandes ([[Mallorca]], [[Gran Canaria]] y [[Tenerife]]) tienen tres escaños cada una, y las más pequeñas ([[Menorca]], [[Ibiza]], [[Formentera]], [[Fuerteventura]], [[La Gomera]], [[El Hierro]], [[Lanzarote]] y [[La Palma]]) una cada una. [[Ceuta]] y [[Melilla]] eligen dos escaños cada una. Además, las comunidades autónomas pueden nombrar al menos un senador cada una y tienen derecho a un senador adicional por cada millón de habitantes.<ref name=":0" /><ref name=":1" />
+
+La ley electoral establece que los partidos, las federaciones, las coaliciones y las agrupaciones de electores pueden presentar listas de candidatos. Sin embargo, los partidos, las federaciones o las coaliciones que no hayan obtenido un mandato en ninguna de las cámaras del Parlamento en la elección anterior deben garantizar la firma de al menos el 0,1 por ciento de los electores registrados en la circunscripción para la cual buscan la elección, mientras que las agrupaciones se requiere que los electores aseguren la firma del 1 por ciento de los electores. Los electores no pueden firmar por más de una lista de candidatos. Al mismo tiempo, los partidos y las federaciones que pretenden ingresar en la coalición para participar conjuntamente en una elección deben informar a la Comisión Electoral pertinente dentro de los diez días posteriores a la convocatoria.<ref name=":1" />
+
+En estas elecciones, [[Circunscripción electoral de Madrid|Madrid]] y [[Circunscripción electoral de Barcelona|Barcelona]] ganan un escaño, en detrimento de las circunscripciones de [[Circunscripción electoral de Valencia|Valencia]] y [[Circunscripción electoral de Asturias|Asturias]].
+La distribución y el número de diputados para las elecciones de 2019 quedaron fijados de la siguiente manera:<ref name=":2" />
+
+{| class="wikitable" style="margin:auto"
+|+ Diputados por circunscripción
+! Circunscripción !! Diputados !! Mapa
+|-
+| [[Circunscripción electoral de Madrid|Madrid]]<sup>'''{{color|verde|(+1)}}'''</sup> ||align=center  | 37
+| align=center rowspan=15 | [[Archivo:Diputados por circunscripción (elecciones al Congreso de los Diputados, 2019).svg|400px]]
+|-
+|-
+| [[Circunscripción electoral de Barcelona|Barcelona]]<sup>'''{{color|verde|(+1)}}'''</sup> ||align=center  | 32
+|-
+| [[Circunscripción electoral de Valencia|Valencia]]<sup>'''{{color|rojo|(–1)}}'''</sup> ||align=center  | 15
+|-
+| [[Circunscripción electoral de Alicante|Alicante]] y [[Circunscripción electoral de Sevilla|Sevilla]] ||align=center  | 12
+|-
+| [[Circunscripción electoral de Málaga|Málaga]] ||align=center  | 11
+|-
+| [[Circunscripción electoral de Murcia|Murcia]] ||align=center  | 10
+|-
+| [[Circunscripción electoral de Cádiz|Cádiz]] ||align=center  | 9
+|-
+| [[Circunscripción electoral de La Coruña|La Coruña]], [[Circunscripción electoral de Vizcaya|Vizcaya]], [[Circunscripción electoral de las Islas Baleares|Islas Baleares]] y [[Circunscripción electoral de Las Palmas|Las Palmas]] ||align=center  | 8
+|-
+| [[Circunscripción electoral de Asturias|Asturias]]<sup>'''{{color|rojo|(–1)}}'''</sup>, [[Circunscripción electoral de Granada|Granada]], [[Circunscripción electoral de Pontevedra|Pontevedra]], [[Circunscripción electoral de Santa Cruz de Tenerife|Santa Cruz de Tenerife]] y [[Circunscripción electoral de Zaragoza|Zaragoza]] ||align=center  | 7
+|-
+| [[Circunscripción electoral de Almería|Almería]], [[Circunscripción electoral de Badajoz|Badajoz]], [[Circunscripción electoral de Córdoba|Córdoba]], [[Circunscripción electoral de Gerona|Gerona]], [[Circunscripción electoral de Guipúzcoa|Guipúzcoa]], [[Circunscripción electoral de Tarragona|Tarragona]] y [[Circunscripción electoral de Toledo|Toledo]] ||align=center  | 6
+|-
+| [[Circunscripción electoral de Cantabria|Cantabria]], [[Circunscripción electoral de Castellón|Castellón]], [[Circunscripción electoral de Ciudad Real|Ciudad Real]], [[Circunscripción electoral de Huelva|Huelva]], [[Circunscripción electoral de Jaén|Jaén]], [[Circunscripción electoral de Navarra|Navarra]] y [[Circunscripción electoral de Valladolid|Valladolid]] ||align=center  | 5
+|-
+| [[Circunscripción electoral de Álava|Álava]], [[Circunscripción electoral de Albacete|Albacete]], [[Circunscripción electoral de Burgos|Burgos]], [[Circunscripción electoral de Cáceres|Cáceres]], [[Circunscripción electoral de León|León]], [[Circunscripción electoral de Lérida|Lérida]], [[Circunscripción electoral de Lugo|Lugo]], [[Circunscripción electoral de Orense|Orense]], [[Circunscripción electoral de La Rioja|La Rioja]] y [[Circunscripción electoral de Salamanca|Salamanca]] ||align=center  | 4
+|-
+| [[Circunscripción electoral de Ávila|Ávila]], [[Circunscripción electoral de Cuenca|Cuenca]], [[Circunscripción electoral de Guadalajara|Guadalajara]], [[Circunscripción electoral de Huesca|Huesca]], [[Circunscripción electoral de Palencia|Palencia]], [[Circunscripción electoral de Segovia|Segovia]], [[Circunscripción electoral de Teruel|Teruel]] y [[Circunscripción electoral de Zamora|Zamora]] ||align=center  | 3
+|-
+| [[Circunscripción electoral de Soria|Soria]] ||align=center  | 2
+|-
+|| [[Circunscripción de Ceuta|Ceuta]]  y [[Circunscripción electoral de Melilla|Melilla]] ||align=center  | 1
+|}
+
+=== Senado ===
+{{VT|Circunscripciones electorales del Senado de España}}
+
+De acuerdo con la [[Constitución española de 1978|Constitución]], el [[Senado (España)|Senado]] es una cámara de representación territorial. Además de los 208 senadores que son elegidos por sufragio universal, libre, igual, directo y secreto, los [[Parlamento autonómico de España|órganos legislativos de las comunidades autónomas]] designan un senador y otro por cada millón de habitantes, conformando así un total de 265 senadores.&nbsp;
+
+En cada circunscripción provincial se elegirán cuatro senadores; en las circunscripciones insulares se elegirán tres en [[Circunscripción electoral de Gran Canaria|Gran Canaria]], [[Circunscripción electoral de Mallorca|Mallorca]] y [[Circunscripción electoral de Tenerife|Tenerife]], y uno en [[Circunscripción electoral de Ibiza-Formentera|Ibiza-Formentera]], [[Circunscripción electoral de Menorca|Menorca]], [[Circunscripción electoral de Fuerteventura|Fuerteventura]], [[Circunscripción electoral de La Gomera|La Gomera]], [[Circunscripción electoral de El Hierro|El Hierro]], [[Circunscripción electoral de Lanzarote|Lanzarote]] y [[Circunscripción electoral de La Palma|La Palma]]. Las poblaciones de Ceuta y Melilla elegirán cada una de ellas dos senadores. La distribución y el número de senadores para las elecciones de 2019 quedaron fijados de la siguiente manera:
+
+{| class="wikitable" style="margin:auto"
+|+Senadores por circunscripción
+! Circunscripción !! Senadores !! Mapa
+|-
+|Circunscripción provincial || align=center | 4
+| align=center rowspan=4 | [[Archivo:Senadores por circunscripción.svg|400px]]
+|-
+|-
+|[[Gran Canaria]], [[Mallorca]] y [[Tenerife]]  || align=center  | 3
+|-
+|[[Ceuta]] y [[Melilla]]  || align=center  | 2
+|-
+|[[Fuerteventura]], [[La Gomera]], [[El Hierro]],<br>[[Ibiza]]-[[Formentera]], [[Lanzarote]], [[Menorca]] y<br>[[La Palma]] ||align=center  | 1
+|}
+
+=== Mesas electorales ===
+Debido a la excepcional circunstancia de solapamiento entre diversos comicios (en el plazo de un mes están convocadas elecciones a Cortes Generales, [[Elecciones al Parlamento Europeo de 2019 (España)|elecciones al Parlamento Europeo]], elecciones a diversos parlamentos autonómicos y [[Elecciones municipales de España de 2019|elecciones municipales]]), y de acuerdo al principio de eficiencia en la asignación y utilización de los recursos públicos,<ref>{{Cita publicación|url=https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566&p=20151002&tn=1#a3|título=Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.|fecha=2 de octubre de 2016|publicación=Disposiciones generales, principios de actuación y funcionamiento del sector público }}</ref> la [[Junta Electoral Central]] aprobó la petición de la [[Oficina del Censo Electoral]] que proponía la utilización de las mesas electorales correspondientes a las entidades de ámbito territorial inferior al municipio (inicialmente previstas solamente para las elecciones locales) en las elecciones generales.<ref>{{Cita publicación|url=http://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?packedargs=anyosesion=2019&idacuerdoinstruccion=66469&idsesion=924&template=Doctrina%252FJEC_Detalle|título=Acuerdos de la Junta Electoral Central|fecha=18 de febrero de 2019|publicación=26/2019 }}</ref>
+
+Asimismo, también aprobó la petición en la que se proponía realizar un solo envío de la tarjeta censal correspondiente a las elecciones previstas para el 28 de abril y 26 de mayo de 2019. La Oficina del Censo Electoral aseguró que velaría para que dicha concentración en un solo envío no generase confusión y atendería a los casos que requieran un tratamiento singularizado.<ref>{{Cita publicación|url=http://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?packedargs=anyosesion=2019&idacuerdoinstruccion=66447&idsesion=924&template=Doctrina%252FJEC_Detalle|título=Acuerdos de la Junta Electoral Central|fecha=18 de febrero de 2019|publicación=27/2019 }}</ref>
+
+
+== Calendario ==
+{| class="wikitable" style="margin:auto"
+|+ Calendario electoral para las elecciones generales del 28 de abril de 2019<ref>{{Cita publicación|url=http://www.juntaelectoralcentral.es/cs/jec/documentos/GENERALES_2019_Calendario|título=Calendario Elecciones Generales 2019|publicación=Junta Electoral|fechaacceso=5 de marzo de 2019|urlarchivo=https://web.archive.org/web/20190306044126/http://www.juntaelectoralcentral.es/cs/jec/documentos/GENERALES_2019_Calendario|fechaarchivo=6 de marzo de 2019}}</ref>
+!width="160"| Fecha
+!Evento
+|-
+| 5 de marzo
+| Publicación en el Boletín Oficial del Estado del real decreto de disolución de las Cortes y de convocatoria de elecciones.<ref name=":2">{{Cita publicación|url=https://www.boe.es/boe/dias/2019/03/05/pdfs/BOE-A-2019-3109.pdf|título=Real Decreto 129/2019, de 4 de marzo, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones|fecha=5 de marzo de 2019|publicación=BOE}}</ref>
+|-
+| 8 de marzo
+| Constitución inicial de las Juntas Electorales Provinciales y de Zona.
+|-
+| 11 de marzo
+| Publicación en boletines oficiales provinciales y exposición en ayuntamientos de las secciones, locales y mesas.
+|-
+| 12 de marzo
+| Último día de publicación en los boletines oficiales provinciales de la relación de miembros de Juntas Electorales Provinciales y de Zona.
+|-
+| 15 de marzo
+| Último día para que los partidos que quieren presentarse en coalición con otras formaciones lo comuniquen a la Junta Electoral.
+|-
+| 18 de marzo
+| Último día de consulta del censo electoral en ayuntamientos y consulados y reclamaciones respecto de las inclusiones/exclusiones en el censo.
+|-
+| 22 de marzo
+| Notificación y exposición en los ayuntamientos y consulados de las rectificaciones del censo.
+|-
+| 25 de marzo
+| Último día para presentar las candidaturas ante la Junta Electoral.
+|-
+| 27 de marzo
+| Publicación en el 'Boletín Oficial del Estado de las candidaturas presentadas.
+|-
+| 30 de marzo
+| Último día para que los españoles residentes en el extranjero y temporalmente ausentes soliciten el voto.
+|-
+| 1 de abril
+| Último día para que se solicite documentación para el voto en [[Braille (lectura)|braille]].
+|-
+| 2 de abril
+| Publicación en el Boletín Oficial de Estado de las candidaturas proclamadas una vez subsanadas las posibles irregularidades detectadas.
+|-
+| 3 de abril
+| Último día para designar por sorteo a los miembros de las mesas electorales.
+|-
+| 12 de abril
+| Comienzo de la campaña electoral a las 00:00 horas.
+|-
+| 18 de abril
+| Último día para solicitar el voto por correo para los electores residentes en España.
+|-
+| 23 de abril
+| [[Veda electoral|Prohibición]] de publicación, difusión o reproducción de sondeos electorales.
+|-
+| 26 de abril
+| Finalización de la campaña electoral a las 24:00 horas.
+|-
+| 27 de abril
+| [[Veda electoral|Jornada de reflexión]].
+|- bgcolor=gold
+| '''28 de abril'''
+| '''Jornada electoral.'''
+|-
+| 1 de mayo
+| Tiene lugar el escrutinio general, en el que también se cuentan los votos procedentes del extranjero.
+|-
+| 21 de mayo
+| Constitución de las Cortes Generales a las 10:00 horas.
+|-
+| 22 de junio
+| Último día para que se publiquen los resultados definitivos de las elecciones.
+|}
+
+== Fecha de la elección ==
+[[Archivo:Pedro Sánchez convoca elecciones 2019 02.jpg|miniaturadeimagen|El [[Presidente del Gobierno de España|presidente del Gobierno]], [[Pedro Sánchez]], convoca elecciones anticipadas para el 28 de abril de 2019.]]
+El término de cada cámara de las [[Cortes Generales]] —el [[Congreso de los Diputados]] y el [[Senado de España|Senado]]— expira cuatro años a partir de la fecha de su elección anterior, a menos que se disuelvan antes. El decreto de elección se emitirá a más tardar el vigesimoquinto día antes de la fecha de expiración de las Cortes, en caso de que el [[Presidente del Gobierno de España|presidente del Gobierno]] no haga uso de su prerrogativa de disolución temprana. El decreto se publicará al día siguiente en el ''Boletín Oficial del Estado'', y el día de la elección tendrá lugar el quincuagésimo cuarto día a partir de la publicación. La elección anterior se celebró el 26 de junio de 2016, lo que significa que el mandato de la legislatura expirará el 26 de junio de 2020. El decreto de elección se publicará a más tardar el 2 de junio de 2020, y la elección tendrá lugar el quincuagésimo cuarto día desde la publicación, fijando la última fecha posible de elección para las Cortes Generales el domingo 26 de julio de 2020.<ref name=":0" /><ref name=":1" />
+
+El presidente del Gobierno tiene la prerrogativa de disolver ambas cámaras en un momento dado, ya sea de manera conjunta o por separado, y convocar una elección rápida, siempre que no haya un movimiento de no confianza en proceso, ningún estado de emergencia esté en vigor y que la disolución no se produzca. Ha transcurrido un año antes del anterior. Además, ambas cámaras se disolverán y se convocará una nueva elección si el proceso de investidura no logra elegir a un presidente del Gobierno dentro de un período de dos meses desde la primera votación.<ref name=":0" />
+
+Después de que el [[Congreso de los Diputados]] rechazara el presupuesto general del Estado de 2019 el 13 de febrero de 2019,<ref name="Date2">{{cite news|date=13 de febrero de 2019|title=Los independentistas rechazan los Presupuestos y precipitan el fin de la legislatura|url=https://elpais.com/politica/2019/02/13/actualidad/1550046020_600190.html|work=El País|access-date=13 de febrero de 2019}}</ref> se confirmó que [[Pedro Sánchez|Sánchez]] convocaría una elección rápida, con la fecha específica que se anunciará tras una reunión del [[Consejo de Ministros de España|Consejo de Ministros]] el 15 de febrero.<ref>{{Cita web|url=https://www.eldiario.es/politica/Pedro-Sanchez-anunciara-viernes-elecciones_0_867564260.html|título=Pedro Sánchez anunciará este viernes que las elecciones generales serán el 28 de abril|fechaacceso=17 de febrero de 2019|sitioweb=eldiario.es|idioma=es}}</ref><ref>{{Cita noticia|título=La ministra de Hacienda da por “seguro” el anuncio de elecciones este viernes|url=https://elpais.com/politica/2019/02/14/actualidad/1550140372_756809.html|periódico=El País|fecha=14 de febrero de 2019|fechaacceso=17 de febrero de 2019|issn=1134-6582|idioma=es|nombre=Anabel|apellidos=Díez}}</ref><ref>{{Cita web|url=https://www.publico.es/politica/adelanto-electoral-sanchez-anunciara-fecha-elecciones-declaracion-institucional-vierness-1000-horas.html|título=Sánchez anuncia la fecha de las elecciones en una declaración institucional este viernes|fechaacceso=17 de febrero de 2019|sitioweb=www.publico.es}}</ref> Sánchez confirmó el 28 de abril como la fecha de la elección en una declaración institucional después del Consejo de Ministros, lo que significa que se espera que las [[Cortes Generales]] se disuelvan el 5 de marzo.<ref>{{Cita noticia|título=Pedro Sánchez convoca elecciones generales el 28 de abril|url=https://elpais.com/politica/2019/02/15/actualidad/1550216540_890788.html|periódico=El País|fecha=15 de febrero de 2019|fechaacceso=17 de febrero de 2019|issn=1134-6582|idioma=es|nombre=Carlos E.|apellidos=Cué}}</ref><ref>{{Cita web|url=http://www.rtve.es/noticias/20190215/sanchez-adelanta-elecciones-generales-28-abril/1884540.shtml|título=Las elecciones generales serán el 28 de abril|fechaacceso=17 de febrero de 2019|fecha=15 de febrero de 2019|sitioweb=RTVE.es|idioma=es}}</ref>
+
+== Seguridad informática ==
+Estas fueron las primeras elecciones en España tras los escándalos de [[acusaciones de interferencia rusa en las elecciones presidenciales de Estados Unidos de 2016]]. De cara a estos comicios, la [[Cuerpo Nacional de Policía|Policía Nacional de España]] articuló una red de 100 efectivos especializados en delitos informáticos para resguardar la autenticidad de los datos manejados.<ref>{{Cita noticia|título=Cien policías blindarán el 28-A contra bulos y ataques informáticos|url=https://elpais.com/politica/2019/03/14/actualidad/1552571931_168409.html|periódico=El País|fecha=15 de marzo de 2019|fechaacceso=15 de marzo de 2019|issn=1134-6582|idioma=es|nombre=Óscar|apellidos=López-Fonseca}}</ref>
+
+== Campaña electoral ==
+=== Lemas de campaña ===
+{{columnas}}
+*[[Partido Popular|PP]]: ''Valor seguro.''<ref>{{Cita web|url=https://www.europapress.es/nacional/noticia-valor-seguro-lema-campana-pp-generales-abril-20190327104702.html|título='Valor seguro' será el lema de campaña del PP para las generales|fechaacceso=4 de abril de 2019|apellido=Press|nombre=Europa|fecha=27 de marzo de 2019|sitioweb=www.europapress.es}}</ref>
+*[[Partido Socialista Obrero Español|PSOE]]: ''La España que quieres''/❤, ''Haz que pase'' y ''Estamos muy cerca''<ref>{{Cita web|url=https://www.elconfidencial.com/elecciones-generales/2019-04-02/presentacion-campana-28a-pedro-sanchez-haz-que-pase_1917754/|título='Haz que pase', el lema del PSOE para llamar a una "extraordinaria movilización" el 28-A|fechaacceso=4 de abril de 2019|fecha=2 de abril de 2019|sitioweb=El Confidencial|idioma=es}}</ref>
+*[[Unidas Podemos|UP]]: ''La historia la escribes tú.''<ref>{{Cita web|url=https://www.europapress.es/nacional/noticia-podemos-lanza-generales-advirtiendo-poderosos-acabaron-privilegios-20190323223927.html|título=Podemos se lanza a por las generales advirtiendo a los poderosos "que se acabaron sus privilegios"|fechaacceso=4 de abril de 2019|apellido=Press|nombre=Europa|fecha=23 de marzo de 2019|sitioweb=www.europapress.es}}</ref>
+*[[Ciudadanos (España)|Cs]]: ''¡Vamos! Ciudadanos.''<ref>{{Cita web|url=https://www.abc.es/espana/abci-rivera-presenta-lema-partido-para-vamos-ciudadanos-201904071439_video.html|título=Rivera presenta el lema de su partido para el 28A: "¡Vamos! Ciudadanos"|fechaacceso=7 de abril de 2019|nombre=ABC|fecha=7 de abril de 2019|sitioweb=www.abc.es}}</ref>
+*[[En Comú Podem|ECP]]: ''Guanyem per avançar.'' ('Ganamos para avanzar')<ref>{{Cita web|url=http://encomupodem.cat/|título=En Comú Podem – En Comú Podem campanya electoral 2019|fechaacceso=17 de abril de 2019|sitioweb=encomupodem.cat}}</ref>
+*[[Esquerra Republicana de Catalunya-Sobiranistes|ERC-Sobiranistes]]: ''Va de llibertat.'' ('Va de libertad')<ref>{{Cita web|url=https://www.eldiario.es/politica/ERC-Va-Libertad-condicionar-Gobierno_0_885062016.html|título=ERC elige el lema de "Va de Libertad" y quiere condicionar el futuro Gobierno|fechaacceso=8 de abril de 2019|apellido=EFE|sitioweb=eldiario.es|idioma=es}}</ref>
+*[[Partido Nacionalista Vasco|EAJ-PNV]]: ''Nos mueve Euskadi. Zurea, gurea.'' ('Lo tuyo, lo nuestro')<ref>{{Cita web|url=http://www.eaj-pnv.eus/galeria-imagenes/presentacian-del-programa-electoral-eajpnv_3237.html|título=Presentación del programa electoral de EAJ-PNV a Cortes Generales 2019|fechaacceso=10 de abril de 2019|apellido=Batzar|nombre=Euzkadi Buru|sitioweb=www.eaj-pnv.eus|idioma=es}}</ref>
+*[[Junts per Catalunya (coalición)|JxCat]]: ''Tu ets la nostra veu. Tu ets la nostra força.'' ('Eres nuestra voz. Eres nuestra fuerza')<ref>{{Cita web|url=https://www.eldiario.es/politica/JxCAT-presenta-lema-voz-fuerza_0_885412491.html|título=JxCAT se presenta con el lema 'Tú eres nuestra voz. Tú eres nuestra fuerza'|fechaacceso=8 de abril de 2019|apellido=Press|nombre=Europa|sitioweb=eldiario.es|idioma=es}}</ref>
+*[[Compromís|CCPV]]: ''Imparables.''<ref>{{Cita web|url=https://valenciaplaza.com/imparables-lema-de-campana-de-compromis-para-repetir-la-revolucion-iniciada-en-2015|título='Imparables', lema de campaña de Compromís para repetir la "revolución iniciada en 2015"|fechaacceso=17 de abril de 2019|apellido=S.L|nombre=EDICIONES PLAZA|sitioweb=Valencia Plaza|idioma=es}}</ref>
+*[[Euskal Herria Bildu|EH Bildu]]: ''Erabaki. Para avanzar.'' ('Decidir')<ref>{{Cita web|url=https://www.natv.es/noticia/Z892FE6C0-C6F3-4006-8461E84F45BF0A9D/201904/EH-Bildu-arranca-campana-con-el-lema-Erabaki-Para-avanzar|título=EH-Bildu arranca campaña con el lema 'Erabaki. Para avanzar'|fechaacceso=15 de abril de 2019|apellido=Natv.es|fecha=11 de abril de 2019|sitioweb=Natv.es|idioma=español|fechaarchivo=15 de abril de 2019|urlarchivo=https://web.archive.org/web/20190415105655/https://www.natv.es/noticia/Z892FE6C0-C6F3-4006-8461E84F45BF0A9D/201904/EH-Bildu-arranca-campana-con-el-lema-Erabaki-Para-avanzar|deadurl=yes}}</ref>{{nueva columna}}
+*[[Navarra Suma|NA+]]: ''Navarra suma contigo.''<ref>{{Cita web|url=https://www.diariodenavarra.es/noticias/navarra/2019/04/10/navarra-suma-recorrera-localidades-campana-645926-300.html|título=Navarra Suma recorrerá 61 localidades en campaña|fechaacceso=17 de abril de 2019|apellido=Pamplona|nombre=Europa Press|fecha=10 de abril de 2019|sitioweb=diariodenavarra.es|idioma=es}}</ref>
+*[[Coalición Canaria|CCa]]-[[Partido Nacionalista Canario|PNC]]: ''Luchamos por Canarias.''<ref>{{Cita web|url=https://www.facebook.com/CCFuerteventura/photos/a.626332167477247/1981308348646282/?type=3|título=Coalición Canaria Ftv|fechaacceso=17 de abril de 2019|sitioweb=www.facebook.com|idioma=es}}</ref>
+*[[Nueva Canarias|NC]]: ''Para defender Canarias. Canarias con futuro.''<ref>{{Cita web|url=https://www.noticanarias.com/fuerteventura-nueva-canarias-arranco-su-campana-electoral-del-28-a-en-la-medianoche-del-jueves-con-la-tradicional-pegada-de-carteles/|título=Fuerteventura.- Nueva Canarias arrancó su campaña electoral del 28-A en la medianoche del jueves con la tradicional pegada de carteles|fechaacceso=17 de abril de 2019|fecha=11 de abril de 2019|sitioweb=Noticias Canarias.- Tenerife,Gran Canaria, España, Mundo|idioma=es|fechaarchivo=17 de abril de 2019|urlarchivo=https://web.archive.org/web/20190417103635/https://www.noticanarias.com/fuerteventura-nueva-canarias-arranco-su-campana-electoral-del-28-a-en-la-medianoche-del-jueves-con-la-tradicional-pegada-de-carteles/|deadurl=yes}}</ref>
+*[[Partido Animalista Contra el Maltrato Animal|PACMA]]: ''ReEvolución.''<ref>{{Cita web|url=https://pacma.es/videos/empieza-la-reevolucion/|título=Empieza la ReEvolución|fechaacceso=15 de abril de 2019|sitioweb=Partido Animalista – PACMA|idioma=es|urlarchivo=https://web.archive.org/web/20190415105654/https://pacma.es/videos/empieza-la-reevolucion/|fechaarchivo=15 de abril de 2019|deadurl=yes}}</ref>
+*[[Vox (partido político)|Vox]]: ''Por España.''<ref>{{Cita noticia|título='Por España', lema de Vox para la próxima campaña electoral, que comenzará en Covadonga|url=https://www.europapress.es/nacional/noticia-espana-lema-vox-proxima-campana-electoral-comenzara-covadonga-20190402171907.html|periódico=europapress.es|fecha=2 de abril de 2019|fechaacceso=7 de abril de 2019|idioma=es-ES|apellidos=Europa Press}}</ref>
+*[[Bloque Nacionalista Galego|BNG]]: ''Agora Galiza'' ('Ahora Galicia') 
+*[[Geroa Bai|GBai]]: ''Navarra no se toca. Nik, Nafarroa!'' ('¡Yo, Navarra!')<ref>{{Cita web|url=https://cadenaser.com/emisora/2019/03/31/radio_pamplona/1554027103_615477.html|título="Navarra no se toca", lema de Geroa bai en las Generales|fechaacceso=25 de abril de 2019|apellido=Huarte|nombre=Ramón|fecha=31 de marzo de 2019|sitioweb=Cadena SER|idioma=es}}</ref>
+*[[Partido Regionalista de Cantabria|PRC]]: ''Cantabria gana.''<ref>{{Cita web|url=https://www.eldiario.es/norte/cantabria/politica/calculadora-electoral-PRC-Revilla-autonomicas_0_889611257.html|título=La calculadora electoral del PRC echa humo: un batacazo el 28A aleja el paseo triunfal de Revilla en las autonómicas|fechaacceso=19 de abril de 2019|sitioweb=eldiario.es|idioma=es}}</ref>
+*[[Actúa|PACT]]: ''#ReaccionaYActúa'' y ''#LaIzquierdaQueTúEsperas''.<ref>{{Cita vídeo |título=La izquierda que tú esperas -- Spot electoral de ACTÚA para las Elecciones 2019 (20'') |persona=Reacciona y actúa |url=https://www.youtube.com/watch?v=0MgtHiKofJg |urlarchivo=https://web.archive.org/web/20250125144207/https://www.youtube.com/watch?v=0MgtHiKofJg |fechaarchivo=2025-01-25 |fechaacceso=30 de abril de 2019 |deadurl=}}{{cbignore}}</ref><ref>{{Cita web |url=https://twitter.com/actua_digital/status/1067392637336981504 |título=Se aproxima la fecha... |fechaacceso=30 de abril de 2019 |apellido=Actúa |fecha=27 de noviembre de 2018 |sitioweb=@actua_digital |idioma=es}}</ref>
+*[[Front Republicà|FR]]: ''República o república''
+*[[Centrados]]: #LaVamosALiar, #SegoviaGana y Diputado 176<ref>{{Cita web|url=https://cadenaser.com/emisora/2019/04/12/radio_segovia/1555030924_845819.html|título=Centrados confía en conseguir el diputado 176|fechaacceso=2021-03-17|apellido=SER|nombre=Cadena|fecha=2019-04-12|sitioweb=Cadena SER|idioma=es}}</ref>{{fin columnas}}
+
+=== Debates electorales ===
+[[Archivo:El Debate Decisivo Atresmedia (2019).jpg|thumb|Debate celebrado por Atresmedia con los cuatro principales candidatos]]
+
+==== En precampaña ====
+
+* 3 de abril, ''[[La Vanguardia]]''. Debate a seis entre los cabezas de lista al Congreso de los Diputados por Barcelona.                                                                                                                           Jaume Asens (En Comú Podem); [[Gabriel Rufián]] (ERC-Sobiranistes), en representación de [[Oriol Junqueras]]; [[Laura Borràs]] ([[Junts per Catalunya (coalición)|JxCAT-JUNTS]]), en representación de [[Jordi Sànchez Picanyol|Jordi Sànchez]]; [[Meritxell Batet]] (PSC); [[Cayetana Álvarez de Toledo]] (PP) e [[Inés Arrimadas]] (Ciudadanos).<ref>{{Cita web|url=https://www.lavanguardia.com/politica/20190403/461445696885/debate-elecciones-generales-28a-barcelona-frases.html|título=Elecciones generales: Las frases y reproches del primer debate en Barcelona|fechaacceso=7 de abril de 2019|fecha=3 de abril de 2019|sitioweb=La Vanguardia}}</ref>
+
+==== En campaña ====
+
+* 15 de abril, [[Radio Valencia|Cadena SER Radio Valencia]]. Debate a cinco entre los cabezas de lista al Congreso de los Diputados por Valencia: [[Belén Hoyo]] ([[Partido Popular de la Comunidad Valenciana|PPCV]]); [[José Luis Ábalos]] ([[Partido Socialista del País Valenciano|PSPV-PSOE]]); María Muñoz ([[Ciudadanos (España)|Ciudadanos]]); [[Joan Baldoví]] ([[Compromís]]) y [[Héctor Illueca]] ([[Unidas Podemos|UP]]).<ref>{{Cita web|url=https://cadenaser.com/emisora/2019/04/11/radio_valencia/1555004435_488081.html|título=Debate de la campaña de las Elecciones Generales en Valencia|fechaacceso=24 de junio de 2019|apellido=SER|nombre=Cadena|fecha=12 de abril de 2019|sitioweb=Cadena SER|idioma=es}}</ref>
+*15 de abril, [[Cadena SER|Cadena SER Cantabria]]. Debate a cinco entre los cabezas de lista al Congreso de los Diputados por Cantabria: [[Diego Movellán]] ([[Partido Popular de Cantabria|PP Cantabria]]); Luis Santos Clemente ([[Partido Socialista de Cantabria-PSOE|PSC-PSOE]]); Luis del Piñal ([[Unidas Podemos|UP]]), Rubén Gómez ([[Ciudadanos (España)|Ciudadanos]]) y [[José María Mazón]] ([[Partido Regionalista de Cantabria|PRC]]). [[Vox (partido político)|Vox]] declinó la invitación.<ref>{{Cita web|url=https://cadenaser.com/emisora/2019/04/13/radio_santander/1555151612_885452.html|título=La Cadena SER organiza el debate con los candidatos al Congreso por Cantabria|fechaacceso=24 de junio de 2019|apellido=SER|nombre=Cadena|fecha=13 de abril de 2019|sitioweb=Cadena SER|idioma=es}}</ref>
+*16 de abril, [[RTVE]]. Debate a seis entre candidatos al Congreso de los Diputados: [[Cayetana Álvarez de Toledo]] (PP), [[María Jesús Montero]] (PSOE), [[Irene Montero]] (Unidas Podemos), [[Inés Arrimadas]] (Ciudadanos), [[Gabriel Rufián]] (ERC-Sobiranistes) y [[Aitor Esteban]] (PNV).<ref>{{Cita web|url=http://www.rtve.es/noticias/20190416/debate-seis-rtve-enfrenta-este-martes-alvarez-toledo-maria-jesus-montero-irene-montero-arrimadas-rufian-aitor-esteban/1924480.shtml|título=Elecciones generales 2019. Debate a seis en RTVE con Álvarez de Toledo, María Jesús Montero, Irene Montero, Arrimadas, Rufián y Aitor Esteban|fechaacceso=17 de abril de 2019|fecha=16 de abril de 2019|sitioweb=RTVE.es}}</ref>
+*16 de abril, [[Corporación Aragonesa de Radio y Televisión]] ([[Aragón TV]], [[Aragón Radio]]). Debate a cuatro entre los cabezas de lista al Congreso de los Diputados por Zaragoza: [[Eloy Suárez]] ([[Partido Popular de Aragón|PP-A]]); [[Susana Sumelzo]] ([[Partido de los Socialistas de Aragón|PSOE Aragón-PSOE]]); [[Pablo Echenique]] ([[Unidas Podemos|UP]]) y [[Rodrigo Gómez García|Rodrigo Gómez]] ([[Ciudadanos (España)|Ciudadanos]]).<ref>{{Cita web|url=http://alacarta.aragontelevision.es/programas/elecciones-generales-2019/debate-entre-candidatos-al-congreso-por-zaragoza-16042019-2229|título=Debate entre candidatos al Congreso por Zaragoza - 16/04/2019 22:29 - Elecciones Generales 2019 - Elecciones Generales 2019|fechaacceso=24 de junio de 2019|sitioweb=alacarta.aragontelevision.es}}</ref>
+
+*20 de abril, [[La Sexta]]. Debate a siete entre candidatos al Congreso de los Diputados: [[Teodoro García Egea]] (PP), [[Felipe Sicilia]] (PSOE), [[Alberto Garzón]] (Unidas Podemos), [[Toni Cantó]] (Ciudadanos), [[Gabriel Rufián]] (ERC-Sobiranistes), [[Laura Borràs]] (JxCAT-JUNTS) y [[Aitor Esteban]] (PNV).<ref>{{Cita web|url=https://www.lasexta.com/programas/sexta-noche/noticias/el-minuto-final-de-los-representantes-de-los-siete-partidos-del-debate-de-la-sexta-noche-video_201904215cbbb9320cf2f8f105e9d7ff.html|título=El minuto final de los representantes de los siete partidos del debate de la Sexta Noche|fecha=21 de abril de 2019|sitioweb=lasexta.com}}</ref>
+
+*22 de abril, [[RTVE]]. Debate a cuatro entre los candidatos a la presidencia del Gobierno: [[Pedro Sánchez]] (PSOE), [[Pablo Casado]] (PP), [[Pablo Iglesias Turrión|Pablo Iglesias]] (Unidas Podemos), [[Albert Rivera]] (Ciudadanos).
+*23 de abril, [[Cadena SER|Cadena SER Radio Rioja]]. Debate a seis entre los cabezas de lista al Congreso de los Diputados por La Rioja: [[Cuca Gamarra]] (PP La Rioja); María Marrodán (PSOE La Rioja-PSOE); María Luisa Alonso ([[Ciudadanos (España)|Ciudadanos]]), Edith Pérez ([[Unidas Podemos|UP]]); Jorge Cutillas ([[Vox (partido político)|Vox]]) y Víctor Grandes ([[Partido Riojano|PR+]]).<ref>{{Cita web|url=https://cadenaser.com/emisora/2019/04/23/radio_rioja/1556022910_589792.html|título=Debate a Seis|fechaacceso=24 de junio de 2019|apellido=SER|nombre=Cadena|fecha=23 de abril de 2019|sitioweb=Cadena SER|idioma=es}}</ref>
+
+* 23 de abril, [[Atresmedia]]. Debate a cuatro entre los candidatos a la presidencia del Gobierno: [[Pedro Sánchez]] (PSOE), [[Pablo Casado]] (PP), [[Pablo Iglesias Turrión|Pablo Iglesias]] (Unidas Podemos), [[Albert Rivera]] (Ciudadanos). Inicialmente [[Santiago Abascal Conde|Santiago Abascal]] (Vox) estaba invitado al debate, pero la [[Junta Electoral Central]] se opuso debido a que esto incumplía la proporcionalidad que estipula la <abbr title="Ley Orgánica del Régimen Electoral General">LOREG</abbr>.<ref>[https://www.antena3.com/noticias/elecciones/elecciones-generales/atresmedia-readapta-cuatro-debate-decision-junta-electoral_201904165cb6159e0cf2e136694f40df.html Atresmedia readapta a cuatro 'El debate' tras la decisión de la Junta Electoral]. ''antena3.com''. 16 de abril de 2019.</ref>
+*24 de abril, [[Corporación Catalana de Medios Audiovisuales]] ([[TV3 (Cataluña)|TV3]], [[Catalunya Ràdio]]). Debate a seis entre los cabezas de lista al Congreso de los Diputados por Barcelona: [[Jaume Asens]] ([[En Comú Podem]]); [[Gabriel Rufián]] ([[Esquerra Republicana de Catalunya-Sobiranistes|ERC-Sobiranistes]]), sustituyendo a [[Oriol Junqueras]]; [[Laura Borràs]] ([[Junts per Catalunya (coalición)|JxCAT]]-JUNTS), sustituyendo a [[Jordi Sànchez Picanyol|Jordi Sànchez]]; [[Meritxell Batet]] ([[Partido de los Socialistas de Cataluña|PSC-PSOE]]); [[Cayetana Álvarez de Toledo]] ([[Partido Popular de Cataluña|PPC]]) e [[Inés Arrimadas]] ([[Ciudadanos (España)|Ciudadanos]]).<ref>{{Cita web|url=https://www.ccma.cat/tv3/el-debat-del-28a-a-tv3-el-mes-vist-de-la-historia-en-unes-eleccions-generals/noticia/2918290/|título=El debat del 28A a TV3, el més vist de la història en unes eleccions generals|fechaacceso=24 de junio de 2019|apellido=TV3|fecha=25 de abril de 2019|sitioweb=CCMA}}</ref>
+*24 de abril, ''[[El Correo|El Correo de Álava]]''. Debate a cinco entre los cabezas de lista al Congreso de los Diputados por Álava: [[Juan López de Uralde|Juantxo López de Uralde]] ([[Unidas Podemos|UP]]); [[Javier Maroto]] ([[Partido Popular del País Vasco|PPV]]); [[Mikel Legarda]] ([[Partido Nacionalista Vasco|PNV]]); [[Isabel Celaá]] ([[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE-PSOE]]) e [[Iñaki Ruiz de Pinedo]] ([[Euskal Herria Bildu|EHBildu]]).<ref>{{Cita web|url=https://www.elcorreo.com/elecciones/generales/candidatos-20190424124127-nt.html|título=Los candidatos, uno a uno|fechaacceso=24 de junio de 2019|fecha=24 de abril de 2019|sitioweb=El Correo|idioma=es}}</ref>
+*24 de abril, [[Canal Sur Televisión|Canal Sur]]. Debate a cuatro entre candidatos al Congreso de los Diputados por Almería: Ángeles Martínez Martínez ([[Partido Popular Andaluz|PPA]]); Indalecio Gutiérrez Salinas ([[Partido Socialista Obrero Español de Andalucía|PSOE-A]]); Raquel Gemma Martínez Aguilar ([[Unidas Podemos|UP]]) y Vicente García Egea ([[Ciudadanos (España)|Ciudadanos]]). [[Vox (partido político)|Vox]] declinó la invitación.<ref name=":3">{{Cita web|url=http://www.canalsur.es/noticias/aqui-puedes-ver-los-ocho-debates-provinciales-ofrecidos-por-canal-sur/1422998.html|título=Aquí puedes ver los ocho debates provinciales ofrecidos por Canal Sur|fechaacceso=24 de junio de 2019|sitioweb=www.canalsur.es|idioma=es}}</ref>
+*24 de abril, [[Canal Sur Televisión|Canal Sur]]. Debate a cuatro entre candidatos al Congreso de los Diputados por Cádiz: María José García Pelayo ([[Partido Popular Andaluz|PPA]]); Juan Carlos Campo ([[Partido Socialista Obrero Español de Andalucía|PSOE-A]]); Noelia Vera ([[Unidas Podemos|UP]]) y María del Carmen Martínez ([[Ciudadanos (España)|Ciudadanos]]). [[Vox (partido político)|Vox]] declinó la invitación.<ref name=":3" />
+*24 de abril, [[Canal Sur Televisión|Canal Sur]]. Debate a cuatro entre candidatos al Congreso de los Diputados por Córdoba: Andrés Lorite ([[Partido Popular Andaluz|PPA]]); Luis Planas ([[Partido Socialista Obrero Español de Andalucía|PSOE-A]]); Martina Velarde ([[Unidas Podemos|UP]]) y Marcial Gómez ([[Ciudadanos (España)|Ciudadanos]]). [[Vox (partido político)|Vox]] declinó la invitación.<ref name=":3" />
+*24 de abril, [[Canal Sur Televisión|Canal Sur]]. Debate a cuatro entre candidatos al Congreso de los Diputados por Granada: Carlos Rojas ([[Partido Popular Andaluz|PPA]]); José Antonio Montilla ([[Partido Socialista Obrero Español de Andalucía|PSOE-A]]); Pedro Antonio Honrubia ([[Unidas Podemos|UP]]) y Fran Hervías ([[Ciudadanos (España)|Ciudadanos]]). [[Vox (partido político)|Vox]] declinó la invitación.<ref name=":3" />
+*24 de abril, [[Canal Sur Televisión|Canal Sur]]. Debate a cuatro entre candidatos al Congreso de los Diputados por Huelva: José Enrique Borrallo ([[Partido Popular Andaluz|PPA]]); José Luis Ramos ([[Partido Socialista Obrero Español de Andalucía|PSOE-A]]); Alejandro García ([[Unidas Podemos|UP]]) y Carlos Hermoso ([[Ciudadanos (España)|Ciudadanos]]). [[Vox (partido político)|Vox]] declinó la invitación.<ref name=":3" />
+*24 de abril, [[Canal Sur Televisión|Canal Sur]]. Debate a cuatro entre candidatos al Congreso de los Diputados por Jaén: María Luisa del Moral ([[Partido Popular Andaluz|PPA]]); Felipe Sicilia ([[Partido Socialista Obrero Español de Andalucía|PSOE-A]]); Francisco Javier Sánchez ([[Unidas Podemos|UP]]) y Mariam Adán ([[Ciudadanos (España)|Ciudadanos]]). [[Vox (partido político)|Vox]] declinó la invitación.<ref name=":3" />
+*24 de abril, [[Canal Sur Televisión|Canal Sur]]. Debate a cuatro entre candidatos al Congreso de los Diputados por Málaga: Mario Cortés ([[Partido Popular Andaluz|PPA]]); Fuensanta Lima ([[Partido Socialista Obrero Español de Andalucía|PSOE-A]]); Eva García Sempere ([[Unidas Podemos|UP]]) y Guillermo Díaz ([[Ciudadanos (España)|Ciudadanos]]). [[Vox (partido político)|Vox]] declinó la invitación.<ref name=":3" />
+*24 de abril, [[Canal Sur Televisión|Canal Sur]]. Debate a cuatro entre candidatos al Congreso de los Diputados por Sevilla: Teresa Jiménez Becerril ([[Partido Popular Andaluz|PPA]]); Alfonso Rodríguez Gómez de Celis ([[Partido Socialista Obrero Español de Andalucía|PSOE-A]]); María Márquez ([[Unidas Podemos|UP]]) y Pablo Cambronero ([[Ciudadanos (España)|Ciudadanos]]). [[Vox (partido político)|Vox]] declinó la invitación.<ref name=":3" />
+*24 de abril, [[Navarra Televisión]]. Debate a tres entre los cabezas de lista al Congreso de los Diputados por Navarra: Sergio Sayas ([[Navarra Suma|NA+]]), [[Ione Belarra]] ([[Unidas Podemos|UP]]) y Santos Cerdán ([[Partido Socialista de Navarra|PSN-PSOE]]).<ref>{{Cita web|url=https://www.natv.es/Noticia/ZEC4800ED-01CD-894C-7E9597EBECFB3B5B/201904/Navarra-Television-organiza-el-debate-a-tres-para-el-28-A|título=Navarra Televisión organiza el debate a tres para el 28-A|fechaacceso=24 de junio de 2019|apellido=Natv.es|fecha=23 de abril de 2019|sitioweb=Natv.es|idioma=español|fechaarchivo=24 de junio de 2019|urlarchivo=https://web.archive.org/web/20190624164925/https://www.natv.es/Noticia/ZEC4800ED-01CD-894C-7E9597EBECFB3B5B/201904/Navarra-Television-organiza-el-debate-a-tres-para-el-28-A|deadurl=yes}}</ref>
+*24 de abril, [[Canal 10 (Asturias)|Canal 10]]. Debate a cuatro entre candidatos al Congreso de los Diputados por Asturias: [[Isidro Martínez Oblanca]] ([[Partido Popular de Asturias|PP Asturias]]-[[Foro de Ciudadanos|FAC]]); Roberto García Morís ([[Federación Socialista Asturiana|FSA-PSOE]]); Juan Ponte ([[Unidas Podemos|UP]]) e [[Ignacio Prendes]] ([[Ciudadanos (España)|Ciudadanos]]).
+*25 de abril, [[Corporación Extremeña de Medios Audiovisuales]] ([[Canal Extremadura Televisión]], [[Canal Extremadura Radio]]). Debate a cuatro entre cabezas de lista al Congreso de los Diputados por Badajoz y Cáceres: [[Víctor Píriz]] ([[Partido Popular de Extremadura|PP Extremadura]]) por Badajoz; [[Valentín García Gómez|Valentín García]] ([[Partido Socialista Obrero Español de Extremadura|PSOE Extremadura-PSOE]]) por Badajoz; [[Álvaro Jaén]] ([[Unidas Podemos|UP]]) por Cáceres y [[María Victoria Domínguez]] ([[Ciudadanos (España)|Ciudadanos]]) por Cáceres.<ref>{{Cita web|url=https://www.elperiodicoextremadura.com/noticias/elecciones-generales-2019/debate-electoral-cuatro-canal-extremadura_1159053.html|título=Debate electoral a cuatro en Canal Extremadura|fechaacceso=24 de junio de 2019|apellido=Extremadura|nombre=El Periódico|sitioweb=El Periódico Extremadura|idioma=es}}</ref>
+*25 de abril, [[Euskal Telebista|Euskal Telebista 2]]. Debate a cinco entre candidatos al Congreso de los Diputados por Álava, Guipúzcoa y Vizcaya: [[Pilar Garrido]] ([[Elkarrekin Podemos|EP]]), [[Aitor Esteban]] ([[Partido Nacionalista Vasco|PNV]]), [[Patxi López]] ([[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE-PSOE]]), [[Oskar Matute]] ([[Euskal Herria Bildu|EH Bildu]]) y [[Javier de Andrés|Javier De Andrés]] ([[Partido Popular del País Vasco|PP-V]]).<ref>{{Cita web|url=https://www.eitb.eus/es/television/detalle/6359641/elecciones-generales-28-abril-debate-electoral-etb2-eitbeus-/|título=Debate electoral en ETB2 y eitb.eus, hoy, a las 22:30 horas|fechaacceso=24 de junio de 2019|sitioweb=www.eitb.eus|idioma=es}}</ref>
+*26 de abril, [[Radio Televisión Ceuta|Radiotelevisión Ceuta]]. Debate a cinco entre los cabezas de lista al Congreso de los Diputados por Ceuta: Guillermo Martínez ([[Partido Popular de Ceuta|PP Ceuta]]); José Simón (PSOE Ceuta-PSOE); Tamara Guerrero ([[Ciudadanos (España)|Ciudadanos]]); Sara Abdeselam ([[Unidas Podemos|UP]]) y Rafael Rodríguez Valero ([[Vox (partido político)|Vox]]).<ref>{{Cita web|url=http://www.ceutaldia.com/articulo/elecciones-generales-2019/ceuta-habra-debate-5-Vox-inclulido/20190422152408199503.html|título=En Ceuta sí habrá debate a 5, Vox incluido|fechaacceso=24 de junio de 2019|apellido=Día|nombre=Ceuta al|sitioweb=Ceuta al Día}}</ref>
+
+== Encuestas ==
+{{AP|Anexo:Sondeos de intención de voto para las elecciones generales de España de abril de 2019}}
+{{Extracto|Anexo:Sondeos de intención de voto para las elecciones generales de España de abril de 2019|Resumen gráfico}}
+
+== Participación ==
+Se registraron 26&nbsp;478&nbsp;140 votos sobre un censo total de 36&nbsp;898&nbsp;883 electores, con lo que la participación fue del 71,76&nbsp;%.<ref>{{cita web|título=Consulta de Resultados Electorales - Congreso abril 2019|url=http://www.infoelectoral.mir.es/infoelectoral/min/busquedaAvanzadaAction.html|editorial=Ministerio del Interior|fechaacceso=10 de noviembre de 2019|fechaarchivo=26 de marzo de 2019|urlarchivo=https://web.archive.org/web/20190326143159/http://www.infoelectoral.mir.es/infoelectoral/min/busquedaAvanzadaAction.html|deadurl=yes}}</ref>
+
+Entre los españoles residentes fuera de España, 2&nbsp;099&nbsp;463 electores, solo se registraron 118&nbsp;357 votos, un 5,64&nbsp;% de participación.
+
+La participación en España, excluyendo los votantes del extranjero, fue del 75,75&nbsp;%. La tabla siguiente desglosa esta participación por comunidades autónomas.
+
+<center>
+{| class="wikitable sortable" style=text-align:center align="center"
+|-
+! rowspan="3"| CC.AA/ciudad
+! colspan="6"| Hora
+! rowspan="3" |Variación
+|-
+! colspan="2"| 14:00
+! colspan="2"| 18:00
+! colspan="2"| 20:00
+|-
+! 2016
+! 2019
+! 2016
+! 2019
+! 2016
+! 2019
+|-
+| align="left"| {{ESP|AN}}
+| 37,60&nbsp;%
+| '''38,94&nbsp;%'''
+| 50,25&nbsp;%
+| '''57,25&nbsp;%'''
+| 68,16&nbsp;%
+| '''73,31&nbsp;%'''
+|{{Creciente|}} 5,15&nbsp;%
+|-
+| align="left"| {{ESP|AR}}
+| 37,88&nbsp;%
+| '''44,65&nbsp;%'''
+| 50,86&nbsp;%
+| '''62,32&nbsp;%'''
+| 71,89&nbsp;%
+| '''77,62&nbsp;%'''
+|{{Creciente|}} 5,73&nbsp;%
+|-
+| align="left"| {{ESP|AS}}
+| 34,70&nbsp;%
+| '''40,15&nbsp;%'''
+| 50,84&nbsp;%
+| '''58,67&nbsp;%'''
+| 68,19&nbsp;%
+| '''73,35&nbsp;%'''
+|{{Creciente|}} 5,16&nbsp;%
+|-
+| align="left"| {{ESP|IB}}
+| 34,48&nbsp;%
+| '''38,10&nbsp;%'''
+| 47,05&nbsp;%
+| '''54,42&nbsp;%'''
+| 62,58&nbsp;%
+| '''67,58&nbsp;%'''
+|{{Creciente|}} 5,00&nbsp;%
+|-
+| align="left"| {{ESP|IC}}
+| 28,38&nbsp;%
+| '''30,72&nbsp;%'''
+| 44,86&nbsp;%
+| '''51,00&nbsp;%'''
+| 64,37&nbsp;%
+| '''68,14&nbsp;%'''
+|{{Creciente|}} 3,77&nbsp;%
+|-
+| align="left"| {{ESP|CB}}
+| 39,22&nbsp;%
+| '''43,12&nbsp;%'''
+| 56,19&nbsp;%
+| '''63,64&nbsp;%'''
+| 73,37&nbsp;%
+| '''78,09&nbsp;%'''
+|{{Creciente|}} 4,72&nbsp;%
+|-
+| align="left"| {{ESP|CL}}
+| 37,18&nbsp;%
+| '''41,80&nbsp;%'''
+| 53,33&nbsp;%
+| '''62,00&nbsp;%'''
+| 73,34&nbsp;%
+| '''78,24&nbsp;%'''
+|{{Creciente|}} 4,90&nbsp;%
+|-
+| align="left"| {{ESP|CM}}
+| 38,92&nbsp;%
+| '''42,71&nbsp;%'''
+| 52,44&nbsp;%
+| '''62,35&nbsp;%'''
+| 72,94&nbsp;%
+| '''78,02&nbsp;%'''
+|{{Creciente|}} 5,08&nbsp;%
+|-
+| align="left"| {{ESP|CT}}
+| 32,31&nbsp;%
+| '''43,52&nbsp;%'''
+| 46,38&nbsp;%
+| '''64,20&nbsp;%'''
+| 65,60&nbsp;%
+| '''77,58&nbsp;%'''
+|{{Creciente|}} 11,98&nbsp;%
+|-
+| align="left"| {{ESP|EX}}
+| 39,48&nbsp;%
+| '''42,87&nbsp;%'''
+| 51,40&nbsp;%
+| '''60,22&nbsp;%'''
+| 70,45&nbsp;%
+| '''76,31&nbsp;%'''
+|{{Creciente|}} 5,86&nbsp;%
+|-
+| align="left"| {{ESP|GA}}
+| 34,07&nbsp;%
+| '''36,97&nbsp;%'''
+| 51,68&nbsp;%
+| '''58,93&nbsp;%'''
+| 69,63&nbsp;%
+| '''73,97&nbsp;%'''
+|{{Creciente|}} 4,34&nbsp;%
+|-
+| align="left"| {{ESP|RI}}
+| 40,94&nbsp;%
+| '''44,76&nbsp;%'''
+| 55,61&nbsp;%
+| '''61,62&nbsp;%'''
+| 74,71&nbsp;%
+| '''78,11&nbsp;%'''
+|{{Creciente|}} 3,40&nbsp;%
+|-
+| align="left"| {{ESP|MD}}
+| 39,01&nbsp;%
+| '''43,61&nbsp;%'''
+| 54,48&nbsp;%
+| '''65,11&nbsp;%'''
+| 74,26&nbsp;%
+| '''79,75&nbsp;%'''
+|{{Creciente|}} 5,49&nbsp;%
+|-
+| align="left"| {{ESP|MC}}
+| 39,96&nbsp;%
+| '''43,41&nbsp;%'''
+| 52,89&nbsp;%
+| '''61,85&nbsp;%'''
+| 71,35&nbsp;%
+| '''75,69&nbsp;%'''
+|{{Creciente|}} 4,34&nbsp;%
+|-
+| align="left"| {{ESP|NA}}
+| 38,03&nbsp;%
+| '''43,79&nbsp;%'''
+| 51,77&nbsp;%
+| '''60,97&nbsp;%'''
+| 70,58&nbsp;%
+| '''76,29&nbsp;%'''
+|{{Creciente|}} 5,71&nbsp;%
+|-
+| align="left"| {{ESP|VC}}
+| 43,34&nbsp;%
+| '''45,87&nbsp;%'''
+| 56,51&nbsp;%
+| '''61,67&nbsp;%'''
+| 74,09&nbsp;%
+| '''76,34&nbsp;%'''
+|{{Creciente|}} 2,25&nbsp;%
+|-
+| align="left"| {{ESP|PV}}
+| 36,05&nbsp;%
+| '''41,75&nbsp;%'''
+| 51,36&nbsp;%
+| '''60,05&nbsp;%'''
+| 67,44&nbsp;%
+| '''74,52&nbsp;%'''
+|{{Creciente|}} 7,08&nbsp;%
+|-
+| align="left"| {{ESP|CE}}
+| 24,97&nbsp;%
+| '''30,47&nbsp;%'''
+| 37,51&nbsp;%
+| '''48,84&nbsp;%'''
+| 52,59&nbsp;%
+| '''63,97&nbsp;%'''
+|{{Creciente|}} 11,38&nbsp;%
+|-
+| align="left"| {{ESP|ML}}
+| 21,82&nbsp;%
+| '''28,14&nbsp;%'''
+| 34,32&nbsp;%
+| '''45,45&nbsp;%'''
+| 51,35&nbsp;%
+| '''63,05&nbsp;%'''
+|{{Creciente|}} 11,70&nbsp;%
+|- style="background:#CDCDCD;"
+| '''Total'''
+| 36,87&nbsp;%
+| '''41,49&nbsp;%'''
+| 51,21&nbsp;%
+| '''60,76&nbsp;%'''
+| 69,83&nbsp;%
+|  style="background:#A9F5BC" | '''75,75&nbsp;%'''
+| style="background:#A9F5BC" | {{Creciente|}} '''5,92&nbsp;%'''
+|-
+| colspan="8" |<small>'''Fuentes''': Ministerio del Interior<ref>{{cite web|url=https://www.resultados.eleccionesgenerales19.es/Avances/Total-nacional/r-1/es|title=Resumen por autonomías - Total nacional - Avances - Elecciones Generales España 2019|publisher=Interior Ministry|language=español|fechaacceso=28 de abril de 2019|urlarchivo=https://web.archive.org/web/20190428175213/https://www.resultados.eleccionesgenerales19.es/Avances/Total-nacional/r-1/es|fechaarchivo=28 de abril de 2019}}</ref></small>
+|}
+</center>
+
+== Resultados ==
+
+=== Congreso de los Diputados ===
+<center>
+{| class="wikitable"
+|+ colspan="7" | [[Archivo:Spanish Congress of Deputies election, 2019 result.svg|200x200px]]<br>Resultado de escaños del Congreso de los Diputados
+|-
+! colspan="2" rowspan="2" |Lista electoral
+! rowspan="2" |Integrantes
+! rowspan="2" |Candidato
+! colspan="3" |Votos
+! colspan="2" |Escaños
+|-
+!Sufragios
+![[Porcentaje|pp]] (%)
+!Diferencia
+!Diputados
+!Dif.
+|-
+| bgcolor="#FF0000" |
+|{{Renglóndoble|[[Partido Socialista Obrero Español]]|PSOE}}
+|[[Archivo:Logotipo_del_PSOE.svg|20x20px]] [[Partido Socialista Obrero Español|PSOE]]<br>[[Archivo:Logotip_del_PSC.svg|20x20px]] [[Partido de los Socialistas de Cataluña|PSC]]
+| align="center" |{{Renglóndoble|[[Archivo:Pedro Sánchez Pérez-Castejón 2018 (cropped).jpg|67x100px]]|'''[[Pedro Sánchez]]''' ('''[[Presidente del Gobierno de España|P]]''')}}
+| align="right" | {{Nts|7 513 142}}
+| align="center" | {{porcentaje|28,67||FF0000}}
+| align="right" | {{Nts|+2 069 296}}
+| align="center" | '''123'''<ref group="a">111 del [[Partido Socialista Obrero Español|PSOE]], 12 del [[Partido de los Socialistas de Cataluña|PSC]].</ref>''
+| align="center" | {{Creciente|38}} 38
+|-
+| bgcolor="#1D84CE" |
+|{{Renglóndoble|[[Partido Popular]]|PP}}
+|[[Archivo:PP_icono_2019.svg|20x20px]] [[Partido Popular|PP]]<br>[[Archivo:Logo_Foro_Asturias.jpg|20x20px]] [[Foro Asturias|FORO]]
+| align="center" |{{Renglóndoble|[[Archivo:Pablo Casado 2019 (cropped).jpg|67x100px]]|[[Pablo Casado]]}}
+| align="right" | {{Nts|4 373 653}}
+| align="center" | {{porcentaje|16,69||1D84CE}}
+| align="right" | {{Nts|−3 567 583}}
+| align="center" | '''66'''{{Refn|66 del [[Partido Popular|PP]].|group=a}}
+| align="center" | {{Decreciente|71}} 71
+|-
+| bgcolor="#EB6109" |
+|{{Renglóndoble|[[Ciudadanos (España)|Ciudadanos-Partido de la Ciudadanía]]|Cs}}
+|[[Archivo:Ciudadanos_icono_2017.svg|23x23px]] [[Ciudadanos (España)|Cs]]
+| align="center" |{{Renglóndoble|[[Archivo:Albert Rivera 2019 (cropped).jpg|67x100px]]|[[Albert Rivera]]}}
+| align="right" |{{Nts|4 155 665}}
+| align="center" |{{porcentaje|15,86||EB6109}}
+| align="right" |{{Nts|+1 014 095}}
+| align="center" |'''57'''
+| align="center" |{{Creciente|25}} 25
+|-
+| bgcolor="#672F6C" |
+|{{Renglóndoble|[[Unidas Podemos]]|UP}}
+|[[Archivo:Wordmark_Podemos.svg|36x36px]] [[Podemos]]<br>[[Archivo:Logo_Izquierda_Unida,_versión_bocadillo.svg|21x21px]] [[Izquierda Unida (España)|IU]]<br>[[Archivo:Equo_logo.svg|31x31px]] [[Partido Verde (España)|EQUO]]<br>[[Archivo:Batzarre_logo.svg|36x36px]] [[Batzarre]]<br>[[Archivo:AltoAragonEnComunLogo.png|40x40px]] [[Alto Aragón en Común|AAeC]]
+| align="center" |{{Renglóndoble|[[Archivo:Pablo Iglesias 2019 (cropped).jpg|67x100px]]|[[Pablo Iglesias Turrión|Pablo Iglesias]]}}
+| align="right" |{{Nts|2897419}}
+| align="center" |{{porcentaje|11,06||672F6C}}
+| align="right" |{{Nts|−329704}}
+| align="center" |'''33<ref group="a">28 de [[Podemos]], 4 de [[Izquierda Unida (España)|IU]] y 1 de [[Verdes Equo|EQUO]].</ref>'''
+| align="center" |{{Decreciente|12}} 12
+|-
+| bgcolor="#63BE21"|
+|{{Renglóndoble|[[Vox (partido político)|Vox]]|Vox}}
+|[[Archivo:VOX_logo.svg|30x30px]] [[Vox (partido político)|Vox]]
+| align="center" |{{Renglóndoble|[[Archivo:Santiago Abascal 2018b (cropped).jpg|67x100px]]|[[Santiago Abascal Conde|Santiago Abascal]]}}
+| align="right" |{{Nts|2688092}}
+| align="center" |{{porcentaje|10,26||63BE21}}
+| align="right" | {{Nts|+2 640 910}}
+| align="center" | '''24'''
+| align="center" | {{Creciente|24}} 24
+|-
+| bgcolor="#FFB232"|
+|{{Renglóndoble|[[Esquerra Republicana de Catalunya-Sobiranistes]]|ERC-Sobiranistes}}
+|[[Archivo:Logotip_ERC_(tallat).jpg|20x20px]] [[Esquerra Republicana de Catalunya|ERC]]<br>[[Archivo:Sobiranistes.svg|25x25px]] [[Sobiranistes]]
+| align="center" |{{Renglóndoble|[[Archivo:Oriol Junqueras 2016b (cropped).jpg|67x100px]]|[[Oriol Junqueras]]}}
+| align="right" |{{Nts|1020392}}
+| align="center" |{{porcentaje|3,89||FFB232}}
+| align="right" | {{Nts|+388 158}}
+| align="center" | '''15'''
+| align="center" | {{Creciente|6}} 6
+|-
+| bgcolor="#D42B16"|
+|{{Renglóndoble|{{nowrap|[[En Comú Podem|En Comú Podem-Guanyem el Canvi]]}}|ECP}}
+|[[Archivo:Logo_Guanyem_Barcelona.png|23x23px]] [[Catalunya en Comú|CatComú]]<br>[[Archivo:Logo_Podem.svg|36x36px]] [[Podemos|Podem]]<br>[[Archivo:Logo_ICV.svg|34x34px]] [[Iniciativa per Catalunya Verds|ICV]]<br>[[Archivo:Logotip_d'EUiA.svg|30x30px]] [[Esquerra Unida i Alternativa|EUiA]]<br>[[Archivo:Catalunya_en_Comú_(cropped).svg|21x21px]] [[Catalunya en Comú|CatComú]]
+| align="center" |{{Renglóndoble|[[Archivo:Jaume Asens 2019 (cropped).png|67x100px]]|[[Jaume Asens]]}}
+| align="right" |{{Nts|615665}}
+| align="center" |{{porcentaje|2,35||D42B16}}
+|align="right" | {{Nts|−237437}}
+|align="center" | '''7<ref group="a">2 de [[Barcelona en Comú]], 2 de [[Podemos]], 2 de [[Iniciativa per Catalunya Verds|ICV]] y 1 de [[Esquerra Unida i Alternativa|EUiA]].</ref>'''
+|align="center" | {{Decreciente|5}} 5
+|-
+| bgcolor="#ED5975"|
+|{{Renglóndoble|{{nowrap|[[Junts per Catalunya (coalición)|Junts per Catalunya]]<ref name="jxcatjunts" /><ref name="candidaturas" />}}|JxCat}}
+|[[Archivo:Logo partit Junts per Catalunya.png|24x24px]] [[Junts per Catalunya (partido político)|JxCat]]<br>[[Archivo:PDeCAT_2018.png|21x21px]] [[Partido Demócrata Europeo Catalán|PDeCAT]]<br>[[Archivo:Logo CDC 2015.png|21x21px]] [[Convergencia Democrática de Cataluña|CDC]]
+| align="center" |{{Renglóndoble|[[Archivo:Jordi Sànchez 2017 (cropped).jpg|67x100px]]|[[Jordi Sànchez Picanyol|Jordi Sànchez]]}}
+| align="right" |{{Nts|500787}}
+| align="center" |{{porcentaje|1,91||ED5975}}
+| align="right" | {{Nts|+17 299}}
+| align="center" | '''7'''
+| align="center" | {{Decreciente|1}} 1
+|-
+| bgcolor="#008000"|
+|{{Renglóndoble|[[Partido Nacionalista Vasco|Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco]]|EAJ-PNV}}
+| [[Archivo:Logo EAJ-PNV (2012).png|alt=|29x29px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+| align="center" |{{Renglóndoble|[[Archivo:Aitor Esteban 2016 (cropped).jpg|67x100px]]|[[Aitor Esteban]]}}
+| align="right" |{{Nts|395884}}
+| align="center" |{{porcentaje|1,51||008000}}
+| align="right" | {{Nts|+108 870}}
+| align="center" | '''6'''
+| align="center" | {{Creciente|1}} 1
+|-
+| bgcolor="#B0D136"|
+|{{Renglóndoble|[[Euskal Herria Bildu]]|EH Bildu}}
+|[[Archivo:EHBildu.svg|alt=|30x30px]] [[Euskal Herria Bildu|EH Bildu]]
+| align="center" |{{Renglóndoble|[[Archivo:Oskar Matute 2016 (cropped).png|67x100px]]|[[Oskar Matute]]}}
+| align="right" |{{Nts|259647}}
+| align="center" |{{porcentaje|0,99||B0D136}}
+| align="right" | {{Nts|+74 934}}
+| align="center" | '''4'''
+| align="center" | {{Creciente|2}} 2
+|-
+| bgcolor="#0B0682"|
+|{{Renglóndoble|[[En Común]]|EC}}
+|[[Archivo:Wordmark_Podemos.svg|36x36px]] [[Podemos]]<br>[[Archivo:Esquerda unida logo versión bocadillo.svg|alt=|21x21px]] [[Esquerda Unida|EU]]<br>[[Archivo:Equo_logo.svg|31x31px]] [[Partido Verde (España)|EQUO]]<br>[[Archivo:MAREA ATLANTICA logo básico.svg|alt=|23x23px]] [[Archivo:Compostela Aberta.svg|alt=|30x30px]]  [[Mareas en Común|Mareas]]
+| align="center" |{{Renglóndoble|[[Archivo:Yolanda Díaz 2012.jpg|67x100px]]|[[Yolanda Díaz]]}}
+| align="right" |{{Nts|238061}}
+| align="center" |{{porcentaje|0,91||0B0682}}
+| align="right" | {{Nts|−109481}}
+| align="center" | '''2<ref group="a">1 de [[Izquierda Unida (España)|IU]] y 1 de [[Podemos]]. </ref>'''
+| align="center" | {{Ascendente|2}} 2
+|-
+| bgcolor="#E65F00"|
+|{{Renglóndoble|[[Compromís]]|Compromís}}
+|[[Archivo:Compromís_(isotip).svg|21x21px]] [[Compromís]]
+| align="center" |{{Renglóndoble|[[Archivo:Sueca, Concurso internacional de paellas 2016. Joan Baldovi 01.jpg|67x100px]]|[[Joan Baldoví]]}}
+| align="right" |{{Nts|173821}}
+| align="center" |{{porcentaje|0,66||E65F00}}
+| align="right" | —{{Nts|}}
+| align="center" | '''1'''
+| align="center" | {{Decreciente|3}} 3{{Refn|Respecto a los 4 diputados de [[Compromís]] electos en las [[Elecciones generales de España de 2016|elecciones generales de 2016]] con la coalición [[A la Valenciana|Compromís-Podemos-EUPV: A la Valenciana]].|group=a}}
+|-
+| bgcolor="#FFCC00"|
+|{{Renglóndoble|[[Coalición Canaria]]-[[Partido Nacionalista Canario]]|CCa-PNC}}
+|[[Archivo:Coalicion_Canaria_2017.png|24x24px]] [[Coalición Canaria|CC]]<br>[[Archivo:Partido_Nacionalista_Canario.png|22x22px]] [[Partido Nacionalista Canario|PNC]]
+| align="center" |{{Renglóndoble|[[Archivo:Ana Oramas 2019.png|67x100px]]|[[Ana Oramas]]}}
+| align="right" |{{Nts|137664}}
+| align="center" |{{porcentaje|0,53||FFD700}}
+| align="right" | {{Nts|+59 411}}
+| align="center" | '''2'''
+| align="center" | {{Creciente|2}} 1
+|-
+| bgcolor="#2A52BE"|
+|{{Renglóndoble|[[Navarra Suma]]|NA+}}
+|[[Archivo:Logo_UPN_2017.svg|31x31px]] [[Unión del Pueblo Navarro|UPN]]
+[[Archivo:Ciudadanos_icono_2017.svg|23x23px]] [[Ciudadanos (España)|Cs]]<br>[[Archivo:PP_icono_2019.svg|20x20px]] [[Partido Popular|PP]]
+| align="center" |{{Renglóndoble|[[Archivo:(Sergio_Sayas)_Populares_de_Madrid_-_52642104830_(cropped).jpg|67x100px]]|[[Sergio Sayas]]}}
+| align="right" |{{Nts|107619}}
+| align="center" |{{porcentaje|0,41||2A52BE}}
+| align="right" | {{Nts|Nuevo}}
+| align="center" | '''2<ref group="a">2 de [[Unión del Pueblo Navarro]].</ref>'''
+| align="center" | {{Creciente|2}} 2
+|-
+| bgcolor="#B7BF10"|
+|{{Renglóndoble|[[Partido Regionalista de Cantabria]]|PRC}}
+| [[Archivo:PRC LOGO.png|28x28px]] [[Partido Regionalista de Cantabria|PRC]]
+| align="center" |{{Renglóndoble|[[Archivo:José María Mazón (2018) (cropped).jpg|67x100px]]|[[José María Mazón]]}}
+| align="right" |{{Nts|52266}}
+| align="center" |{{porcentaje|0,20||B7BF10}}
+| align="right" | {{Nts|Nuevo}}
+| align="center" | '''1'''
+| align="center" | {{Creciente|2}} 1
+|-
+| colspan="9" |
+|-
+| bgcolor="#ADBE18"|
+| colspan="3" |{{Renglóndoble|[[Partido Animalista Contra el Maltrato Animal]]|PACMA}}
+| align="right" | {{Nts|328299}}
+| align="center" | {{porcentaje|1,25||ADBE18}}
+| align="right" | {{Nts|+41 597}}
+| rowspan="4" align="center" |'''0'''
+| rowspan="5" align="center" |{{Estable}}
+|-
+| bgcolor="#37312B"|
+| colspan="3" |{{Renglóndoble|[[Front Republicà]]|FR}}
+| align="right" | {{Nts|113807}}
+| align="center" | {{porcentaje|0,43||37312B}}
+| align="right" | {{Nts|Nuevo}}
+|-
+| bgcolor="#ADCFEF"|
+| colspan="3" |{{Renglóndoble|[[Bloque Nacionalista Galego]]|BNG}}
+| align="right" | {{Nts|94433}}
+| align="center" | {{porcentaje|0,36||ADCFEF}}
+| align="right" | {{Nts|+49 181}}
+|-
+| bgcolor="#DDDDDD"|
+| colspan="3" |Otros
+| align="right" |{{Nts|335219}}
+| align="center" |{{porcentaje|1,28||DDDDDD}}
+| —
+|-
+|
+| colspan="3" |[[Voto en blanco|Votos en blanco]]
+| align="right" |{{Nts|199836}}
+| align="center" |{{porcentaje|0,76||909090}}
+| align="right" |{{Nts|+20 755}}
+| align="center" |'''[[n/a]]'''
+|-
+| colspan="9" |
+|-
+| colspan="4" align="right" |'''Votos válidos'''
+| align="right" |{{Nts|26201371}}
+| align="center" |{{porcentaje|98,96||909090}}
+| colspan="3" rowspan="4" align="center"|'''Participación''':{{porcentaje|71,76||008000}}{{Creciente|5,3}} 5,3%
+|-
+| colspan="4" align="right" |[[Voto nulo|Votos nulos]]
+| align="right" |{{Nts|276769}}
+| align="left" |{{porcentaje|1,04||909090}}
+|-
+| colspan="4" align="right" |'''Votantes'''
+| align="right" |{{Nts|26478140}}
+| align="center" |{{porcentaje|71,76||909090}}
+|-
+| colspan="4" align="right" |Abstención
+| align="right" |{{Nts|10420743}}
+| align="center" |{{porcentaje|28,24||909090}}
+|-
+| colspan="9" bgcolor="#CCCCCC" align="center" |Fuente: '''Junta Electoral Central'''<ref name="resultados-oficiales">{{Cita publicación|url=https://boe.es/diario_boe/txt.php?id=BOE-A-2019-8070|título=Resolución de 24 de mayo de 2019, de la Presidencia de la Junta Electoral Central, por la que se publica el resumen de los resultados de las elecciones al Congreso de los Diputados y al Senado convocadas por Real Decreto 129/2019, de 4 de marzo, y celebradas el 28 de abril de 2019, conforme a las actas de escrutinio general y de proclamación de electos remitidas por las correspondientes Juntas Electorales Provinciales y por las Juntas Electorales de Ceuta y de Melilla.|autor=Junta Electoral Central|fecha=30 de mayo de 2019|publicación=Boletín Oficial del Estado|número=núm. 129, de 30 de mayo de 2019|páginas=57340-57424|issn=0212-033X|id=BOE-A-2019-8070}}</ref>
+|}
+</center>
+
+{{listaref|group="a"}}'''<big>Resultados por bloque ideológico</big>'''
+
+'''Por comunidades autónomas'''
+[[Archivo:Resultados_por_bloques_ideologicos_Eleciones_Abr._2019.png|centro|sinmarco|650x650px]]
+
+
+'''Por''' '''provincias'''
+
+[[Archivo:Resultados_por_bloques_ideologicos_eleciones_generales_abril_2019_por_provincias.png|centro|sinmarco|691x691px|Resultado elecciones Abril de 2019 por bloques ideológicos dividido en cada provincia.]]
+
+
+
+
+
+
+'''<big>Resultado por partidos</big>'''
+
+==== Resultados por circunscripción ====
+
+<center>
+[[Archivo:Cartogram of the Spanish Congress of Deputies election, 2019.svg|430x430px]]               [[Archivo:April 2019 Spanish election - Results.svg|482x482px]]
+<br />
+
+<gallery perrow="5" align="center" caption="Porcentaje de PSOE, PP, Ciudadanos, Unidas Podemos-En Comú Podem-En Común y Vox por circunscripciones">
+Archivo:Psoe2019.svg
+Archivo:Pp2019.svg
+Archivo:Ciudadanos2019.svg
+Archivo:Podemos2019.svg
+Archivo:Vopx2019.svg
+</gallery>
+
+{| class="wikitable sortable" style="font-size: 75%;"
+|-
+! style="width:139px;" | Circunscripción
+! style="width:35px;" | {{abbr|C. A.|Ciudad o comunidad autónoma}}
+! style="width:35px;" |[[Archivo:Logotipo electoral del PSOE.png|30px|link=Partido Socialista Obrero Español]]
+! style="width:35px;" |[[Archivo:PP icono 2019.svg|30px|link=Partido Popular]]
+! style="width:35px;" |[[Archivo:Ciudadanos icono 2017.svg|28x28px|link=Ciudadanos (España)]]
+! style="width:35px;" |[[Archivo:UPsimbol.svg|30x30px|link=Unidas Podemos]]
+! style="width:35px;" |[[Archivo:VOX logo.svg|35px|link=Vox (partido político)]]
+! style="width:35px;" |[[Archivo:Esquerra Republicana de Catalunya-Sobiranistes icono.svg|30px|link=Esquerra Republicana de Catalunya-Sobiranistes]]
+! style="width:35px;" |[[Archivo:Isotipo En Comú Podem 2019.svg|30x30px|link=En Comú Podem]]
+! style="width:35px;" |[[Archivo:Junts per Catalunya.svg|32px|link=Junts per Catalunya (coalición)]]
+! style="width:35px;" |[[Archivo:Logo EAJ-PNV (2012).png|alt=|29x29px]]
+! style="width:35px;" |[[Archivo:EHBildu.svg|alt=|29x29px]]
+! style="width:35px;" |[[Archivo:En Común squared logo.png|alt=|29x29px]]
+! style="width:35px;" |[[Archivo:Coalición Canaria.svg|30px|link=Coalición Canaria]]
+! style="width:35px;" |[[Archivo:Logo Navarra Suma.png|alt=|31x31px]]
+! style="width:35px;" |[[Archivo:Compromís (isotip).svg|28x28px|link=Compromís]]
+! style="width:35px;" |[[Archivo:PRC LOGO.png|28x28px]]
+! style="width:39px;" | Total
+|- align="center"
+|'''[[Circunscripción electoral de Álava|Álava]]'''
+| [[País Vasco|PVA]]
+| 1
+| 0
+| 0
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Albacete|Albacete]]'''
+| [[Castilla-La Mancha|CLM]]
+| 2
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Alicante|Alicante]]'''
+| [[Comunidad Valenciana|CVA]]
+| 4
+| 3
+| 2
+| 2
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 12
+|- align="center"
+|'''[[Circunscripción electoral de Almería|Almería]]'''
+| [[Andalucía|AND]]
+| 2
+| 2
+| 1
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|- align="center"
+|'''[[Circunscripción electoral de Asturias|Asturias]]'''
+| [[Asturias|AST]]
+| 3
+| 1
+| 1
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 7
+|- align="center"
+|'''[[Circunscripción electoral de Ávila|Ávila]]'''
+| [[Castilla y León|CYL]]
+| 1
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Badajoz|Badajoz]]'''
+| [[Extremadura|EXT]]
+| 3
+| 1
+| 1
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|- align="center"
+|'''[[Circunscripción electoral de las Islas Baleares|Baleares, Islas]]'''
+| [[Islas Baleares|IBA]]
+| 3
+| 1
+| 1
+| 2
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 8
+|- align="center"
+|'''[[Circunscripción electoral de Barcelona|Barcelona]]'''
+| [[Cataluña|CAT]]
+| 9
+| 1
+| 4
+| bgcolor="#bcbcbc" |
+| 1
+| 8
+| 6
+| 3
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 32
+|- align="center"
+|'''[[Circunscripción electoral de Burgos|Burgos]]'''
+| [[Castilla y León|CYL]]
+| 2
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Cáceres|Cáceres]]'''
+| [[Extremadura|EXT]]
+| 2
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Cádiz|Cádiz]]'''
+| [[Andalucía|AND]]
+| 3
+| 1
+| 2
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 9
+|- align="center"
+|'''[[Circunscripción electoral de Cantabria|Cantabria]]'''
+| [[Cantabria|CAN]]
+| 2
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| 5
+|- align="center"
+|'''[[Circunscripción electoral de Castellón|Castellón]]'''
+| [[Comunidad Valenciana|CVA]]
+| 2
+| 1
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 5
+|- align="center"
+|'''[[Circunscripción electoral de Ceuta|Ceuta]]'''
+| [[Ceuta|CEU]]
+| 1
+| 0
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+|'''[[Circunscripción electoral de Ciudad Real|Ciudad Real]]'''
+| [[Castilla-La Mancha|CLM]]
+| 2
+| 1
+| 1
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|- align="center"
+|'''[[Circunscripción electoral de Córdoba|Córdoba]]'''
+| [[Andalucía|AND]]
+| 2
+| 1
+| 1
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|- align="center"
+|'''[[Circunscripción electoral de La Coruña|Coruña, La]]'''
+| [[Galicia|GAL]]
+| 3
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 8
+|- align="center"
+|'''[[Circunscripción electoral de Cuenca|Cuenca]]'''
+| [[Castilla-La Mancha|CLM]]
+| 2
+| 1
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Gerona|Gerona]]'''
+| [[Cataluña|CAT]]
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| 3
+| 0
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|- align="center"
+|'''[[Circunscripción electoral de Granada|Granada]]'''
+| [[Andalucía|AND]]
+| 3
+| 1
+| 1
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 7
+|- align="center"
+|'''[[Circunscripción electoral de Guadalajara|Guadalajara]]'''
+| [[Castilla-La Mancha|CLM]]
+| 1
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]'''
+| [[País Vasco|PVA]]
+| 1
+| 0
+| 0
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|- align="center"
+|'''[[Circunscripción electoral de Huelva|Huelva]]'''
+| [[Andalucía|AND]]
+| 2
+| 1
+| 1
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|- align="center"
+|'''[[Circunscripción electoral de Huesca|Huesca]]'''
+| [[Aragón|ARA]]
+| 1
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Jaén|Jaén]]'''
+| [[Andalucía|AND]]
+| 3
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|- align="center"
+|'''[[Circunscripción electoral de León|León]]'''
+| [[Castilla y León|CYL]]
+| 2
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Lérida|Lérida]]'''
+| [[Cataluña|CAT]]
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| 2
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Lugo|Lugo]]'''
+| [[Galicia|GAL]]
+| 2
+| 2
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Madrid|Madrid]]'''
+| [[Comunidad de Madrid|MAD]]
+| 11
+| 7
+| 8
+| 6
+| 5
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 37
+|- align="center"
+|'''[[Circunscripción electoral de Málaga|Málaga]]'''
+| [[Andalucía|AND]]
+| 4
+| 2
+| 2
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 11
+|- align="center"
+|'''[[Circunscripción electoral de Melilla|Melilla]]'''
+| [[Melilla|MEL]]
+| 0
+| 1
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+|'''[[Circunscripción electoral de Murcia|Murcia]]'''
+| [[Región de Murcia|MUR]]
+| 3
+| 2
+| 2
+| 1
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 10
+|- align="center"
+|'''[[Circunscripción electoral de Navarra|Navarra]]'''
+| [[Navarra|NAV]]
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|- align="center"
+|'''[[Circunscripción electoral de Orense|Orense]]'''
+| [[Galicia|GAL]]
+| 2
+| 2
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Palencia|Palencia]]'''
+| [[Castilla y León|CYL]]
+| 1
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Las Palmas|Palmas, Las]]'''
+| [[Canarias|ICA]]
+| 3
+| 2
+| 1
+| 2
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 8
+|- align="center"
+|'''[[Circunscripción electoral de Pontevedra|Pontevedra]]'''
+| [[Galicia|GAL]]
+| 3
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 7
+|- align="center"
+|'''[[Circunscripción electoral de La Rioja|Rioja, La]]'''
+| [[La Rioja (España)|RIO]]
+| 2
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Salamanca|Salamanca]]'''
+| [[Castilla y León|CYL]]
+| 1
+| 2
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Santa Cruz de Tenerife|Santa Cruz de Tenerife]]'''
+| [[Canarias|ICA]]
+| 2
+| 1
+| 1
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 7
+|- align="center"
+|'''[[Circunscripción electoral de Segovia|Segovia]]'''
+| [[Castilla y León|CYL]]
+| 1
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Sevilla|Sevilla]]'''
+| [[Andalucía|AND]]
+| 5
+| 2
+| 2
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 12
+|- align="center"
+|'''[[Circunscripción electoral de Soria|Soria]]'''
+| [[Castilla y León|CYL]]
+| 1
+| 1
+| 0
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+|- align="center"
+|'''[[Circunscripción electoral de Tarragona|Tarragona]]'''
+| [[Cataluña|CAT]]
+| 1
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| 0
+| 2
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|- align="center"
+|'''[[Circunscripción electoral de Teruel|Teruel]]'''
+| [[Aragón|ARA]]
+| 1
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Toledo|Toledo]]'''
+| [[Castilla-La Mancha|CLM]]
+| 2
+| 2
+| 1
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 6
+|- align="center"
+|'''[[Circunscripción electoral de Valencia|Valencia]]'''
+| [[Comunidad Valenciana|CVA]]
+| 4
+| 3
+| 3
+| 2
+| 2
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| 15
+|- align="center"
+|'''[[Circunscripción electoral de Valladolid|Valladolid]]'''
+| [[Castilla y León|CYL]]
+| 2
+| 1
+| 1
+| 0
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 5
+|- align="center"
+|'''[[Circunscripción electoral de Vizcaya|Vizcaya]]'''
+| [[País Vasco|PVA]]
+| 2
+| 0
+| 0
+| 2
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 8
+|- align="center"
+|'''[[Circunscripción electoral de Zamora|Zamora]]'''
+| [[Castilla y León|CYL]]
+| 1
+| 1
+| 1
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Zaragoza|Zaragoza]]'''
+| [[Aragón|ARA]]
+| 3
+| 1
+| 1
+| 1
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 7
+|- align="center" class="sortbottom"
+| bgcolor="#f5f5f5" |'''TOTAL'''
+| —
+| bgcolor="#f5f5f5" |'''123'''
+| bgcolor="#f5f5f5" |'''66'''
+| bgcolor="#f5f5f5" |'''57'''
+| bgcolor="#f5f5f5" |'''33'''
+| bgcolor="#f5f5f5" |'''24'''
+| bgcolor="#f5f5f5" |'''15'''
+| bgcolor="#f5f5f5" |'''7'''
+| bgcolor="#f5f5f5" |'''7'''
+| bgcolor="#f5f5f5" |'''6'''
+| bgcolor="#f5f5f5" |'''4'''
+|'''2'''
+| bgcolor="#f5f5f5" |'''2'''
+| bgcolor="#f5f5f5" |'''2'''
+| bgcolor="#f5f5f5" |'''1'''
+| bgcolor="#f5f5f5" |'''1'''
+| bgcolor="#f5f5f5" |'''350'''
+|}
+</center>
+
+=== Senado ===
+
+<center>
+{|class="wikitable" style="text-align:left; font-size:100%;"
+|+[[Archivo:Elecciones al Senado de España (abril 2019).svg|200x200px]]<br>Resultado de escaños electos del Senado
+|-
+|- align="center" bgcolor="#e9e9e9"
+! align="left" colspan="2" width="350" | Lista electoral
+! Integrantes
+! align="left" width="100" | {{Renglóndoble|Senadores|(escaños)}}
+! align="left" width="100" | {{Renglóndoble|Diferencia|(± escaños)}}
+|-
+| bgcolor="#ff0000" |
+| align="left"  | {{Renglóndoble|[[Partido Socialista Obrero Español]]|PSOE}}
+|[[Archivo:Logotipo_del_PSOE.svg|20x20px]] [[Partido Socialista Obrero Español|PSOE]]<br>[[Archivo:Logotip_del_PSC.svg|20x20px]] [[Partido de los Socialistas de Cataluña|PSC]]
+| align="center"  |'''123'''
+| align="center"  |{{Creciente|2}} 80
+|-
+| bgcolor="#1E90FF" |
+| align="left"  | {{Renglóndoble|[[Partido Popular]]|PP}}
+|[[Archivo:PP_icono_2019.svg|20x20px]] [[Partido Popular|PP]]<br>[[Archivo:Logo_Foro_Asturias.jpg|20x20px]] [[Foro Asturias|FORO]]
+| align="center"  |'''54'''
+| align="center"  |{{Decreciente|-4}} 76
+|-
+| bgcolor="#FFB232" |
+| align="left"  | {{Renglóndoble|[[Esquerra Republicana de Catalunya-Sobiranistes]]|ERC-Sobiranistes}}
+|[[Archivo:ERC icono 2017.svg|alt=|20x20px]] [[Esquerra Republicana de Catalunya|ERC]]<br>[[Archivo:Sobiranistes.svg|25x25px]] [[Sobiranistes]]
+| align="center"  |'''11'''
+| align="center"  |{{Creciente|2}} 1
+|-
+| bgcolor="#008000" |
+| align="left"  | {{Renglóndoble|[[Partido Nacionalista Vasco|Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco]]|EAJ-PNV}}
+| [[Archivo:Logo EAJ-PNV (2012).png|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+| align="center"  |'''9'''
+| align="center"  |{{Creciente|2}} 4
+|-
+| bgcolor="#EB6109" |
+| align="left"  | {{Renglóndoble|[[Ciudadanos (España)|Ciudadanos-Partido de la Ciudadanía]]|Cs}}
+|[[Archivo:Ciudadanos_icono_2017.svg|23x23px]] [[Ciudadanos (España)|Cs]]
+| align="center"  |'''4'''
+| align="center"  |{{Creciente|2}} 4
+|-
+| bgcolor="#2A52BE" |
+| align="left"  | {{Renglóndoble|[[Navarra Suma]]|NA+}}
+|[[Archivo:Logo_UPN_2017.svg|31x31px]] [[Unión del Pueblo Navarro|UPN]]<br>[[Archivo:Ciudadanos_icono_2017.svg|23x23px]] [[Ciudadanos (España)|Cs]]<br>[[Archivo:PP_icono_2019.svg|20x20px]] [[Partido Popular|PP]]
+| align="center"  |'''3'''
+| align="center"  |{{Creciente|2}} 3
+|-
+| bgcolor="#ED5975" |
+| align="left"  | {{Renglóndoble|[[Junts per Catalunya (coalición)|Junts per Catalunya]]<ref name="jxcatjunts">{{cita web |url= https://app.juntaelectoralcentral.es/svtjec/descargarFichero?tipo=tipoCoalicion&codigoCoalicion=2762|fechaacceso= 30 de octubre de 2020 |título= Constitución ante la Junta Electoral Central de la Coalición "JxCAT-JUNTS" para las Elecciones Generales de Marzo de 2019 |fecha=18 de marzo de 2019|idioma= Español}} </ref><ref name="candidaturas">{{cita web |url= http://www.juntaelectoralcentral.es/cs/jec/documentos/GENERALES_2019_Candidaturas%20proclamadas.pdf|fechaacceso= 30 de octubre de 2020 |título= Candidaturas proclamadas para las elecciones al Congreso de los Diputados y al Senado de Abril de 2019 |fecha=1 de abril de 2019|idioma= Español}} </ref>|JxCat}}
+|[[Archivo:Logo partit Junts per Catalunya.png|24x24px]] [[Junts per Catalunya (partido político)|JxCat]]<br>[[Archivo:PDeCAT_2018.png|21x21px]] [[Partido Demócrata Europeo Catalán|PDeCAT]]<br>[[Archivo:Logo CDC 2015.png|alt=|24x24px]] [[Convergencia Democrática de Cataluña|CDC]]
+| align="center"  |'''2'''
+| align="center"  |{{Creciente|2}} 2
+|-
+| bgcolor="#df0101" |
+| align="left"  | {{Renglóndoble|[[Agrupación Socialista Gomera]]|ASG}}
+|[[Archivo:Agrupación_Socialista_Gomera_(logo).svg|alt=|23x23px]] [[Agrupación Socialista Gomera|ASG]]
+| align="center"  |'''1'''
+| align="center"  |[[Archivo:Equal blue arrow.png|16x16px]]
+|-
+| bgcolor="#b0d136" |
+| align="left"  | {{Renglóndoble|[[Euskal Herria Bildu]]|EH Bildu}}
+|[[Archivo:EHBildu.svg|alt=|30x30px]] [[Euskal Herria Bildu|EH Bildu]]
+| align="center"  |'''1'''
+| align="center"  |{{Creciente|2}} 1
+|-
+| bgcolor="#612D62" |
+|{{Renglóndoble|[[Unidas Podemos]]|UP}}
+|{{Lista desplegable|[[Archivo:Wordmark Podemos.svg|36px]] [[Podemos]]|[[Archivo:Logo Izquierda Unida, versión bocadillo.svg|20x21px]] [[Izquierda Unida (España)|IU]]|[[Archivo:Equo logo.svg|32px]] [[EQUO]]|[[Archivo:Cambio-Aldaketa.svg|28px]] [[Cambio-Aldaketa]]|[[Archivo:MÉS per Mallorca.png|28px]] [[Veus Progressistes]]|[[Archivo:AltoAragonEnComunLogo.png|30px]] [[Algo Aragón en Común|AAeC]]}}
+| align="center"  |'''0'''
+| align="center"  |{{Decreciente|8}} 8
+|-
+| bgcolor="#D42B16" |
+|{{Renglóndoble|{{nowrap|[[En Comú Podem|En Comú Podem-Guanyem el Canvi]]}}|ECP}}
+|{{Lista desplegable|[[Archivo:Logo Guanyem Barcelona.png|23px]] [[Barcelona en Comú|BeC]]|[[Archivo:Logo Podem.svg|36px]] [[Podemos|Podem]]|[[Archivo:Logo ICV.svg|34px]] [[Iniciativa per Catalunya Verds|ICV]]|[[Archivo:Logotip d'EUiA.svg|30px]] [[Esquerra Unida i Alternativa|EUiA]]|[[Archivo:Catalunya en Comú (cropped).svg|21px]] [[Catalunya en Comú|CatComú]]}}
+| align="center"  |'''0'''
+| align="center"  |{{Decreciente|4}} 4
+|-
+| bgcolor="#E65F00" |
+|{{Renglóndoble|[[Compromís]]|Compromís}}
+|[[Archivo:Compromís_(isotip).svg|21x21px]] [[Compromís]]
+| align="center"  |'''0'''
+| align="center"  |{{Decreciente|1}} 1
+|}</center>
+
+==== Resultados por circunscripción ====
+[[Archivo:Cartogram of the Spanish Senate election, 2019.svg|centro|430x430px]]
+<br />
+<center>
+{| class="wikitable sortable" style="font-size: 75%;"
+|-
+! style="width:139px;" | Circunscripción
+! style="width:35px;" | {{abbr|C. A.|Ciudad o comunidad autónoma}}
+! style="width:35px;" |[[Archivo:Logotipo electoral del PSOE.png|30px|link=Partido Socialista Obrero Español]]
+! style="width:35px;" |[[Archivo:PP icono 2019.svg|30px|link=Partido Popular]]
+! style="width:35px;" |[[Archivo:Esquerra Republicana de Catalunya-Sobiranistes icono.svg|30px|link=Esquerra Republicana de Catalunya-Sobiranistes]]
+! style="width:35px;" |[[Archivo:Logo EAJ-PNV (2012).png|31x31px]]
+! style="width:35px;" |[[Archivo:Ciudadanos icono 2017.svg|28x28px|link=Ciudadanos (España)]]
+! style="width:35px;" |[[Archivo:Logo Navarra Suma.png|alt=|31x31px]]
+! style="width:35px;" |[[Archivo:Junts per Catalunya.svg|32px|link=Junts per Catalunya (coalición)]]
+! style="width:35px;" | [[Archivo:Agrupación Socialista Gomera (logo).svg|30x30px|link=Agrupación Socialista Gomera]]
+! style="width:35px;" |[[Archivo:EHBildu.svg|alt=|29x29px]]
+![[Archivo:UPsimbol.svg|30x30px|link=Unidas Podemos]]
+![[Archivo:Isotipo En Comú Podem 2019.svg|30x30px|link=En Comú Podem]]
+![[Archivo:Compromís (isotip).svg|28x28px|link=Compromís]]
+! style="width:39px;" | Total
+|- align="center"
+|'''[[Circunscripción electoral de Álava|Álava]]'''
+| [[País Vasco|PVA]]
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Albacete|Albacete]]'''
+| [[Castilla-La Mancha|CLM]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Alicante|Alicante]]'''
+| [[Comunidad Valenciana|CVA]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+|0
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Almería|Almería]]'''
+| [[Andalucía|AND]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Asturias|Asturias]]'''
+| [[Asturias|AST]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Ávila|Ávila]]'''
+| [[Castilla y León|CYL]]
+| 1
+| 3
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Badajoz|Badajoz]]'''
+| [[Extremadura|EXT]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Barcelona|Barcelona]]'''
+| [[Cataluña|CAT]]
+| 2
+| 0
+| 2
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Burgos|Burgos]]'''
+| [[Castilla y León|CYL]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Cáceres|Cáceres]]'''
+| [[Extremadura|EXT]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Cádiz|Cádiz]]'''
+| [[Andalucía|AND]]
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Cantabria|Cantabria]]'''
+| [[Cantabria|CAN]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Castellón|Castellón]]'''
+| [[Comunidad Valenciana|CVA]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+|0
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Ceuta|Ceuta]]'''
+| [[Ceuta|CEU]]
+| 2
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+|- align="center"
+|'''[[Circunscripción electoral de Ciudad Real|Ciudad Real]]'''
+| [[Castilla-La Mancha|CLM]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Córdoba|Córdoba]]'''
+| [[Andalucía|AND]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de La Coruña|Coruña, La]]'''
+| [[Galicia|GAL]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Cuenca|Cuenca]]'''
+| [[Castilla-La Mancha|CLM]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de El Hierro|El Hierro]]'''
+| [[Canarias|ICA]]
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+|'''[[Circunscripción electoral de Fuerteventura|Fuerteventura]]'''
+| [[Canarias|ICA]]
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+|'''[[Circunscripción electoral de Gerona|Gerona]]'''
+| [[Cataluña|CAT]]
+| 0
+| 0
+| 3
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Gran Canaria|Gran Canaria]]'''
+| [[Canarias|ICA]]
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Granada|Granada]]'''
+| [[Andalucía|AND]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Guadalajara|Guadalajara]]'''
+| [[Castilla-La Mancha|CLM]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]'''
+| [[País Vasco|PVA]]
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Huelva|Huelva]]'''
+| [[Andalucía|AND]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Huesca|Huesca]]'''
+| [[Aragón|ARA]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Ibiza-Formentera|Ibiza-Formentera]]'''
+| [[Islas Baleares|IBA]]
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+|'''[[Circunscripción electoral de Jaén|Jaén]]'''
+| [[Andalucía|AND]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de La Gomera|La Gomera]]'''
+| [[Canarias|ICA]]
+| 0
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+|'''[[Circunscripción electoral de La Palma|La Palma]]'''
+| [[Canarias|ICA]]
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+|'''[[Circunscripción electoral de La Rioja|La Rioja]]'''
+| [[La Rioja (España)|RIO]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Lanzarote|Lanzarote]]'''
+| [[Canarias|ICA]]
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+|'''[[Circunscripción electoral de León|León]]'''
+| [[Castilla y León|CYL]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Lérida|Lérida]]'''
+| [[Cataluña|CAT]]
+| 0
+| 0
+| 3
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Lugo|Lugo]]'''
+| [[Galicia|GAL]]
+| 1
+| 3
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Madrid|Madrid]]'''
+| [[Comunidad de Madrid|MAD]]
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Málaga|Málaga]]'''
+| [[Andalucía|AND]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Mallorca|Mallorca]]'''
+| [[Islas Baleares|IBA]]
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Melilla|Melilla]]'''
+| [[Melilla|MEL]]
+| 0
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 2
+|- align="center"
+|'''[[Circunscripción electoral de Menorca|Menorca]]'''
+| [[Islas Baleares|IBA]]
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+|- align="center"
+|'''[[Circunscripción electoral de Murcia|Murcia]]'''
+| [[Región de Murcia|MUR]]
+| 2
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Navarra|Navarra]]'''
+| [[Navarra|NAV]]
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Orense|Orense]]'''
+| [[Galicia|GAL]]
+| 1
+| 3
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Palencia|Palencia]]'''
+| [[Castilla y León|CYL]]
+| 2
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Pontevedra|Pontevedra]]'''
+| [[Galicia|GAL]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Salamanca|Salamanca]]'''
+| [[Castilla y León|CYL]]
+| 1
+| 3
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Segovia|Segovia]]'''<ref>El Norte de Castilla. [https://www.elnortedecastilla.es/elecciones/generales/socialistas-arrebatan-extremis-20190501195607-nt.html Los socialistas arrebatan ''in extremis'' dos senadores al PP en Zamora y Segovia.] Acceso: 7 de mayo de 2019.</ref>
+| [[Castilla y León|CYL]]
+| 2
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Sevilla|Sevilla]]'''
+| [[Andalucía|AND]]
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Soria|Soria]]'''
+| [[Castilla y León|CYL]]
+| 2
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Tarragona|Tarragona]]'''
+| [[Cataluña|CAT]]
+| 1
+| 0
+| 3
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Tenerife|Tenerife]]'''
+| [[Canarias|ICA]]
+| 2
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 3
+|- align="center"
+|'''[[Circunscripción electoral de Teruel|Teruel]]'''
+| [[Aragón|ARA]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Toledo|Toledo]]'''
+| [[Castilla-La Mancha|CLM]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Valencia|Valencia]]'''
+| [[Comunidad Valenciana|CVA]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+|0
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Valladolid|Valladolid]]'''
+| [[Castilla y León|CYL]]
+| 3
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Vizcaya|Vizcaya]]'''
+| [[País Vasco|PVA]]
+| 1
+| 0
+| bgcolor="#bcbcbc" |
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Zamora|Zamora]]'''
+| [[Castilla y León|CYL]]
+| 2
+| 2
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center"
+|'''[[Circunscripción electoral de Zaragoza|Zaragoza]]'''
+| [[Aragón|ARA]]
+| 3
+| 0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 1
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+|0
+| bgcolor="#bcbcbc" |
+| bgcolor="#bcbcbc" |
+| 4
+|- align="center" class="sortbottom"
+| bgcolor="#f5f5f5" |'''TOTAL'''
+| —
+| bgcolor="#f5f5f5" |'''122'''
+| bgcolor="#f5f5f5" |'''55'''
+| bgcolor="#f5f5f5" |'''11'''
+| bgcolor="#f5f5f5" |'''9'''
+| bgcolor="#f5f5f5" |'''4'''
+| bgcolor="#f5f5f5" |'''3'''
+| bgcolor="#f5f5f5" |'''2'''
+| bgcolor="#f5f5f5" |'''1'''
+| bgcolor="#f5f5f5" |'''1'''
+|'''0'''
+|'''0'''
+|'''0'''
+| bgcolor="#f5f5f5" |'''208'''
+|}</center>
+
+==== Cargos electos por circunscripciones ====
+
+===== Diputados =====
+{{AP|Anexo:Diputados de la XIII legislatura de España}}
+{{AP|Categoría:Elecciones generales de España de abril de 2019}}
+
+===== Senadores =====
+{{AP|Anexo:Senadores de la XIII legislatura de España}}<br />
+
+===== Por regiones =====
+* [[Elecciones al Senado de 2019 (Valencia)]]
+
+=== Según eje ideológico ===
+{{Referencias|t=20221201113228}}
+A pesar de la amplia victoria del PSOE en votos y escaños en estas elecciones, obteniendo una diferencia de más de tres millones de votos y 12 puntos porcentuales con respecto al segundo partido (PP), España prácticamente estuvo dividida al 50 % entre el voto a partidos de ámbito estatal de izquierda y de derecha. Sin embargo, teniendo en cuenta los votos, escaños y porcentajes del cómputo total del Congreso de los Diputados, la diferencia en votos entre los bloques se separa casi 9 veces, a favor de la izquierda, y el número de escaños de diferencia aumenta en un 11 %, también a favor del bloque de izquierda:
+<center>
+{| class="wikitable" style="text-align:center;"
+|+Análisis por bloques ideológicos de los partidos políticos
+! colspan="2" |Bloque
+!Votos
+!Porcentaje
+!Escaños
+|-
+! rowspan="2" align="center" |Izquierda
+|Nacional
+| align="center" |'''{{Nts|11264287}}'''
+| align="center" |'''42,99'''&nbsp;'''%'''
+| align="left" |{{Ficha de partido político/escaños|165|350|hex=#e52b2b}}
+|-
+|Total
+|'''{{Nts|12718147}}'''
+|'''47,87'''&nbsp;'''%'''
+|{{Ficha de partido político/escaños|185|350|hex=#e52b2b}}
+|-
+| colspan="5" |
+|-
+! rowspan="2" |Derecha
+|Nacional
+|{{Nts|11217410}}
+|42,81&nbsp;%
+|{{Ficha de partido político/escaños|147|350|hex=#2BA4E5}}
+|-
+|Total
+| align="center" |{{Nts|12359364}}
+| align="center" |47,17&nbsp;%
+| align="left" |{{Ficha de partido político/escaños|165|350|hex=#2BA4E5}}
+|-
+! colspan="2" |Diferencia
+| align="center" bgcolor="#FCA3A2" |  '''+{{Nts|46877}}<br>+{{Nts|411049}}'''
+| align="center" bgcolor="#FCA3A2" |  '''+0,18'''&nbsp;'''%<br>+0,9'''&nbsp;'''%'''
+| align="center" bgcolor="#FCA3A2" |  '''+18<br>+20'''
+|-
+| colspan="5" align="left"|''<small>Izquierda estatal: PSOE, Unidas Podemos, En Comú Podem, En Común.</small>''<br><small>''Izquierda total: Estatal, ERC-S, EH Bildu y Compromís.''</small><br><small>''Derecha estatal: PP, Cs, Vox. //''</small> <small>''Derecha total: Estatal, JxCAT-JUNTS, PNV, CC-PNC, NA+.''</small>
+|}
+</center>
+
+<center>
+{| class="wikitable"
+|+Bloques ideológicos sobre la independencia en Cataluña
+!Bloque
+!Votos
+!Porcentaje<br>(sobre ambos bloques)
+!Porcentaje<br>(sobre total partidos)
+!Escaños
+|-
+! align="center" |'''No independentista'''<br>{{Bandera|Cataluña}}
+| align="center" |'''{{Nts|2406981}}'''
+| align="center" |'''59,55'''&nbsp;'''%'''
+| align="center" |'''58,05'''&nbsp;'''%'''
+| align="left" |{{Ficha de partido político/escaños|26|48|hex=green}}
+|-
+! align="center" |'''Independentista'''<br>[[Archivo:Estelada blava.svg|20x20px]]
+| align="center" |{{Nts|1634986}}
+| align="center" |40,45&nbsp;%
+| align="center" |39,43&nbsp;%
+| align="left" |{{Ficha de partido político/escaños|22|48|hex=yellow}}
+|-
+! align="center" |Diferencia
+| align="center" bgcolor="lightgreen"|'''+{{Nts|771995}}'''
+| align="center" bgcolor="lightgreen"|'''+19,10'''
+| align="center" bgcolor="lightgreen"|'''+11,44'''
+| align="center" bgcolor="lightgreen"|'''+4'''
+|-
+| colspan="5" |''<small>No independentista: PSC, En Comú Podem, Cs, PP, Vox. </small>''<br><small>''Independentista: ERC, JxCAT-JUNTS, Front Republicà.''</small>
+|}
+</center>
+
+== Investidura del Presidente del Gobierno ==
+El 5 de junio de 2019, tras la renovación del [[Congreso de los Diputados]], el rey [[Felipe VI de España|Felipe VI]] inició una ronda de consultas con los representantes designados por los partidos políticos con presencia parlamentaria, en cumplimiento de lo dispuesto en el artículo 99.1 de la [[Constitución española de 1978|Constitución]]. Al término de la misma, la presidenta del Congreso de los Diputados, Meritxell Batet, anunció que el rey había propuesto como candidato a [[Presidente del Gobierno de España|presidente del Gobierno]] a Pedro Sánchez, líder del partido más votado.<sup>[[XIII legislatura de España#cite%20note-24|22]]</sup> El debate de investidura comenzó el 22 de julio de 2019.<sup>[[XIII legislatura de España#cite%20note-25|23]]</sup>
+{| class="wikitable" style="text-align:center; font-size:100%;"
+|+
+| colspan="19" align="left"|'''Notas''': <small>Los cuatro diputados ausentes fueron los diputados suspendidos por sus procesos judiciales: [[Oriol Junqueras]] (ERC), [[Josep Rull]] (JxCAT), [[Jordi Sànchez Picanyol|Jordi Sànchez]] (JxCAT) y [[Jordi Turull]] (JxCAT).<ref name="elpais20190723">{{Cita noticia|título=Pedro Sánchez pierde la primera votación de su investidura|url=https://elpais.com/politica/2019/07/23/actualidad/1563876585_791315.html|periódico=El País|fecha=23 de julio de 2019|fechaacceso=23 de julio de 2019|issn=1134-6582|idioma=es|nombre=Anabel|apellidos=Díez}}</ref></small>
+|}
+Después de que Pedro Sánchez no lograse vencer en el debate de investidura,<ref name="elpais20190725">{{Cita noticia|título=Pedro Sánchez pierde la investidura {{!}} últimas noticias, en directo|url=https://elpais.com/politica/2019/07/25/actualidad/1564035519_677311.html|periódico=El País|fecha=25 de julio de 2019|fechaacceso=25 de julio de 2019|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref> el viernes 26 de julio Felipe VI decidió no abrir una nueva ronda de consultas hasta que los partidos alcanzasen un acuerdo suficiente para formar Gobierno. Sin embargo, el monarca dio de plazo hasta el 3 de septiembre para que los grupos políticos alcanzaran un acuerdo, situación que no ocurrió; por lo tanto, celebró una nueva ronda de consultas entre el lunes 16 y el martes 17 de septiembre para cumplir con el precepto constitucional que le obliga a constatar por sí mismo si existe o no una mayoría parlamentaria suficiente a favor de algún candidato. Al certificar que ningún candidato tenía los apoyos necesarios, el jefe del Estado le comunicó al Congreso de los Diputados, por medio de su presidenta, su decisión. A las 0:00 horas del martes 24 de septiembre, ningún candidato había obtenido la confianza del Parlamento, por lo que Felipe VI, con el visto bueno de la presidenta del [[Congreso de los Diputados]] [[Meritxell Batet]], disolvió las Cortes Generales y convocó [[Elecciones generales de España de noviembre de 2019|elecciones generales para el día 10 de noviembre]].<ref>{{Cita web|url=https://larepublica.pe/mundo/2019/09/24/espana-rey-felipe-vi-disuelve-el-parlamento-y-llama-a-elecciones-generales-mertixell-batet-pedro-sanchez/|título=Rey Felipe disuelve Parlamento de España y convoca a nuevas elecciones generales [VIDEO]|fechaacceso=25 de septiembre de 2019|apellido=LR|nombre=Redacción|fecha=24 de septiembre de 2019|sitioweb=larepublica.pe|idioma=es}}</ref>
+
+{| class="wikitable" style="text-align:center; font-size:100%;"
+|+
+{{Ord|1.|er}} acto de investidura de la XIII legislatura
+! style="width:125px;"| Candidato
+! style="width:125px;"| Fecha
+!Voto
+![[Archivo:Logotipo electoral del PSOE.png|30px|link=Partido Socialista Obrero Español]]
+![[Archivo:PP icono 2019.svg|30px|link=Partido Popular]]
+![[Archivo:Ciudadanos Isotype 2017.png|30px|link=Ciudadanos (España)]]
+![[Archivo:Logo Unidas Podemos 2019b.png|30px|link=Unidas Podemos]]
+![[Archivo:VOX logo.svg|30px|link=Vox (partido político)]]
+![[Archivo:Esquerra Republicana de Catalunya-Sobiranistes icono.svg|30px|link=Esquerra Republicana de Catalunya-Sobiranistes]]
+![[Archivo:Isotipo En Comú Podem 2019.svg|28x28px|link=En Comú Podem]]
+![[Archivo:Junts per Catalunya.svg|30px|link=Junts per Catalunya (coalición)]]
+![[Archivo:Logo Eaj-Pnv.jpg|30px|link=Partido Nacionalista Vasco]]
+![[Archivo:EHBildu.svg|30px|link=Euskal Herria Bildu]]
+![[Archivo:En Común squared logo.svg|30px|link=En Común]]
+![[Archivo:Coalición Canaria.svg|30px|link=Coalición Canaria]]
+![[Archivo:Logo vertical UPN 2017.png|30px|link=Unión del Pueblo Navarro]]
+![[Archivo:Compromís (isotip).svg|30px|link=Compromís]]
+![[Archivo:PRC.png|30px|link=Partido Regionalista de Cantabria|]]
+! style="width:100px;"|Total
+|-
+| rowspan="9" |[[Archivo:Pedro Sánchez Pérez-Castejón 2018 (cropped).jpg|sinmarco|94x94px]]
+
+[[Pedro Sánchez]]<br>[[Archivo:Logotipo electoral del PSOE.png|30x30px|link=Partido Socialista Obrero Español]]
+| rowspan="4" |'''23 de julio de 2019'''
+
+<small>Mayoría requerida: Absoluta (176/350)</small>
+|Sí
+| style="background:#A9F5BC" | 123
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#A9F5BC" | 1
+|{{Ficha de partido político/escaños|hex=green|124|350}}
+|-
+|{{No}}
+|
+| style="background:#F6CECE" | 66
+| style="background:#F6CECE" | 57
+| style="background:#F6CECE" | 1
+| style="background:#F6CECE" | 24
+| style="background:#F6CECE" | 14
+|
+| style="background:#F6CECE" | 4
+|
+|
+|
+| style="background:#F6CECE" | 2
+| style="background:#F6CECE" | 2
+|
+|
+|{{Ficha de partido político/escaños|hex=red|170|350}}
+|-
+|{{Abreviatura|Abs.|Abstenciones}}
+|
+|
+|
+| bgcolor="#FFFF99" | 32
+|
+|
+| bgcolor="#FFFF99" | 7
+|
+| bgcolor="#FFFF99" | 6
+| bgcolor="#FFFF99" | 4
+| bgcolor="#FFFF99" | 2
+|
+|
+| bgcolor="#FFFF99" | 1
+|
+|{{Ficha de partido político/escaños|hex=yellow|52|350}}
+|-
+|{{Abreviatura|Aus.|Ausentes}}
+|
+|
+|
+|
+|
+| bgcolor="#D0D0D0" | 1
+|
+| bgcolor="#D0D0D0" | 3
+|
+|
+|
+|
+|
+|
+|
+|{{Ficha de partido político/escaños|4|350|hex=grey}}
+|-
+| colspan="12" |
+|
+|
+|
+|
+|
+|
+|-
+| rowspan="4" |'''25 de julio de 2019'''
+
+<small>Mayoría requerida: Simple</small>
+|Sí
+| style="background:#A9F5BC" | 123
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#A9F5BC" | 1
+|{{Ficha de partido político/escaños|hex=green|124|350}}
+|-
+|{{No}}
+|
+| style="background:#F6CECE" | 66
+| style="background:#F6CECE" | 57
+|
+| style="background:#F6CECE" | 24
+|
+|
+| style="background:#F6CECE" | 4
+|
+|
+|
+| style="background:#F6CECE" | 2
+| style="background:#F6CECE" | 2
+|
+|
+|{{Ficha de partido político/escaños|155|350|hex=red}}
+|-
+|{{Abreviatura|Abs.|Abstenciones}}
+|
+|
+|
+| bgcolor="#FFFF99" | 33
+|
+| bgcolor="#FFFF99" | 14
+| bgcolor="#FFFF99" | 7
+|
+| bgcolor="#FFFF99" | 6
+| bgcolor="#FFFF99" | 4
+| bgcolor="#FFFF99" | 2
+|
+|
+| bgcolor="#FFFF99" | 1
+|
+|{{Ficha de partido político/escaños|hex=yellow|67|350}}
+|-
+|{{Abreviatura|Aus.|Ausentes}}
+|
+|
+|
+|
+|
+| bgcolor="#D0D0D0" | 1
+|
+| bgcolor="#D0D0D0" | 3
+|
+|
+|
+|
+|
+|
+|
+|{{Ficha de partido político/escaños|4|350|hex=grey}}
+|}
+
+== Notas ==
+{{listaref|group="nota"}}
+
+== Referencias ==
+
+{{listaref|3}}
+
+== Bibliografía ==
+
+* {{Cita publicación |url=https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 |título=Constitución Española |fecha=27 de diciembre de 1978 |año=1978 |publicación=Boletín Oficial del Estado |issn=0212-033X |id=BOE-A-1978-31229 |número=núm. 311, de 29 de diciembre de 1978 |autor=Cortes Generales }} Texto consolidado. Última modificación: 27 de septiembre de 2011.
+
+== Enlaces externos ==
+
+* [http://www.juntaelectoralcentral.es/cs/jec/documentos/GENERALES_2019_Resultado.pdf Resultados de las elecciones generales]
+
+{{control de autoridades}}
+[[Categoría:Elecciones generales de España de abril de 2019| ]]

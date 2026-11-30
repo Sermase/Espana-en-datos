@@ -1,0 +1,3068 @@
+{{Ficha de elección
+|país                = España
+|fecha_elección      = 23 de julio de 2023
+|nombre_elección     = Elecciones generales de 2023
+|ancho               = 53
+|elección_anterior   = Elecciones generales de España de noviembre de 2019
+|fecha_anterior      = 2019 (II)
+|siguiente_elección  = Elecciones generales de España de 2026
+|siguiente_fecha     = 2026
+|lugar               = [[España]]
+|tipo                = [[Elecciones generales de España|Elecciones generales]]
+|endisputa           = [[Archivo:Coat_of_Arms_of_the_Congress_of_Spain.svg|Congreso de los Diputados|link=Congreso de los Diputados|45px]] [[Archivo:Coat of Arms of the Senate of Spain.svg|Senado|link=Senado de España|45px]]<br><small>'''[[Cortes Generales]] para la [[XV legislatura de España|XV legislatura]]'''</small>
+|endisputa2          = 350 [[Congreso de los Diputados|diputados]]<br>208 [[Senado de España|senadores]] de 266
+
+|partido1            = [[Partido Popular|PP]]
+|líder1              = [[Alberto Núñez Feijóo]]
+|color1              = {{color político|PP}}
+|imagen1             = Archivo:Logo_del_PP_(2022).svg
+|votos1              = 8160837
+|votos1_ant          = 5047040
+|diputados1          = 137
+|diputados1_ant      = 89
+|senadores1          = 120
+|senadores1_ant      = 84
+|porcentaje1         = 33.06
+
+|partido2            = [[Grupo Parlamentario Socialista|PSOE]]
+|partido1_coalición2 = [[Partido Socialista Obrero Español]] {{refn|group=nota|name="psoepsc"|El [[Partido Socialista Obrero Español]] y el [[Partido de los Socialistas de Cataluña]] no formaron una coalición oficialmente, sino que cada uno de estos partidos presentó una candidatura propia, el [[Partido de los Socialistas de Cataluña|PSC]] en las cuatro provincias de [[Cataluña]] y el [[Partido Socialista Obrero Español|PSOE]] en el resto de [[España]].<ref name="protocolopsoepsc">{{Cita web |url=https://www.psoe.es/media-content/2017/03/Acuerdo-PSOE-PSC.pdf |título=Protocolo para un fortalecimiento de las relaciones PSOE-PSC |sitioweb=https://www.psoe.es/ |autor=Partido Socialista Obrero Español |fechaacceso=24 de julio de 2025|fecha=marzo de 2017  }}</ref> A pesar de ser dos candidaturas diferentes a efectos oficiales (conforme a la [[Junta Electoral Central]] y el [[Boletín Oficial del Estado]]),<ref name="coalicionesjec">{{Cita web |url=https://www.juntaelectoralcentral.es/cs/jec/elecciones/coalicionesJEC?fechaeleccion=2023-07-23&tipoeleccion=Elecciones%20Generales |título=Relación de Coaliciones constituidas ante la Junta Electoral Central de cara a las Elecciones Generales de España de 2023|fechaacceso=12 de julio de 2025 |sitioweb=www.juntaelectoralcentral.es |autor=Junta Electoral Central}}</ref><ref name="boeresultados">{{Cita web |url=https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf |título=Resolución de 30 de agosto de 2023, de la Presidencia de la Junta Electoral Central, por la que se publica el resumen de los resultados de las elecciones al Congreso de los Diputados y al Senado de las Elecciones Generales de España de 2023|fecha=30 de agosto de 2023|fechaacceso=12 de julio de 2025 |sitioweb=www.boe.es |autor=Boletín Oficial del Estado}}</ref> el [[Ministerio del Interior (España)|Ministerio del Interior]] y medios de comunicación las consideran como una sola.<ref name="infoelectoral2023">{{Cita web |url=https://infoelectoral.interior.gob.es/es/elecciones-celebradas/resultados-electorales/ |título=Portal Infoelectoral del Ministerio del Interior |fechaacceso=12 de julio de 2025 |sitioweb=www.infoelectoral.interior.gob.es |autor=Ministerio del Interior |urlarchivo=https://web.archive.org/web/20240805154842/https://infoelectoral.interior.gob.es/es/elecciones-celebradas/resultados-electorales/ |fechaarchivo=5 de agosto de 2024 |deadurl=yes}}</ref> Además, ambos partidos se encuentran, en el [[Congreso de los Diputados|Congreso]] y en el [[Senado de España|Senado]], circunscritos en un único [[Grupo parlamentario (España)|grupo parlamentario]] denominado ''[[Grupo Parlamentario Socialista]]''.<ref name="gruposcongreso">{{Cita web |url=https://www.congreso.es/es/grupos/composicion-en-la-legislatura |título=Listado de Grupos Parlamentarios en el Congreso de los Diputados|fechaacceso=12 de julio de 2025 |autor=Congreso de los Diputados}}</ref><ref name="grupossenado">{{Cita web |url=https://www.senado.es/web/composicionorganizacion/gruposparlamentarios/composiciongruposparlamentarios/index.html |título=Listado de Grupos Parlamentarios en el Senado| fechaacceso=12 de julio de 2025 |autor=Senado de España}}</ref>}}
+|partido2_coalición2 = [[Partido de los Socialistas de Cataluña]]
+|líder2              = [[Pedro Sánchez]]
+|imagen2             = Archivo:Logotipo electoral del PSOE.png
+|color2              = {{color político|PSOE}}
+|votos2              = 7821718
+|votos2_ant          = 6792199
+|diputados2          = 121
+|diputados2_ant      = 120
+|senadores2          = 72
+|senadores2_ant      = 93
+|porcentaje2         = 31.68
+
+|partido3            = [[Vox (partido político)|Vox]]
+|líder3              = [[Santiago Abascal]]
+|imagen3             = Archivo:VOX_logo.svg
+|color3              = {{color político|Vox}}
+|votos3              = 3057000
+|votos3_ant          = 3656979
+|diputados3          = 33
+|diputados3_ant      = 52
+|senadores3          = 0
+|senadores3_ant      = 2
+|porcentaje3         = 12.38
+
+|partido4=[[Sumar (coalición)|Sumar]]
+|partido1_coalición4 = [[Movimiento Sumar]]<ref name="constitucioncoalicion">{{Cita web |url=https://app.juntaelectoralcentral.es/svtjec/descargarFichero?tipo=tipoCoalicion&codigoCoalicion=69075 |título=Constitución de la coalición "Sumar" de cara a las elecciones generales de 2023 |fechaacceso=9 de julio de 2025 |sitioweb=www.juntaelectoralcentral.es |autor=Junta Electoral Central}}</ref>
+|partido2_coalición4 = [[Podemos]]
+|partido3_coalición4 = [[Izquierda Unida (España)|Izquierda Unida]]
+|partido4_coalición4 = [[Más País]]
+|partido5_coalición4 = [[Verdes Equo]]
+|partido6_coalición4 = [[Alianza Verde (España)|Alianza Verde]]
+|partido7_coalición4 = [[Más Madrid]]<br>[[Batzarre]]<br>[[Chunta Aragonesista]]<br>[[Coalició Compromís]]<br>[[Més-Compromís]]<br>[[Iniciativa del Poble Valencià]]<br>[[Verds Equo del País Valencià]]<br>[[En Comú Podem]]<br>[[Catalunya en Comú]]<br>[[Iniciativa del Pueblo Andaluz]]<br>[[Izquierda Asturiana]]<br>[[Més per Mallorca]]<br>[[Més per Menorca]]<br>[[Proyecto Drago]]
+|líder4         = [[Yolanda Díaz]]
+|imagen4        = Archivo:Sumar_logo.svg
+|color4         = {{color político|Sumar}}
+|votos4         = 3044996
+|votos4_ant     = 3721965
+|porcentaje4    = 12.33 
+|diputados4     = 31
+|diputados4_ant = 38
+|senadores4     = 0
+|senadores4_ant = 0
+
+|partido5=[[Esquerra Republicana de Catalunya|ERC]]
+|líder5         = [[Gabriel Rufián]]
+|imagen5        = Archivo:ERC_icono_2017.svg
+|color5         = {{color político|ERC}}
+|votos5         = 466020
+|votos5_ant     = 880734
+|porcentaje5    = 1.89
+|diputados5     = 7
+|diputados5_ant = 13
+|senadores5     = 3
+|senadores5_ant = 11
+
+|partido6=[[Junts per Catalunya (partido político)#Elecciones generales de 2023|Junts]]
+|partido1_coalición6 = [[Junts per Catalunya (partido político)|Junts per Catalunya]]<ref name="coalicionjunts2023">{{Cita noticia |título=Documento de constitución de la coalición electoral "Junts" ante la Junta Electoral Central para concurrir a las elecciones Generales de 2023 |url=https://app.juntaelectoralcentral.es/svtjec/descargarFichero?tipo=tipoCoalicion&codigoCoalicion=69072 |fecha=9 de junio de 2023 |fechaacceso=9 de julio de 2025 |periódico=Junta Electoral Central}}</ref>
+|partido2_coalición6 = [[Demócratas de Cataluña|Demòcrates de Catalunya]]
+|partido3_coalición6 = [[Moviment d'Esquerres de Catalunya]]
+|líder6         = [[Míriam Nogueras]]
+|imagen6        = Archivo:Logo coalición Junts generales 2023.svg
+|color6         = {{color político|Junts}} 
+|votos6         = 395429
+|votos6_ant     = 
+|porcentaje6    = 1.60
+|diputados6     = 7
+|diputados6_ant = 4
+|senadores6     = 1
+|senadores6_ant = 3
+
+|partido7=[[Euskal Herria Bildu|EH Bildu]]
+|líder7         = [[Mertxe Aizpurua]]
+|imagen7        = Archivo:Icono de EH Bildu (2023).svg
+|color7         = #00D0B6
+|votos7         = 335129
+|votos7_ant     = 277621
+|diputados7     = 6
+|diputados7_ant = 5
+|senadores7     = 4
+|senadores7_ant = 1
+|porcentaje7    = 1.36
+
+|partido8=[[Partido Nacionalista Vasco|EAJ-PNV]]
+|líder8         = [[Aitor Esteban]]
+|imagen8        = Archivo:Logo EAJ-PNV (2012).png
+|color8         = {{color político|PNV}}
+|votos8         = 277289
+|votos8_ant     = 379002
+|diputados8     = 5
+|diputados8_ant = 6
+|senadores8     = 4
+|senadores8_ant = 9
+|porcentaje8    = 1.12
+
+|partido11=[[Bloque Nacionalista Galego|BNG]]
+|líder11         = [[Néstor Rego]]
+|imagen11        = Archivo:BNG logo.svg
+|color11         = {{color político|BNG}}
+|votos11         = 153995
+|votos11_ant     = 120456
+|diputados11     = 1
+|diputados11_ant = 1
+|senadores11     = 0
+|senadores11_ant = 0
+|porcentaje11    = 0.62
+
+|partido13=[[Coalición Canaria|CCa]]
+|líder13         = [[Cristina Valido García|Cristina Valido]]
+|imagen13        = Archivo:Coalición Canaria.svg
+|color13         = {{color político|CC}}
+|votos13         = 116363
+|votos13_ant     = 
+|diputados13     = 1
+|diputados13_ant = 1
+|senadores13     = 0
+|senadores13_ant = 0
+|porcentaje13    = 0.47
+
+|partido15=[[Unión del Pueblo Navarro|UPN]]
+|líder15         = [[Alberto Catalán]]
+|imagen15        = Archivo:Logo UPN 2017.svg
+|color15         = {{color político|UPN}}
+|votos15         = 52188
+|votos15_ant     = 
+|diputados15     = 1
+|diputados15_ant = 2
+|senadores15     = 1
+|senadores15_ant = 1
+|porcentaje15    = 0.21
+
+<!--Demografía-->
+|habitantes = 47615034
+|registrados = 37469458
+|votantes = '''Congreso''': 24952447<br>'''Senado''': 24413924
+|participación = 70.4
+|color_participación = 
+|participación_ant = 66.23
+|válidos = '''Congreso''': 24688087<br />'''Senado''': 23854321
+|blancos ='''Congreso''': 200673 <small>(0.81%)</small> <br>'''Senado''': 380580 <small>(1.59%)</small>
+|nulos ='''Congreso''': 264360 <small>(1.06%)</small> <br>'''Senado''': 559603 <small>(2.29%)</small>
+
+<!--Mapas-->
+|mapa = Archivo:2023 Spanish general election map.svg{{!}}lang=es
+|mapa_tamaño         = 315px
+|mapa_título         = Resultados por circunscripción electoral
+
+|mapa2 = Archivo:2023 Spanish general election map (by autonomous communities).svg{{!}}lang=es
+|mapa2_tamaño         = 315px
+|mapa2_título         = Resultados por comunidad autónoma
+
+<!--Diagramas de las Cámaras electas-->
+|diagrama = Archivo:SpainCongressDiagram2023.svg
+|diagrama_título = Distribución de escaños en el Congreso
+|diagrama_tamaño = 270px
+|leyenda1 = {{leyenda|#1D84CE|color2=white|texto2=137|[[Partido Popular|PP]]}}{{leyenda|#FF0000|color2=white|texto2=121|[[Grupo Parlamentario Socialista|PSOE]]<small> {{efn|group="nota"|{{Color box|{{Color político|Partido Socialista Obrero Español}}}} [[Partido Socialista Obrero Español|PSOE]] (102)<br>{{Color box|{{Color político|Partido de los Socialistas de Cataluña}}}} [[Partido de los Socialistas de Cataluña|PSC]] (19)}}}}</small>{{leyenda|#63BE21|color2=white|texto2=33|[[Vox (partido político)|Vox]]<small> {{efn|group="nota"|{{Color box|{{Color político|Vox}}}} [[Vox (partido político)|Vox]] (32)<ref>{{Cita noticia|título=Ortega Smith anuncia que deja Vox en el Congreso y se pasa al Grupo Mixto: "Esta decisión la tomarán muchos otros"|url=https://www.elespanol.com/espana/politica/20260717/ortega-smith-anuncia-deja-vox-congreso-pasa-grupo-mixto-no-veo-representado/1003744325225_0.html|periódico=El Español|fecha=17 de julio de 2026|fechaacceso=18 de julio de 2026|autor=Íñigo Zulet}}</ref><br>{{Color box|{{Color político|Independiente}}}} [[Javier Ortega Smith|Ind.]] (1)}}}}</small>{{leyenda|#E61455|color2=white|texto2=31|[[Sumar (coalición)|Sumar]]<small> {{efn|group="nota"|{{Color box|#E61455}} [[Movimiento Sumar]] (10)<br>{{Color box|#DF0022}} [[Izquierda Unida (España)|IU]] (6)<br>{{Color box|{{Color político|Podemos}}}} [[Podemos]] (4)<br>{{Color box|{{party color|Catalunya en Comú}}}} [[Catalunya en Comú|CatComú]] (4)<br>{{Color box|{{party color|Más Madrid}}}} [[Más Madrid|MM]] (2)<br>{{Color box|#E65F00}} [[Més-Compromís|Més-C]] (1)<br>{{Color box|#AB233C}} [[Iniciativa del Poble Valencià|IdPV]] (1)<br>{{Color box|{{party color|Més per Mallorca}}}} [[Més per Mallorca|Més]] (1)<br>{{Color box|{{Color político|Independiente}}}} [[Esquerra Verda|Ind.]] (2)<small>{{refn|group=nota|[[Esquerra Verda]] es un partido político que no se integró formalmente en la [[Sumar (coalición)|coalición Sumar]], sino que otorgó apoyo externo a dicha coalición. No obstante, varios militantes de este partido fueron incorporados a las listas de [[Sumar (coalición)|Sumar]] como [[Candidato independiente|independientes]]. Finalmente, tras estas elecciones generales, resultaron electas como [[Congreso de los Diputados|diputadas]] [[Aina Vidal]] y Júlia Boada, ambas afiliadas en [[Esquerra Verda|EV]].<ref name="constitucioncoalicion" /><ref name="diputadasEV1">{{cita web|url=http://www.esquerraverda.cat/qui-som/|título=Esquerra Verda-Qui som?|fechaacceso= 30 de agosto de 2026}}</ref><ref name="asamblea2026EV">{{Cita noticia |url=https://revistatreball.cat/esquerra-verda-cronica-1a-assemblea/ |título=Esquerra Verda celebra la seva 1a Assemblea – Crònica |autor=Aritz Cirbián |fecha=16 de junio de 2026|fechaacceso=29 de agosto de 2026 |periódico=Revista Treball |idioma=catalán}}</ref><ref name="diputadasEV2">{{cita web|url=https://elperiodicodelaenergia.com/sumar-pide-en-el-congreso-que-el-gobierno-apoye-el-tratado-de-no-proliferacion-de-combustibles-fosiles/|título=Sumar pide en el Congreso que el Gobierno apoye el Tratado de no Proliferación de Combustibles Fósiles|periódico=El periódico de la energía|fechaacceso=30 de agosto de 2026|fecha=13 de octubre de 2025}}</ref>}}</small>}}}}</small>{{leyenda|#FFB232|color2=black|texto2=7|[[Esquerra Republicana|ERC]]<small> {{efn|group="nota"|{{Color box|{{Color político|ERC}}}} [[Esquerra Republicana de Catalunya|ERC]] (6)<ref name="esquerrademocratica1">{{cita noticia |url = https://www.elliberal.cat/2026/06/30/nace-esquerra-democratica-con-campuzano-y-alvaro-al-frente/#google_vignette|título = Nace Esquerra Democràtica con Campuzano y Álvaro al frente|periódico = El Liberal.cat |fecha = 30 de junio de 2026 |fechaacceso = 22 de septiembre de 2026}}</ref><ref name="esquerrademocratica2">{{cita noticia |url = https://www.eltemps.cat/article/67553/esquerra-democratica-i-la-batalla-pel-centre-catalanista-dins-derc|título = Esquerra Democràtica i la batalla pel centre catalanista dins d'ERC|periódico = El Temps |autor= Laia Prat |idioma=catalán |fecha = 8 de julio de 2026 |fechaacceso = 22 de septiembre de 2026}}</ref><ref name="esquerrademocratica3">{{cita noticia |url = https://www.elperiodico.com/es/politica/20260920/oriol-junqueras-erc-esquerra-democratica-campuzano-alvaro-apoyo-134400807|título = Junqueras cierra su pacto con Esquerra Democrática, la asociación que debe atraer nuevos votantes a ERC|periódico = El Periódico |autor= Quim Bartomeu |fecha = 20 de septiembre de 2026 |fechaacceso = 22 de septiembre de 2026}}</ref><br>{{Color box|{{Color político|Independiente}}}} [[Francesc-Marc Álvaro|Ind.]] (1)}}</small>}}{{leyenda|#20C0C2|color2=black|texto2=7|[[Junts per Catalunya (partido político)#Elecciones generales de 2023|Junts]]<small> {{efn|group="nota"|{{Color box|{{Color político|Junts}}}} [[Junts per Catalunya (partido político)|JxCat]] (7)}}</small>}}
+|leyenda2 = {{leyenda|#00D0B6|color2=black|texto2=6|[[EH Bildu]]}}{{leyenda|#008000|color2=white|texto2=5|[[Partido Nacionalista Vasco|EAJ-PNV]]}}{{leyenda|#adcfef|color2=black|texto2=1|[[Bloque Nacionalista Galego|BNG]]}}{{leyenda|#FFD700|color2=black|texto2=1|[[Coalición Canaria|CCa]]}}{{leyenda|#2A52BE|color2=white|texto2=1|[[Unión del Pueblo Navarro|UPN]]}} 
+
+|diagrama2 = Archivo:DiagramaSenadoEspañaElectos2023.svg
+|diagrama2_título = Distribución de escaños en el Senado {{refn|En el momento de celebrarse estas elecciones, el [[Senado de España|Senado]] contaba con 266 Senadores, de los cuales sólo 208 fueron elegidos en estos comicios. Los 58 restantes son [[Senador designado#España|designados]] por las [[Parlamento autonómico (España)|Comunidades Autónomas]]|group="nota"}}
+|diagrama2_tamaño = 270px
+|leyenda1_2 = {{leyenda|#1D84CE|color2=white|texto2=120|[[Partido Popular|PP]]}}{{leyenda|#FF0000|color2=white|texto2=72|[[Grupo Parlamentario Socialista|PSOE]]<small> {{efn|group="nota"|{{Color box|{{Color político|Partido Socialista Obrero Español}}}} [[Partido Socialista Obrero Español|PSOE]] (60)<br>{{Color box|{{Color político|Partido de los Socialistas de Cataluña}}}} [[Partido de los Socialistas de Cataluña|PSC]] (12)}}}}</small>{{leyenda|#DAC125|color2=black|texto2=7|[[Izquierdas por la Independencia|IPLI]]<small> {{efn|group="nota"|{{Color box|{{Color político|EH Bildu}}}} [[Euskal Herria Bildu|EH Bildu]] (4)<br>{{Color box|{{Color político|ERC}}}} [[Esquerra Republicana de Catalunya|ERC]] (3)}}}}</small>{{leyenda|#008000|color2=white|texto2=4|[[Partido Nacionalista Vasco|EAJ-PNV]]}}{{leyenda|#20C0C2|color2=black|texto2=1|[[Junts per Catalunya (partido político)#Elecciones generales de 2023|Junts]]<small> {{efn|group="nota"|{{Color box|{{Color político|Junts}}}} [[Junts per Catalunya (partido político)|JxCat]] (1)}}</small>}}
+|leyenda2_2 = {{leyenda|#2A52BE|color2=white|texto2=1|[[Unión del Pueblo Navarro|UPN]]}}{{leyenda|#01884C|color2=white|texto2=1|[[Ibiza y Formentera al Senado|EiFaS]]<small> {{efn|group="nota"|{{Color box|{{Color político|Independiente}}}} [[Candidato independiente|Ind.]] (1)}}}}</small>{{leyenda|#B61414|color2=white|texto2=1|[[Agrupación Socialista Gomera|ASG]]}}{{leyenda|#29AA4D|color2=white|texto2=1|[[Agrupación Herreña Independiente|AHI]]}}
+
+|cargo               = [[Archivo:Escudo de España (mazonado).svg|link=Presidente del Gobierno de España|40px]]<br>[[Presidente del Gobierno de España]]
+|predecesor          = [[Pedro Sánchez]]
+|partido_predecesor  = [[Imagen:Logotipo electoral del PSOE.png|25px|link=Partido Socialista Obrero Español]]
+|sucesor             = [[Pedro Sánchez]]
+|partido_sucesor     = [[Imagen:Logotipo electoral del PSOE.png|25px|link=Partido Socialista Obrero Español]]
+| sitio_web          = [https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf BOE: Junta Electoral Central]
+}}
+
+El domingo 23 de julio de 2023 se celebraron '''[[Elecciones generales de España|elecciones generales]] en [[España]]'''.<ref name=":3">{{Cita BOE |referencia=BOE-A-2023-12663|título=Real Decreto 400/2023, de 29 de mayo, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones.|fecha=30 de mayo de 2023 |número=128 |página= |páginas=74164-74167 }}</ref> Fueron las decimosextas elecciones generales [[Transición española|democráticas]], las quintas con [[Felipe VI de España|Felipe VI]] como [[rey de España|rey]] y las primeras celebradas en un mes de julio. Son también conocidas con el [[numerónimo]] '''23-J'''. Tras estas elecciones, comenzó el 17 de agosto la [[XV legislatura de España|{{versalita|xv}} legislatura]].<ref name=":0">{{Cita web|url=https://www.europapress.es/nacional/noticia-decreto-convocatoria-elecciones-23j-pondra-fecha-constitucion-cortes-mediados-agosto-20230529143639.html|título=El decreto de convocatoria de las elecciones del 23J pondrá fecha a la constitución de las Cortes, a mediados de agosto|fechaacceso=2023-05-29|apellido=Press|nombre=Europa|fecha=2023-05-29|sitioweb=www.europapress.es}}</ref> Con base en los resultados obtenidos, en noviembre de 2023 el [[Congreso de los Diputados]] nombró [[Presidente del Gobierno de España|presidente del Gobierno]] a [[Pedro Sánchez]], el cual formó su [[Tercer gobierno de Pedro Sánchez|tercer Gobierno]] consecutivo con el apoyo de una coalición.
+
+Inicialmente previstas para diciembre de 2023,<ref>{{Cita web|url=https://www.elmundo.es/como/2023/05/29/64748163fc6c83aa6f8b456f.html|título=Fecha de las elecciones en España 2023: cuándo son las elecciones generales|fechaacceso=2023-07-14|fecha=2023-05-29|sitioweb=ELMUNDO|idioma=es|cita=Investido presidente el 7 de enero de 2020, la fecha máxima para celebrar las elecciones era el 10 de diciembre de 2023}}</ref> tras la celebración de las [[Elecciones autonómicas de España de 2023|elecciones autonómicas]] y [[Elecciones municipales de España de 2023|municipales de mayo de 2023]], el 29 de mayo el presidente del Gobierno, [[Pedro Sánchez]], anunció su voluntad de disolver las [[Cortes Generales]] y [[Elección anticipada|anticipar las elecciones]] al domingo 23 de julio.<ref>{{Cita web|url=https://cadenaser.com/nacional/2023/05/29/pedro-sanchez-adelanta-las-elecciones-generales-al-23-de-julio-cadena-ser/|título=Pedro Sánchez adelanta las elecciones generales al 23 de julio|fechaacceso=2023-05-29|apellido=SER|nombre=Cadena|fecha=2023-05-29|sitioweb=cadena SER|idioma=es-ES}}</ref><ref>{{Cita web|url=https://www.huffingtonpost.es/politica/pedro-sanchez-convoca-elecciones-generales-di-23-julio.html|título=Pedro Sánchez convoca elecciones generales para el día 23 de julio tras los resultados del 28-M|fechaacceso=2023-05-29|fecha=2023-05-29|sitioweb=ElHuffPost|idioma=es}}</ref> La convocatoria de elecciones (Real Decreto 400/2023) fue publicada en el ''[[Boletín Oficial del Estado]]'' el día 30 de mayo tras la celebración de un [[Consejo de Ministros (España)|Consejo de Ministros]] extraordinario.<ref name=":3" /><ref name=":0" />
+
+== Antecedentes ==
+{{AP|XIV legislatura de España}}En junio de 2018 [[Pedro Sánchez]], secretario general del [[Partido Socialista Obrero Español]], es nombrado presidente del Gobierno tras [[Moción de censura contra Mariano Rajoy de 2018|ganar una moción de censura]]. El 13 de febrero de 2019 el Congreso de los Diputados rechazó el presupuesto propuesto para 2019, por lo que Sánchez convocó elecciones anticipadas: una en [[Elecciones generales de España de abril de 2019|abril de 2019]] y otra en [[Elecciones generales de España de noviembre de 2019|noviembre de 2019]].<ref>{{Cita noticia|título=Pedro Sánchez convoca elecciones generales el 28 de abril|url=https://elpais.com/politica/2019/02/15/actualidad/1550216540_890788.html|periódico=El País|fecha=2019-02-15|fechaacceso=2023-05-29|issn=1134-6582|idioma=es|nombre=Carlos E.|apellidos=Cué}}</ref> Finalmente, en enero de 2020 se inicia su [[Segundo Gobierno Sánchez|segundo mandato]] después de pactar su investidura con distintas formaciones de izquierda del [[Congreso de los Diputados|Congreso]], especialmente con la coalición [[Unidas Podemos]].<ref>{{Cita noticia|título=Este es el nuevo Gobierno de Pedro Sánchez|url=https://elpais.com/politica/2020/01/10/actualidad/1578660300_909263.html|periódico=El País|fecha=12 de enero de 2020|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref><ref>{{Cita noticia|título=Pedro Sánchez logra la investidura y formará el primer Gobierno de coalición de la democracia|url=https://elpais.com/politica/2020/01/07/actualidad/1578382922_404144.html|periódico=El País|fecha=2020-01-07|fechaacceso=2023-05-29|issn=1134-6582|idioma=es|nombre=Javier|apellidos=Casqueiro}}</ref> Su segundo gobierno estuvo dominado por la [[Pandemia de COVID-19 en España|pandemia de COVID-19]] y por la [[Crisis energética mundial de 2021-presente|crisis energética]] de la [[Invasión rusa de Ucrania|guerra de Ucrania]].
+
+Finalmente el desgaste del gobierno se hace ver en las [[Elecciones autonómicas de España de 2023|elecciones autonómicas]] y [[Elecciones municipales de España de 2023|municipales del 28 de mayo de 2023]], en donde el PSOE, principal partido del Gobierno, pierde gran parte de las [[Comunidad autónoma|comunidades autónomas]] y alcaldías de ciudades relevantes frente al [[Partido Popular]]<ref>{{Cita web|url=https://www.publico.es/politica/resultados-elecciones-municipales-autonomicas-2023-jornada-electoral-2.html|título=La debacle de la izquierda inaugura un nuevo ciclo político que le da al PP el poder territorial|fechaacceso=2023-05-29|fecha=2023-05-28|sitioweb=www.publico.es}}</ref><ref>{{Cita web|url=https://elpais.com/espana/2023-05-29/sanchez-adelanta-las-elecciones-al-23-de-julio-ante-el-fiasco-de-las-autonomicas.html|título=Pedro Sánchez adelanta las elecciones generales al 23 de julio ante el fiasco de las autonómicas|fechaacceso=2023-05-29|apellido=Cué|nombre=Carlos E.|fecha=2023-05-29|sitioweb=El País|idioma=es}}</ref> y el socio minoritario, Unidas Podemos, pierde igualmente gran parte de su representación territorial.<ref>{{Cita web|url=https://elpais.com/espana/elecciones-autonomicas/2023-05-28/unidas-podemos-se-desploma-y-pone-en-aprietos-a-sumar-para-las-generales.html|título=Unidas Podemos se desploma y pone en aprietos a Sumar para las generales|fechaacceso=2023-05-29|apellido=Chouza|nombre=Paula|fecha=2023-05-28|sitioweb=El País|idioma=es}}</ref> Al día siguiente, el lunes 29 de mayo, [[Pedro Sánchez]] anuncia por sorpresa la disolución de las Cortes y la convocatoria de elecciones generales para el 23 de julio de 2023.<ref>{{Cita web|url=https://www.elconfidencialdigital.com/articulo/politica/sanchez-convoca-elecciones-generales-adelantas-23-junio/20230529112252578468.html|título=Sorpresa: Pedro Sánchez adelanta las elecciones generales al 23 de julio tras la debacle del PSOE|fechaacceso=2023-05-29|apellido=Digital|nombre=Confidencial|fecha=2023-05-29|sitioweb=Confidencial Digital|idioma=es}}</ref>
+
+El 30 de mayo el secretario general de [[Ciudadanos (España)|Ciudadanos]], [[Adrián Vázquez Lázara|Adrián Vázquez]], anunció que su partido no concurriría a las elecciones después de que perdiera casi toda representación autonómica y municipal en las elecciones del 28 de mayo. Ciudadanos no pudo optar a la reelección de los nueve diputados que ostentaba en el [[Congreso de los Diputados|Congreso]] y además perdió el [[Senador (España)|senador]] nombrado por designación autonómica, puesto que no había obtenido representante alguno en los parlamentos autonómicos.<ref>{{Cita web|url=https://www.elmundo.es/elecciones/elecciones-generales/2023/05/30/6475ab1a21efa02e618b45a7.html|título=Ciudadanos renuncia a presentarse a las elecciones generales: "Los españoles no nos ven como una alternativa política"|fechaacceso=2023-05-30|apellido=Coll|nombre=Vicente|fecha=2023-05-30|sitioweb=El Mundo|idioma=es}}</ref> De modo similar, el [[Partido Regionalista de Cantabria]], que contaba con un diputado en el Congreso ([[José María Mazón]]), renunció a presentarse a las elecciones, aludiendo al alto riesgo de no obtener representación y al elevado gasto económico, y tampoco lo hizo [[Foro Asturias]], con otro diputado ([[Isidro Martínez Oblanca]]).<ref>{{Cita web|url=https://www.rtve.es/noticias/20230608/prc-foro-asturias-no-elecciones-generales-23j/2448972.shtml|título=El PRC y Foro Asturias anuncian que no se presentarán a las elecciones generales del 23J|fechaacceso=2023-06-12|fecha=2023-06-08|sitioweb=[[RTVE]]|idioma=es}}</ref>
+
+== Calendario electoral ==
+Aquí se muestra el calendario electoral para las elecciones del domingo 23 de julio de 2023:<ref name=":4">{{Cita web|url=https://elpais.com/espana/2023-05-29/las-fechas-clave-de-las-elecciones-generales-del-23-j.html|título=Fechas clave de las elecciones generales del 23-J|fechaacceso=2023-05-29|apellido=A|nombre=J. A. R. , J. V. , J. M.|fecha=2023-05-29|sitioweb=El País|idioma=es}}</ref><ref>{{Cita web|url=https://www.rtve.es/noticias/20230529/elecciones-generales-23-julio-calendario-fechas-clave/2447844.shtml|título=Elecciones Generales del 23 de julio: calendario y fechas clave|fechaacceso=2023-05-29|apellido=EP|nombre=RTVE es /|fecha=2023-05-29|sitioweb=RTVE.es|idioma=es}}</ref>
+
+* ''29 de mayo:'' [[Pedro Sánchez]] hace público su deseo de convocar elecciones.
+* ''30 de mayo:'' Publicación en el [[Boletín Oficial del Estado|''BOE'']] de la disolución de las Cortes y la convocatoria de elecciones.<ref name=":3"/>
+* ''31 de mayo a 9 de junio:'' plazo para la comunicación a la [[Junta Electoral]] de la creación de [[coalición electoral|coaliciones electorales]].
+* ''5 a 12 de junio:'' plazo de consulta del [[censo electoral]] vigente en [[ayuntamiento]]s y [[consulado]]s, y reclamaciones respecto de las inclusiones/exclusiones en el censo. 
+* ''14 a 19 de junio:'' plazo para la presentación de candidaturas ante las [[Juntas Electorales|juntas electorales]].
+* ''21 de junio:'' publicación de las candidaturas presentadas en el ''BOE''.<ref name="candidaturas">{{Cita BOE |referencia=BOE-A-2023-14733|título=Candidaturas presentadas para las elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 400/2023, de 29 de mayo.|fecha=21 de junio de 2023 |número=147 |página= |páginas=87679-87947 }}</ref>
+* ''30 de mayo a 24 de junio:'' Plazo de solicitud del voto para los temporalmente ausentes.
+* ''21 a 25 de junio:'' Plazo de subsanación de irregularidades en las candidaturas presentadas.
+* ''30 de mayo a 26 de junio:'' Plazo de solicitud de documentación para votación accesible para personas ciegas o con discapacidad visual.
+* ''26 de junio:'' Proclamación de candidaturas.
+* ''27 de junio:'' Publicación de las candidaturas proclamadas en el ''BOE''.<ref>{{Cita BOE |referencia=BOE-A-2023-15066|título=Candidaturas proclamadas para la elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 400/2023, de 29 de mayo.|fecha=27 de junio de 2023 |número=152 |página= |páginas=89993-90248 }}</ref>
+* ''24 a 28 de junio:'' Plazo de sorteo para la designación de miembros de las [[Mesa electoral|mesas electorales]].
+* ''24 de junio a 1 de julio:'' Plazo de notificación de las designaciones y entrega de manual a miembros de las mesas electorales.
+* ''30 de mayo a 13 de julio:'' Plazo de solicitud del [[voto por correo]].
+* ''27 de junio a 18 de julio:'' Plazo de remisión del voto por correo de los residentes en el exterior.
+* ''30 de mayo a 19 de julio:'' Plazo de remisión del voto para los temporalmente ausentes.
+* ''15 a 20 de julio:'' Jornadas de votación en las embajadas y consulados de España en el extranjero.
+* ''4 a 21 de julio 14:00 UTC+2 (20 de julio 24:00 UTC-12):'' Plazo de remisión del voto por correo en España. Es posible que en Canarias sea hasta las 14:00 UTC+1.
+* ''7 a 21 de julio:'' [[Campaña política|Campaña electoral]].
+* ''18 a 22 de julio:'' Prohibición de publicación, difusión o reproducción de [[sondeos electorales]].
+* ''22 de julio:'' [[Veda electoral#España|Jornada de reflexión]].
+* '''''23 de julio:'' Jornada de votación.'''
+* {{sobrerrayado|''28 a 31 de julio:'' Celebración del escrutinio por las juntas electorales.}}
+* ''17 de agosto:'' Límite para constituir las Cámaras.<ref name=":0" />
+
+Hay que señalar que, debido a la cercanía de las [[Elecciones municipales de España de 2023|elecciones municipales]] y [[Elecciones autonómicas de España de 2023|autonómicas del 28 de mayo]], de manera paralela sucedieron otros eventos políticos de interés, como la elección de alcaldes el 17 de junio o la formación de los distintos Gobiernos autonómicos entre junio y julio.<ref>{{Cita web|url=https://cadenaser.com/nacional/2023/05/29/calendario-de-las-elecciones-generales-2023-fechas-de-campana-coaliciones-y-listas-electorales-cadena-ser/|título=Calendario de las elecciones generales 2023: fechas de campaña, coaliciones y listas electorales|fechaacceso=2023-05-29|apellido=SER|nombre=Cadena|fecha=2023-05-29|sitioweb=cadena SER|idioma=es-ES}}</ref>
+
+== Sistema electoral ==
+=== Regulación electoral ===
+{{AP|Elecciones generales de España|Legislación electoral española}}
+La legislación que actualmente regula los procesos electorales en España consiste en las siguientes normas:
+* [[Constitución española de 1978]]
+* Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General (LOREG); modificada mediante la Ley Orgánica 2/2011, de 28 de enero
+
+=== Congreso de los Diputados ===
+{{VT|Circunscripciones electorales del Congreso de los Diputados|l1=Circunscripciones electorales del Congreso de los Diputados}}
+Para el [[Congreso de los Diputados]], se eligen 350 escaños utilizando el [[Sistema d'Hondt|método D'Hondt]] y una [[Listas cerradas|representación proporcional de lista cerrada]] con un umbral del 3 por ciento de votos válidos, que incluye votos en blanco, que se aplican en cada distrito electoral. Las partes que no alcanzan el umbral no se toman en cuenta para la distribución de asientos. Cada distrito electoral tiene derecho a un mínimo inicial de dos escaños, con los restantes 248 asignados entre los grupos en proporción a sus poblaciones. A [[Ceuta]] y [[Melilla]] se les asigna un escaño a cada una.<ref name=":1">{{Cita web|url=https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672&tn=1&p=20180117|título=BOE.es - Documento consolidado BOE-A-1985-11672|fechaacceso=16 de febrero de 2019|sitioweb=www.boe.es}}</ref>
+
+El número de diputados asignados lo definió el [[Boletín Oficial del Estado|''BOE'']] de convocatoria de elecciones.<ref name=":3" /> Respecto a las [[Elecciones generales de España de noviembre de 2019|elecciones anteriores]], [[Circunscripción electoral de Valencia|Valencia]] gana un diputado en detrimento de [[Circunscripción electoral de Badajoz|Badajoz]].<ref>{{Cita web|url=https://www.europapress.es/nacional/noticia-badajoz-pierde-escano-congreso-elecciones-23j-gana-valencia-20230530140648.html|título=Badajoz pierde un escaño del Congreso en las elecciones del 23J y lo gana Valencia|apellido=Press|nombre=Europa|fecha=2023-05-30|sitioweb=www.europapress.es}}</ref>
+
+{| class="wikitable" style="font-size:90%; font-size:90%; margin:auto"
+!Circunscripción
+!Diputados
+!Mapa
+|-
+|[[Circunscripción electoral de Madrid|Madrid]]
+| align="center" |37
+| rowspan="15" align="center" |[[Archivo:Diputados por circunscripción (elecciones al Congreso de los Diputados, 2023).svg|300x300px]]
+|-
+|-
+|[[Circunscripción electoral de Barcelona|Barcelona]]
+| align="center" |32
+|-
+|[[Circunscripción electoral de Valencia|Valencia]]<sup>'''{{color|verde|(+1)}}'''</sup>
+| align="center" |16
+|-
+|[[Circunscripción electoral de Alicante|Alicante]] y [[Circunscripción electoral de Sevilla|Sevilla]]
+| align="center" |12
+|-
+|[[Circunscripción electoral de Málaga|Málaga]]
+| align="center" |11
+|-
+|[[Circunscripción electoral de Murcia|Murcia]]
+| align="center" |10
+|-
+|[[Circunscripción electoral de Cádiz|Cádiz]]
+| align="center" |9
+|-
+|[[Circunscripción electoral de La Coruña|La Coruña]], [[Circunscripción electoral de Vizcaya|Vizcaya]], [[Circunscripción electoral de las Islas Baleares|Islas Baleares]] y [[Circunscripción electoral de Las Palmas|Las Palmas]]
+| align="center" |8
+|-
+|[[Circunscripción electoral de Asturias|Asturias]], [[Circunscripción electoral de Granada|Granada]], [[Circunscripción electoral de Pontevedra|Pontevedra]], [[Circunscripción electoral de Santa Cruz de Tenerife|Santa Cruz de Tenerife]] y [[Circunscripción electoral de Zaragoza|Zaragoza]]
+| align="center" |7
+|-
+|[[Circunscripción electoral de Almería|Almería]], [[Circunscripción electoral de Córdoba|Córdoba]], [[Circunscripción electoral de Gerona|Gerona]], [[Circunscripción electoral de Guipúzcoa|Guipúzcoa]], [[Circunscripción electoral de Tarragona|Tarragona]] y [[Circunscripción electoral de Toledo|Toledo]]
+| align="center" |6
+|-
+|[[Circunscripción electoral de Badajoz|Badajoz]]<sup>'''{{color|rojo|(-1)}}'''</sup>, [[Circunscripción electoral de Cantabria|Cantabria]], [[Circunscripción electoral de Castellón|Castellón]], [[Circunscripción electoral de Ciudad Real|Ciudad Real]], [[Circunscripción electoral de Huelva|Huelva]], [[Circunscripción electoral de Jaén|Jaén]], [[Circunscripción electoral de Navarra|Navarra]] y [[Circunscripción electoral de Valladolid|Valladolid]]
+| align="center" |5
+|-
+|[[Circunscripción electoral de Álava|Álava]], [[Circunscripción electoral de Albacete|Albacete]], [[Circunscripción electoral de Burgos|Burgos]], [[Circunscripción electoral de Cáceres|Cáceres]], [[Circunscripción electoral de León|León]], [[Circunscripción electoral de Lérida|Lérida]], [[Circunscripción electoral de Lugo|Lugo]], [[Circunscripción electoral de Orense|Orense]], [[Circunscripción electoral de La Rioja|La Rioja]] y [[Circunscripción electoral de Salamanca|Salamanca]]
+| align="center" |4
+|-
+|[[Circunscripción electoral de Ávila|Ávila]], [[Circunscripción electoral de Cuenca|Cuenca]], [[Circunscripción electoral de Guadalajara|Guadalajara]], [[Circunscripción electoral de Huesca|Huesca]], [[Circunscripción electoral de Palencia|Palencia]], [[Circunscripción electoral de Segovia|Segovia]], [[Circunscripción electoral de Teruel|Teruel]] y [[Circunscripción electoral de Zamora|Zamora]]
+| align="center" |3
+|-
+|[[Circunscripción electoral de Soria|Soria]]
+| align="center" |2
+|-
+|[[Circunscripción electoral de Ceuta|Ceuta]], [[Circunscripción electoral de Melilla|Melilla]]
+| align="center" |1
+|}
+
+=== Senado ===
+{{VT|Circunscripciones electorales del Senado de España}}
+Para el Senado, 208 escaños son elegidos usando una lista abierta de votación de bloque parcial, con electores que votan por candidatos individuales en lugar de partidos. En los distritos electorales que eligen cuatro asientos, los electores pueden votar por hasta tres candidatos; en aquellos con dos o tres escaños, hasta dos candidatos, y por un candidato en distritos uninominales. A cada una de las 47 provincias peninsulares se le asignan cuatro escaños, mientras que para las provincias insulares los distritos son las islas en sí mismas, y las más grandes ([[Mallorca]], [[Gran Canaria]] y [[Tenerife]]) tienen tres escaños cada una, y las más pequeñas —[[Menorca]], [[Ibiza]], [[Formentera]], [[Fuerteventura]], [[La Gomera]], [[El Hierro]], [[Lanzarote]] y [[La Palma]]— una cada una. [[Ceuta]] y [[Melilla]] eligen dos escaños cada una.{{harvnp|Cortes Generales|1978|texto=Constitución española, 1978|loc=art. 69.4}}
+<div style="font-size:90%; clear: left;">
+{| class="wikitable" style="font-size:90%; font-size:90%; margin:auto"
+!Circunscripción
+!Senadores
+!Mapa
+|-
+|Circunscripción provincial
+| align="center" |4
+| rowspan="4" align="center" |[[Archivo:Senadores_por_circunscripción.svg|300x300px]]
+|-
+|[[Gran Canaria]], [[Mallorca]] y [[Tenerife]]
+| align="center" |3
+|-
+|[[Ceuta]] y [[Melilla]]
+| align="center" |2
+|-
+|[[Fuerteventura]], [[La Gomera]], [[El Hierro]], [[Ibiza]]-[[Formentera]], [[Lanzarote]], [[Menorca]] y [[La Palma]]
+| align="center" |1
+|}
+</div>
+
+=== Presidente del Gobierno ===
+De acuerdo con el artículo 99 de la [[Constitución española de 1978|Constitución]], el candidato a presidente del Gobierno es propuesto por el [[Rey de España|rey]] tras una ronda de contactos con los [[Grupo parlamentario (España)|grupos parlamentarios]], y confirmado por el [[Congreso de los Diputados]] por [[mayoría absoluta]] en primera votación, o por [[Mayoría simple (pluralidad)|mayoría simple]] en una segunda votación celebrada 48 horas después de la primera.
+
+==Candidaturas==
+{{AP|Anexo:Candidaturas proclamadas para las elecciones generales de España de 2023}}
+Según el calendario electoral, las coaliciones electorales y los partidos políticos tenían hasta el 9 y 19 de junio, respectivamente, para presentar las candidaturas a las elecciones tanto al Congreso de los Diputados como al Senado. Tras este proceso la Junta Electoral Central publicó las candidaturas el 21 de junio que más tarde fueron publicadas oficialmente en el ''Boletín Oficial del Estado'' el 27 de junio.<ref>{{Cita web|url=https://elpais.com/espana/2023-05-29/las-fechas-clave-de-las-elecciones-generales-del-23-j.html|título=Fechas clave de las elecciones generales del 23-J|fechaacceso=2023-07-17|apellido=|nombre=|fecha=2023-05-29|sitioweb=El País|idioma=es}}</ref><ref name="boe2">{{Cita BOE|referencia=BOE-A-2023-15066|título=Candidaturas proclamadas para la elecciones al Congreso de los Diputados y al Senado, convocadas por Real Decreto 400/2023, de 29 de mayo.|fecha=27 de junio de 2023|número=152|página=|páginas=89993-90248}}</ref> En total se presentaron 60 candidaturas al Congreso y al Senado, teniendo 20 de ellas representación previa.<ref name="boe2" />
+
+A continuación se muestra una lista de los partidos y alianzas electorales que obtuvieron representación en las [[Elecciones generales de España de noviembre de 2019|últimas elecciones generales]] en el [[Congreso de los Diputados]]. Las candidaturas aparecen enumeradas en orden descendente de diputados obtenidos en las anteriores elecciones. A su vez, los partidos, las federaciones, las coaliciones y las agrupaciones que conforman el Gobierno en el momento de las elecciones están sombreados en verde claro.
+{| class="wikitable" style=" font-size:90%; text-align:center; margin:auto;"
+! colspan="2" rowspan="2" |Candidatura
+! rowspan="2" |Integrantes
+! rowspan="2" |Candidato/a
+! colspan="2" |Resultados Previos
+|-
+!Congreso
+!Senado
+|-style="height:30px"
+| bgcolor={{color político|PSOE}} |
+| bgcolor="#DAFADA" align="center" |'''[[Grupo Socialista|Partido Socialista Obrero Español]]'''
+| bgcolor="#DAFADA" |<small>[[Partido Socialista Obrero Español|PSOE]] {{refn|group=nota|name="psoepsc"}}<br>[[Partido de los Socialistas de Cataluña|PSC]]</small>
+| bgcolor="#DAFADA" |[[Pedro Sánchez]]
+| bgcolor="#DAFADA" |'''120'''
+| bgcolor="#DAFADA" |'''92'''
+|-style="height:30px"
+| bgcolor={{color político|PP}} |
+|align="center" |'''[[Partido Popular]]'''
+|[[Partido Popular|PP]]
+|[[Alberto Núñez Feijóo]]
+|'''89'''
+|'''84''' {{refn|group=nota|83 electos por la candidatura en solitario del [[Partido Popular|PP]], y 1 electo dentro de la coalición [[Navarra Suma]]}}
+|-style="height:30px"
+| bgcolor="63BE21" |
+|align="center" |'''[[Vox (partido político)|Vox]]'''
+|[[Vox (partido político)|Vox]]
+|[[Santiago Abascal]]
+|'''52'''
+|'''2'''
+|-style="height:30px"
+| bgcolor="E61455" |
+| bgcolor="#DAFADA" align="center" |'''[[Sumar (coalición)|Sumar]]'''
+| bgcolor="#DAFADA" |<small>[[Movimiento Sumar|SMR]]<br>[[Podemos]]<br>[[Izquierda Unida (España)|IU]]<br>[[Más País|MP]]<br>[[Verdes Equo|VQ]]<br>[[Alianza Verde (España)|AV]]<br>[[Más Madrid|MM]]<br>[[En Comú Podem|ECP]]<br>[[Catalunya en Comú|CatComú]]<br>[[Coalició Compromís|CCPV]]<br>[[Més-Compromís|Més-C]]<br>[[Iniciativa del Poble Valencià|IdPV]]<br>[[Verds Equo del País Valencià|VQPV]]<br>[[Chunta Aragonesista|CHA]]<br>[[Proyecto Drago|DRG]]<br>[[Més per Mallorca|Més]] <br>[[Més per Menorca|MxMe]]<br>[[Batzarre]]<br>[[Iniciativa del Pueblo Andaluz|IdPA]]<br>[[Izquierda Asturiana|IAS]]</small>
+| bgcolor="#DAFADA" |[[Yolanda Díaz]]
+| bgcolor="#DAFADA" |'''38''' {{refn|group=nota|Estos 38 diputados fueron electos por diversas coaliciones en las [[Elecciones generales de España de noviembre de 2019|elecciones generales de noviembre de 2019]]: 26 por [[Unidas Podemos]], 7 por [[En Comú Podem]], 2 por [[Más Madrid#Elecciones generales de noviembre de 2019|Más País-Equo]], 2 por [[Galicia En Común|En Común]] y 1 por [[Més Compromís]]}}
+| bgcolor="#DAFADA" |'''0'''
+|-style="height:30px"
+| bgcolor={{color político|ERC}} |
+|align="center" |'''[[Esquerra Republicana de Catalunya]]'''
+|[[Esquerra Republicana de Catalunya|ERC]]
+|[[Gabriel Rufián]]
+|'''13'''
+|'''0'''
+|-style="height:30px"
+| bgcolor={{color político|Junts}} |
+|align="center" |'''[[Junts per Catalunya (partido político)#Elecciones generales de 2023|Junts per Catalunya]]'''
+|<small>[[Junts per Catalunya (partido político)|JxCat]]<br>[[Demócratas de Cataluña|DC]]<br>[[Moviment d'Esquerres|MEScat]]</small>
+|[[Míriam Nogueras]]
+|rowspan="2" | '''8''' {{refn|group=nota|Estos 8 diputados fueron electos en 2019 por la coalición [[Junts per Catalunya (coalición)|Junts per Catalunya]]. Tras la ruptura de dicha coalición en 2021, 4 diputados quedaron circunscritos en el partido político [[Junts per Catalunya (partido político)|Junts per Catalunya]] (JxCat, homónimo de la anterior coalición, pero entidades diferentes), y los otros 4 en el [[Partido Demócrata Europeo Catalán]] (PDeCat)}}
+|rowspan="2" | '''3''' {{refn|group=nota|Estos 3 senadores fueron electos en 2019 por la coalición [[Junts per Catalunya (coalición)|Junts per Catalunya]]. Tras la ruptura de dicha coalición en 2021, los tres se sumaron a las filas del partido político [[Junts per Catalunya (partido político)|Junts per Catalunya]] (JxCat), no apoyando ninguno al [[Partido Demócrata Europeo Catalán]] (PDeCat)}}
+|-style="height:30px"
+| bgcolor="005CA9" |
+|align="center" |'''[[Partido Demócrata Europeo Catalán|Partit Demòcrata Europeu Català]]'''
+|<small>[[Partido Demócrata Europeo Catalán|PDeCat]]<br>Espai CiU</small>
+|[[Roger Montañola]]
+|-style="height:30px"
+| bgcolor={{color político|PNV}} |
+|align="center" |'''[[Partido Nacionalista Vasco|Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco]]'''
+| [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Aitor Esteban]]
+|'''6'''
+|'''9'''
+|-style="height:30px"
+| bgcolor={{color político|Euskal Herria Bildu}} |
+|align="center" |'''[[Euskal Herria Bildu]]'''
+|[[Euskal Herria Bildu|EH Bildu]]
+|[[Mertxe Aizpurua]]
+|'''5'''
+|'''0'''
+|-style="height:30px"
+| bgcolor="{{color político|UPN}}" |
+| align="center" |'''[[Unión del Pueblo Navarro]]'''
+|[[Unión del Pueblo Navarro|UPN]]
+|[[Alberto Catalán]]
+|'''2''' {{refn|group=nota|Ambos diputados fueron electos por la coalición [[Navarra Suma]]}}
+|'''1''' {{refn|group=nota|Este senador fue electo por la coalición [[Navarra Suma]]}}
+|-style="height:30px"
+| bgcolor="fff200" |
+|align="center" |'''[[Candidatura de Unidad Popular|Candidatura d'Unitat Popular-Per la Ruptura]]'''
+|<small>[[Candidatura de Unidad Popular|CUP]]<br>Capgirem</small>
+|[[Albert Botran]]
+|'''2'''
+|'''0'''
+|-style="height:30px"
+| bgcolor={{color político|CC}} |
+|align="center" |'''[[Coalición Canaria]]'''
+|[[Coalición Canaria|CCa]]
+|[[Cristina Valido]]
+|rowspan="2" | '''2''' {{refn|group=nota|Estos 2 diputados fueron electos en 2019 por la coalición [[Coalición Canaria]]-[[Nueva Canarias-Bloque Canarista|Nueva Canarias]]. De cara a estas elecciones, uno se integró en la candidatura de [[Coalición Canaria]] y el otro en la de [[Nueva Canarias-Bloque Canarista]]}}
+|rowspan="2" | '''0'''
+|-style="height:30px"
+| bgcolor="85BD42" |
+|align="center" |'''[[Nueva Canarias-Bloque Canarista]]'''
+|[[Nueva Canarias-Bloque Canarista|NC-BC]]
+|[[Luís Campos|Luis Campos]]
+|-style="height:30px"
+| bgcolor="#037252" |
+|align="center" |'''[[Coalición Existe]]'''
+|<small>[[Teruel Existe|TE]]<ref name="coaliciongenerales2023">{{Cita noticia |título=Documento de constitución de la coalición "Existe" para concurrir a las Elecciones Generales de 2023|url=https://app.juntaelectoralcentral.es/svtjec/descargarFichero?tipo=tipoCoalicion&codigoCoalicion=69073 |fecha=5 de junio de 2023 |fechaacceso=29 de mayo de 2025 |periódico=Junta Electoral Central}}</ref><br>[[Aragón existe|AE]]<br>[[España Vaciada (partido político)|EV]]</small>
+|[[Diego Loras]]
+|'''1'''
+|'''2'''
+|-style="height:30px"
+| bgcolor={{color político|BNG}} |
+|align="center" |'''[[Bloque Nacionalista Galego]]'''
+|[[Bloque Nacionalista Galego|BNG]]
+|[[Néstor Rego]]
+|'''1'''
+|'''0'''
+|}
+
+== Campaña electoral ==
+[[Archivo:Con Santiago Abascal 19·07·2023 DEBATE TVE - 53058165292.jpg|miniaturadeimagen|Debate de RTVE con [[Santiago Abascal]], [[Yolanda Díaz]] y [[Pedro Sánchez]]. El candidato finalmente más votado, [[Alberto Núñez Feijóo]], se abstuvo de acudir ]]
+La campaña electoral de las elecciones generales comenzó el 7 de julio de 2023.<ref name=":4" />
+
+===Lemas de campaña===
+{{lista de columnas|2|
+* '''[[Partido Socialista Obrero Español|PSOE]]''': ''Adelante. España avanza''<ref>{{Cita web|url=https://www.europapress.es/la-rioja/noticia-psoe-encara-campana-proposito-seguir-avanzando-apela-voto-util-evitar-retrocesos-20230706185856.html|título=El PSOE encara la campaña con el propósito de "seguir avanzando" y apela al voto "útil" para evitar retrocesos|fechaacceso=2023-07-06|apellido=|nombre=|fecha=2023-07-06|sitioweb=www.europapress.es}}</ref>
+* '''[[Partido Popular|PP]]''': ''Es el momento''<ref>{{Cita web|url=https://www.elespanol.com/espana/politica/20230629/pp-elige-lema-campana-electoral-momento-feijoo/775172722_0.html|título=Feijóo elige su lema para la campaña electoral del 23-J: "Es el momento"|fechaacceso=2023-07-04|fecha=2023-06-29|sitioweb=El Español|idioma=es}}</ref>
+* '''[[Vox (partido político)|Vox]]''': ''Vota lo que importa''<ref>{{Cita web|url=https://www.voxespana.es/noticias/arranque-de-campana-electoral-galicia-con-abascal-20230707?provincia=la-coruna-lugo-ourense-pontevedra|título=Arranque de campaña electoral: «Galicia con Abascal»|fechaacceso=2023-07-07|fecha=2023-07-07|sitioweb=Vox España|idioma=es}}</ref>
+* '''[[Sumar (coalición)|Sumar]]''': ''Es por ti''<ref>{{Cita web|url=https://www.eldiario.es/politica/politica-directo_6_10345258_1101417.html|título=Es por ti, lema de campaña de Sumar para el 23J|fechaacceso=2023-07-03|apellido=Ortiz|nombre=Alberto|fecha=2023-07-03|sitioweb=elDiario.es|idioma=es}}</ref>
+* '''[[Esquerra Republicana de Catalunya|ERC]]''': ''Defensa Catalunya'' ('Defiende Cataluña')<ref>{{Cita web|url=https://www.20minutos.es/noticia/5142058/0/erc-se-presenta-23-j-con-lema-defiende-cataluna-ante-un-posible-pacto-pp-vox/|título=ERC se presenta al 23-J con el lema '¡Defiende Cataluña!" ante un posible pacto de PP y Vox|fechaacceso=2023-07-06|apellido=20minutos|fecha=2023-06-27|sitioweb=www.20minutos.es - Últimas Noticias|idioma=es}}</ref>
+* '''[[Junts per Catalunya (partido político)|Junts]]''': ''Ja n'hi ha prou'' ('Ya basta')<ref>{{Cita web|url=https://www.elnacional.cat/es/politica/ya-basta-lema-junts-coincide-manifiesto-foment-hace-dos-anos_1055439_102.html|título="Ya basta", el lema de Junts que coincide con el de un manifiesto de Foment de hace dos años|fechaacceso=2023-07-06|fecha=2023-07-03|sitioweb=ElNacional.cat|idioma=es}}</ref>
+*'''[[Partido Demócrata Europeo Catalán|PDeCAT]]''': ''Ara toca'' ('Ahora toca')
+* '''[[Partido Nacionalista Vasco|EAJ-PNV]]''': ''Euskadiren ahotsa. Con voz propia'' ('La voz de Euskadi')<ref>{{Cita web|url=https://www.noticiasdealava.eus/elecciones-generales/2023/06/24/pnv-marca-objetivo-revalidar-escanos-6968473.html|título=El PNV se marca como objetivo revalidar sus escaños el 23J para que Euskadi tenga voz propia en Madrid|fechaacceso=2023-07-07|apellido=EP|nombre=NTM /|fecha=2023-06-24|sitioweb=Diario de Noticias de Álava|idioma=es}}</ref>
+* '''[[Euskal Herria Bildu|EH Bildu]]''': ''Berriro egingo dugu!'' ('¡Lo volveremos a hacer!')<ref>{{Cita web|url=https://www.economiadigital.es/politica/bildu-lema-cataluna-volveremos-hacer.html|título=Bildu copia para el 23J el eslogan de los responsables del 1-O en Cataluña: "Lo volveremos a hacer" - Economía Digital|fechaacceso=2023-07-06|fecha=2023-07-06|idioma=es}}</ref>
+* '''[[Candidatura de Unidad Popular|CUP-PR]]''': ''Plantem cara'' ('Plantemos cara')<ref>{{Cita web|url=https://www.20minutos.es/noticia/5143918/0/cup-hara-campana-contra-las-instituciones-que-oprimen-bajo-lema-plantem-cara-br/|título=La CUP hará campaña contra las instituciones "que oprimen" bajo el lema 'Plantem cara'|fechaacceso=2023-07-06|apellido=20minutos|fecha=2023-07-03|sitioweb=www.20minutos.es - Últimas Noticias|idioma=es}}</ref>
+* '''[[Coalición Canaria|CCa]]''': ''Coalición por Canarias.''<ref>{{Cita web|url=https://twitter.com/coalicion/status/1677103842134044673|título=📸 Arranque de campaña de Coalición Canaria para que ninguna Isla se quede sin voz, para que #Canarias se escuche en Madrid. #CoaliciónporCanarias #VotaCC #nacionalistascanarios #23j|enlaceautor=Coalición Canaria|sitioweb=Twitter}}</ref>
+* '''[[Nueva Canarias-Bloque Canarista|NC-BC]]''': ''Elegimos Canarias. Siempre.''<ref>{{Cita web|url=https://www.atlanticohoy.com/politica/nc-reafirma-su-rechazo-ultraderecha-asegura-estara-en-madrid-23j_1518790_102.html|título=NC reafirma su rechazo a "la ultraderecha" y asegura que "estará en Madrid" tras el 23J|fechaacceso=2023-07-10|fecha=2023-07-01|sitioweb=Atlántico Hoy|idioma=es}}</ref>
+* '''[[Bloque Nacionalista Gallego|BNG]]''': ''Que Galiza conte! Con máis forza!'' ('¡Que Galicia cuente! ¡Con más fuerza!')<ref>{{Cita web|url=https://www.lavozdegalicia.es/noticia/elecciones-23j/2023/07/07/bng-estrena-videospan-langgl-galicia-contespan/00031688721668631668486.htm|título=Pontón se impone una marca sin precedente para el BNG: «Imos ter representación por Lugo e Ourense»|fechaacceso=2023-07-10|apellido=|fecha=2023-07-07|sitioweb=La Voz de Galicia|idioma=es}}</ref>
+* '''[[Unión del Pueblo Navarro|UPN]]''': ''Vota cambio. Vota Navarra.''<ref>{{Cita web|url=https://twitter.com/upn_navarra/status/1678080895843028994|título=🗳️ Este #23J todos tenemos un OBJETIVO: ➡️ Ganar al sanchismo y cambiar el Gobierno de España. ➕ La única opción capaz de lograrlo en Navarra y que además te garantiza la defensa de los intereses de nuestra tierra es UPN.💪 𝗖𝗼𝗻𝗳𝗶𝗮𝗿 𝗲𝗻 𝗨𝗣𝗡 𝘃𝗮𝗹𝗲 ❎3⃣ 1️⃣ Cambias el Gobierno de España. 2⃣ Tienes voz propia en Madrid. 3⃣ Ganas al sanchismo en Navarra. #votaCAMBIO #votaNAVARRA Vota UPN 🗳️ https://upn.org/generales|enlaceautor=Unión del Pueblo Navarro|sitioweb=Twitter}}</ref>
+* '''[[Teruel Existe|EXISTE]]''': ''Lo inteligente es hacerlo valer''
+}}
+
+===Debates a nivel nacional===
+{{AP|Anexo:Debates electorales en las elecciones generales de España de 2023}}
+{| class="wikitable" style=" font-size:90%; margin:auto;"
+|+
+! rowspan="3" |Fecha
+! rowspan="3" |Organizador
+! rowspan="3" |Temas
+! rowspan="3" |Moderador/es
+! colspan="7" |{{nowrap|{{cuadro color|#90ff90|&nbsp;P&nbsp;}} {{small|Presente &nbsp;}}}}{{nowrap|{{cuadro color|#D0F0C0|&nbsp;S&nbsp;}} {{small|Sustituto &nbsp;}}}}{{nowrap|{{cuadro color|#5FC|&nbsp;I&nbsp;}} {{small|Invitado &nbsp;}}}}{{nowrap|{{cuadro color|#A2B2C2|&nbsp;NI&nbsp;}} {{small|No invitado &nbsp;}}}}
+! rowspan="3" |Audiencia<br>en directo
+! rowspan="3" |{{Abreviatura|Víd.|Vídeo}}
+! rowspan="3" |{{Abreviatura|Ref.|Referencias}}
+|-
+![[Partido Socialista Obrero Español|PSOE]]
+![[Partido Popular|PP]]
+![[Sumar (coalición)|Sumar]]
+![[Vox (partido político)|Vox]]
+![[Partido Nacionalista Vasco|PNV]]
+![[Euskal Herria Bildu|EHB]]
+![[Esquerra Republicana de Catalunya|ERC]]
+|-
+| bgcolor="FF0000" |
+| bgcolor="1e4b8f" |
+| bgcolor="E61455" |
+| bgcolor="63BE21" |
+| bgcolor="008000" |
+| bgcolor="{{color político|Euskal Herria Bildu}}" |
+| bgcolor="FFB232" |
+|-
+|4 de julio
+|[[Negocios TV]]
+| Economía
+| José de la Morena<br>Marta Vilar
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Pedro Casares|Casares]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Jose Vicente Marí Bosó|Marí]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Carlos Martin Urriza|Martin]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Víctor González Coello de Portugal,|González]]}}
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| align="center" | —
+|<ref>{{cite web|url=https://www.youtube.com/watch?v=U_zLCaK4Psc|title=El debate económico de cara a las elecciones del 23J en Negocios Tv: inflación y recesión en España|publisher=|via=www.youtube.com}}</ref>
+|
+|-
+|10 de julio
+|[[Atresmedia]]
+| Todos
+|[[Ana Pastor García|Ana Pastor]]<br>[[Vicente Vallés]]
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Pedro Sánchez|Sánchez]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Alberto Núñez Feijóo|Feijóo]]}}
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="text-align:center;" | 5.910.000<br>'''46.5%'''
+| align="center" | —
+|<ref name="auto">{{Cita web|url=https://www.lavanguardia.com/politica/20230627/9072074/psoe-pp-acuerdo-debate-sanchez-feijoo-10-julio-atresmedia.html|título=PSOE y PP de acuerdo en un debate Sánchez Feijóo el 10 de julio en Atresmedia|fechaacceso=2023-07-10|fecha=2023-06-27|sitioweb=La Vanguardia|idioma=es}}</ref><ref>{{Cita web|url=https://www.eldiario.es/vertele/audiencias-tv/lunes-10-julio-2023-debate-sanchez-feijoo-arrasa-atresmedia-emision-no-deportiva-mas-vista-ano_1_10367444.html|título=El debate entre Sánchez y Feijóo (46.5%) arrasa en Atresmedia con 5.9 millones, la emisión no deportiva más vista del año|fechaacceso=2023-07-11|apellido=Zárate|nombre=Pedro|fecha=2023-07-11|sitioweb=Vertele|idioma=es}}</ref>
+|-
+|11 de julio
+|[[Agencia EFE]]
+| Medioambiente
+| Pedro Pablo May<br>María García
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Cristina Narbona|Narbona]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Paloma Martín Martín|Martín]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Julia Boada|Boada]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Ricardo Chamorro|Chamorro]]}}
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| align="center" | —
+|<ref>{{cite web|url=https://www.youtube.com/watch?v=4Z9Xkz56XSI|title=EFE Fórum Política.DEBATES SECTORIALES. Elecciones Generales 2023.|publisher=|via=www.youtube.com}}</ref>
+|<ref>{{cite web|url=https://www.infobae.com/america/agencias/2023/07/11/efe-organiza-el-primero-de-sus-cuatro-debates-electorales-sobre-medioambiente/|title=EFE organiza el primero de sus cuatro debates electorales, sobre medioambiente|website=infobae}}</ref>
+|-
+|12 de julio
+|[[Agencia EFE]]
+| Exterior
+| Catalina Guerrero
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Nacho Sánchez Amor|Amor]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[José Manuel García-Margallo|Margallo]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Idoia Villanueva|Villanueva]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Jorge Buxadé|Buxadé]]}}
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| align="center" | —
+|<ref>{{cite web|url=https://www.youtube.com/watch?v=gMyInUlEa70|title=EFE Fórum Política.DEBATES SECTORIALES. Elecciones Generales 2023.|publisher=|via=www.youtube.com}}</ref>
+|<ref>{{cite web|url=https://www.infobae.com/america/agencias/2023/07/12/la-politica-exterior-centra-en-la-eurocamara-el-segundo-debate-electoral-de-efe/|title=La política exterior centra en la Eurocámara el segundo debate electoral de EFE|website=infobae}}</ref>
+|-
+|13 de julio
+|[[Agencia EFE]]
+| Economía
+| Emilia Pérez
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Patricia Blanquer|Blanquer]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Luis Alberto Marín|Marín]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Nacho Álvarez|Álvarez]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Inés Cañizares|Cañizares]]}}
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| align="center" | —
+|<ref>{{cite web|url=https://www.youtube.com/watch?v=ei4J5CRA-aE|title=EFE Fórum Política.DEBATES SECTORIALES. Elecciones Generales 2023.|publisher=|via=www.youtube.com}}</ref>
+|<ref>{{cite web|url=https://www.infobae.com/espana/agencias/2023/07/13/la-economia-centrara-el-tercer-debate-organizado-por-efe-con-motivo-de-elecciones-del-23j/|title=La economía centrará el tercer debate organizado por EFE con motivo de elecciones del 23J|website=infobae}}</ref>
+|-
+|13 de julio
+|[[RTVE]]
+| Todos
+|[[Xabier Fortes]]
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Patxi López|López]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Cuca Gamarra|Gamarra]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Aina Vidal|Vidal]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Iván Espinosa de los Monteros|Espinosa]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Aitor Esteban|Esteban]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Oskar Matute|Matute]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Gabriel Rufián|Rufián]]}}
+| style="text-align:center;" | 1.893.000<br>'''18.6%'''
+|<ref>{{cite web|url=https://www.youtube.com/watch?v=rNJnLBkbLyw|title=DEBATE- 23J: Los PORTAVOCES PARLAMENTARIOS presentan sus PROPUESTAS - RTVE Noticias|publisher=|via=www.youtube.com}}</ref>
+|<ref>{{Cita web|url=https://www.rtve.es/noticias/20230703/pp-acepta-participar-debate-rtve/2451126.shtml|título=El PP acepta participar en el debate a siete de RTVE|fechaacceso=2023-07-10|apellido=RTVE.es|fecha=2023-07-03|sitioweb=RTVE.es|idioma=es}}</ref><ref>{{cite web|url=https://www.servimedia.es/noticias/cara-cara-fue-seguido-5-9-millones-espectadores-casi-cuatro-millones-menos-2015/3752495|title=El debate electoral de RTVE fue seguido por 1,9 millones de espectadores, frente a los seis millones del 'cara a cara' de Antena 3|date=14 julio 2023|website=Servimedia}}</ref><ref>{{cite web|url=https://www.farodevigo.es/ocio/tv/2023/07/14/debate-7-rtve-lidera-frente-89867015.html|title=El debate a 7 de RTVE lidera frente a la caída de 'Vaya vacaciones' y el débil regreso de 'ACI'|first=Redacción|last=Yotele|date=14 julio 2023|website=Faro de Vigo}}</ref>
+|-
+|17 de julio
+|[[Agencia EFE]]
+| Igualdad
+| Macarena Baena
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Andrea Fernández|Fernández]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Patricia Rodríguez|Rodríguez]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Elizabeth Duval|Duval]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[María de la Cabeza Ruiz Solás|Ruiz]]}}
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| align="center" |—
+|<ref>{{cite web|url=https://www.youtube.com/watch?v=LlwppF4LuNI|title=EFE Fórum Política.DEBATES SECTORIALES. Elecciones Generales 2023.|publisher=|via=www.youtube.com}}</ref>
+|<ref>{{cite web|url=https://www.infobae.com/america/agencias/2023/07/06/efe-celebrara-cuatro-debates-tematicos-de-cara-a-las-elecciones-del-23-de-julio/|title=EFE celebrará cuatro debates temáticos de cara a las elecciones del 23 de julio|website=infobae}}</ref><ref>{{cite web|url=https://efe.com/portada-espana/2023-07-17/igualdad-23j-efe/|title=Más empleo y conciliación: la igualdad post-23J a debate en EFE|date=17 julio 2023|website=EFE Noticias}}</ref>
+|-
+|19 de julio
+|[[RTVE]]
+| Todos
+|[[Xabier Fortes]]
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Pedro Sánchez|Sánchez]]}}
+| style="background:#5FC; color:black; text-align:center;" |'''I'''<br>{{small|[[Alberto Núñez Feijóo|Feijóo]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Yolanda Díaz|Díaz]]}}
+| style="background:#90ff90; color:black; text-align:center;" |'''P'''<br>{{small|[[Santiago Abascal|Abascal]]}}
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="background:#A2B2C2; color:black; text-align:center;" |'''NI'''
+| style="text-align:center;" | 4.155.000<br>'''34.6%'''
+|<ref>{{Cita web|url=https://www.rtve.es/noticias/20230720/debate-electoral-definitivo-tres-rtve-directo/2452305.shtml|título= Debate electoral a tres en RTVE: Sánchez y Díaz exhiben unidad ante Abascal en el debate final sin Feijóo 
+|fechaacceso=2023-07-20|apellido=|nombre=|fecha=2023-07-20|sitioweb=RTVE.es|idioma=es}}</ref>
+|<ref>{{Cita web|url=https://www.eldiario.es/vertele/noticias/rtve-mantiene-debate-4-pedro-sanchez-abascal-yolanda-diaz-reitera-invitacion-feijoo-pp_1_10337296.html|título=RTVE mantiene su 'debate a 4' con Pedro Sánchez, Abascal y Yolanda Díaz, y Feijóo reitera que no asistirá|fechaacceso=2023-07-10|apellido=verTele|nombre=Redacción|fecha=2023-06-29|sitioweb=Vertele|idioma=es}}</ref><ref>{{cite web|url=https://www.elmundo.es/como/2023/07/18/64b65738e85ecef0288b45c3.html|title=Así será el debate electoral a tres en RTVE: cuándo es, hora, duración y todas las claves|date=18 julio 2023|website=ELMUNDO}}</ref><ref>{{Cita web|url=https://www.eldiario.es/vertele/audiencias-tv/miercoles-19-julio-tour-francia-tve-promesa-la-1-tarde_1_10393204.html|título=El Tour de Francia (15.9%) se dispara en su etapa decisiva y asciende en La 1 a la cima de la tarde en audiencias|fechaacceso=2023-07-20|apellido=Pérez|nombre=Laura|fecha=2023-07-20|sitioweb=Vertele|idioma=es}}</ref>
+|}
+
+== Encuestas de opinión ==
+
+{{AP|Anexo:Sondeos de intención de voto para las elecciones generales de España de 2023}}
+[[Archivo:OpinionPollingSpainGeneralElection2023.svg|alt=|centro|miniaturadeimagen|850x850px|Evolución de la estimación de voto.]]
+
+== Jornada electoral ==
+
+=== Logística ===
+[[Archivo:Elecciones generales 2023 Valladolid 01.jpg|alt=Mesa de votación en un colegio electoral de Valladolid|miniaturadeimagen|[[Mesa electoral|Mesa de votación]] en un [[colegio electoral]] de [[Valladolid]] el 23-J]]
+Las elecciones generales del 23 de julio de 2023 contaron con 60{{esd}}340 mesas electorales en 22{{esd}}663 colegios electorales, así como cerca de 210{{esd}}000 urnas.<ref name="eleccionesdatos">{{Cita web|url=https://elpais.com/espana/elecciones-generales/2023-07-17/interior-desplegara-90000-policias-el-23-j-un-9-menos-que-en-la-municipales-de-mayo.html|título=Interior desplegará 90.000 policías el 23-J, un 9% menos que en la municipales de mayo|fechaacceso=2023-07-22|apellido=López-Fonseca|nombre=Óscar|fecha=2023-07-17|sitioweb=El País|idioma=es}}</ref> El coste de los comicios alcanzó los 220,87 millones de [[euro]]s, a cargo del presupuesto del [[Ministerio del Interior (España)|Ministerio del Interior]], a través de la [[Dirección General de Política Interior]].<ref>{{Cita web|url=https://www.elperiodico.com/es/elecciones/generales/20230722/elecciones-generales-domingo-costaran-220-millones-euros-90197820|título=Las elecciones generales de este domingo costarán 220 millones de euros|fechaacceso=2023-07-22|apellido=Press|nombre=Europa|fecha=2023-07-22|sitioweb=elperiodico|idioma=es}}</ref><ref>{{Cita web|url=https://www.cope.es/actualidad/elecciones/noticias/23j-costara-mas-220-millones-casi-mitad-gastos-postales-voto-por-correo-20230718_2819782|título=El 23J costará más de 220 millones, casi la mitad en gastos postales y voto por correo|fechaacceso=2023-07-22|apellido=EFE|nombre=Agencia|fecha=2023-07-18|sitioweb=COPE|idioma=es}}</ref>
+
+Afirmaciones falsas se viralizaron en [[Internet]] afirmando que la empresa multinacional [[Indra Sistemas]] se encargaría de realizar el recuento de votos en las elecciones generales, así como en las [[elecciones europeas]].<ref>{{Cita web|url=https://www.newtral.es/indra-recuento-votos-elecciones-gestion-transmision-datos/20220629/|título=Indra no hace el escrutinio de los votos en unas elecciones|fechaacceso=2026-02-15|apellido=Real|nombre=Andrea|fecha=2022-06-29|sitioweb=Newtral|idioma=es}}</ref><ref>{{Cita web|url=https://maldita.es/malditobulo/20230528/indra-empresa-recuenta-votos-elecciones/|título=No, Indra no recuenta los votos en las elecciones de España·Maldita.es - Periodismo para que no te la cuelen|fechaacceso=2026-02-15|fecha=2022-07-01|sitioweb=Maldita.es - Periodismo para que no te la cuelen|idioma=es}}</ref> Sin embargo, la corporación no realiza el recuento de votos, tarea que es competencia de las personas designadas en las mesas electorales de manera manual, sino que tan solo proporciona un ''[[software]]'' que transmite y totaliza la información que se recoge del recuento de votos manual.<ref>{{Cita web|url=https://www.newtral.es/resultados-elecciones-generales-indra-bulo/20230727/|título=Este gráfico con el logo de Indra no muestra los resultados de las elecciones generales y la empresa dice que es un montaje|fechaacceso=2026-02-15|sitioweb=Newtral|idioma=es}}</ref><ref>{{Cita web|url=https://verifica.efe.com/indra-resultados-23j-elecciones-generales-imagen-falsa/|título=La imagen de Indra con los resultados del 23J es falsa|fechaacceso=2026-02-15|apellido=Naya|nombre=Beatriz|sitioweb=verifica.efe.com|idioma=es|urlarchivo=https://web.archive.org/web/20240331193508/https://verifica.efe.com/indra-resultados-23j-elecciones-generales-imagen-falsa/|fechaarchivo=2024-03-31|deadurl=no}}</ref>
+
+Se superó el anterior máximo de [[voto por correo]], con 2,47 millones de ciudadanos ejerciendo su [[derecho de sufragio]] mediante esta vía, el 94,2 % de quienes lo habían solicitado.<ref>{{Cita web|url=https://www.europapress.es/nacional/noticia-942-solicitaron-voto-correo-emitido-cifra-mas-alta-democracia-20230722102334.html|título=El voto por correo marca un récord histórico: 2,47 millones de personas han votado, el 94,2% de los que lo pidieron|fechaacceso=2023-07-22|apellido=Press|nombre=Europa|fecha=2023-07-22|sitioweb=www.europapress.es}}</ref> Para el correcto funcionamiento de las elecciones, se estableció un dispositivo de seguridad compuesto por 90{{esd}}282 efectivos, con más de 40{{esd}}000 guardias civiles, 29{{esd}}000 policías nacionales, 15{{esd}}000 policías locales y 5000 policías autonómicos.<ref>{{Cita web|url=https://www.europapress.es/nacional/noticia-mas-90000-agentes-formaran-dispositivo-policial-velara-seguridad-elecciones-20230722102649.html|título=Más de 90.000 agentes formarán el dispositivo policial que velará por la seguridad en las elecciones|fechaacceso=2023-07-22|apellido=Press|nombre=Europa|fecha=2023-07-22|sitioweb=www.europapress.es}}</ref> Esto supuso casi 9000 agentes menos que en las [[elecciones municipales del 28 de mayo de 2023]].<ref name="eleccionesdatos" /> Debido a que las elecciones se han celebrado durante el verano, la primera vez que se realizan en esta época del año, los ayuntamientos distribuyeron [[ventilador|ventiladores]] y [[agua embotellada|botellas de agua]] fría en los colegios electorales.<ref>{{Obra citada|título=Ventiladores y agua en los colegios electorales para pasar el calor del 23J|idioma=es|url=https://www.rtve.es/play/videos/fin-de-semana-24h/ventiladores-y-agua-en-los-colegios-electorales-para-pasar-el-calor-del-23j/6939656/|fechaacceso=2023-07-22|fecha=2023-07-22}}</ref><ref>{{Cita web|url=https://www.20minutos.es/noticia/5149808/0/ventiladores-botellas-agua-cambios-ubicacion-las-medidas-para-sofocar-calor-durante-jornada-electoral/|título=Ventiladores, botellas de agua o cambios de ubicación: las medidas para sofocar el calor durante la jornada electoral|fechaacceso=2023-07-22|apellido=20minutos|fecha=2023-07-21|sitioweb=www.20minutos.es - Últimas Noticias|idioma=es}}</ref>
+
+=== Participación ===
+A lo largo de la jornada se publicaron los datos de participación en las elecciones en dos ocasiones (a las 14:00 y 18:00) sin contar el voto por correo. Tras ello, se muestra dato de la participación definitiva al final de la jornada electoral (20:00).
+
+{| class="wikitable col1izq sortable" style="font-size:90%; font-size:90%; text-align:center; margin:auto;"
+! rowspan="3" |CC.AA/ciudad
+! colspan="6" |Hora
+! rowspan="3" |Variación
+|-
+! colspan="2" |14:00
+! colspan="2" |18:00
+! colspan="2" |20:00
+|-
+!10N
+!23J
+!10N
+!23J
+!10N
+!23J
+|-
+|{{ESP|AN}}
+|35,80%
+|'''42,05%'''
+|54,85%
+|'''53,18%'''
+|68,25%
+|'''68,99%'''
+|{{Creciente}} 0,74%
+|-
+|{{ESP|AR}}
+|41,18%
+|'''42,07%'''
+|57,92%
+|'''52,56%'''
+|71,50%
+|'''73,02%'''
+|{{Creciente}} 1,52%
+|-
+|{{ESP|AS}}
+|34,42%
+|'''39,04%'''
+|53,50%
+|'''54,11%'''
+|65,48%
+|'''71,13%'''
+|{{Creciente}} 5,65%
+|-
+|{{ESP|IB}}
+|30,95%
+|'''37,27%'''
+|47,40%
+|'''48,58%'''
+|58,71%
+|'''63,60%'''
+|{{Creciente}} 4,89%
+|-
+|{{ESP|IC}}
+|27,08%
+|'''28,90%'''
+|44,36%
+|'''45,39%'''
+|60,46%
+|'''63,59%'''
+|{{Creciente}} 3,13%
+|-
+|{{ESP|CB}}
+|39,12%
+|'''42,99%'''
+|59,28%
+|'''60,44%'''
+|70,83%
+|'''75,35%'''
+|{{Creciente}} 4,52%
+|-
+|{{ESP|CL}}
+|37,29%
+|'''41,37%'''
+|56,71%
+|'''54,83%'''
+|71,37%
+|'''74,42%'''
+|{{Creciente}} 3,05%
+|-
+|{{ESP|CM}}
+|38,07%
+|'''44,70%'''
+|57,44%
+|'''56,26%'''
+|70,06%
+|'''74,42%'''
+|{{Creciente}} 4,36%
+|-
+|{{ESP|CT}}
+|40,59%
+|'''36,78%'''
+|59,88%
+|'''48,72%'''
+|72,17%
+|'''65,42%'''
+|{{Decreciente}} 6,75%
+|-
+|{{ESP|EX}}
+|37,17%
+|'''45,16%'''
+|54,41%
+|'''55,81%'''
+|69,12%
+|'''67,21%'''
+|{{Decreciente}} 1,91%
+|-
+|{{ESP|GA}}
+|31,96%
+|'''39,01%'''
+|53,26%
+|'''55,96%'''
+|66,62%
+|'''73,14%'''
+|{{Creciente}} 6,52%
+|-
+|{{ESP|RI}}
+|40,42%
+|'''45,75%'''
+|57,45%
+|'''57,12%'''
+|71,27%
+|'''74,88%'''
+|{{Creciente}} 3,61%
+|-
+|{{ESP|MD}}
+|40,98%
+|'''40,82%'''
+|61,52%
+|'''53,69%'''
+|74,54%
+|'''74,14%'''
+|{{Decreciente}} 0,40%
+|-
+|{{ESP|MC}}
+|39,01%
+|'''44,24%'''
+|57,88%
+|'''55,06%'''
+|69,99%
+|'''70,78%'''
+|{{Creciente}} 0,79%
+|-
+|{{ESP|NA}}
+|39,38%
+|'''41,27%'''
+|56,46%
+|'''51,75%'''
+|69,21%
+|'''69,74%'''
+|{{Creciente}} 0,53%
+|-
+|{{ESP|VC}}
+|42,51%
+|'''46,24%'''
+|59,97%
+|'''57,92%'''
+|71,74%
+|'''73,59%'''
+|{{Creciente}} 1,85%
+|-
+|{{ESP|PV}}
+|40,18%
+|'''37,20%'''
+|57,60%
+|'''52,42%'''
+|68,91%
+|'''67,61%'''
+|{{Decreciente}} 1,30%
+|-
+|{{ESP|CE}}
+|27,27%
+|'''27,44%'''
+|43,77%
+|'''39,30%'''
+|56,16%
+|'''55,64%'''
+|{{Decreciente}} 0,52%
+|-
+|{{ESP|ML}}
+|24,61%
+|'''23,29%'''
+|38,98%
+|'''31,93%'''
+|57,12%
+|'''52,39%'''
+|{{Decreciente}} 4,73%
+|- class="sortbottom"  bgcolor="D4D4D4" 
+|'''Total'''
+|37,92%
+|'''40,48%'''
+|56,86%
+|'''53,12%'''
+|69,87%
+|'''70,40%'''
+|{{Creciente}} 4,20%
+|- class="sortbottom"
+| colspan="8" |<small>'''Fuente''': Ministerio del Interior</small> 
+|}
+
+== Resultados para el Congreso de los Diputados ==
+{{VT|Anexo:Diputados de la XV legislatura de España|l1=Diputados de la XV legislatura de España}}
+
+=== Generales ===
+{| class="wikitable col1izq sortable" style="font-size:90%; font-size:90%; margin:auto; text-align:center; margin:auto;"
+|+
+! colspan="2" rowspan="2" |Candidatura
+! colspan="4" |Sufragios 
+! colspan="2" |Escaños
+|-
+!Votos
+![[Porcentaje|pp]] nacional (%)
+!± votos
+!± [[Porcentaje|pp]]
+!{{Abreviatura|Dip.|Diputados}}
+!{{Creciente}}{{Decreciente}}
+|-
+| bgcolor="{{color político|PP}}" |
+|[[Partido Popular]]
+|8,160,837
+|{{porcentaje|33,06||1e4b8f}}
+|{{Creciente}} 3,133,797
+|{{Creciente}} 12.25
+|137
+|{{Creciente}} 48
+|-
+| bgcolor={{color político|PSOE}} |
+|[[Grupo Parlamentario Socialista|Partido Socialista Obrero Español]]
+|7,821,718
+|{{porcentaje|31,68||FF0000}}
+|{{Creciente}} 1,029,519
+|{{Creciente}} 3.68
+|121
+|{{Creciente}} 1
+|-
+| bgcolor="63BE21" |
+|[[Vox (partido político)|Vox]]
+|3,057,000
+|{{porcentaje|12,38||63BE21}}
+|{{Decreciente}} 599,979
+|{{Decreciente}} 2.70
+|33
+|{{Decreciente}} 19
+|-
+| bgcolor="E61455" |
+|[[Sumar (coalición)|Sumar]]
+|3,044,996
+|{{porcentaje|12,33||E61455}}
+|{{Decreciente}} 676,969
+|{{Decreciente}} 3.01
+|31
+|{{Decreciente}} 7
+|-
+| bgcolor={{color político|ERC}} |
+|[[Esquerra Republicana de Catalunya]]
+|466,020
+|{{porcentaje|1,89||FFB32E}}
+|{{Decreciente}} 414,714
+|{{Decreciente}} 1.74
+|7
+|{{Decreciente}} 6
+|-
+| bgcolor={{color político|Junts}} |
+|[[Junts per Catalunya (partido político)|Junts per Catalunya]]
+|395,429
+|{{porcentaje|1,60||20C0C2}}
+|{{Decreciente}} 134,796
+|{{Decreciente}} 0.59
+|7
+|{{Decreciente}} 1
+|-
+| bgcolor="00D0B6" |
+|[[Euskal Herria Bildu]]
+|335,129
+|{{porcentaje|1,36||00D0B6}}
+|{{Creciente}} 57,508
+|{{Creciente}} 0.22
+|6
+|{{Creciente}} 1
+|-
+| bgcolor={{color político|PNV}} |
+|[[Partido Nacionalista Vasco|Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco]]
+|277,289
+|{{porcentaje|1,12||048904}}
+|{{Decreciente}} 101,713
+|{{Decreciente}} 0.44
+|5
+|{{Decreciente}} 1
+|-
+| bgcolor={{color político|BNG}} |
+|[[Bloque Nacionalista Galego]]
+|153,995
+|{{porcentaje|0,62||ADCFEF}}
+|{{Creciente}} 33,539
+|{{Creciente}} 0.12
+|1
+|{{Igual}} 0
+|-
+| bgcolor={{color político|CC}} |
+|[[Coalición Canaria]]
+|116,363
+|{{porcentaje|0,47||FFD700}}
+|n/a
+|n/a
+|1
+|{{Igual}} 0
+|-
+| bgcolor={{color político|UPN}} |
+|[[Unión del Pueblo Navarro]]
+|52,188
+|{{porcentaje|0,21||2A52BE}}
+|n/a
+|n/a
+|1
+|{{Decreciente}} 1
+|-
+| bgcolor="{{Color político|PACMA}}" |
+| [[Partido Animalista Contra el Maltrato Animal]]
+| 169,237
+| align="left" | {{porcentaje|0,69||c={{Color político|PACMA}}}}
+|{{Decreciente}} 59,619
+|{{Decreciente}} 0,25%
+|0
+|{{Igual}} 0
+|-
+| bgcolor="{{Color político|CUP}}" |
+| [[Candidatura de Unidad Popular|Candidatura d'Unitat Popular-Per la Ruptura]]
+| 99,644
+| align="left" | {{porcentaje|0,40||c={{Color político|CUP}}}}
+|{{Decreciente}} 147,327
+|{{Decreciente}} 0,62%
+|0
+|{{Decreciente}} 2
+|-
+| bgcolor="negro" |
+| [[Frente Obrero (España)|Frente Obrero]]
+| 46,274
+| align="left" | {{porcentaje|0,19||c={{Color político|FO}}}}
+|n/a
+|n/a
+|n/a
+|n/a
+|-
+| bgcolor="{{Color político|Nueva Canarias-Bloque Canarista}}" |
+| [[Nueva Canarias-Bloque Canarista]]
+| 45,595
+| align="left" | {{porcentaje|0,18||c={{Color político|NC-BC}}}}
+|n/a
+|n/a
+|n/a
+|n/a
+|-
+| bgcolor="{{Color político|Partido Demócrata Europeo Catalán}}" |
+| [[Partido Demócrata Europeo Catalán|Partit Demòcrata Europeu Català]]
+| 32,016
+| align="left" | {{porcentaje|0,13||c={{Color político|PDeCAT}}}}
+|n/a
+|n/a
+|n/a
+|n/a
+|-
+! colspan="8" |
+|-
+| bgcolor="FFFFFF" |
+|En blanco
+|200,673
+|{{porcentaje|0,81||FFFFFF}}
+|{{Decreciente}} 16,554
+|{{Decreciente}} 0.09
+|-
+|-
+|-
+! colspan="8" |
+|-
+| colspan="3" |'''Votos válidos'''
+|24,688,087
+| colspan="4" rowspan="5" |'''Participación'''{{Porcentaje|66.59||27AE60}}
+{{Creciente}} 0.36%
+|-
+| colspan="3" |'''Votos nulos'''
+|264,360
+|-
+| colspan="3" |'''Votantes'''
+|24,952,447
+|-
+| colspan="3" |'''Abstención'''
+|12,517,011
+|-
+| colspan="3" |'''Electores'''
+|37,469,458
+|}
+
+=== Por circunscripciones ===
+{| class="wikitable" style="font-size:90%;  margin:auto; text-align:center;"
+|-
+! colspan="3" |Mapas de resultados
+|-
+|[[Archivo:Cartogram of the Spanish Congress of Deputies election, 2023-07.png|350x350px]]
+|[[Archivo:Número de escaños por CCAA 2023.png|420x420px]]
+|[[File:2023 Spanish general election map by municipalities.svg|350x350px]]
+|-
+|Resultados por circunscripciones ([[Provincia (España)|Provincias]] y [[Ciudad autónoma|ciudades autónomas]])
+|Número de escaños por CCAA
+|Candidatura más votada por municipios
+|}
+<br>
+{| class="wikitable sortable mw-collapsible mw-collapsed" style="font-size:90%; margin:auto; text-align:center;"
+! style="height:30px" colspan="17" |Tabla de Diputados electos por candidatura y circunscripción 
+|-
+! style="height:30px"| {{Abbr|Circ|Circunscripción electoral}}
+! {{abbr|C. A.|Ciudad o comunidad autónoma}}
+![[Partido Popular|PP]]
+![[Partido Socialista Obrero Español|PSOE]]
+![[Vox (partido político)|Vox]]
+![[Sumar (coalición)|Sumar]]
+![[Esquerra Republicana de Catalunya|ERC]]
+![[Junts per Catalunya (partido político)|Junts]]
+![[Euskal Herria Bildu|EHB]]
+![[Partido Nacionalista Vasco|PNV]]
+![[Bloque Nacionalista Galego|BNG]]
+![[Coalición Canaria|CC]]
+![[Unión del Pueblo Navarro|UPN]]
+
+!Total
+|- align="center"
+|<small>'''[[Circunscripción electoral de Álava|Álava]]'''</small>
+|<small>[[País Vasco|PVA]]</small>
+|{{Renglóndoble|'''1''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|17,87%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''1'''|27,66%}}
+|{{Renglóndoble|0|3,89%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|12,75%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|'''1'''|19,51%}}
+|{{Renglóndoble|'''1'''|16,60%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Albacete|Albacete]]'''</small>
+|<small>[[Castilla-La Mancha|CLM]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|39,92%}}
+|{{Renglóndoble|'''2'''|34,51%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|16,61%}}
+|{{Renglóndoble|0|7,16%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Alicante|Alicante]]'''</small>
+|<small>[[Comunidad Valenciana|CVA]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''5''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|2}})</small>|36,73%}}
+|{{Renglóndoble|'''4'''|32,00%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|16,25%}}
+|{{Renglóndoble|'''1'''|12,88%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''12'''
+|-
+|<small>'''[[Circunscripción electoral de Almería|Almería]]'''</small>
+|<small>[[Andalucía|AND]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|40,94%}}
+|{{Renglóndoble|'''2'''|29,04%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|21,28%}}
+|{{Renglóndoble|0|6,69%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''6'''
+|-
+|<small>'''[[Circunscripción electoral de Asturias|Asturias]]'''</small>
+|<small>[[Asturias|AST]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|35,65%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|34,34%}}
+|{{Renglóndoble|'''1'''|12,49%}}
+|{{Renglóndoble|'''1'''|14,85%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''7'''
+|-
+|<small>'''[[Circunscripción electoral de Ávila|Ávila]]'''</small>
+|<small>[[Castilla y León|CYL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|43,25%}}
+|{{Renglóndoble|'''1'''|27,39%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|15,38%}}
+|{{Renglóndoble|0|5,13%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|<small>'''[[Circunscripción electoral de Badajoz|Badajoz]]'''</small>
+|<small>[[Extremadura|EXT]]</small>
+|{{Renglóndoble|'''2'''|37,82%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|39,21%}}
+|{{Renglóndoble|'''1'''|13,66%}}
+|{{Renglóndoble|0|6,84%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''5'''
+|-
+|<small>'''[[Circunscripción electoral de las Islas Baleares|Baleares, Islas]]'''</small>
+|<small>[[Islas Baleares|IBA]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|35,63%}}
+|{{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|30,16%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|15,21%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|16,59%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''8'''
+|-
+|<small>'''[[Circunscripción electoral de Barcelona|Barcelona]]'''</small>
+|<small>[[Cataluña|CAT]]</small>
+|{{Renglóndoble|'''5''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|3}})</small>|13,78%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''13''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|5}})</small>|35,70%}}
+|{{Renglóndoble|'''2'''|7,56%}}
+|{{Renglóndoble|'''5'''|15,22%}}
+|{{Renglóndoble|'''4''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|3}})</small>|12,32%}}
+|{{Renglóndoble|'''3''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|9,68%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''32'''
+|-
+|<small>'''[[Circunscripción electoral de Burgos|Burgos]]'''</small>
+|<small>[[Castilla y León|CYL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2'''|40,64%}}
+|{{Renglóndoble|'''2'''|34,45%}}
+|{{Renglóndoble|0|12,77%}}
+|{{Renglóndoble|0|8,64%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Cáceres|Cáceres]]'''</small>
+|<small>[[Extremadura|EXT]]</small>
+|{{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|38,00%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''2'''|38,88%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|13,60%}}
+|{{Renglóndoble|0|6,93%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Cádiz|Cádiz]]'''</small>
+|<small>[[Andalucía|AND]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''4''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|2}})</small>|34,80%}}
+|{{Renglóndoble|'''3'''|33,15%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|15,18%}}
+|{{Renglóndoble|'''1'''|12,89%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''9'''
+|-
+|<small>'''[[Circunscripción electoral de Cantabria|Cantabria]]'''</small>
+|<small>[[Cantabria|CAN]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2'''|42,08%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|33,30%}}
+|{{Renglóndoble|'''1'''|14,06%}}
+|{{Renglóndoble|0|8,49%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''5'''
+|-
+|<small>'''[[Circunscripción electoral de Castellón|Castellón]]'''</small>
+|<small>[[Comunidad Valenciana|CVA]]</small>
+| data-sort-value="1" bgcolor="#BFE8FF"| {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|35,17%}}
+|{{Renglóndoble|'''2'''|32,65%}}
+|{{Renglóndoble|'''1'''|15,88%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|14,35%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''5'''
+|-
+|<small>'''[[Circunscripción electoral de Ceuta|Ceuta]]'''</small>
+|<small>[[Ceuta|CEU]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''1''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|38,77%}}
+|{{Renglóndoble|0|34,01%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|23,26%}}
+|{{Renglóndoble|0|2,46%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1'''
+|-
+|<small>'''[[Circunscripción electoral de Ciudad Real|Ciudad Real]]'''</small>
+|<small>[[Castilla-La Mancha|CLM]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2'''|40,54%}}
+|{{Renglóndoble|'''2'''|35,37%}}
+|{{Renglóndoble|'''1'''|16,27%}}
+|{{Renglóndoble|0|6,15%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''5'''
+|-
+|<small>'''[[Circunscripción electoral de Córdoba|Córdoba]]'''</small>
+|<small>[[Andalucía|AND]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2'''|37,89%}}
+|{{Renglóndoble|'''2'''|32,12%}}
+|{{Renglóndoble|'''1'''|13,94%}}
+|{{Renglóndoble|'''1'''|13,73%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''6'''
+|-
+|<small>'''[[Circunscripción electoral de La Coruña|Coruña, La]]'''</small>
+|<small>[[Galicia|GAL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''4''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|43,13%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|28,17%}}
+|{{Renglóndoble|0|5,08%}}
+|{{Renglóndoble|'''1'''|12,19%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|'''1'''|9,98%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''8'''
+|-
+|<small>'''[[Circunscripción electoral de Cuenca|Cuenca]]'''</small>
+|<small>[[Castilla-La Mancha|CLM]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|39,76%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|37,37%}}
+|{{Renglóndoble|0|15,55%}}
+|{{Renglóndoble|0|5,56%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|<small>'''[[Circunscripción electoral de Gerona|Gerona]]'''</small>
+|<small>[[Cataluña|CAT]]</small>
+|{{Renglóndoble|0|9,70%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|28,93%}}
+|{{Renglóndoble|0|7,03%}}
+|{{Renglóndoble|'''1'''|10,94%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|14,72%}}
+|{{Renglóndoble|'''2'''|19,58%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''6'''
+|-
+|<small>'''[[Circunscripción electoral de Granada|Granada]]'''</small>
+|<small>[[Andalucía|AND]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|36,99%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|32,98%}}
+|{{Renglóndoble|'''1'''|16,12%}}
+|{{Renglóndoble|'''1'''|11,65%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''7'''
+|-
+|<small>'''[[Circunscripción electoral de Guadalajara|Guadalajara]]'''</small>
+|<small>[[Castilla-La Mancha|CLM]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''1'''|36,33%}}
+|{{Renglóndoble|'''1'''|32,98%}}
+|{{Renglóndoble|'''1'''|19,25%}}
+|{{Renglóndoble|0|9,16%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|<small>'''[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]'''</small>
+|<small>[[País Vasco|PVA]]</small>
+|{{Renglóndoble|0|8,69%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|23,29%}}
+|{{Renglóndoble|0|2,09%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|10,64%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#ABFFEB" | {{Renglóndoble|'''2'''|31,15%}}
+|{{Renglóndoble|'''2'''|22,58%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''6'''
+|-
+|<small>'''[[Circunscripción electoral de Huelva|Huelva]]'''</small>
+|<small>[[Andalucía|AND]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|36,43%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|35,95%}}
+|{{Renglóndoble|'''1'''|14,63%}}
+|{{Renglóndoble|0|10,42%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''5'''
+|-
+|<small>'''[[Circunscripción electoral de Huesca|Huesca]]'''</small>
+|<small>[[Aragón|ARA]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|38,19%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|33,62%}}
+|{{Renglóndoble|0|12,64%}}
+|{{Renglóndoble|0|11,49%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|<small>'''[[Circunscripción electoral de Jaén|Jaén]]'''</small>
+|<small>[[Andalucía|AND]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|37,32%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|36,29%}}
+|{{Renglóndoble|'''1'''|14,75%}}
+|{{Renglóndoble|0|7,99%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''5'''
+|-
+|<small>'''[[Circunscripción electoral de León|León]]'''</small>
+|<small>[[Castilla y León|CYL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|36,92%}}
+|{{Renglóndoble|'''2'''|33,64%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|12,88%}}
+|{{Renglóndoble|0|6,75%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Lérida|Lérida]]'''</small>
+|<small>[[Cataluña|CAT]]</small>
+|{{Renglóndoble|0|12,84%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|29,49%}}
+|{{Renglóndoble|0|6,81%}}
+|{{Renglóndoble|0|7,89%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|18,60%}}
+|{{Renglóndoble|'''1'''|18,01%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Lugo|Lugo]]'''</small>
+|<small>[[Galicia|GAL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|50,24%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|30,30%}}
+|{{Renglóndoble|0|4,35%}}
+|{{Renglóndoble|0|5,18%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|0|8,66%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Madrid|Madrid]]'''</small>
+|<small>[[Comunidad de Madrid|MAD]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''16''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|6}})</small>|40,55%}}
+|{{Renglóndoble|'''10'''|27,84%}}
+|{{Renglóndoble|'''5''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|2}})</small>|14,03%}}
+|{{Renglóndoble|'''6''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|15,46%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''37'''
+|-
+|<small>'''[[Circunscripción electoral de Málaga|Málaga]]'''</small>
+|<small>[[Andalucía|AND]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''5''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|2}})</small>|38,31%}}
+|{{Renglóndoble|'''3''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|30,34%}}
+|{{Renglóndoble|'''2'''|16,46%}}
+|{{Renglóndoble|'''1'''|12,26%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''11'''
+|-
+|<small>'''[[Circunscripción electoral de Melilla|Melilla]]'''</small>
+|<small>[[Melilla|MEL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''1'''|49,16%}}
+|{{Renglóndoble|0|25,39%}}
+|{{Renglóndoble|0|15,94%}}
+|{{Renglóndoble|0|3,02%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1'''
+|-
+|<small>'''[[Circunscripción electoral de Murcia|Murcia]]'''</small>
+|<small>[[Región de Murcia|RMU]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''4''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|41,18%}}
+|{{Renglóndoble|'''3'''|25,30%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|21,81%}}
+|{{Renglóndoble|'''1'''|9,57%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''10'''
+|-
+|<small>'''[[Circunscripción electoral de Navarra|Navarra]]'''</small>
+|<small>[[Navarra|NAV]]</small>
+|{{Renglóndoble|'''1'''|16,71%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|27,37%}}
+|{{Renglóndoble|0|5,70%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|12,85%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|'''1'''|17,25%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|'''1'''|15,27%}}
+|'''5'''
+|-
+|<small>'''[[Circunscripción electoral de Orense|Orense]]'''</small>
+|<small>[[Galicia|GAL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|50,02%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|30,08%}}
+|{{Renglóndoble|0|4,87%}}
+|{{Renglóndoble|0|5,46%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|0|8,22%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Palencia|Palencia]]'''</small>
+|<small>[[Castilla y León|CYL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2'''|41,98%}}
+|{{Renglóndoble|'''1'''|34,67%}}
+|{{Renglóndoble|0|12,90%}}
+|{{Renglóndoble|0|6,06%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|<small>'''[[Circunscripción electoral de Las Palmas|Palmas, Las]]'''</small>
+|<small>[[Canarias|ICA]]</small>
+|{{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|25,85%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''3'''|33,19%}}
+|{{Renglóndoble|'''1'''|14,61%}}
+|{{Renglóndoble|'''1'''|10,27%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|6,34%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''8'''
+|-
+|<small>'''[[Circunscripción electoral de Pontevedra|Pontevedra]]'''</small>
+|<small>[[Galicia|GAL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3'''|39,72%}}
+|{{Renglóndoble|'''3'''|31,36%}}
+|{{Renglóndoble|0|4,81%}}
+|{{Renglóndoble|'''1'''|13,19%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|0|9,39%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''7'''
+|-
+|<small>'''[[Circunscripción electoral de La Rioja|Rioja, La]]'''</small>
+|<small>[[La Rioja (España)|RIO]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2'''|45,64%}}
+|{{Renglóndoble|'''2'''|35,68%}}
+|{{Renglóndoble|0|9,77%}}
+|{{Renglóndoble|0|6,57%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Salamanca|Salamanca]]'''</small>
+|<small>[[Castilla y León|CYL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|46,87%}}
+|{{Renglóndoble|'''1'''|30,49%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|14,67%}}
+|{{Renglóndoble|0|5,53%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|<small>'''[[Circunscripción electoral de Santa Cruz de Tenerife|Santa Cruz de Tenerife]]'''</small>
+|<small>[[Canarias|ICA]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|35,35%}}
+|{{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|33,49%}}
+|NN
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|10,85%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|'''1'''|16,75%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''7'''
+|-
+|<small>'''[[Circunscripción electoral de Segovia|Segovia]]'''</small>
+|<small>[[Castilla y León|CYL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|45,02%}}
+|{{Renglóndoble|'''1'''|30,60%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|14,12%}}
+|{{Renglóndoble|0|8,05%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|<small>'''[[Circunscripción electoral de Sevilla|Sevilla]]'''</small>
+|<small>[[Andalucía|AND]]</small>
+|{{Renglóndoble|'''4''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|2}})</small>|33,38%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''5'''|36,60%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|13,32%}}
+|{{Renglóndoble|'''2'''|14,04%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''12'''
+|-
+|<small>'''[[Circunscripción electoral de Soria|Soria]]'''</small>
+|<small>[[Castilla y León|CYL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''1'''|37,22%}}
+|{{Renglóndoble|'''1'''|29,48%}}
+|{{Renglóndoble|0|9,81%}}
+|{{Renglóndoble|0|3,37%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''2'''
+|-
+|<small>'''[[Circunscripción electoral de Tarragona|Tarragona]]'''</small>
+|<small>[[Cataluña|CAT]]</small>
+|{{Renglóndoble|'''1''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|13,87%}}
+| data-sort-value=" " bgcolor="#FCCBCD" | {{Renglóndoble|'''2'''|32,91%}}
+|{{Renglóndoble|0|10,34%}}
+|{{Renglóndoble|'''1'''|11,34%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|15,07%}}
+|{{Renglóndoble|'''1'''|11,08%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''6'''
+|-
+|<small>'''[[Circunscripción electoral de Teruel|Teruel]]'''</small>
+|<small>[[Aragón|ARA]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|35,02%}}
+|{{Renglóndoble|'''1'''|29,28%}}
+|{{Renglóndoble|0|13,08%}}
+|{{Renglóndoble|0|5,44%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|<small>'''[[Circunscripción electoral de Toledo|Toledo]]'''</small>
+|<small>[[Castilla-La Mancha|CLM]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|37,84%}}
+|{{Renglóndoble|'''2'''|32,56%}}
+|{{Renglóndoble|'''1''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|19,64%}}
+|{{Renglóndoble|0|8,23%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''6'''
+|-
+|<small>'''[[Circunscripción electoral de Valencia|Valencia]]'''</small>
+|<small>[[Comunidad Valenciana|CVA]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''6''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|2}})</small>|33,64%}}
+|{{Renglóndoble|'''5''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|32,10%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|15,21%}}
+|{{Renglóndoble|'''3'''|16,90%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''16'''
+|-
+|<small>'''[[Circunscripción electoral de Valladolid|Valladolid]]'''</small>
+|<small>[[Castilla y León|CYL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2'''|40,84%}}
+|{{Renglóndoble|'''2'''|32,75%}}
+|{{Renglóndoble|'''1'''|15,16%}}
+|{{Renglóndoble|0|8,87%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''5'''
+|-
+|<small>'''[[Circunscripción electoral de Vizcaya|Vizcaya]]'''</small>
+|<small>[[País Vasco|PVA]]</small>
+|{{Renglóndoble|'''1'''|11,57%}}
+|{{Renglóndoble|'''2'''|25,82%}}
+|{{Renglóndoble|0|2,64%}}
+|{{Renglóndoble|'''1'''|10,92%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|{{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|20,64%}}
+| data-sort-value=" " bgcolor="#B7D5AC" | {{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|26,93%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''8'''
+|-
+|<small>'''[[Circunscripción electoral de Zamora|Zamora]]'''</small>
+|<small>[[Castilla y León|CYL]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''2''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|44,67%}}
+|{{Renglóndoble|'''1'''|32,49%}}
+|{{Renglóndoble|0 <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|13,20%}}
+|{{Renglóndoble|0|5,65%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|<small>'''[[Circunscripción electoral de Zaragoza|Zaragoza]]'''</small>
+|<small>[[Aragón|ARA]]</small>
+| data-sort-value="2" bgcolor="#BFE8FF" | {{Renglóndoble|'''3''' <small>([[Imagen:Increase2.svg|7px]]{{font color|green|1}})</small>|36,01%}}
+|{{Renglóndoble|'''2''' <small>([[Imagen:Decrease2.svg|7px]]{{font color|red|1}})</small>|30,82%}}
+|{{Renglóndoble|'''1'''|15,30%}}
+|{{Renglóndoble|'''1'''|13,48%}}
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''7'''
+|- align="center" class="sortbottom"
+| colspan="2" rowspan="2" bgcolor="#f5f5f5" |'''TOTAL'''
+| bgcolor="#f5f5f5"|'''137'''<br><small>([[Archivo:Increase2.svg|7px]] {{font color|green|48}})</small>
+| bgcolor="#f5f5f5" |'''121'''<br><small>([[Archivo:Increase2.svg|7px]] {{font color|green|1}})</small>
+| bgcolor="#f5f5f5"|'''33'''<br><small>([[Archivo:Decrease2.svg|7px]] {{font color|red|19}})</small>
+| bgcolor="#f5f5f5"|'''31'''<br><small>([[Archivo:Decrease2.svg|7px]] {{font color|red|7}})</small>
+| bgcolor="#f5f5f5"|'''7'''<br><small>([[Archivo:Decrease2.svg|7px]] {{font color|red|6}})</small>
+| bgcolor="#f5f5f5"|'''7'''<br><small>([[Archivo:Decrease2.svg|7px]] {{font color|red|1}})</small>
+| bgcolor="#f5f5f5"|'''6'''<br><small>([[Archivo:Increase2.svg|7px]] {{font color|green|1}})</small>
+| bgcolor="#f5f5f5"|'''5'''<br><small>([[Archivo:Decrease2.svg|7px]] {{font color|red|1}})</small>
+| bgcolor="#f5f5f5"|'''1'''<br><small>([[Archivo:Steady2.svg|7px]])</small>
+| bgcolor="#f5f5f5"|'''1'''<br><small>([[Archivo:Decrease2.svg|7px]] {{font color|red|1}})</small>
+| bgcolor="#f5f5f5"|'''1'''<br><small>([[Archivo:Decrease2.svg|7px]] {{font color|red|1}})</small>
+| rowspan="2" bgcolor="#f5f5f5"|'''350'''
+|-  class="sortbottom"
+| bgcolor="{{Color político|PP}}" |
+| bgcolor="{{Color político|PSOE}}" |
+| bgcolor="{{Color político|Vox}}" |
+| bgcolor="{{Color político|Sumar}}" |
+| bgcolor="{{Color político|ERC}}" |
+| bgcolor="#00C3B2" |
+| bgcolor="#00D0B6" |
+| bgcolor="{{Color político|PNV}}" |
+| bgcolor="{{Color político|BNG}}" |
+| bgcolor="{{Color político|Coalición Canaria}}" |
+| bgcolor="{{Color político|UPN}}" |
+|-
+| colspan="14" |'''Fuente: Ministerio del Interior'''
+|}
+
+== Resultados para el Senado ==
+{{VT|Anexo:Senadores de la XV legislatura de España|l1=Senadores de la XV legislatura de España}}
+
+=== Generales ===
+Las cifras de voto en el Senado aparecen con estas cantidades porque son el voto combinado de los candidatos de cada partido político.
+{| class="wikitable col1izq sortable mw-collapsible" style="font-size:90%; text-align:center; margin:auto;"
+! colspan="2" rowspan="2" |Candidatura
+! colspan="3" |Sufragios
+! colspan="2" |Escaños
+|-
+!Votos
+![[Porcentaje|pp]] nacional (%)
+!± votos
+!{{Abreviatura|Sen.|Senadores }}
+!{{Creciente}}{{Decreciente}}
+|-
+| bgcolor="{{color político|PP}}" |
+|[[Partido Popular]]
+|23 090 254
+|{{porcentaje|34,73||1e4b8f}}
+|{{Creciente}} 6 140 377
+|120
+|{{Creciente}} 37
+|-
+| bgcolor="{{color político|PSOE}}" |
+|[[Grupo Parlamentario Socialista|Partido Socialista Obrero Español]]
+|21 621 495
+|{{porcentaje|32,52||FF0000}}
+|{{Creciente}} 2 303 473
+|72
+|{{Decreciente}} 21
+|-
+| bgcolor="#DAC125" |
+|[[Izquierdas por la Independencia]]
+|2 798 722
+|{{porcentaje|4,21||DAC125}}
+|{{Decreciente}} 1 037 059
+|7
+|{{Decreciente}} 5
+|-
+| bgcolor="{{color político|Junts}}" |
+|[[Junts per Catalunya (partido político)|Junts per Catalunya]]
+|1 229 445
+|{{porcentaje|1,85||20C0C2}}
+|{{Decreciente}} 435143
+|1
+|{{Decreciente}} 2
+|-
+| bgcolor="{{color político|PNV}}" |
+|[[Partido Nacionalista Vasco|Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco]]
+|848 638
+|{{porcentaje|1,28||048904}}
+|{{Decreciente}} 293 383
+|4
+|{{Decreciente}} 5
+|-
+| bgcolor="{{color político|UPN}}" |
+|[[Unión del Pueblo Navarro]]
+|184 531
+|{{porcentaje|0,28||2A52BE}}
+|'''Nv'''
+|1
+|{{Decreciente}} 2
+|-
+| bgcolor="f20a2a" |
+|[[Ibiza y Formentera al Senado]]
+|25 935
+|{{porcentaje|0,05||FF0000}}
+|'''Nv'''
+|1
+| '''Nv'''
+|-
+| bgcolor="{{color político|ASG}}" |
+|[[Agrupación Socialista Gomera]]
+|3 820
+|{{porcentaje|0,01||FF0000}}
+|{{Creciente}} 233
+|1
+| -
+|-
+| bgcolor="{{color político|AHI}}" |
+|[[Agrupación Herreña Independiente]]
+|2 049
+|{{porcentaje|0,01||048904}}
+|'''Nv'''
+|1
+| {{Creciente}} 1
+|-
+! colspan="7" |
+|-
+| colspan="3" | '''Votos válidos'''
+|24 413 924<ref>Teniendo en cuenta que cada elector puede votar por tres candidatos diferentes. </ref>
+| colspan="3" rowspan="5" |'''Participación'''{{Porcentaje|70,4||27AE60}}
+{{Creciente}} 4,2%
+|-
+| colspan="3" |'''Votos nulos'''
+|559 603
+|-
+| colspan="3" |'''Votantes'''
+|24 973 527
+|-
+| colspan="3" |'''Abstención'''
+|12 495 931
+|-
+| colspan="3" |'''Electores'''
+|37 469 458
+|}
+
+=== Por circunscripciones ===
+{| class="wikitable" style="font-size:90%;  margin:auto; text-align:center;"
+! colspan="2" |Mapa de resultados
+|-
+|[[Archivo:Cartogram of the Spanish Senate election, 2023-06.png|350x350px]]
+|-
+|Resultados por circunscripciones ([[Provincia (España)|Provincias]], [[Anexo:Islas de España|islas]] y [[Ciudad autónoma|ciudades autónomas]])
+|}
+<br>
+{| class="wikitable sortable mw-collapsible mw-collapsed" style="font-size:90%; margin:auto; text-align:center;"
+! style="height:30px" colspan="14" |Tabla de Senadores electos por candidatura y circunscripción 
+|-
+! style="height:30px"| {{Abbr|Circ|Circunscripción electoral}}
+! {{abbr|C. A.|Ciudad o comunidad autónoma}}
+![[Partido Popular|PP]]
+![[Partido Socialista Obrero Español|PSOE]]
+![[Esquerra Republicana de Catalunya|ERC]]
+![[Euskal Herria Bildu|EHB]]
+![[Partido Nacionalista Vasco|PNV]]
+![[Junts per Catalunya (partido político)|Junts]]
+![[Unión del Pueblo Navarro|UPN]]
+![[Agrupación Socialista Gomera|ASG]]
+![[Ibiza y Formentera al Senado|EiFaS]]
+![[Agrupación Herreña Independiente|AHI]]
+!Total
+|-
+|'''[[Circunscripción electoral de Álava|Álava]]'''
+|[[País Vasco|PVA]]
+|0
+| data-sort-value="2" bgcolor="#FCCBCD" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1''' <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>
+|0 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|3}})</small>
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Albacete|Albacete]]'''
+|[[Castilla-La Mancha|CLM]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Alicante|Alicante]]'''
+|[[Comunidad Valenciana|CVA]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Almería|Almería]]'''
+|[[Andalucía|AND]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Asturias|Asturias]]'''
+|[[Asturias|AST]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+|'''1 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Ávila|Ávila]]'''
+|[[Castilla y León|CYL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1''' 
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Badajoz|Badajoz]]'''
+|[[Extremadura|EXT]]
+|'''2 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+| data-sort-value="2" bgcolor="#FCCBCD" |'''2 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Barcelona|Barcelona]]'''
+|[[Cataluña|CAT]]
+|0
+| data-sort-value="2" bgcolor="#FCCBCD" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|1 '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Burgos|Burgos]]'''
+|[[Castilla y León|CYL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Cáceres|Cáceres]]'''
+|[[Extremadura|EXT]]
+|'''2 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+| data-sort-value="2" bgcolor="#FCCBCD" |'''2 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Cádiz|Cádiz]]'''
+|[[Andalucía|AND]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Cantabria|Cantabria]]'''
+|[[Cantabria|CAN]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Castellón|Castellón]]'''
+|[[Comunidad Valenciana|CVA]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Ceuta|Ceuta]]'''
+|[[Ceuta|CEU]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''2 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''2'''
+|-
+|'''[[Circunscripción electoral de Ciudad Real|Ciudad Real]]'''
+|[[Castilla-La Mancha|CLM]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Córdoba|Córdoba]]'''
+|[[Andalucía|AND]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de La Coruña|Coruña, La]]'''
+|[[Galicia|GAL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Cuenca|Cuenca]]'''
+|[[Castilla-La Mancha|CLM]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Fuerteventura|Fuerteventura]]'''
+|[[Canarias|ICA]]
+|0
+| data-sort-value="2" bgcolor="#FCCBCD" |'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1'''
+|-
+|'''[[Circunscripción electoral de Gerona|Gerona]]'''
+|[[Cataluña|CAT]]
+|0
+| data-sort-value="2" bgcolor="#FCCBCD" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|3}})</small>'''
+|0 '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de La Gomera|Gomera, La]]'''
+|[[Canarias|ICA]]
+|0
+|0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|data-sort-value="1" bgcolor="#EAC3C3" |'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1'''
+|-
+|'''[[Circunscripción electoral de Gran Canaria|Gran Canaria]]'''
+|[[Canarias|ICA]]
+|'''1'''
+| data-sort-value="2" bgcolor="#FCCBCD" |'''2'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|'''[[Circunscripción electoral de Granada|Granada]]'''
+|[[Andalucía|AND]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Guadalajara|Guadalajara]]'''
+|[[Castilla-La Mancha|CLM]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|  data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]'''
+|[[País Vasco|PVA]]
+|0
+|0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#ABFFEB" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de El Hierro|Hierro, El]]'''
+|[[Canarias|ICA]]
+|0
+|0 '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#E5FFDB" |'''1 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1'''
+|-
+|'''[[Circunscripción electoral de Huelva|Huelva]]'''
+|[[Andalucía|AND]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''2 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''2 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Huesca|Huesca]]'''
+|[[Aragón|ARA]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Ibiza-Formentera|Ibiza-Formentera]]'''
+|[[Islas Baleares|IBA]]
+|0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#FFB2CF" |'''1 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1'''
+|-
+|'''[[Circunscripción electoral de Jaén|Jaén]]'''
+|[[Andalucía|AND]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Lanzarote|Lanzarote]]'''
+|[[Canarias|ICA]]
+|0
+| data-sort-value="2" bgcolor="#FCCBCD" |'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1'''
+|-
+|'''[[Circunscripción electoral de León|León]]'''
+|[[Castilla y León|CYL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Lérida|Lérida]]'''
+|[[Cataluña|CAT]]
+|0
+| data-sort-value="2" bgcolor="#FCCBCD" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|3}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| 0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Lugo|Lugo]]'''
+|[[Galicia|GAL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Madrid|Madrid]]'''
+|[[Comunidad de Madrid|MAD]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Málaga|Málaga]]'''
+|[[Andalucía|AND]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Mallorca|Mallorca]]'''
+|[[Islas Baleares|IBA]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''2 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|'''[[Circunscripción electoral de Melilla|Melilla]]'''
+|[[Melilla|MEL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''2'''
+|0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''2'''
+|-
+|'''[[Circunscripción electoral de Menorca|Menorca]]'''
+|[[Islas Baleares|IBA]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''1'''
+|0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1'''
+|-
+|'''[[Circunscripción electoral de Murcia|Murcia]]'''
+|[[Región de Murcia|RMU]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Navarra|Navarra]]'''
+|[[Navarra|NAV]]
+|0 '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value="2" bgcolor="#FCCBCD" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Orense|Orense]]'''
+|[[Galicia|GAL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Palencia|Palencia]]'''
+|[[Castilla y León|CYL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de La Palma|Palma, La]]'''
+|[[Canarias|ICA]]
+|0 '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value="2" bgcolor="#FCCBCD" |'''1 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''1'''
+|-
+|'''[[Circunscripción electoral de Pontevedra|Pontevedra]]'''
+|[[Galicia|GAL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de La Rioja|Rioja, La]]'''
+|[[La Rioja (España)|RIO]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Salamanca|Salamanca]]'''
+|[[Castilla y León|CYL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Segovia|Segovia]]'''
+|[[Castilla y León|CYL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Sevilla|Sevilla]]'''
+|[[Andalucía|AND]]
+|'''1'''
+| data-sort-value="2" bgcolor="#FCCBCD" |'''3'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Soria|Soria]]'''
+|[[Castilla y León|CYL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Tarragona|Tarragona]]'''
+|[[Cataluña|CAT]]
+|0
+| data-sort-value="2" bgcolor="#FCCBCD" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|0
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Tenerife|Tenerife]]'''
+|[[Canarias|ICA]]
+|'''1'''
+| data-sort-value="2" bgcolor="#FCCBCD" |'''2'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''3'''
+|-
+|'''[[Circunscripción electoral de Teruel|Teruel]]'''
+|[[Aragón|ARA]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Toledo|Toledo]]'''
+|[[Castilla-La Mancha|CLM]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Valencia|Valencia]]'''
+|[[Comunidad Valenciana|CVA]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''2'''
+|'''2'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Valladolid|Valladolid]]'''
+|[[Castilla y León|CYL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|1}})</small>'''
+|'''1 <small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|1}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Vizcaya|Vizcaya]]'''
+|[[País Vasco|PVA]]
+|0
+|'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|0
+|data-sort-value="3" bgcolor="#B7D5AC" |'''3'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Zamora|Zamora]]'''
+|[[Castilla y León|CYL]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3'''
+|'''1'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|-
+|'''[[Circunscripción electoral de Zaragoza|Zaragoza]]'''
+|[[Aragón|ARA]]
+| data-sort-value="2" bgcolor="#BFE8FF" |'''3 <small>([[Archivo:Increase2.svg|7x7px]]{{font color|green|2}})</small>'''
+|'''1''' '''<small>([[Archivo:Decrease2.svg|7x7px]]{{font color|red|2}})</small>'''
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+| data-sort-value=" " bgcolor="#bcbcbc" |
+|'''4'''
+|- class="sortbottom"
+| colspan="2" bgcolor="#f5f5f5" |'''TOTAL'''
+|120
+<small>([[Archivo:Increase2.svg|7px]] {{font color|green|36}})</small>
+|73
+<small>([[Archivo:Decrease2.svg|7px]] {{font color|red|20}})</small>
+| colspan="2" |7
+<small>([[Archivo:Decrease2.svg|7px]] {{font color|red|5}})</small>
+|4
+<small>([[Archivo:Decrease2.svg|7px]] {{font color|red|5}})</small>
+|1
+<small>([[Archivo:Decrease2.svg|7px]] {{font color|red|2}})</small>
+|1
+<small>([[Archivo:Decrease2.svg|7px]] {{font color|red|2}})</small>
+|1
+(-)
+|1
+<small>([[Archivo:Increase2.svg|7px]] {{font color|green|1}})</small>
+|1
+<small>([[Archivo:Increase2.svg|7px]] {{font color|green|1}})</small>
+|'''208'''
+|-
+| colspan="13" |'''Fuente:''' RTVE<ref>{{Obra citada|título=Resultados Elecciones Generales 2023 al Senado {{!}} 23J|idioma=es|url=https://resultados-elecciones.rtve.es/generales/2023/senado/|fechaacceso=2023-07-24}}</ref>
+|}
+
+== Investidura del presidente del Gobierno ==
+=== Votación de investidura de Alberto Núñez Feijóo ===
+Pese a que el [[Partido Popular]], liderado por [[Alberto Núñez Feijóo|Núñez Feijóo]], fue el que más votos y escaños obtuvo en este proceso electoral, no logró reunir los apoyos suficientes para lograr ni una mayoría parlamentaria absoluta ni una simple en las dos votaciones de investidura que existieron en el Congreso para decidir su candidatura. Dichas votaciones se produjeron el miércoles 27 de septiembre de 2023 y el viernes 29 de septiembre de 2023. Feijóo solo logró concentrar en estas votaciones el apoyo del [[Partido Popular|PP]], [[Vox (partido político)|Vox]], [[Coalición Canaria]] y [[Unión del Pueblo Navarro|UPN]], con un total de 172 votos a favor, a 4 votos de la mayoría absoluta, pero insuficiente al contar con los votos en contra del resto de grupos parlamentarios.<ref>{{Cita web|url=https://www.epe.es/es/politica/20230929/feijoo-pierde-votacion-investidura-congreso-tiempo-pedro-sanchez-92702561|título=Feijóo pierde la votación definitiva de su investidura y se abre el tiempo de Sánchez|fechaacceso=18 de noviembre de 2023|apellido=El Periódico de España|sitioweb=epe.es|idioma=es}}</ref><ref>{{Cita web|url=https://elpais.com/espana/2023-09-27/debate-de-investidura-de-feijoo-en-directo.html|título=Primera votación de la investidura de Feijóo |cita=Patxi López valora el fracaso del candidato del PP: “Sale del debate como entró, como líder de la oposición”|fechaacceso=18 de noviembre de 2023|apellido=El País|sitioweb=elpais.com|idioma=es}}</ref>
+
+{| class="wikitable" style="font-size:90%; text-align:center; margin:auto; "
+|+Acto de investidura de la XV legislatura<ref>{{Cita web|url=https://www.europapress.es/nacional/noticia-alberto-nunez-feijoo-investidura-directo-ultimas-noticias-debate-congreso-diputados-20230926075950.html|título=Así ha transcurrido el debate de investidura de Feijóo este miércoles|fechaacceso=18 de noviembre de 2023|apellido=EP|sitioweb=europapress.es|idioma=es}}</ref>
+!Candidato
+!Fecha
+!Voto
+![[Partido Popular|PP]]
+![[Partido Socialista Obrero Español|PSOE]]
+![[Vox (partido político)|Vox]]
+![[Sumar (coalición)|Sumar]]
+![[Esquerra Republicana de Catalunya|ERC]]
+![[Junts per Catalunya (partido político)|Junts]]
+![[Euskal Herria Bildu|EHB]]
+![[Partido Nacionalista Vasco|PNV]]
+![[Bloque Nacionalista Galego|BNG]]
+![[Coalición Canaria|CC]]
+![[Unión del Pueblo Navarro|UPN]]
+!Total
+|-
+| rowspan="8" |[[Archivo:Alberto Núñez Feijóo June 2023 (cropped).jpg|70px]]
+[[Alberto Núñez Feijóo]]<br>([[Partido Popular]])
+| rowspan="3" |'''27 de septiembre de 2023'''<br><small>Mayoría requerida:<br>Absoluta (176/350)</small>
+|Sí
+| style="font-size:90%; background:#A9F5BC" |137
+|
+| style="font-size:90%; background:#A9F5BC" |33
+|
+|
+|
+| 
+| 
+|
+| style="font-size:90%; background:#A9F5BC" |1
+| style="font-size:90%; background:#A9F5BC" |1
+|{{Ficha de partido político/escaños|hex=green|172|350}}
+|-
+|{{No}}
+|
+| style="font-size:90%; background:#F6CECE" |121
+|
+| style="font-size:90%; background:#F6CECE" |31
+| style="font-size:90%; background:#F6CECE" |7
+| style="font-size:90%; background:#F6CECE" |7
+| style="font-size:90%; background:#F6CECE" |6
+| style="font-size:90%; background:#F6CECE" |5
+| style="font-size:90%; background:#F6CECE" |1
+|
+|
+|{{Ficha de partido político/escaños|hex=red|178|350}}
+|-
+|{{Abreviatura|Abs.|Abstenciones}}
+|
+|
+|
+|
+| 
+|
+|
+|
+|
+| 
+|
+|{{Ficha de partido político/escaños|hex=yellow|0|350}}
+|-
+| colspan="14" |
+|-
+| rowspan="4" |'''29 de septiembre de 2023'''<br><small>Mayoría requerida:<br>Simple</small>
+|Sí
+| style="font-size:90%; background:#A9F5BC" |137
+|
+| style="font-size:90%; background:#A9F5BC" |33
+|
+|
+|
+| 
+| 
+|
+| style="font-size:90%; background:#A9F5BC" |1
+| style="font-size:90%; background:#A9F5BC" |1
+|{{Ficha de partido político/escaños|hex=green|172|350}}
+|-
+|{{No}}
+|
+| style="font-size:90%; background:#F6CECE" |121
+|
+| style="font-size:90%; background:#F6CECE" |31
+| style="font-size:90%; background:#F6CECE" |7
+| style="font-size:90%; background:#F6CECE" |6
+| style="font-size:90%; background:#F6CECE" |6
+| style="font-size:90%; background:#F6CECE" |5
+| style="font-size:90%; background:#F6CECE" |1
+|
+|
+|{{Ficha de partido político/escaños|hex=red|177|350}}
+|-
+|{{Abreviatura|Abs.|Abstenciones}}
+|
+|
+|
+|
+| 
+|
+|
+|
+|
+| 
+|
+|{{Ficha de partido político/escaños|hex=yellow|0|350}}
+|-
+|{{Abreviatura|Nul.|Nulos}}
+|
+|
+|
+|
+|
+| bgcolor="#D0D0D0" | 1<small>{{Refn|Error del diputado de Junts, [[Eduard Pujol]], que terminó siendo declarado nulo.<ref>{{Cita web |url=https://www.rtve.es/noticias/20230929/investidura-alberto-nunez-feijoo-segunda-votacion-directo/2457046.shtml |título=El Congreso de los Diputados rechaza definitivamente la investidura de Feijóo en su segunda votación |apellido1=Fedriani |nombre1=I. |apellido2=Donate |nombre2=F. |apellido3=Cruz |nombre3=M.&nbsp;C. |fechaacceso=2024-01-10 |fecha=2023-09-29 |sitioweb=[[Interactivos RTVE|RTVE.es]]}}</ref>|group=nota}}</small>
+|
+|
+|
+|
+|
+|{{Ficha de partido político/escaños|1|350|hex=grey}}
+|}
+
+=== Investidura de Pedro Sánchez Pérez-Castejón ===
+Tras el fracaso de Feijóo en su votación de investidura, el [[Rey de España|rey]] [[Felipe VI de España|Felipe VI]] encomendó a Pedro Sánchez la tarea de formar Gobierno.<ref>{{Cita web|url=https://www.epe.es/es/politica/20230929/feijoo-pierde-votacion-investidura-congreso-tiempo-pedro-sanchez-92702561|título=Feijóo pierde la votación definitiva de su investidura y se abre el tiempo de Sánchez|fechaacceso=2023-11-08|apellido=Esteban|nombre=Paloma|fecha=2023-09-29|sitioweb=elperiodicodeespana|idioma=es}}</ref><ref>{{Cita web|url=https://www.eldiario.es/politica/politica-directo_6_10564672_1103273.html|título=Felipe VI propone la investidura de Pedro Sánchez por su “disposición a ser candidato”|fechaacceso=2023-11-08|apellido=Pereda|nombre=África Gelardo Arrebola, Cristina F.|fecha=2023-10-03|sitioweb=elDiario.es|idioma=es}}</ref> Después de un recuento minucioso de los [[Voto (elecciones)|votos]] y el reparto de [[Escaño (elecciones)|escaños]], quedó patente que la única posibilidad de Sánchez para poder gobernar pasaba por que el partido Junts per Catalunya (con siete escaños en el [[Congreso de los Diputados|Congreso]]) votase a su favor.<ref>{{Cita web|url=https://www.diariodeavila.es/noticia/z30e9d90a-a680-751e-83886442a7d3a1a7/202307/el-pp-roba-un-escano-al-psoe-en-madrid-y-depende-del-si-de-junts|título=Sánchez necesita el 'sí' de Junts al perder un escaño en Madrid|fechaacceso=2023-11-08|apellido=Ávila|nombre=Diario de|fecha=2023-07-28|sitioweb=Diario de Ávila|idioma=español}}</ref><ref>{{Cita web|url=https://www.elconfidencialdigital.com/articulo/politica/psoe-podra-volver-gobernar-convence-junts-vamos-ello/20230724005900614002.html|título=El PSOE podrá volver a gobernar si convence a Junts: “Vamos a por ello”|fechaacceso=2023-11-08|apellido=Digital|nombre=Confidencial|fecha=2023-07-24|sitioweb=Confidencial Digital|idioma=es}}</ref> Junts no le apoyó en la formación de anteriores Gobiernos, habiendo votado en su contra en [[Elecciones generales de España de abril de 2019|abril]] y [[Elecciones generales de España de noviembre de 2019|noviembre de 2019]].<ref>{{Cita web|url=https://www.elmundo.es/espana/2019/07/25/5d399c3efc6c83e04e8b45b5.html|título=Sesión de investidura: El Congreso tumba la elección de Pedro Sánchez como presidente del Gobierno con 155 votos en contra y 67 abstenciones|fechaacceso=2023-11-08|fecha=2019-07-25|sitioweb=ELMUNDO}}</ref><ref>{{Cita web|url=https://www.elperiodico.com/es/politica/20200107/resultado-segunda-votacion-investidura-pedro-sanchez-7797161|título=Resultado de la segunda votación de investidura de Pedro Sánchez|fechaacceso=2023-11-08|apellido=Periódico|nombre=El|fecha=2020-01-07|sitioweb=elperiodico}}</ref>
+
+Ya antes de empezar formalmente las negociaciones, había quedado patente que las dos principales exigencias de Junts eran la amnistía de todos los participantes en el [[Referéndum de independencia de Cataluña de 2017|referéndum de autodeterminación de 2017]], y la posibilidad de realizar un nuevo referéndum.<ref>{{Cita web|url=https://www.vozpopuli.com/espana/pedro-sanchez-erc-junts-referendum.html|título=ERC y Junts lanzan su órdago: exigen un referéndum y ponen a Pedro Sánchez contra las cuerdas|fechaacceso=2023-11-08|fecha=2023-09-29|sitioweb=Vozpópuli}}</ref> Ante la posibilidad de que se llevase a cabo dicha amnistía, el movimiento [[Sociedad Civil Catalana]] convocó una manifestación para el día 8 de octubre.<ref>{{Cita web|url=https://elpais.com/espana/2023-10-08/pactos-para-la-investidura-de-sanchez-y-manifestacion-contra-la-amnistia-en-directo.html|título=Manifestación en Barcelona 8 de octubre {{!}} Miles de personas protestan contra la amnistía en la capital catalana|fechaacceso=2023-11-08|apellido=País|nombre=El|fecha=2023-10-08|sitioweb=El País}}</ref>
+[[Archivo:2023-11-16, El presidente del Gobierno, Pedro Sánchez, y el diputado y presidente del Partido Popular, Alberto Núñez Feijoó, se saludan, investidura7.jpg|miniaturadeimagen|[[Pedro Sánchez]] siendo felicitado por [[Alberto Núñez Feijóo]] en la sesión de investidura del 16 de noviembre.]]
+Habiendo sido hasta el momento de las negociaciones la postura del [[Partido Socialista Obrero Español|PSOE]] un no rotundo a la amnistía por considerarla inconstitucional, finalmente el partido cambió su discurso y el 28 de octubre Pedro Sánchez defendió en el Comité Federal del PSOE amnistiar a los condenados por el ''[[Proceso soberanista de Cataluña de 2012-2021|procés]]''.<ref>{{Cita web|url=https://elpais.com/espana/2023-10-28/sanchez-defiende-la-amnistia-en-el-comite-federal-del-psoe-por-el-interes-de-espana-y-en-defensa-de-la-convivencia-entre-espanoles.html|título=Sánchez defiende la amnistía en el comité federal del PSOE por “el interés de España y en defensa de la convivencia entre españoles”|fechaacceso=2023-11-08|apellido=Marcos|nombre=José|fecha=2023-10-28|sitioweb=El País|idioma=es}}</ref> Este cambio de posición oficial suscitó una gran oposición por parte de un sector de la población (especialmente desde la [[Derecha política|derecha]] española), que convocó manifestaciones contra esta medida y por la unidad de España a finales de octubre y a lo largo del mes de noviembre.<ref name=":0" /><ref>{{Cita web|url=https://www.larazon.es/ciencia/manifestaciones-toda-espana-amnistia-sanchez-imagenes_2023110765497a89f6ca720001ecefbb.html|título=Las manifestaciones en toda España contra la amnistía de Sánchez en imágenes|fechaacceso=2023-11-08|fecha=2023-11-07|sitioweb=www.larazon.es|idioma=es}}</ref> Finalmente esta [[Protestas contra la amnistía de 2023|oleada a nivel nacional de manifestaciones y protestas]] no evitó este pacto, y el jueves 16 de noviembre de 2023 fue investido [[presidente del Gobierno de España]], en primera sesión de votación, al lograr la mayoría absoluta requerida, compuesta por el grupo parlamentario de su partido y el de siete partidos más de la cámara parlamentaria, que sumaron 179 votos a favor, frente a los 171 votos en contra de [[Partido Popular|PP]], [[Vox (partido político)|Vox]] y [[Unión del Pueblo Navarro|UPN]].<ref name="dup-0-54">{{Cita web|url=https://www.elmundo.es/espana/2023/11/16/6555e2bfe9cf4a4c0a8b4572.html|título=Pedro Sánchez, investido presidente con la amenaza "diaria" de Puigdemont y con la calle en contra de la amnistía|fechaacceso=18 de noviembre de 2023|apellido=El Mundo|sitioweb=elmundo.es|idioma=es}}</ref> Al igual que en las votaciones de investidura de [[Núñez Feijóo]], no se produjo ninguna [[abstención]].
+
+{| class="wikitable" style="font-size:90%; text-align:center; margin:auto; "
+|+Acto de investidura de la XV legislatura<ref name="dup-0-54" />
+!Candidato
+!Fecha
+!Voto
+![[Partido Popular|PP]]
+![[Partido Socialista Obrero Español|PSOE]]
+![[Vox (partido político)|Vox]]
+![[Sumar (coalición)|Sumar]]
+![[Esquerra Republicana de Catalunya|ERC]]
+![[Junts per Catalunya (partido político)|Junts]]
+![[Euskal Herria Bildu|EHB]]
+![[Partido Nacionalista Vasco|PNV]]
+![[Bloque Nacionalista Galego|BNG]]
+![[Coalición Canaria|CC]]
+![[Unión del Pueblo Navarro|UPN]]
+!Total
+|-
+| rowspan="3" |[[Archivo:Pedro Sánchez in 2023.jpg|70px]]
+[[Pedro Sánchez]]<br>([[Partido Socialista Obrero Español]])
+| rowspan="3" | '''16 de noviembre de 2023'''<br><small>Mayoría requerida:<br>Absoluta (176/350)</small>
+|{{Sí}}
+|
+| style="font-size:90%; background:#A9F5BC" |121
+|
+| style="font-size:90%; background:#A9F5BC" |31
+| style="font-size:90%; background:#A9F5BC" |7
+| style="font-size:90%; background:#A9F5BC" |7
+| style="font-size:90%; background:#A9F5BC" |6
+| style="font-size:90%; background:#A9F5BC" |5
+| style="font-size:90%; background:#A9F5BC" |1
+| style="font-size:90%; background:#A9F5BC" |1
+|
+|{{Ficha de partido político/escaños|hex=green|179|350}}
+|-
+|No
+| style="font-size:90%; background:#F6CECE" |137
+|
+| style="font-size:90%; background:#F6CECE" |33
+|
+|
+|
+| 
+| 
+|
+| 
+| style="font-size:90%; background:#F6CECE" |1
+|{{Ficha de partido político/escaños|hex=red|171|350}}
+|-
+|{{Abreviatura|Abs.|Abstenciones}}
+|
+|
+|
+|
+| 
+|
+|
+|
+|
+| 
+|
+|{{Ficha de partido político/escaños|hex=yellow|0|350}}
+|}
+
+== Notas ==
+{{listaref|2|group="nota"}}
+
+== Referencias ==
+{{listaref|3}}
+
+== Enlaces externos ==
+{{Commonscat|Spanish general election, 2023}}
+* {{sitio web|https://resultados.generales23j.es/}}
+
+{{control de autoridades}}
+[[Categoría:Elecciones generales de España de 2023|Elecciones generales de España de 2023]]
