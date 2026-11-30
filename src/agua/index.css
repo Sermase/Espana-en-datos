@@ -431,23 +431,26 @@ button { font: inherit; color: inherit; cursor: pointer }
 @keyframes holo-spin { to { transform: rotateX(62deg) rotateZ(360deg) } }
 .holo-layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; transform: translateZ(var(--z, 0px)) }
 .holo-disc { }
-.holo-grid line { stroke: #7cefff; stroke-opacity: .1; stroke-width: .7 }
+.holo-grid line { stroke: #7cefff; stroke-opacity: .05; stroke-width: .6 }
 .holo-rim { fill: none; stroke: #7cefff; stroke-width: 1.6; stroke-opacity: .9 }
 .holo-ring-soft { fill: none; stroke: #7cefff; stroke-opacity: .15 }
 .holo-ticks { animation: holo-ticks 9s linear infinite }
 @keyframes holo-ticks { to { transform: rotateZ(-360deg) } }
 .holo-ticks line, .holo-ticks circle { stroke: #9ff3ff; stroke-opacity: .55; stroke-width: 1; fill: none }
-.holo-bed path { fill: #0b2b3a; fill-opacity: .55; stroke: #7cefff; stroke-opacity: .35; stroke-width: 1 }
-.holo-water path { fill: #3fe6ff; fill-opacity: .16; stroke: none }
+.holo-bed path { fill: #06202c; fill-opacity: .9; stroke: #7cefff; stroke-opacity: .22; stroke-width: 1 }
+.holo-water path { fill: #3fe6ff; fill-opacity: .07; stroke: none }
 .holo-water { animation: holo-rise 1.3s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i) * 60ms + .2s) }
 @keyframes holo-rise { from { transform: translateZ(0); opacity: 0 } }
-.holo-water.is-top path { fill-opacity: .3; stroke: #bff7ff; stroke-opacity: .55; stroke-width: 1 }
-.holo-streams path { fill: none; stroke: #74c4ff; stroke-opacity: .3; stroke-width: 1.2; stroke-linecap: round }
+/* El nivel de hoy: una lámina opaca y encendida que tapa las capas de debajo */
+.holo-water.is-top path { fill: #19a9c9; fill-opacity: 1; stroke: #e6fdff; stroke-opacity: .95; stroke-width: 1.8; stroke-linejoin: round }
+.holo-water.is-top { filter: drop-shadow(0 0 6px rgba(63, 230, 255, .75)) }
+.holo-streams path { fill: none; stroke: #74c4ff; stroke-opacity: .18; stroke-width: 1.1; stroke-linecap: round }
 .holo-ghost path { fill: none; stroke: #ffd27a; stroke-opacity: .75; stroke-width: 1.1 }
 .holo-tag em .ghost-key { display: inline-block; width: 12px; border-top: 2px solid #ffd27a; vertical-align: middle; margin-right: 3px }
-.holo-cap path { fill: none; stroke: #bff7ff; stroke-opacity: .18; stroke-width: 1 }
-.holo.is-low .holo-water path { fill: #ff5d6c; stroke: #ff9aa4 }
-.holo.is-low .holo-water.is-top path { stroke: #ffd6da }
+.holo-cap path { fill: none; stroke: #bff7ff; stroke-opacity: .28; stroke-width: 1; stroke-dasharray: 3 4 }
+.holo.is-low .holo-water path { fill: #ff5d6c }
+.holo.is-low .holo-water.is-top path { fill: #c23a4a; stroke: #ffd6da }
+.holo.is-low .holo-water.is-top { filter: drop-shadow(0 0 6px rgba(255, 93, 108, .7)) }
 .holo-dam { position: absolute; transform-origin: 50% 100%; border: 1px solid rgba(220,250,255,.7); background: linear-gradient(180deg, rgba(160,240,255,.05), rgba(160,240,255,.16)); box-shadow: 0 0 8px rgba(63,230,255,.35); overflow: hidden }
 .holo-dam .dam-ly { position: absolute; left: -3px; right: -3px; height: 0; border-top: 2px solid #ffd27a; box-shadow: 0 0 6px rgba(255,176,46,.8) }
 .holo-dam i { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(0deg, rgba(63,230,255,.65), rgba(63,230,255,.15)); border-top: 1.5px solid #e6fdff; transform-origin: bottom; animation: holo-fill 1.4s cubic-bezier(.2,.8,.2,1) .3s both }

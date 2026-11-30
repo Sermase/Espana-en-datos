@@ -86,7 +86,7 @@ export const Holo = memo(function Holo({ r, shape, dam, ctx, size, x, y }: {
 
   const Hmax = S * 0.2
   const hw = Hmax * Math.max(0.04, Math.min(1, p / 100))
-  const N = 4
+  const N = 3
   const damW = S * 0.13
   const tone = low ? 'is-low' : ''
 
@@ -102,7 +102,7 @@ export const Holo = memo(function Holo({ r, shape, dam, ctx, size, x, y }: {
         <svg className="holo-layer holo-disc" viewBox={`0 0 ${S} ${S}`}>
           <defs>
             <clipPath id="holo-clip"><circle cx={R} cy={R} r={R * 0.94} /></clipPath>
-            <radialGradient id="holo-floor"><stop offset="0" stopColor="#3fe6ff" stopOpacity=".16" /><stop offset="1" stopColor="#3fe6ff" stopOpacity=".02" /></radialGradient>
+            <radialGradient id="holo-floor"><stop offset="0" stopColor="#0a2e3d" stopOpacity=".92" /><stop offset=".85" stopColor="#04151e" stopOpacity=".88" /><stop offset="1" stopColor="#04151e" stopOpacity=".6" /></radialGradient>
           </defs>
           <circle cx={R} cy={R} r={R * 0.94} fill="url(#holo-floor)" />
           <g clipPath="url(#holo-clip)" className="holo-grid">
