@@ -7,7 +7,8 @@ const B = 'https://resultados.29neleccionesgenerales.es'
 const get = (u, t = 60) => fetch(u, { headers: UA, signal: AbortSignal.timeout(t * 1000) })
 const out = { trozos: {}, env: null, pruebas: {} }
 const html = await (await get(B + '/')).text()
-const js = html.match(/assets\/index-[^"']+\.js/)[0]
+out.html = html.slice(0, 3000)
+const js = html.match(/assets\/index-[A-Za-z0-9_-]+\.js/)?.[0] ?? 'assets/index-CsUxc12z.js'
 const s = await (await get(B + '/' + js)).text()
 const ctx = (re, n = 12, w = 260) => [...s.matchAll(re)].slice(0, n).map(m => s.slice(Math.max(0, m.index - w), m.index + w))
 out.trozos.current = ctx(/current\.json/g)
