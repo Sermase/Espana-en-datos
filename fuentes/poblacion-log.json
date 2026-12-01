@@ -400,7 +400,9 @@
   "Total Nacional. Indicadores de crecimiento y estructura de la población. Proporción de población nacida en el extranjero. Ambos sexos. 11 años. Anual. Porcentaje. Extranjera",
   "Total Nacional. Indicadores de crecimiento y estructura de la población. Proporción de población nacida en el extranjero. Ambos sexos. 12 años. Anual. Porcentaje. Ambas nacionalidades"
  ],
- "nac_migracion": "j.map is not a function",
+ "nac_migracion": [
+  "Total Nacional. Indicadores de migraciones. Tasa de Migración Neta con el extranjero. Anual. Dato base. Ambos sexos. Total edades. Ambas nacionalidades"
+ ],
  "nac_migracion21": [
   "Total Nacional. Indicadores de migraciones. Tasa de Migración Neta con el extranjero. Ambos sexos. Total edades. Anual. Dato base. Ambas nacionalidades"
  ],

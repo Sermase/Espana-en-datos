@@ -1,21 +1,21 @@
 {
  "tiempo_real": {
-  "filas": 140,
+  "filas": 287,
   "primera": "2026-11-30 21:00",
-  "ultima": "2026-12-01 08:35",
+  "ultima": "2026-12-01 20:50",
   "claves": "ts,dem,eol,nuc,gf,car,cc,hid,aut,inter,icb,iepc,sol,solFot,solTer,bio,cogenResto,expAnd,expMar,expPor,expFra,expTot,impFra,impPor,impMar,impAnd,impTot,conb,turb,gnhd,bat,consBat,dif,vap"
  },
  "_cors": "*",
  "mix_hora": "ERROR HTTP 400 {\"errors\":[{\"status\":\"400\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
  "demanda_tr": {
-  "Prevista": "288 datos · 2026-12-01T00:00 → 2026-12-01T23:55 30210 0.341",
-  "Programada": "288 datos · 2026-12-01T00:00 → 2026-12-01T23:55 29262 0.33",
-  "Real": "102 datos · 2026-12-01T00:00 → 2026-12-01T08:25 36901 0.251",
-  "Programada total": "288 datos · 2026-12-01T00:00 → 2026-12-01T23:55 29234 0.33"
+  "Prevista": "288 datos · 2026-12-01T00:00 → 2026-12-01T23:55 30053 0.339",
+  "Programada": "288 datos · 2026-12-01T00:00 → 2026-12-01T23:55 29335 0.331",
+  "Real": "250 datos · 2026-12-01T00:00 → 2026-12-01T20:45 40011 0.25",
+  "Programada total": "288 datos · 2026-12-01T00:00 → 2026-12-01T23:55 29335 0.331"
  },
  "precios_hora": {
-  "PVPC": "48 datos · 2026-11-30T00:00 → 2026-12-01T23:00 228.18 0.5",
-  "Precio mercado spot": "192 datos · 2026-11-30T00:00 → 2026-12-01T23:45 195.5 1"
+  "PVPC": "72 datos · 2026-11-30T00:00 → 2026-12-02T23:00 252.86 0.513",
+  "Precio mercado spot": "288 datos · 2026-11-30T00:00 → 2026-12-02T23:45 211.46 1"
  },
  "balance_dia": "ERROR HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
  "co2_dia": {
@@ -96,8 +96,8 @@
   "pedidos": 3,
   "fallos": [],
   "series": {
-   "PVPC": "2010 días · 2021-06-01T00:00 → 2026-12-01T00:00",
-   "Precio mercado spot": "4718 días · 2014-01-01T00:00 → 2026-12-01T00:00"
+   "PVPC": "2011 días · 2021-06-01T00:00 → 2026-12-02T00:00",
+   "Precio mercado spot": "4719 días · 2014-01-01T00:00 → 2026-12-02T00:00"
   }
  }
 }

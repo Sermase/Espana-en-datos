@@ -1,27 +1,27 @@
 {
  "avisos": [],
- "descarga": "200 1494296",
- "filas": 57585,
- "ultimaHora": "2026-12-01T07:00:00.000Z",
+ "descarga": "200 1645217",
+ "filas": 61527,
+ "ultimaHora": "2026-12-01T20:00:00.000Z",
  "miteco": 0,
  "metadatos": [
   {
    "u": "https://discomap.eea.europa.eu/map/fme/metadata/PanEuropean_metadata.csv",
-   "filas": 8,
+   "filas": 42,
    "cabecera": [
-    "<html>"
+    "<!doctypehtml>"
    ],
    "estaciones": 0
   },
   {
    "u": "https://discomap.eea.europa.eu/App/AQViewer/download?fqn=Airquality_Dissem.b2g.SamplingPoints&f=csv",
-   "filas": 8,
+   "filas": 42,
    "cabecera": [
-    "<html>"
+    "<!doctypehtml>"
    ],
    "estaciones": 0
   }
  ],
- "estaciones": 498,
+ "estaciones": 502,
  "sinCoordenadas": 0
 }

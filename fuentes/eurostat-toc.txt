@@ -30,7 +30,7 @@
 "                    Government deficit/surplus, debt and associated data"	"gov_10dd_edpt1"	"dataset"	"21.10.2026"	"22.04.2026"	"1995"	"2025"	56909
 "                    Transition from the working balance to the deficit/surplus"	"gov_10dd_edpt2"	"dataset"	"21.10.2026"	"22.04.2026"	"1995"	"2025"	46448
 "                    Transition from the deficit/surplus to the change in debt"	"gov_10dd_edpt3"	"dataset"	"21.10.2026"	"22.04.2026"	"1995"	"2025"	190803
-"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"18.11.2026"	"04.11.2026"	"1996-01"	"2026-10"	22577512
+"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"01.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22578262
 "                    HICP - monthly data (index) (1996-2025)"	"prc_hicp_midx"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-01"	"2025-12"	7699058
 "                    HICP - monthly data (annual rate of change) (1997-2025)"	"prc_hicp_manr"	"dataset"	"06.02.2026"	"07.01.2026"	"1997-01"	"2025-12"	3511040
 "                    HICP - monthly data (monthly rate of change) (1996-2025)"	"prc_hicp_mmor"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-02"	"2025-12"	3706469
@@ -157,9 +157,9 @@
 "                        Average number of rooms per person by NUTS 2 region"	"ilc_lvho04n"	"dataset"	"20.10.2026"	"08.07.2026"	"2003"	"2025"	4645
 "                        Persons having experienced housing difficulties in their lifetime by sex and type of temporary solution (effect)"	"ilc_lvhd02"	"dataset"	"24.04.2026"	"24.04.2026"	"2023"	"2023"	420
 "                    HICP - monthly data (index) (1996-2025)"	"prc_hicp_midx"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-01"	"2025-12"	7699058
-"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"18.11.2026"	"04.11.2026"	"1996-01"	"2026-10"	22577512
+"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"01.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22578262
 "                    HICP - monthly data (index) (1996-2025)"	"prc_hicp_midx"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-01"	"2025-12"	7699058
-"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"18.11.2026"	"04.11.2026"	"1996-01"	"2026-10"	22577512
+"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"01.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22578262
 "                Housing cost overburden rate by degree of urbanisation"	"ilc_lvho07d"	"dataset"	"05.11.2026"	"30.04.2026"	"2003"	"2025"	3042
 "                Persons at risk of poverty or social exclusion by NUTS 2 region"	"ilc_peps11n"	"dataset"	"20.10.2026"	"13.10.2026"	"2015"	"2025"	3407
 "                Housing cost overburden rate by NUTS 2 region"	"ilc_lvho07_r"	"dataset"	"20.10.2026"	"19.10.2026"	"2021"	"2025"	1600
@@ -223,7 +223,7 @@
 "                    Persons at risk of poverty or social exclusion by age, sex and group of country of birth"	"ilc_peps06n"	"dataset"	"20.10.2026"	"30.04.2026"	"2015"	"2025"	179841
 "                    Housing cost overburden rate by age, sex and poverty status"	"ilc_lvho07a"	"dataset"	"29.10.2026"	"21.05.2026"	"2003"	"2025"	126859
 "                    Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"20.10.2026"	"11.06.2026"	"2003"	"2025"	120759
-"                        Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"18.11.2026"	"04.11.2026"	"1996-01"	"2026-10"	22577512
+"                        Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"01.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22578262
 "                        Housing cost overburden rate by age, sex and poverty status"	"ilc_lvho07a"	"dataset"	"29.10.2026"	"21.05.2026"	"2003"	"2025"	126859
 "                        Housing cost overburden rate by income quintile"	"ilc_lvho07b"	"dataset"	"29.10.2026"	"27.07.2026"	"2003"	"2025"	4966
 "                        Housing cost overburden rate by tenure status"	"ilc_lvho07c"	"dataset"	"29.10.2026"	"30.04.2026"	"2003"	"2025"	3931

@@ -48,7 +48,7 @@
   "juego": "190: Resto de ingresos tributarios · Ingresos netos · Impuesto sobre Actividades del Juego",
   "tasas": "191: Resto de ingresos tributarios · Ingresos netos · Tasas / Total"
  },
- "meses": "381, de 1995-01 a 2026-09",
+ "meses": "382, de 1995-01 a 2026-10",
  "deleg_conceptos": [
   "Total Ingresos netos",
   "Total Ingresos brutos",
@@ -97,5 +97,5 @@
   "CAP.III Devoluciones"
  ],
  "deleg_sin_codigo": [],
- "deleg": "52 delegaciones, 2025-10 a 2026-09"
+ "deleg": "52 delegaciones, 2025-11 a 2026-10"
 }

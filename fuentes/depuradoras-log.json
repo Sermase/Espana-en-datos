@@ -1,4 +1,4 @@
 {
- "error": "d to connect to sdi.eea.europa.eu port 443 after 133042 ms: Could not connect to server\ncurl: (28) Failed to connect to sdi.eea.europa.eu port 443 after 134164 ms: Could not connect to server\ncurl: (28) Failed to connect to sdi.eea.europa.eu port 443 after 133163 ms: Could not connect to server\ncurl: (28) Failed to connect to sdi.eea.europa.eu port 443 after 135261 ms: Could not connect to server\n",
+ "error": "Command failed: curl -sSf --retry 3 --max-time 600 -u sptXqwkQr5g7Bp5: -o /tmp/uwwtd/UWWTPS.csv https://sdi.eea.europa.eu/datashare/public.php/webdav/eea_t_uwwtd-final_p_2023_v10_r00/CSV/UWWTPS.csv\ncurl: (22) The requested URL returned error: 503\ncurl: (22) The requested URL returned error: 503\ncurl: (22) The requested URL returned error: 503\ncurl: (22) The requested URL returned error: 503\n",
  "conserva": "se conserva depuradoras.json anterior"
 }

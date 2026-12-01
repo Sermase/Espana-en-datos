@@ -53,10 +53,10 @@
  },
  "ipc": {
   "EU27_2020": "311 datos, último 2026-10 = 4",
-  "ES": "358 datos, último 2026-10 = 4.9"
+  "ES": "359 datos, último 2026-11 = 4.1"
  },
  "ipc_sub": {
-  "ES": "298 datos, último 2026-10 = 3.6"
+  "ES": "299 datos, último 2026-11 = 3"
  },
  "ipc_grupos": {
   "CP01": "142 datos, último 2026-10 = 2.4",
@@ -69,26 +69,26 @@
   "CP0722": "142 datos, último 2026-10 = 28.7",
   "CP09": "142 datos, último 2026-10 = 5",
   "CP11": "142 datos, último 2026-10 = 5",
-  "NRG": "142 datos, último 2026-10 = 21.1",
-  "SERV": "142 datos, último 2026-10 = 4.2"
+  "NRG": "143 datos, último 2026-11 = 17.3",
+  "SERV": "143 datos, último 2026-11 = 3.7"
  },
  "ipc_paises": {
   "EU27_2020": "46 datos, último 2026-10 = 4",
-  "BE": "46 datos, último 2026-10 = 5.2",
+  "BE": "47 datos, último 2026-11 = 5.1",
   "CZ": "46 datos, último 2026-10 = 2.1",
   "DK": "46 datos, último 2026-10 = 2.1",
-  "DE": "46 datos, último 2026-10 = 2.9",
-  "IE": "46 datos, último 2026-10 = 4.2",
-  "ES": "46 datos, último 2026-10 = 4.9",
-  "FR": "46 datos, último 2026-10 = 3.7",
-  "IT": "46 datos, último 2026-10 = 5.6",
+  "DE": "47 datos, último 2026-11 = 2.7",
+  "IE": "47 datos, último 2026-11 = 4",
+  "ES": "47 datos, último 2026-11 = 4.1",
+  "FR": "47 datos, último 2026-11 = 3.2",
+  "IT": "47 datos, último 2026-11 = 5.6",
   "HU": "46 datos, último 2026-10 = 2.4",
-  "NL": "46 datos, último 2026-10 = 3.3",
-  "AT": "46 datos, último 2026-10 = 3.5",
+  "NL": "47 datos, último 2026-11 = 3",
+  "AT": "47 datos, último 2026-11 = 3.1",
   "PL": "46 datos, último 2026-10 = 3.7",
-  "PT": "46 datos, último 2026-10 = 3.9",
+  "PT": "47 datos, último 2026-11 = 3.4",
   "RO": "46 datos, último 2026-10 = 7",
-  "FI": "46 datos, último 2026-10 = 3.2",
+  "FI": "47 datos, último 2026-11 = 3.1",
   "SE": "46 datos, último 2026-10 = 0.6"
  },
  "paro": {
