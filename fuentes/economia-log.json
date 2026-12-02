@@ -92,33 +92,33 @@
   "SE": "46 datos, último 2026-10 = 0.6"
  },
  "paro": {
-  "EU27_2020": "321 datos, último 2026-09 = 6.2",
-  "ES": "486 datos, último 2026-09 = 10.3"
+  "EU27_2020": "322 datos, último 2026-10 = 6.2",
+  "ES": "487 datos, último 2026-10 = 10.3"
  },
  "paro_joven": {
-  "EU27_2020": "321 datos, último 2026-09 = 15.5",
-  "ES": "486 datos, último 2026-09 = 22.8"
+  "EU27_2020": "322 datos, último 2026-10 = 15.9",
+  "ES": "487 datos, último 2026-10 = 23.3"
  },
  "paro_sexo": {
-  "M": "486 datos, último 2026-09 = 9.4",
-  "F": "486 datos, último 2026-09 = 11.2"
+  "M": "487 datos, último 2026-10 = 9.5",
+  "F": "487 datos, último 2026-10 = 11.2"
  },
  "paro_paises": {
-  "EU27_2020": "45 datos, último 2026-09 = 6.2",
-  "BE": "45 datos, último 2026-09 = 6",
-  "CZ": "45 datos, último 2026-09 = 2.8",
-  "DK": "45 datos, último 2026-09 = 6.8",
-  "DE": "45 datos, último 2026-09 = 4.1",
+  "EU27_2020": "46 datos, último 2026-10 = 6.2",
+  "BE": "46 datos, último 2026-10 = 6.6",
+  "CZ": "46 datos, último 2026-10 = 3",
+  "DK": "46 datos, último 2026-10 = 6.6",
+  "DE": "46 datos, último 2026-10 = 4.1",
   "IE": "46 datos, último 2026-10 = 4.8",
-  "ES": "45 datos, último 2026-09 = 10.3",
-  "FR": "45 datos, último 2026-09 = 8.5",
-  "IT": "45 datos, último 2026-09 = 6.3",
-  "HU": "45 datos, último 2026-09 = 4.6",
+  "ES": "46 datos, último 2026-10 = 10.3",
+  "FR": "46 datos, último 2026-10 = 8.3",
+  "IT": "46 datos, último 2026-10 = 6.5",
+  "HU": "46 datos, último 2026-10 = 4.4",
   "NL": "46 datos, último 2026-10 = 4",
-  "AT": "45 datos, último 2026-09 = 6.3",
-  "PL": "45 datos, último 2026-09 = 3.4",
-  "PT": "45 datos, último 2026-09 = 5.6",
-  "RO": "45 datos, último 2026-09 = 6.3",
+  "AT": "46 datos, último 2026-10 = 6.6",
+  "PL": "46 datos, último 2026-10 = 3.6",
+  "PT": "46 datos, último 2026-10 = 5.7",
+  "RO": "46 datos, último 2026-10 = 6.3",
   "FI": "46 datos, último 2026-10 = 10.6",
   "SE": "46 datos, último 2026-10 = 8.2"
  },
