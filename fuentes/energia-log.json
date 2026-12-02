@@ -1,17 +1,17 @@
 {
  "tiempo_real": {
-  "filas": 209,
+  "filas": 222,
   "primera": "2026-12-01 21:00",
-  "ultima": "2026-12-02 14:20",
+  "ultima": "2026-12-02 15:25",
   "claves": "ts,dem,eol,nuc,gf,car,cc,hid,aut,inter,icb,iepc,sol,solFot,solTer,bio,cogenResto,expAnd,expMar,expPor,expFra,expTot,impFra,impPor,impMar,impAnd,impTot,conb,turb,gnhd,bat,consBat,dif,vap"
  },
  "_cors": "*",
  "mix_hora": "ERROR HTTP 400 {\"errors\":[{\"status\":\"400\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
  "demanda_tr": {
-  "Prevista": "288 datos · 2026-12-02T00:00 → 2026-12-02T23:55 30205 0.34",
-  "Programada": "288 datos · 2026-12-02T00:00 → 2026-12-02T23:55 29319 0.33",
-  "Real": "172 datos · 2026-12-02T00:00 → 2026-12-02T14:15 38943 0.257",
-  "Programada total": "288 datos · 2026-12-02T00:00 → 2026-12-02T23:55 29319 0.33"
+  "Prevista": "288 datos · 2026-12-02T00:00 → 2026-12-02T23:55 30227 0.34",
+  "Programada": "288 datos · 2026-12-02T00:00 → 2026-12-02T23:55 29318 0.33",
+  "Real": "185 datos · 2026-12-02T00:00 → 2026-12-02T15:20 37379 0.249",
+  "Programada total": "288 datos · 2026-12-02T00:00 → 2026-12-02T23:55 29318 0.33"
  },
  "precios_hora": {
   "PVPC": "48 datos · 2026-12-01T00:00 → 2026-12-02T23:00 252.86 0.513",
