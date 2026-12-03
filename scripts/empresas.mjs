@@ -28,8 +28,11 @@ try {
   const d = await tabla(302, 40)
   const nac = d.find(s => /^Nacional\. Total\. Total\.?\s*$/.test(s.Nombre.trim()))
   datos.total = nac.Data.map(v => [v.Anyo, v.Valor]).sort((a, b) => a[0] - b[0])
-  const provs = d.filter(s => /\. Total\. Total\.?\s*$/.test(s.Nombre.trim()) && !/^Nacional/.test(s.Nombre))
-  datos.provincias = Object.fromEntries(provs.map(s => [codProv(s.Nombre.split('.')[0]), s.Data.map(v => [v.Anyo, v.Valor]).sort((a, b) => a[0] - b[0]).slice(-2)]).filter(([k]) => k))
+  // Cada serie: sus trozos separados por punto; la provincia es el trozo que se reconoce y el resto debe ser «Total»
+  const trozos = (s) => s.Nombre.split('.').map(x => x.trim()).filter(Boolean)
+  const provDe = (s) => { const t = trozos(s), c = t.map(codProv).find(Boolean); return c && t.filter(x => !codProv(x)).every(x => /^Total/.test(x)) ? c : null }
+  log.nombres302 = d.slice(0, 12).map(s => s.Nombre)
+  datos.provincias = Object.fromEntries(d.map(s => [provDe(s), s]).filter(([c]) => c).map(([c, s]) => [c, s.Data.map(v => [v.Anyo, v.Valor]).sort((a, b) => a[0] - b[0]).slice(-2)]))
   log.provincias = Object.keys(datos.provincias).length
 } catch (e) { log.avisos.push('dirce: ' + e.message) }
 try {
@@ -39,7 +42,8 @@ try {
   datos.tamaño = { año: ult, estratos: nac.map(s => ({ n: s.Nombre.split('.')[1].trim(), v: s.Data.find(v => v.Anyo === ult)?.Valor ?? 0, ant: s.Data.find(v => v.Anyo === ult - 1)?.Valor ?? null })) }
   // Por provincia: parte de empresas sin asalariados
   const sin = d.filter(s => /\. Sin asalariados\./.test(s.Nombre) && !/^Nacional/.test(s.Nombre))
-  datos.sinAsalariados = Object.fromEntries(sin.map(s => { const c = codProv(s.Nombre.split('.')[0]); const t = datos.provincias?.[c]?.at(-1)?.[1]; const v = s.Data.find(x => x.Anyo === ult)?.Valor; return [c, t && v ? Math.round(v / t * 1000) / 10 : null] }).filter(([c]) => c))
+  log.nombres39374 = sin.slice(0, 4).map(s => s.Nombre)
+  datos.sinAsalariados = Object.fromEntries(sin.map(s => { const c = s.Nombre.split('.').map(x => codProv(x.trim())).find(Boolean); const t = datos.provincias?.[c]?.at(-1)?.[1]; const v = s.Data.find(x => x.Anyo === ult)?.Valor; return [c, t && v ? Math.round(v / t * 1000) / 10 : null] }).filter(([c]) => c))
 } catch (e) { log.avisos.push('tamaño: ' + e.message) }
 
 // 2) Sociedades mercantiles: constituidas y disueltas cada mes desde 1995
@@ -64,9 +68,10 @@ try {
 // 3) Índice de producción industrial, corregido de calendario y estacionalidad (2021 = 100)
 try {
   const d = await tabla(60280, 450)
-  const ind = d.filter(s => /^Total Nacional\./.test(s.Nombre) && /Índice\.?\s*$/.test(s.Nombre.trim()))
+  log.nombres60280 = d.slice(0, 12).map(s => s.Nombre)
+  const ind = d.filter(s => /Total Nacional/.test(s.Nombre) && /Índice/.test(s.Nombre) && !/Variaci/.test(s.Nombre))
   const meses = [...new Set(ind.flatMap(s => s.Data.map(mes)))].sort()
-  datos.ipi = { meses, series: ind.map(s => { const m = new Map(s.Data.map(v => [mes(v), v.Valor])); return { n: s.Nombre.split('.')[1].trim(), v: meses.map(x => m.get(x) ?? null) } }) }
+  datos.ipi = { meses, series: ind.map(s => { const m = new Map(s.Data.map(v => [mes(v), v.Valor])); return { n: s.Nombre.split('.').map(x => x.trim()).find(x => x && !/Total Nacional|Índice|orregid|Original/.test(x)) ?? s.Nombre, v: meses.map(x => m.get(x) ?? null) } }) }
   log.ipi = datos.ipi.series.map(s => s.n)
 } catch (e) { log.avisos.push('ipi: ' + e.message) }
 

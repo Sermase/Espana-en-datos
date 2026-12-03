@@ -1,5 +1,5 @@
 // Naturaleza: espacios protegidos, bosques y de qué está cubierto el suelo.
-// Wikidata (CC0): parques nacionales y reservas de la biosfera de España con superficie, año y coordenadas.
+// Wikipedia (CC BY-SA): lista de parques nacionales con año y superficie; Wikidata (CC0): sus puntos y las reservas de la biosfera.
 // Eurostat: superficie protegida terrestre y marina de cada país (env_bio4), bosque y otras tierras arboladas (for_area),
 // cubierta del suelo por región NUTS 2 (lan_lcv_ovw, encuesta LUCAS) e índice de aves comunes ligadas al campo (env_bio2).
 // Escribe public/naturaleza/data/naturaleza.json, resumen.naturaleza y fuentes/naturaleza-log.json.
@@ -31,20 +31,33 @@ const coord = (s) => { const m = s?.match(/Point\(([-\d.]+) ([-\d.]+)\)/); retur
 const HA = { Q35852: 1, Q712226: 100, Q25343: 1e-4, Q232291: 258.999 } // hectárea, km², m², milla²
 const datos = { fecha: new Date().toISOString().slice(0, 10) }
 
-// 1) Parques nacionales: superficie (la mayor declarada), año de declaración (el primero) y punto
+// 1) Parques nacionales: la lista, el año de declaración y la superficie salen de la tabla del artículo
+// «Parques nacionales de España» de Wikipedia (CC BY-SA); el punto, de Wikidata por el título de cada artículo.
 try {
-  const b = await sparql(`SELECT ?i ?iLabel ?a ?u ?ini ?c WHERE { ?i wdt:P31 wd:Q46169; wdt:P17 wd:Q29. FILTER NOT EXISTS { ?i wdt:P576 [] }
-    OPTIONAL { ?i p:P2046/psv:P2046 [wikibase:quantityAmount ?a; wikibase:quantityUnit ?u] } OPTIONAL { ?i wdt:P571 ?ini } OPTIONAL { ?i wdt:P625 ?c }
-    SERVICE wikibase:label { bd:serviceParam wikibase:language "es". } }`)
-  const m = new Map()
-  for (const x of b) {
-    const id = x.i.value.split('/').pop(); const p = m.get(id) ?? { id, n: x.iLabel.value.replace(/^Parque [Nn]acional (de (la |los |las )?|del )?/, ''), ha: 0, año: null, xy: null }
-    const u = x.u?.value.split('/').pop(); if (x.a && HA[u]) p.ha = Math.max(p.ha, +x.a.value * HA[u])
-    const a = año(x.ini?.value); if (a && (!p.año || a < p.año)) p.año = a
-    p.xy ??= coord(x.c?.value); m.set(id, p)
+  const r = await fetch('https://es.wikipedia.org/w/index.php?action=raw&title=' + encodeURIComponent('Parques nacionales de España'), { headers: UA, signal: AbortSignal.timeout(60000) })
+  const t = await r.text()
+  const tab = t.slice(t.indexOf('{|'), t.indexOf('\n|}', t.indexOf('{|')))
+  const filas = tab.split(/\n\|-[^\n]*/).slice(1)
+  const ps = []
+  for (const f of filas) {
+    const l = f.match(/\[\[(Parque [Nn]acional[^|\]]*)(?:\|([^\]]+))?\]\]/); if (!l) continue
+    const plano = f.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g, '').replace(/\{\{\s*(?:esd|nts)\s*\}\}/gi, '')
+    const años = [...plano.matchAll(/\b(19[0-9]{2}|20[0-2][0-9])\b/g)].map(m => +m[1])
+    const ha = [...plano.matchAll(/(\d[\d .,]{2,})\s*(?:&nbsp;)?\s*ha\b/g)].map(m => +m[1].replace(/[ .]/g, '').replace(',', '.'))
+    ps.push({ titulo: l[1].trim(), n: (l[2] ?? l[1]).replace(/^Parque [Nn]acional (de (la |los |las )?|del )?/, '').trim(), año: años.length ? Math.min(...años) : null, ha: ha.length ? Math.max(...ha) : 0 })
   }
-  datos.parques = [...m.values()].filter(p => p.xy && !/^Q\d+$/.test(p.n)).sort((a, b) => (a.año ?? 9999) - (b.año ?? 9999))
-  log.parques = datos.parques.map(p => `${p.n} ${p.año} ${Math.round(p.ha)}`)
+  log.parquesWiki = ps.map(p => `${p.n} ${p.año} ${p.ha}`)
+  const vals = ps.map(p => `"${p.titulo.replace(/"/g, '')}"@es`).join(' ')
+  const b = await sparql(`SELECT ?t ?c ?a ?u WHERE { VALUES ?t { ${vals} } ?art schema:name ?t; schema:isPartOf <https://es.wikipedia.org/>; schema:about ?i.
+    OPTIONAL { ?i wdt:P625 ?c } OPTIONAL { ?i p:P2046/psv:P2046 [wikibase:quantityAmount ?a; wikibase:quantityUnit ?u] } }`)
+  for (const p of ps) {
+    const x = b.filter(y => y.t.value === p.titulo)
+    p.xy = coord(x.find(y => y.c)?.c.value)
+    if (!p.ha) for (const y of x) { const u = y.u?.value.split('/').pop(); if (y.a && HA[u]) p.ha = Math.max(p.ha, +y.a.value * HA[u]) }
+    p.id = p.titulo
+  }
+  datos.parques = ps.filter(p => p.xy).map(({ titulo, ...p }) => p).sort((a, b) => (a.año ?? 9999) - (b.año ?? 9999))
+  log.parques = datos.parques.map(p => `${p.n} ${p.año} ${Math.round(p.ha)} ${p.xy}`)
 } catch (e) { log.avisos.push('parques: ' + e.message) }
 await espera(1500)
 

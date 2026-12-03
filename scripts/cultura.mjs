@@ -36,7 +36,7 @@ try {
     OPTIONAL { ?i p:P1435 [ps:P1435 wd:Q9259; pq:P580 ?ini] } OPTIONAL { ?i wdt:P625 ?c } SERVICE wikibase:label { bd:serviceParam wikibase:language "es". } }`)
   const m = new Map()
   for (const x of b) {
-    const id = x.wid.value; const p = m.get(id) ?? { id, n: x.iLabel.value, año: null, xy: null }
+    const id = x.wid.value.replace(/\D+$/, ''); const p = m.get(id) ?? { id, n: x.iLabel.value, año: null, xy: null }
     const a = x.ini ? +x.ini.value.slice(0, 4) : null; if (a && (!p.año || a < p.año)) p.año = a
     p.xy ??= coord(x.c?.value); m.set(id, p)
   }
