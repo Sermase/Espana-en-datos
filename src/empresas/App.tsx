@@ -1,11 +1,12 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
-import { Activity, Factory, Layers, MapPin } from 'lucide-react'
-import { Barras, LineChart, nf } from '../graficos'
+import { Activity, Building, Factory, Layers, MapPin, PieChart, Search } from 'lucide-react'
+import { Barras, Carrera, LineChart, nf, type Fotograma } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { MapaProvincias } from '../geo/MapaProvincias'
 import { Gofre } from '../comun/Gofre'
 import { Latido } from './Latido'
+import { Mosaico, Tiran, COLORES, type Grupo } from './Mosaico'
 
 type Datos = {
   fecha: string; total: [number, number][]; provincias: Record<string, [number, number][]>
@@ -16,12 +17,19 @@ type Datos = {
   sectores: { n: string; v: number }[]
   ipi: { meses: string[]; series: { n: string; v: (number | null)[] }[] }
   quiebras: { trimestres: string[]; altas: (number | null)[]; quiebras: (number | null)[] }
+  vab?: { años: string[]; total: (number | null)[]; grupos: Grupo[] }
+  tiran?: { años: string[]; sectores: { id: string; n: string; v: (number | null)[] }[]; total: (number | null)[] }
+  productos?: { años: number[]; total: number; lista: { n: string; u: string; valor: (number | null)[]; cant: (number | null)[] }[] }
+  ipiRamas?: { meses: string[]; series: { n: string; v: (number | null)[] }[] }
+  grandes?: { id: string; n: string; v: Record<string, number> }[]
 }
 const SECCIONES = [
   { id: 'latido', nombre: 'Nacen y cierran', icon: Activity },
   { id: 'tamano', nombre: 'Cuántas y de qué tamaño', icon: Layers },
   { id: 'provincias', nombre: 'Por provincia', icon: MapPin },
-  { id: 'industria', nombre: 'Industria', icon: Factory },
+  { id: 'produccion', nombre: 'Qué producimos', icon: PieChart },
+  { id: 'industria', nombre: 'Industria y productos', icon: Factory },
+  { id: 'grandes', nombre: 'Las grandes', icon: Building },
 ] as const
 type Sec = (typeof SECCIONES)[number]['id']
 const ACC = '#9fb3c8', NACE = '#7ee0b5', CIERRA = '#ff9f6e'
@@ -135,6 +143,112 @@ function Industria({ d }: { d: Datos }) {
         series={ip.series.map((s, j) => ({ s, j })).filter(x => on.has(x.s.n)).map(({ s, j }) => ({ id: s.n, nombre: s.n, color: COL[j], datos: s.v.map((v, i) => [i, v] as [number, number]).filter(x => x[0] >= i0 && x[1] != null) }))} />
       <p className="nota">INE. «Bienes de equipo» son máquinas y vehículos para producir; «intermedios», materiales que usan otras industrias.</p>
     </Card>
+    <Ramas d={d} />
+    <Productos d={d} />
+  </div>
+}
+
+function Ramas({ d }: { d: Datos }) {
+  const r = d.ipiRamas
+  const [on, setOn] = useState<Set<string>>(new Set())
+  if (!r) return null
+  const n = r.meses.length
+  // Cómo le ha ido a cada rama en diez años: media de los últimos doce meses frente a la de hace diez años
+  const media = (v: (number | null)[], a: number, b: number) => { const x = v.slice(a, b).filter((y): y is number => y != null); return x.length ? x.reduce((p, q) => p + q, 0) / x.length : null }
+  const cambio = r.series.map(s => ({ s, c: (() => { const a = media(s.v, n - 132, n - 120), b = media(s.v, n - 12, n); return a && b ? (b / a - 1) * 100 : null })() })).filter((x): x is { s: { n: string; v: (number | null)[] }; c: number } => x.c != null).sort((a, b) => b.c - a.c)
+  const elegidas = on.size ? r.series.filter(s => on.has(s.n)) : [cambio[0].s, cambio[cambio.length - 1].s]
+  const flip = (id: string) => { const x = new Set(on); x.has(id) ? x.delete(id) : x.add(id); setOn(x) }
+  const COL = ['#7ee0b5', '#ff9f6e', '#3987e5', '#c98500', '#d55181', '#9085e9']
+  return <Card t="Rama a rama" wide lead={<>Producción de cada rama de la industria en los últimos doce meses frente a la de hace diez años. La que más ha crecido: <b>{cambio[0].s.n.toLowerCase()}</b> ({cambio[0].c >= 0 ? '+' : ''}{nf(cambio[0].c, 0)} %); la que más ha caído, {cambio[cambio.length - 1].s.n.toLowerCase()} ({nf(cambio[cambio.length - 1].c, 0)} %). Toca ramas para comparar su evolución.</>}>
+    <Barras titulo="Cambio de la producción en diez años, por rama" fmt={x => `${x >= 0 ? '+' : ''}${nf(x, 0)} %`} limite={30} items={cambio.map(({ s, c }) => ({ id: s.n, nombre: s.n, valor: Math.round(c), color: c >= 0 ? NACE : CIERRA, destacado: on.has(s.n), onClick: () => flip(s.n) }))} />
+    <LineChart titulo="Índice de producción por rama" alto={240} fy={v => nf(v, 0)} fx={v => fmtMes(r.meses[v] ?? '')} fxEje={v => r.meses[v]?.slice(0, 4) ?? ''} ticksX={r.meses.map((m, i) => [m, i] as const).filter(([m]) => m.endsWith('-01') && +m.slice(0, 4) % 5 === 0).map(([, i]) => i)}
+      series={elegidas.slice(0, 6).map((s, j) => ({ id: s.n, nombre: s.n, color: COL[j], datos: s.v.map((v, i) => [i, v] as [number, number]).filter(x => x[1] != null) }))} />
+    <p className="nota">INE, índice de producción industrial por división (2021 = 100), corregido de calendario y estacionalidad. Sin tocar nada se ven la que más crece y la que más cae.</p>
+  </Card>
+}
+
+function Produccion({ d }: { d: Datos }) {
+  const t = d.tiran
+  const [sel, setSel] = useState<string | null>(null)
+  // Los últimos años llegan solo con los grandes sectores: el mosaico acaba en el último año con detalle
+  const v = useMemo(() => { const x = d.vab; if (!x) return null
+    let n = x.años.length; while (n > 1 && x.grupos.reduce((a, g) => a + g.hojas.filter(h => h.id.endsWith('_x')).reduce((b, h) => b + (h.v[n - 1] ?? 0), 0), 0) > (x.total[n - 1] ?? 0) * 0.05) n--
+    return { años: x.años.slice(0, n), total: x.total.slice(0, n), grupos: x.grupos.map(g => ({ ...g, v: g.v.slice(0, n), hojas: g.hojas.map(h => ({ ...h, v: h.v.slice(0, n) })).filter(h => !h.id.endsWith('_x') || h.v.some(y => (y ?? 0) > 0)) })) } }, [d.vab])
+  if (!v) return <p className="nota">Sin datos de valor añadido.</p>
+  const n = v.años.length, k = n - 1
+  const parte = (g: Grupo, i: number) => (g.v[i] ?? 0) / (v.total[i] ?? 1) * 100
+  const cambio = v.grupos.map(g => ({ g, d: parte(g, k) - parte(g, 0) })).sort((a, b) => b.d - a.d)
+  const hojas = v.grupos.flatMap(g => g.hojas.filter(h => !h.id.endsWith('_x')).map(h => ({ h, g, a: h.v[0] ?? 0, b: h.v[k] ?? 0 }))).filter(x => x.a > 300)
+  const sube = [...hojas].sort((a, b) => b.b / b.a - a.b / a.a)
+  const años = t ? t.años : []
+  const peor = t ? t.total.reduce<number>((a, x, i) => ((x ?? 0) < (t.total[a] ?? 0) ? i : a), 0) : 0
+  const tira = (i: number) => t ? [...t.sectores].sort((a, b) => (b.v[i] ?? 0) - (a.v[i] ?? 0))[0] : null
+  const ultTira = t ? tira(t.años.length - 1) : null
+  return <div className="graficos">
+    <Card t="Lo que produce España" wide lead={<>El valor añadido de cada actividad: lo que vende menos lo que compra a otras para producir. Desde {v.años[0]}, quien más ha ganado peso es <b>{cambio[0].g.n.toLowerCase()}</b> ({cambio[0].d >= 0 ? '+' : ''}{nf(cambio[0].d, 1)} puntos) y quien más ha perdido, {cambio[cambio.length - 1].g.n.toLowerCase()} ({nf(cambio[cambio.length - 1].d, 1)}). Dale al botón y mira cómo cambia.</>}>
+      <Mosaico años={v.años} grupos={v.grupos} total={v.total} />
+      <p className="nota">Eurostat, cuentas nacionales por rama de actividad (64 actividades), en euros de cada año. «Inmobiliarias» incluye el alquiler que se imputa a quien vive en casa propia.</p>
+    </Card>
+    {t && <Card t="Quién tira del carro" wide lead={<>Lo que aporta cada sector al crecimiento cada año, en puntos. En {años[años.length - 1]} tiró sobre todo {ultTira?.n.toLowerCase()}. El peor año fue {años[peor]} ({nf(t.total[peor] ?? 0, 1)} %). Toca un año o un sector.</>}>
+      <Tiran años={t.años} sectores={t.sectores} total={t.total} sel={sel} onSel={setSel} />
+    </Card>}
+    <Card t="Las actividades que más crecen" lead={<>Valor añadido de {v.años[k]} frente a {v.años[0]}, en euros de cada año. Multiplica por más {sube[0].h.n.toLowerCase()} (×{nf(sube[0].b / sube[0].a, 1)}).</>}>
+      <Barras titulo={`Veces que se multiplica el valor añadido de ${v.años[0]} a ${v.años[k]}`} fmt={x => `×${nf(x, 1)}`} limite={12} items={sube.map(({ h, g, a, b }) => ({ id: h.id, nombre: h.n, sub: g.n === h.n ? undefined : g.n, valor: Math.round(b / a * 10) / 10, color: COLORES[v.grupos.indexOf(g) % COLORES.length] }))} />
+    </Card>
+    <Card t="Las que más pesan" lead={<>Valor añadido en {v.años[k]}, en miles de millones de euros.</>}>
+      <Barras titulo={`Valor añadido por actividad en ${v.años[k]}`} fmt={x => `${nf(x / 1000, 1)} mil M€`} limite={12} suma items={hojas.sort((a, b) => b.b - a.b).map(({ h, g, b }) => ({ id: h.id, nombre: h.n, sub: g.n === h.n ? undefined : g.n, valor: b, color: COLORES[v.grupos.indexOf(g) % COLORES.length] }))} />
+    </Card>
+  </div>
+}
+
+function Productos({ d }: { d: Datos }) {
+  const p = d.productos
+  const [q, setQ] = useState(''), [i, setI] = useState(0)
+  if (!p) return null
+  const k = p.años.length - 1
+  const lista = p.lista.map((x, j) => ({ x, j })).filter(({ x }) => !q || x.n.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').includes(q.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '')))
+  const s = p.lista[i]
+  const corto = (n: string) => n.length > 70 ? n.slice(0, 68) + '…' : n
+  const uni = s.u.toLowerCase()
+  return <Card t="Lo que sale de las fábricas" wide lead={<>Los {nf(p.total)} productos industriales de la encuesta del INE. El que más factura en {p.años[k]}: <b>{p.lista[0].n.toLowerCase()}</b> ({nf(Math.round((p.lista[0].valor[k] ?? 0) / 1000))} millones de euros). Busca uno o toca la lista:</>}>
+    <label className="buscar"><Search size={16} /><input value={q} onChange={e => setQ(e.target.value)} placeholder="Busca un producto: aceite, automóviles, vino…" aria-label="Buscar producto" /></label>
+    <div className="prod-fila">
+      <ul className="prod-lista">{lista.slice(0, 60).map(({ x, j }) => <li key={j}><button className={i === j ? 'is-on' : ''} onClick={() => setI(j)}><span>{corto(x.n)}</span><b>{nf(Math.round((x.valor[k] ?? 0) / 1000))} M€</b></button></li>)}{!lista.length && <li className="nota">Nada con «{q}».</li>}</ul>
+      <div className="prod-ficha">
+        <h3>{s.n}</h3>
+        <p className="lead">{p.años[k]}: <b>{nf(Math.round((s.valor[k] ?? 0) / 1000))} millones de euros</b>{s.cant[k] != null && <>, {nf(s.cant[k]!)} {uni}</>}.{(() => { const a = s.valor.findIndex(x => x != null && x > 0); return a >= 0 && a < k ? <> En {p.años[a]}, {nf(Math.round((s.valor[a] ?? 0) / 1000))} millones.</> : null })()}</p>
+        {s.cant[k] != null && s.cant[k]! > 0 && <p className="prod-precio">Sale a <b>{(() => { const pr = (s.valor[k] ?? 0) * 1000 / s.cant[k]!; return pr >= 100 ? nf(Math.round(pr)) : nf(pr, 2) })()} €</b> por {uni.replace(/as$/, 'a').replace(/des$/, 'd').replace(/kwh/, 'kWh')}, de media.</p>}
+        {p.años.length > 1 && <LineChart titulo={`Valor de ${s.n}`} alto={200} fy={x => `${nf(x / 1000, 0)} M€`} fx={x => String(x)} series={[{ id: 'v', nombre: 'Valor', color: ACC, datos: p.años.map((a, j) => [a, s.valor[j]] as [number, number]).filter(x => x[1] != null) }]} />}
+        {p.años.length > 1 && s.cant.filter(x => x != null).length > 1 && <LineChart titulo={`Cantidad de ${s.n}`} alto={160} fy={x => nf(x)} fx={x => String(x)} unidad={s.u} series={[{ id: 'c', nombre: 'Cantidad', color: NACE, datos: p.años.map((a, j) => [a, s.cant[j]] as [number, number]).filter(x => x[1] != null) }]} />}
+        <div className="prod-peso"><i style={{ width: `${Math.min(100, (s.valor[k] ?? 0) / (p.lista[0].valor[k] ?? 1) * 100)}%` }} /></div>
+        <p className="nota">Puesto {i + 1} de {nf(p.total)}. La barra compara con el producto que más factura.</p>
+      </div>
+    </div>
+    <p className="nota">INE, Encuesta Industrial Anual de Productos: valor de la producción vendida, en euros de cada año. Algunos productos no tienen cantidad (se miden solo en euros).</p>
+  </Card>
+}
+
+// Wikidata tiene los ingresos de las grandes a trozos. Si faltan las mayores de siempre, el ranking engaña:
+// la sección solo se enseña cuando están casi todas.
+const IMPRESCINDIBLES = ['Repsol', 'Banco Santander', 'Telefónica', 'Iberdrola', 'Inditex', 'Mercadona', 'El Corte Inglés', 'BBVA']
+const grandesOk = (d: Datos | null) => !!d?.grandes && IMPRESCINDIBLES.filter(n => d.grandes!.some(e => e.n === n)).length >= 6
+
+function Grandes({ d }: { d: Datos }) {
+  const g = d.grandes
+  if (!g?.length) return <div className="graficos"><Card t="Las grandes" wide><p className="nota">Wikidata no ha respondido a tiempo; se vuelve a intentar mañana.</p></Card></div>
+  // Cada año, cada empresa con su último dato de como mucho tres años atrás: así la carrera no se vacía
+  const años = [...new Set(g.flatMap(e => Object.keys(e.v).map(Number)))].sort((a, b) => a - b).filter(a => a >= 2000)
+  const fot: Fotograma[] = años.map(a => ({ t: String(a), items: g.map(e => { const ks = Object.keys(e.v).map(Number).filter(x => x <= a && x >= a - 3); return ks.length ? { id: e.id, nombre: e.n, valor: e.v[Math.max(...ks)] } : null }).filter((x): x is { id: string; nombre: string; valor: number } => !!x) })).filter(f => f.items.length >= 5)
+  const ult = fot.at(-1)!, top = [...ult.items].sort((a, b) => b.valor - a.valor)
+  const decadas = [2000, 2010, 2020].map(dd => { const m = new Map<string, { n: string; v: number }>(); g.forEach(e => Object.entries(e.v).forEach(([a, v]) => { if (+a >= dd && +a < dd + 10 && v > (m.get(e.id)?.v ?? 0)) m.set(e.id, { n: e.n, v }) })); return { dd, top: [...m.values()].sort((a, b) => b.v - a.v).slice(0, 5) } }).filter(x => x.top.length)
+  return <div className="graficos">
+    <Card t="Las más grandes, año a año" wide lead={<>Ingresos de las mayores empresas españolas, en millones de euros. En {ult.t} encabeza <b>{top[0].nombre}</b> ({nf(top[0].valor)} M€), seguida de {top[1]?.nombre} y {top[2]?.nombre}. Toca una barra para seguirla.</>}>
+      <Carrera titulo="Ingresos de las mayores empresas españolas" fotogramas={fot} top={12} fmt={v => `${nf(v)} M€`} ms={1100} unidad="Millones de euros de ingresos" />
+      <p className="nota">Wikidata (CC0): solo empresas con sus ingresos anotados allí, y no todas lo tienen cada año (se mantiene el último dato hasta tres años). Ingresos del grupo en todo el mundo, no solo en España. Puede faltar alguna grande.</p>
+    </Card>
+    {decadas.map(x => <Card key={x.dd} t={`Los años ${String(x.dd).slice(2)}`} lead="Las cinco con más ingresos de la década (su mejor año).">
+      <Barras titulo={`Mayores empresas de los años ${x.dd}`} fmt={v => `${nf(v)} M€`} limite={5} items={x.top.map(e => ({ id: e.n, nombre: e.n, valor: e.v, color: ACC }))} />
+    </Card>)}
   </div>
 }
 
@@ -160,18 +274,22 @@ export default function App() {
         <div className="kpi"><span className="kpi-l">Disueltas</span><span className="kpi-v">{nf(suma(s.disueltas.slice(-12)))}</span><span className="kpi-d">en el mismo periodo</span></div>
         {ip && <div className="kpi"><span className="kpi-l">Producción industrial</span><span className="kpi-v">{nf(ip.v[n - 1] ?? 0, 1)}</span><span className="kpi-d">índice 2021 = 100, {fmtMes(d.ipi.meses[n - 1])}</span></div>}
       </div>
-      <nav className="menu" aria-label="Secciones">{SECCIONES.map(x => <button key={x.id} className={sec === x.id ? 'is-on' : ''} onClick={() => go(x.id)} aria-current={sec === x.id ? 'page' : undefined}><x.icon size={17} />{x.nombre}</button>)}</nav>
+      <nav className="menu" aria-label="Secciones">{SECCIONES.filter(x => x.id !== 'grandes' || grandesOk(d)).map(x => <button key={x.id} className={sec === x.id ? 'is-on' : ''} onClick={() => go(x.id)} aria-current={sec === x.id ? 'page' : undefined}><x.icon size={17} />{x.nombre}</button>)}</nav>
       <motion.div key={sec} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .3 }}>
         {sec === 'latido' && <Nacen d={d} />}
         {sec === 'tamano' && <Tamano d={d} />}
         {sec === 'provincias' && <Provincias d={d} />}
+        {sec === 'produccion' && <Produccion d={d} />}
         {sec === 'industria' && <Industria d={d} />}
+        {sec === 'grandes' && grandesOk(d) && <Grandes d={d} />}
       </motion.div>
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'INE · Directorio Central de Empresas (DIRCE), tablas 302 y 39374', u: 'https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736160707' },
         { n: 'INE · Sociedades mercantiles, tablas 13913, 13915, 13916 y 24463', u: 'https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177026' },
         { n: 'INE · Índice de producción industrial, tabla 60280', u: 'https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736145519' },
-        { n: 'Eurostat · sts_rb_q (altas y quiebras)', u: 'https://ec.europa.eu/eurostat/databrowser/view/sts_rb_q/default/table' },
+        { n: 'Eurostat · sts_rb_q (altas y quiebras), nama_10_a64 y nama_10_a10 (valor añadido por actividad)', u: 'https://ec.europa.eu/eurostat/web/national-accounts/database' },
+        { n: 'INE · Encuesta Industrial Anual de Productos e IPI por divisiones (60282)', u: 'https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736143952' },
+        { n: 'Wikidata · ingresos de las grandes empresas (CC0)', u: 'https://www.wikidata.org/' },
       ]} />
       <p className="src">Datos revisados cada día.</p>
     </main>

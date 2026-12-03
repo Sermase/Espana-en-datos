@@ -20,3 +20,43 @@
 .lt-tip { position: absolute; top: 4px; transform: translateX(-50%); background: #0b1b26; border: 1px solid rgba(255,255,255,.18); border-radius: 4px; padding: 6px 10px; display: grid; gap: 2px; font-size: 13px; pointer-events: none; white-space: nowrap }
 .lt-tip i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px }
 @media (prefers-reduced-motion: reduce) { .lt-in rect { animation: none } }
+/* Mosaico */
+.mosaico .lead { margin: 4px 0 10px }
+.volver { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border: 1px solid var(--acc); border-radius: 3px; font-size: 13px; color: var(--acc); margin-right: 6px }
+.mo-lienzo { position: relative; width: 100%; overflow: hidden; border-radius: 3px }
+.mo-caja { position: absolute; display: flex; flex-direction: column; justify-content: space-between; padding: 5px 6px; overflow: hidden; text-align: left; color: #061018; border-radius: 2px; transition: left .6s cubic-bezier(.2, .8, .2, 1), top .6s cubic-bezier(.2, .8, .2, 1), width .6s cubic-bezier(.2, .8, .2, 1), height .6s cubic-bezier(.2, .8, .2, 1), filter .2s }
+.mo-caja span { font-size: 12px; font-weight: 600; line-height: 1.2 }
+.mo-caja b { font: 700 13px Oxanium, sans-serif }
+.mo-caja:hover, .mo-caja.is-on { filter: brightness(1.18); outline: 2px solid #fff; outline-offset: -2px; z-index: 1 }
+.mo-pie { margin-top: 8px; min-height: 22px; font-size: 13.5px; color: #c7dde4 }
+.mo-pie i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px }
+.mo-ley { margin-top: 8px }
+/* Quién tira */
+.tiran svg { display: block; width: 100%; height: auto; touch-action: pan-y }
+.ti-grid { stroke: rgba(255,255,255,.06) } .ti-cero { stroke: rgba(255,255,255,.55) }
+.ti-y, .ti-x { font: 500 11px Oxanium, sans-serif; fill: var(--muted) } .ti-y { text-anchor: end } .ti-x { text-anchor: middle }
+.ti-total { fill: #fff; stroke: #061018; stroke-width: 1.5 }
+.ti-barra { transition: opacity .2s; animation: ti-in .5s both; transform-box: fill-box; transform-origin: bottom }
+@keyframes ti-in { from { opacity: 0 } }
+.ti-detalle { margin-top: 10px; font-size: 14px; color: #c7dde4 }
+.ti-detalle ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 3px 14px }
+.ti-detalle button { display: flex; align-items: center; gap: 7px; width: 100%; padding: 3px 6px; border-radius: 3px; font-size: 13px; text-align: left }
+.ti-detalle button.is-on { background: color-mix(in oklab, var(--acc) 15%, transparent) }
+.ti-detalle i { width: 10px; height: 10px; border-radius: 2px; flex: none }
+.ti-detalle b { margin-left: auto; font-family: Oxanium, sans-serif } .ti-detalle b.mas { color: #7ee0b5 } .ti-detalle b.menos { color: #ff9f6e }
+/* Productos */
+.buscar { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 4px; margin-bottom: 12px; color: var(--muted) }
+.buscar input { flex: 1; background: none; border: 0; outline: 0; color: var(--ink); font: inherit; font-size: 15px; min-width: 0 }
+.prod-fila { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 18px; align-items: start }
+.prod-lista { list-style: none; margin: 0; padding: 0; max-height: 520px; overflow-y: auto; display: grid; gap: 2px }
+.prod-lista button { display: flex; gap: 10px; width: 100%; padding: 6px 8px; border-radius: 3px; text-align: left; font-size: 13px }
+.prod-lista button span { flex: 1; min-width: 0 }
+.prod-lista button b { font-family: Oxanium, sans-serif; white-space: nowrap; color: var(--muted) }
+.prod-lista button:hover, .prod-lista button.is-on { background: color-mix(in oklab, var(--acc) 14%, transparent) }
+.prod-lista button.is-on b { color: var(--ink) }
+.prod-ficha h3 { margin: 0 0 4px; font-size: 16px; line-height: 1.35 }
+@media (max-width: 900px) { .prod-fila { grid-template-columns: 1fr } .prod-lista { max-height: 260px } }
+@media (prefers-reduced-motion: reduce) { .mo-caja { transition: none } .ti-barra { animation: none } }
+.prod-precio { font-size: 14px; color: #c7dde4; margin: 4px 0 10px }
+.prod-peso { height: 8px; border-radius: 4px; background: rgba(255,255,255,.07); overflow: hidden; margin: 10px 0 4px }
+.prod-peso i { display: block; height: 100%; background: var(--acc); border-radius: 4px; transition: width .5s }

@@ -143,19 +143,34 @@ try {
 
 // 6) Lo que sale de las fábricas: Encuesta Industrial Anual de Productos (valor en miles de euros y cantidad)
 try {
-  let mejor = null
-  for (const id of [80327, 79268]) {
-    try { const d = await tabla(id, 20); const años = new Set(d.flatMap(s => (s.Data ?? []).map(v => v.Anyo))); log['eiap' + id] = [...años].sort(); if (!mejor || años.size > mejor.años.size) mejor = { id, d, años } } catch (e) { log.avisos.push('eiap ' + id + ': ' + e.message) }
+  // El INE publica una tabla por edición: se buscan todas las de la operación y se unen por nombre de producto
+  let ids = [80327, 79268]
+  try {
+    const ops = await get(`${INE}/OPERACIONES_DISPONIBLES`)
+    const op = ops.find(o => /Industrial Anual de Productos/i.test(o.Nombre))
+    log.eiapOp = op ? [op.Id, op.Codigo, op.Nombre] : null
+    if (op) {
+      const ts = await get(`${INE}/TABLAS_OPERACION/${op.Id}`)
+      log.eiapTablas = ts.map(t => [t.Id, t.Nombre]).slice(0, 80)
+      const more = ts.filter(t => /product/i.test(t.Nombre) && !/variaci|comunidad|auton/i.test(t.Nombre)).map(t => t.Id)
+      ids = [...new Set([...ids, ...more])].slice(0, 30)
+    }
+  } catch (e) { log.avisos.push('eiap operación: ' + e.message) }
+  const todas = [], añosT = new Set()
+  for (const id of ids) {
+    try { const d = await tabla(id, 20); const ok = d.filter(s => / - [^.]+?\. Total Nacional\. (Dato base|Valor total)\.?\s*$/.test(s.Nombre)); const a = new Set(ok.flatMap(s => (s.Data ?? []).map(v => v.Anyo))); log['eiap' + id] = [...a].sort(); if (ok.length) { todas.push(...ok); a.forEach(x => añosT.add(x)) } } catch (e) { log.avisos.push('eiap ' + id + ': ' + e.message) }
   }
+  const mejor = todas.length ? { id: ids.join(','), d: todas, años: añosT } : null
   if (mejor) {
     const años = [...mejor.años].sort()
     const m = new Map()
     for (const s of mejor.d) {
       const mm = s.Nombre.match(/^(.*) - ([^.]+?)\. Total Nacional\. (Dato base|Valor total)\.?\s*$/); if (!mm) continue
       const [, nombre, unidad, tipo] = mm
-      const p = m.get(nombre) ?? { n: nombre.replace(/\s+/g, ' ').trim(), u: unidad.trim(), valor: años.map(() => null), cant: años.map(() => null) }
-      for (const v of s.Data ?? []) { const i = años.indexOf(v.Anyo); if (i >= 0) (tipo === 'Valor total' ? p.valor : p.cant)[i] = v.Valor }
-      m.set(nombre, p)
+      const clave = norm(nombre) + '|' + unidad.trim().toLowerCase()
+      const p = m.get(clave) ?? { n: nombre.replace(/\s+/g, ' ').trim(), u: unidad.trim(), valor: años.map(() => null), cant: años.map(() => null) }
+      for (const v of s.Data ?? []) { const i = años.indexOf(v.Anyo); if (i >= 0 && v.Valor != null) (tipo === 'Valor total' ? p.valor : p.cant)[i] = v.Valor }
+      m.set(clave, p)
     }
     const k = años.length - 1
     const ps = [...m.values()].filter(p => (p.valor[k] ?? 0) > 0).sort((a, b) => b.valor[k] - a.valor[k])
@@ -177,19 +192,39 @@ try {
 try {
   const UA = { 'User-Agent': 'espana-en-datos/1.0 (https://github.com/Sermase/Espana-en-datos)', accept: 'application/sparql-results+json' }
   const q = `SELECT ?c ?cLabel ?v ?u ?t WHERE { VALUES ?u { wd:Q4916 wd:Q61871 } ?st psv:P2139 [wikibase:quantityAmount ?v; wikibase:quantityUnit ?u]. FILTER(?v > 500000000)
-    ?c p:P2139 ?st. ?st pq:P585 ?t. ?c wdt:P17 wd:Q29. SERVICE wikibase:label { bd:serviceParam wikibase:language "es". } }`
+    ?c p:P2139 ?st. ?st pq:P585 ?t. { ?c wdt:P17 wd:Q29 } UNION { ?c wdt:P159/wdt:P17 wd:Q29 } SERVICE wikibase:label { bd:serviceParam wikibase:language "es". } }`
+  // Anotaciones de Wikidata que no son ingresos de una empresa española (el grupo extranjero entero, activos en vez de ingresos)
+  const MAL = new Set(['Grupo Danone', 'Caja de Ingenieros'])
   let j = null
   for (let i = 0; i < 3 && !j; i++) { try { const r = await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q), { headers: UA, signal: AbortSignal.timeout(90000) }); const t = await r.text(); j = JSON.parse(t) } catch (e) { log.avisos.push('grandes intento ' + i + ': ' + e.message.slice(0, 80)); await espera(8000) } }
   if (j) {
     const m = new Map()
     for (const x of j.results.bindings) {
       const id = x.c.value.split('/').pop(), a = +x.t.value.slice(0, 4), eur = x.u.value.endsWith('Q61871') ? +x.v.value / 166.386 : +x.v.value
-      if (/^Q\d+$/.test(x.cLabel.value) || a < 1990) continue
+      if (/^Q\d+$/.test(x.cLabel.value) || a < 1990 || MAL.has(x.cLabel.value)) continue
       const e = m.get(id) ?? { id, n: x.cLabel.value, v: {} }; e.v[a] = Math.max(e.v[a] ?? 0, Math.round(eur / 1e6)); m.set(id, e)
     }
-    datos.grandes = [...m.values()].filter(e => Object.keys(e.v).length >= 1)
+    const vistos = new Set()
+    datos.grandes = [...m.values()].filter(e => Object.keys(e.v).length >= 1 && !vistos.has(e.n) && vistos.add(e.n))
     log.grandes = { n: datos.grandes.length, top: datos.grandes.map(e => [e.n, Math.max(...Object.values(e.v))]).sort((a, b) => b[1] - a[1]).slice(0, 25) }
   }
+  // Sonda: qué tiene Wikidata de las grandes que faltan (unidad y fecha de cada dato de ingresos)
+  try {
+    const nom = ['Repsol', 'Banco Santander', 'BBVA', 'Mercadona', 'El Corte Inglés', 'CaixaBank', 'Naturgy', 'Ferrovial', 'Mapfre', 'Cepsa', 'Moeve', 'Acciona', 'Aena', 'Banco Sabadell']
+    const q2 = `SELECT ?c ?l ?v ?uLabel ?t WHERE { VALUES ?l { ${nom.map(n => `"${n}"@es`).join(' ')} } ?c rdfs:label ?l. OPTIONAL { ?c p:P2139 ?st. ?st psv:P2139 [wikibase:quantityAmount ?v; wikibase:quantityUnit ?u]. OPTIONAL { ?st pq:P585 ?t } } SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". } }`
+    const r = await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q2), { headers: UA, signal: AbortSignal.timeout(90000) })
+    log.sondaGrandes = (await r.json()).results.bindings.map(x => [x.c.value.split('/').pop(), x.l.value, x.v?.value, x.uLabel?.value, x.t?.value?.slice(0, 4)])
+  } catch (e) { log.avisos.push('sonda grandes: ' + e.message) }
+  // Sonda: listas de mayores empresas en Wikipedia (por si sirven de fuente con años)
+  try {
+    log.sondaWiki = {}
+    for (const [w, q] of [['es', 'Anexo empresas más grandes de España facturación'], ['en', 'List of largest companies in Spain']]) {
+      const r = await fetch(`https://${w}.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit=8&srsearch=${encodeURIComponent(q)}`, { headers: UA })
+      log.sondaWiki[w] = (await r.json()).query.search.map(x => x.title)
+    }
+    const raw = await (await fetch('https://en.wikipedia.org/w/index.php?action=raw&title=List_of_largest_companies_in_Spain', { headers: UA })).text()
+    log.sondaWiki.enRaw = raw.slice(0, 4000)
+  } catch (e) { log.avisos.push('sonda wiki grandes: ' + e.message) }
 } catch (e) { log.avisos.push('grandes: ' + e.message) }
 
 writeFileSync(here('../public/empresas/data/empresas.json'), JSON.stringify(datos))
