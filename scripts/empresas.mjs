@@ -19,8 +19,23 @@ async function get(u, t = 240) {
 const INE = 'https://servicios.ine.es/wstempus/js/ES'
 const tabla = async (id, nult) => { const d = await get(`${INE}/DATOS_TABLA/${id}?nult=${nult}`); log['t' + id] = d.length; return d }
 const mes = (v) => `${v.Anyo}-${String(v.FK_Periodo).padStart(2, '0')}`
-const PROV = { 'araba/álava': '01', 'álava': '01', albacete: '02', 'alicante/alacant': '03', alicante: '03', almería: '04', ávila: '05', badajoz: '06', 'balears, illes': '07', barcelona: '08', burgos: '09', cáceres: '10', cádiz: '11', 'castellón/castelló': '12', castellón: '12', 'ciudad real': '13', córdoba: '14', 'coruña, a': '15', cuenca: '16', girona: '17', granada: '18', guadalajara: '19', gipuzkoa: '20', huelva: '21', huesca: '22', jaén: '23', león: '24', lleida: '25', 'rioja, la': '26', lugo: '27', madrid: '28', málaga: '29', murcia: '30', navarra: '31', ourense: '32', asturias: '33', palencia: '34', 'palmas, las': '35', pontevedra: '36', salamanca: '37', 'santa cruz de tenerife': '38', cantabria: '39', segovia: '40', sevilla: '41', soria: '42', tarragona: '43', teruel: '44', toledo: '45', 'valencia/valència': '46', valencia: '46', valladolid: '47', bizkaia: '48', zamora: '49', zaragoza: '50', ceuta: '51', melilla: '52' }
-const codProv = (s) => { const t = s.trim().toLowerCase().replace(/^\d\d\s+/, ''); return PROV[t] ?? null }
+// Nombre del INE → código de provincia (el mismo criterio que src/geo/provincias.ts)
+const norm = (s) => s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim()
+const ALIAS = {
+  alava: '01', araba: '01', albacete: '02', alicante: '03', alacant: '03', almeria: '04', avila: '05', badajoz: '06', balears: '07', baleares: '07', barcelona: '08', burgos: '09', caceres: '10',
+  cadiz: '11', castellon: '12', castello: '12', 'ciudad real': '13', cordoba: '14', coruna: '15', cuenca: '16', girona: '17', gerona: '17', granada: '18', guadalajara: '19', gipuzkoa: '20', guipuzcoa: '20',
+  huelva: '21', huesca: '22', jaen: '23', leon: '24', lleida: '25', lerida: '25', rioja: '26', lugo: '27', madrid: '28', malaga: '29', murcia: '30', navarra: '31', ourense: '32', orense: '32',
+  asturias: '33', palencia: '34', palmas: '35', pontevedra: '36', salamanca: '37', 'santa cruz de tenerife': '38', cantabria: '39', segovia: '40', sevilla: '41', soria: '42', tarragona: '43',
+  teruel: '44', toledo: '45', valencia: '46', valladolid: '47', bizkaia: '48', vizcaya: '48', zamora: '49', zaragoza: '50', ceuta: '51', melilla: '52',
+}
+function codProv(nombre) {
+  for (let p of nombre.split('/').map(norm)) {
+    const m = p.match(/^(.*) (a|el|la|las|los|illes)$/); if (m) p = m[1]
+    if (ALIAS[p]) return ALIAS[p]
+    const k = Object.keys(ALIAS).find(a => p === a || p.startsWith(a + ' ')); if (k) return ALIAS[k]
+  }
+  return null
+}
 const datos = { fecha: new Date().toISOString().slice(0, 10) }
 
 // 1) DIRCE: empresas totales desde 1999 y por provincia; tamaño por asalariados
@@ -33,7 +48,7 @@ try {
   const provDe = (s) => { const t = trozos(s), c = t.map(codProv).find(Boolean); return c && t.filter(x => !codProv(x)).every(x => /^Total/.test(x)) ? c : null }
   log.nombres302 = d.slice(0, 12).map(s => s.Nombre)
   datos.provincias = Object.fromEntries(d.map(s => [provDe(s), s]).filter(([c]) => c).map(([c, s]) => [c, s.Data.map(v => [v.Anyo, v.Valor]).sort((a, b) => a[0] - b[0]).slice(-2)]))
-  log.provincias = Object.keys(datos.provincias).length
+  log.provincias = Object.keys(datos.provincias).length; log.sinProv = d.filter(s => !provDe(s) && !/^Nacional/.test(s.Nombre) && / Total\. Total\./.test(s.Nombre)).map(s => s.Nombre).slice(0, 10)
 } catch (e) { log.avisos.push('dirce: ' + e.message) }
 try {
   const d = await tabla(39374, 2)
@@ -71,7 +86,7 @@ try {
   log.nombres60280 = d.slice(0, 12).map(s => s.Nombre)
   const ind = d.filter(s => /Total Nacional/.test(s.Nombre) && /Índice/.test(s.Nombre) && !/Variaci/.test(s.Nombre))
   const meses = [...new Set(ind.flatMap(s => s.Data.map(mes)))].sort()
-  datos.ipi = { meses, series: ind.map(s => { const m = new Map(s.Data.map(v => [mes(v), v.Valor])); return { n: s.Nombre.split('.').map(x => x.trim()).find(x => x && !/Total Nacional|Índice|orregid|Original/.test(x)) ?? s.Nombre, v: meses.map(x => m.get(x) ?? null) } }) }
+  datos.ipi = { meses, series: ind.map(s => { const m = new Map(s.Data.map(v => [mes(v), v.Valor])); return { n: s.Nombre.split('.').map(x => x.trim()).find(x => x && !/Total Nacional|Índice|orregid|Original|ajustados/.test(x)) ?? s.Nombre, v: meses.map(x => m.get(x) ?? null) } }) }
   log.ipi = datos.ipi.series.map(s => s.n)
 } catch (e) { log.avisos.push('ipi: ' + e.message) }
 

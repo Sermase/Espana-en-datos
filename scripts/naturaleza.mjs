@@ -1,5 +1,5 @@
 // Naturaleza: espacios protegidos, bosques y de qué está cubierto el suelo.
-// Wikipedia (CC BY-SA): lista de parques nacionales con año y superficie; Wikidata (CC0): sus puntos y las reservas de la biosfera.
+// Wikipedia (CC BY-SA): lista de parques nacionales con año y superficie; Wikidata (CC0): sus puntos.
 // Eurostat: superficie protegida terrestre y marina de cada país (env_bio4), bosque y otras tierras arboladas (for_area),
 // cubierta del suelo por región NUTS 2 (lan_lcv_ovw, encuesta LUCAS) e índice de aves comunes ligadas al campo (env_bio2).
 // Escribe public/naturaleza/data/naturaleza.json, resumen.naturaleza y fuentes/naturaleza-log.json.
@@ -46,6 +46,7 @@ try {
     const ha = [...plano.matchAll(/(\d[\d .,]{2,})\s*(?:&nbsp;)?\s*ha\b/g)].map(m => +m[1].replace(/[ .]/g, '').replace(',', '.'))
     ps.push({ titulo: l[1].trim(), n: (l[2] ?? l[1]).replace(/^Parque [Nn]acional (de (la |los |las )?|del )?/, '').trim(), año: años.length ? Math.min(...años) : null, ha: ha.length ? Math.max(...ha) : 0 })
   }
+  log.parquesTabla = tab.slice(0, 6000)
   log.parquesWiki = ps.map(p => `${p.n} ${p.año} ${p.ha}`)
   const vals = ps.map(p => `"${p.titulo.replace(/"/g, '')}"@es`).join(' ')
   const b = await sparql(`SELECT ?t ?c ?a ?u WHERE { VALUES ?t { ${vals} } ?art schema:name ?t; schema:isPartOf <https://es.wikipedia.org/>; schema:about ?i.
@@ -60,22 +61,6 @@ try {
   log.parques = datos.parques.map(p => `${p.n} ${p.año} ${Math.round(p.ha)} ${p.xy}`)
 } catch (e) { log.avisos.push('parques: ' + e.message) }
 await espera(1500)
-
-// 2) Reservas de la biosfera
-try {
-  const b = await sparql(`SELECT ?i ?iLabel ?ini ?c WHERE { ?i wdt:P31 wd:Q158454; wdt:P17 wd:Q29. FILTER NOT EXISTS { ?i wdt:P576 [] }
-    OPTIONAL { ?i wdt:P571 ?ini } OPTIONAL { ?i wdt:P625 ?c } SERVICE wikibase:label { bd:serviceParam wikibase:language "es". } }`)
-  const m = new Map()
-  for (const x of b) {
-    const id = x.i.value.split('/').pop(); const n = x.iLabel.value
-    if (/^Q\d+$/.test(n)) continue
-    const p = m.get(id) ?? { id, n: n.replace(/^Reserva de (la )?[Bb]iosfera (de (la |los |las |el )?|del )?/, ''), año: null, xy: null }
-    const a = año(x.ini?.value); if (a && (!p.año || a < p.año)) p.año = a
-    p.xy ??= coord(x.c?.value); m.set(id, p)
-  }
-  datos.biosfera = [...m.values()].filter(p => p.xy)
-  log.biosfera = datos.biosfera.length
-} catch (e) { log.avisos.push('biosfera: ' + e.message) }
 
 // 3) Superficie protegida por país (último año), terrestre y marina
 try {
