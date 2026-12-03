@@ -222,8 +222,8 @@ try {
       const r = await fetch(`https://${w}.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit=8&srsearch=${encodeURIComponent(q)}`, { headers: UA })
       log.sondaWiki[w] = (await r.json()).query.search.map(x => x.title)
     }
-    const raw = await (await fetch('https://en.wikipedia.org/w/index.php?action=raw&title=List_of_largest_companies_in_Spain', { headers: UA })).text()
-    log.sondaWiki.enRaw = raw.slice(0, 4000)
+    const raw = await (await fetch('https://en.wikipedia.org/w/index.php?action=raw&title=List_of_largest_Spanish_companies', { headers: UA })).text()
+    log.sondaWiki.enRaw = raw.slice(0, 12000)
   } catch (e) { log.avisos.push('sonda wiki grandes: ' + e.message) }
 } catch (e) { log.avisos.push('grandes: ' + e.message) }
 
