@@ -1,0 +1,1068 @@
+{
+ "ine": {
+  "302": {
+   "n": 530,
+   "s": [
+    "Nacional. Total. Total. = 3310824@2025/28, 3255276@2024/28",
+    "Nacional. Total. Sociedades anónimas. = 46763@2025/28, 48109@2024/28",
+    "Nacional. Total. Sociedades de responsabilidad limitada. = 1127515@2025/28, 1093566@2024/28",
+    "Nacional. Total. Sociedades colectivas. = 77@2025/28, 79@2024/28",
+    "Nacional. Total. Sociedades comanditarias. = 58@2025/28, 59@2024/28",
+    "Nacional. Total. Comunidades de bienes. = 108354@2025/28, 108994@2024/28",
+    "Nacional. Total. Sociedades cooperativas. = 19181@2025/28, 19114@2024/28",
+    "Nacional. Total. Asociaciones y otros tipos. = 140321@2025/28, 138229@2024/28",
+    "Nacional. Total. Organismos autónomos y otros. = 8630@2025/28, 8652@2024/28",
+    "Nacional. Total. Personas físicas. = 1859925@2025/28, 1838474@2024/28",
+    "Total. Albacete. Total. = 24853@2025/28, 24868@2024/28",
+    "Total. Albacete. Sociedades anónimas. = 297@2025/28, 305@2024/28",
+    "Total. Albacete. Sociedades de responsabilidad limitada. = 8513@2025/28, 8425@2024/28",
+    "Total. Albacete. Sociedades colectivas. = 0@2025/28, 0@2024/28"
+   ],
+   "ult": [
+    "Total. Melilla. Sociedades cooperativas.",
+    "Total. Melilla. Asociaciones y otros tipos.",
+    "Total. Melilla. Organismos autónomos y otros.",
+    "Total. Melilla. Personas físicas."
+   ]
+  },
+  "4721": {
+   "n": 90079,
+   "s": [
+    "Nacional. Total. Total. = 3310824@2025/28, 3255276@2024/28",
+    "Total. Álava. Total. = 17557@2025/28, 17735@2024/28",
+    "Alegría-Dulantzi. Total. Total. Total CNAE. Empresas.  = 147@2025/28, 148@2024/28",
+    "Amurrio. Total. Total. Total CNAE. Empresas.  = 553@2025/28, 575@2024/28",
+    "Aramaio. Total. Total. Total CNAE. Empresas.  = 46@2025/28, 43@2024/28",
+    "Artziniega. Total. Total. Total CNAE. Empresas.  = 79@2025/28, 86@2024/28",
+    "Armiñón. Total. Total. Total CNAE. Empresas.  = 11@2025/28, 10@2024/28",
+    "Arratzua-Ubarrundia. Total. Total. Total CNAE. Empresas.  = 52@2025/28, 56@2024/28",
+    "Asparrena. Total. Total. Total CNAE. Empresas.  = 64@2025/28, 73@2024/28",
+    "Ayala/Aiara. Total. Total. Total CNAE. Empresas.  = 167@2025/28, 173@2024/28",
+    "Baños de Ebro/Mañueta. Total CNAE. Total. Total. Empresas.  = 30@2025/28, 30@2024/28",
+    "Barrundia. Total. Total. Total CNAE. Empresas.  = 65@2025/28, 64@2024/28",
+    "Berantevilla. Total CNAE. Total. Total. Empresas.  = 40@2025/28, 41@2024/28",
+    "Bernedo. Total. Total. Total CNAE. Empresas.  = 31@2025/28, 33@2024/28"
+   ],
+   "ult": [
+    "Resto de servicios. Total. Total. Empresas. Torrenueva Costa. ",
+    "Resto de servicios. Total. Total. Empresas. Zarza-Perrunal, La\t. ",
+    "Resto de servicios. Total. Total. Empresas. Palmar de Troya, El. ",
+    "Resto de servicios. Total. Total. Empresas. Usansolo. "
+   ]
+  },
+  "13913": {
+   "n": 160,
+   "s": [
+    "Sociedades Constituídas. Número de Sociedades. Total Nacional. Mercantiles.  = 9174@2026/9, 7526@2026/8",
+    "Andalucía. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 1528@2026/9, 1276@2026/8",
+    "Aragón. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 161@2026/9, 169@2026/8",
+    "Asturias, Principado de. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 105@2026/9, 113@2026/8",
+    "Balears, Illes. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 295@2026/9, 259@2026/8",
+    "Canarias. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 308@2026/9, 354@2026/8",
+    "Cantabria. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 83@2026/9, 84@2026/8",
+    "Castilla y León. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 242@2026/9, 181@2026/8",
+    "Castilla - La Mancha. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 269@2026/9, 221@2026/8",
+    "Cataluña. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 1650@2026/9, 1469@2026/8",
+    "Comunitat Valenciana. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 1289@2026/9, 1030@2026/8",
+    "Extremadura. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 105@2026/9, 100@2026/8",
+    "Galicia. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 356@2026/9, 290@2026/8",
+    "Madrid, Comunidad de. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 2111@2026/9, 1483@2026/8"
+   ],
+   "ult": [
+    "País Vasco. Sociedades Constituídas. S. Comanditarias y S. Colectivas. Capital. ",
+    "Rioja, La. Sociedades Constituídas. S. Comanditarias y S. Colectivas. Capital. ",
+    "Ceuta. Sociedades Constituídas. S. Comanditarias y S. Colectivas. Capital. ",
+    "Melilla. Sociedades Constituídas. S. Comanditarias y S. Colectivas. Capital. "
+   ]
+  },
+  "13915": {
+   "n": 80,
+   "s": [
+    "Total. Disueltas. Número de Sociedades. Mercantiles. Total Nacional.  = 1406@2026/9, 1315@2026/8",
+    "Andalucía. Total. Disueltas. Número de Sociedades. Mercantiles.  = 229@2026/9, 214@2026/8",
+    "Aragón. Total. Disueltas. Número de Sociedades. Mercantiles.  = 30@2026/9, 43@2026/8",
+    "Asturias, Principado de. Total. Disueltas. Número de Sociedades. Mercantiles.  = 23@2026/9, 26@2026/8",
+    "Balears, Illes. Total. Disueltas. Número de Sociedades. Mercantiles.  = 73@2026/9, 49@2026/8",
+    "Canarias. Total. Disueltas. Número de Sociedades. Mercantiles.  = 60@2026/9, 72@2026/8",
+    "Cantabria. Total. Disueltas. Número de Sociedades. Mercantiles.  = 18@2026/9, 13@2026/8",
+    "Castilla y León. Total. Disueltas. Número de Sociedades. Mercantiles.  = 66@2026/9, 46@2026/8",
+    "Castilla - La Mancha. Total. Disueltas. Número de Sociedades. Mercantiles.  = 21@2026/9, 27@2026/8",
+    "Cataluña. Total. Disueltas. Número de Sociedades. Mercantiles.  = 96@2026/9, 102@2026/8",
+    "Comunitat Valenciana. Total. Disueltas. Número de Sociedades. Mercantiles.  = 131@2026/9, 124@2026/8",
+    "Extremadura. Total. Disueltas. Número de Sociedades. Mercantiles.  = 21@2026/9, 14@2026/8",
+    "Galicia. Total. Disueltas. Número de Sociedades. Mercantiles.  = 101@2026/9, 66@2026/8",
+    "Madrid, Comunidad de. Total. Disueltas. Número de Sociedades. Mercantiles.  = 430@2026/9, 438@2026/8"
+   ],
+   "ult": [
+    "País Vasco. Otras. Disueltas. Número de Sociedades. Mercantiles. ",
+    "Rioja, La. Otras. Disueltas. Número de Sociedades. Mercantiles. ",
+    "Ceuta. Otras. Disueltas. Número de Sociedades. Mercantiles. ",
+    "Melilla. Otras. Disueltas. Número de Sociedades. Mercantiles. "
+   ]
+  },
+  "13916": {
+   "n": 795,
+   "s": [
+    "Sociedades Constituídas. Número de Sociedades. Total Nacional. Mercantiles.  = 9174@2026/9, 7526@2026/8",
+    "Albacete. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 46@2026/9, 43@2026/8",
+    "Alicante/Alacant. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 572@2026/9, 451@2026/8",
+    "Almería. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 117@2026/9, 125@2026/8",
+    "Araba/Álava. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 35@2026/9, 38@2026/8",
+    "Asturias. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 105@2026/9, 113@2026/8",
+    "Ávila. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 8@2026/9, 6@2026/8",
+    "Badajoz. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 72@2026/9, 73@2026/8",
+    "Balears, Illes. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 295@2026/9, 259@2026/8",
+    "Barcelona. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 1328@2026/9, 1149@2026/8",
+    "Bizkaia. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 180@2026/9, 90@2026/8",
+    "Burgos. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 43@2026/9, 29@2026/8",
+    "Cáceres. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 33@2026/9, 27@2026/8",
+    "Cádiz. Sociedades Constituídas. Mercantiles. Número de Sociedades.  = 132@2026/9, 118@2026/8"
+   ],
+   "ult": [
+    "Disueltas. Capital desembolsado. Zamora. Mercantiles. ",
+    "Disueltas. Capital desembolsado. Zaragoza. Mercantiles. ",
+    "Disueltas. Capital desembolsado. Ceuta. Mercantiles. ",
+    "Disueltas. Capital desembolsado. Melilla. Mercantiles. "
+   ]
+  },
+  "24463": {
+   "n": 11,
+   "s": [
+    "Número. Total Nacional. Mercantiles. Agricultura, ganadería, silvicultura y pesca. Saldo neto de sociedades.  = 196@2026/9, 187@2026/8",
+    "Número. Total Nacional. Mercantiles. Industria y energía. Saldo neto de sociedades.  = 344@2026/9, 229@2026/8",
+    "Número. Total Nacional. Mercantiles. Construcción. Saldo neto de sociedades.  = 1210@2026/9, 892@2026/8",
+    "Número. Total Nacional. Mercantiles. Comercio al por mayor y al por menor; reparación de vehículos de motor y motocicletas. Saldo neto de sociedades.  = 1184@2026/9, 921@2026/8",
+    "Número. Total Nacional. Mercantiles. Transporte y almacenamiento. Saldo neto de sociedades.  = 253@2026/9, 177@2026/8",
+    "Número. Total Nacional. Mercantiles. Hostelería. Saldo neto de sociedades.  = 759@2026/9, 554@2026/8",
+    "Número. Total Nacional. Mercantiles. Información y comunicaciones. Saldo neto de sociedades.  = 593@2026/9, 449@2026/8",
+    "Número. Total Nacional. Mercantiles. Inmobiliarias financieras y seguros. Saldo neto de sociedades.  = 1436@2026/9, 1348@2026/8",
+    "Número. Total Nacional. Mercantiles. Actividades profesionales, científicas y técnicas. Saldo neto de sociedades.  = 715@2026/9, 592@2026/8",
+    "Número. Total Nacional. Mercantiles. Actividades administrativas y servicios auxiliares. Saldo neto de sociedades.  = 456@2026/9, 287@2026/8",
+    "Número. Total Nacional. Mercantiles. Resto de servicios. Saldo neto de sociedades.  = 622@2026/9, 575@2026/8"
+   ],
+   "ult": [
+    "Número. Total Nacional. Mercantiles. Inmobiliarias financieras y seguros. Saldo neto de sociedades. ",
+    "Número. Total Nacional. Mercantiles. Actividades profesionales, científicas y técnicas. Saldo neto de sociedades. ",
+    "Número. Total Nacional. Mercantiles. Actividades administrativas y servicios auxiliares. Saldo neto de sociedades. ",
+    "Número. Total Nacional. Mercantiles. Resto de servicios. Saldo neto de sociedades. "
+   ]
+  },
+  "39374": {
+   "n": 689,
+   "s": [
+    "Nacional. Total. Total. = 3310824@2025/28, 3255276@2024/28",
+    "Nacional. Sin asalariados. Total. = 1800443@2025/28, 1692479@2024/28",
+    "Nacional. De 1 a 2 asalariados. Total. = 901955@2025/28, 955079@2024/28",
+    "Nacional. De 3 a 5 asalariados. Total. = 314941@2025/28, 316419@2024/28",
+    "Nacional. De 6 a 9 asalariados. Total. = 132013@2025/28, 131903@2024/28",
+    "Nacional. De 10 a 19 asalariados. Total. = 85467@2025/28, 84907@2024/28",
+    "Nacional. De 20 a 49 asalariados. Total. = 49359@2025/28, 48362@2024/28",
+    "Nacional. De 50 a 99 asalariados. Total. = 13130@2025/28, 13079@2024/28",
+    "Nacional. De 100 a 199 asalariados. Total. = 6758@2025/28, 6615@2024/28",
+    "Total Nacional. De 200 a 249. Total. Total CNAE. Empresas.  = 1419@2025/28, 1367@2024/28",
+    "Total Nacional. De 250 a 999. Total. Total CNAE. Empresas.  = 4047@2025/28, 3856@2024/28",
+    "Nacional. De 1000 a 4999 asalariados. Total. = 1086@2025/28, 1012@2024/28",
+    "Nacional. De 5000 o más asalariados. Total. = 206@2025/28, 198@2024/28",
+    "Total. Albacete. Total. = 24853@2025/28, 24868@2024/28"
+   ],
+   "ult": [
+    "Melilla. De 200 a 249. Total. Total CNAE. Empresas. ",
+    "Melilla. De 250 a 999. Total. Total CNAE. Empresas. ",
+    "Melilla. De 1000 a 4999 asalariados.",
+    "Melilla. De 5000 o más asalariados."
+   ]
+  },
+  "60272": {
+   "n": 504,
+   "s": [
+    "Total Nacional. Total industria. Índice.  = 110.151@2026/9, 79.631@2026/8",
+    "Total Nacional. Total industria. Variación mensual.  = 38.3@2026/9, -29.6@2026/8",
+    "Total Nacional. Total industria. Variación anual.  = 2.5@2026/9, 1.3@2026/8",
+    "Total Nacional. Total industria. Variación de la media en lo que va de año.  = 1.5@2026/9, 1.3@2026/8",
+    "Total Nacional. Bienes de consumo. Índice.  = 110.345@2026/9, 82.647@2026/8",
+    "Total Nacional. Bienes de consumo. Variación mensual.  = 33.5@2026/9, -27.6@2026/8",
+    "Total Nacional. Bienes de consumo. Variación anual.  = -1@2026/9, -1.1@2026/8",
+    "Total Nacional. Bienes de consumo. Variación de la media en lo que va de año.  = -0.4@2026/9, -0.3@2026/8",
+    "Total Nacional. Bienes de consumo duradero. Índice.  = 104.151@2026/9, 59.334@2026/8",
+    "Total Nacional. Bienes de consumo duradero. Variación mensual.  = 75.5@2026/9, -46.5@2026/8",
+    "Total Nacional. Bienes de consumo duradero. Variación anual.  = -4.2@2026/9, -7.7@2026/8",
+    "Total Nacional. Bienes de consumo duradero. Variación de la media en lo que va de año.  = -6.5@2026/9, -6.8@2026/8",
+    "Total Nacional. Bienes de consumo no duradero. Índice.  = 110.92@2026/9, 84.811@2026/8",
+    "Total Nacional. Bienes de consumo no duradero. Variación mensual.  = 30.8@2026/9, -25.9@2026/8"
+   ],
+   "ult": [
+    "Rioja, La. Energía. Índice. ",
+    "Rioja, La. Energía. Variación mensual. ",
+    "Rioja, La. Energía. Variación anual. ",
+    "Rioja, La. Energía. Variación de la media en lo que va de año. "
+   ]
+  },
+  "60273": {
+   "n": 16,
+   "s": [
+    "Total Nacional. Industrias extractivas. Índice.  = 110.027@2026/9, 108.878@2026/8",
+    "Total Nacional. Industrias extractivas. Variación mensual.  = 1.1@2026/9, -6.4@2026/8",
+    "Total Nacional. Industrias extractivas. Variación anual.  = -2.7@2026/9, 28.7@2026/8",
+    "Total Nacional. Industrias extractivas. Variación de la media en lo que va de año.  = 7.5@2026/9, 9@2026/8",
+    "Total Nacional. Suministro de energía eléctrica, gas, vapor y aire acondicionado. Índice.  = 106.795@2026/9, 110.759@2026/8",
+    "Total Nacional. Suministro de energía eléctrica, gas, vapor y aire acondicionado. Variación mensual.  = -3.6@2026/9, -6.8@2026/8",
+    "Total Nacional. Suministro de energía eléctrica, gas, vapor y aire acondicionado. Variación anual.  = 9.6@2026/9, 5.9@2026/8",
+    "Total Nacional. Suministro de energía eléctrica, gas, vapor y aire acondicionado. Variación de la media en lo que va de año.  = 3.1@2026/9, 2.4@2026/8",
+    "Total Nacional. Suministro de agua, actividades de saneamiento, gestión de residuos y descontaminación. Índice.  = 124.524@2026/9, 123.798@2026/8",
+    "Total Nacional. Suministro de agua, actividades de saneamiento, gestión de residuos y descontaminación. Variación mensual.  = 0.6@2026/9, -6@2026/8",
+    "Total Nacional. Suministro de agua, actividades de saneamiento, gestión de residuos y descontaminación. Variación anual.  = 3.7@2026/9, 3.2@2026/8",
+    "Total Nacional. Suministro de agua, actividades de saneamiento, gestión de residuos y descontaminación. Variación de la media en lo que va de año.  = 6.3@2026/9, 6.7@2026/8",
+    "Total Nacional. Industria manufacturera. Índice.  = 110.324@2026/9, 72.289@2026/8",
+    "Total Nacional. Industria manufacturera. Variación mensual.  = 52.6@2026/9, -35.2@2026/8"
+   ],
+   "ult": [
+    "Total Nacional. Industria manufacturera. Índice. ",
+    "Total Nacional. Industria manufacturera. Variación mensual. ",
+    "Total Nacional. Industria manufacturera. Variación anual. ",
+    "Total Nacional. Industria manufacturera. Variación de la media en lo que va de año. "
+   ]
+  },
+  "70177": {
+   "n": 504,
+   "s": [
+    "Total Nacional. Total industria. Índice.  = 110.151@2026/9, 79.631@2026/8",
+    "Total Nacional. Total industria. Variación mensual.  = 38.3@2026/9, -29.6@2026/8",
+    "Total Nacional. Total industria. Variación anual.  = 2.5@2026/9, 1.3@2026/8",
+    "Total Nacional. Total industria. Variación de la media en lo que va de año.  = 1.5@2026/9, 1.3@2026/8",
+    "Total Nacional. Bienes de consumo. Índice.  = 110.345@2026/9, 82.647@2026/8",
+    "Total Nacional. Bienes de consumo. Variación mensual.  = 33.5@2026/9, -27.6@2026/8",
+    "Total Nacional. Bienes de consumo. Variación anual.  = -1@2026/9, -1.1@2026/8",
+    "Total Nacional. Bienes de consumo. Variación de la media en lo que va de año.  = -0.4@2026/9, -0.3@2026/8",
+    "Total Nacional. Bienes de consumo duradero. Índice.  = 104.151@2026/9, 59.334@2026/8",
+    "Total Nacional. Bienes de consumo duradero. Variación mensual.  = 75.5@2026/9, -46.5@2026/8",
+    "Total Nacional. Bienes de consumo duradero. Variación anual.  = -4.2@2026/9, -7.7@2026/8",
+    "Total Nacional. Bienes de consumo duradero. Variación de la media en lo que va de año.  = -6.5@2026/9, -6.8@2026/8",
+    "Total Nacional. Bienes de consumo no duradero. Índice.  = 110.92@2026/9, 84.811@2026/8",
+    "Total Nacional. Bienes de consumo no duradero. Variación mensual.  = 30.8@2026/9, -25.9@2026/8"
+   ],
+   "ult": [
+    "Rioja, La. Energía. Índice. ",
+    "Rioja, La. Energía. Variación mensual. ",
+    "Rioja, La. Energía. Variación anual. ",
+    "Rioja, La. Energía. Variación de la media en lo que va de año. "
+   ]
+  },
+  "73020": {
+   "n": 86840,
+   "s": [
+    "Nacional. Total. Total. = 3310824@2025/28, 3255276@2024/28",
+    "Nacional. Total. Total. 05 Extracción de antracita, hulla y lignito. = 23@2025/28, 24@2024/28",
+    "Nacional. Total. Total. 051 Extracción de antracita y hulla. = 22@2025/28, 22@2024/28",
+    "Nacional. Total. Total. 052 Extracción de lignito. = 1@2025/28, 2@2024/28",
+    "Nacional. Total. Total. 06 Extracción de crudo de petróleo y gas natural. = 13@2025/28, 15@2024/28",
+    "Nacional. Total. Total. 061 Extracción de crudo de petróleo. = 11@2025/28, 13@2024/28",
+    "Nacional. Total. Total. 062 Extracción de gas natural. = 2@2025/28, 2@2024/28",
+    "Nacional. Total. Total. 07 Extracción de minerales metálicos. = 62@2025/28, 56@2024/28",
+    "Nacional. Total. Total. 071 Extracción de minerales de hierro. = 11@2025/28, 9@2024/28",
+    "Nacional. Total. Total. 072 Extracción de minerales metálicos no férreos. = 51@2025/28, 47@2024/28",
+    "Nacional. Total. Total. 08 Otras industrias extractivas. = 1342@2025/28, 1370@2024/28",
+    "Nacional. Total. Total. 081 Extracción de piedra, arena y arcilla. = 1209@2025/28, 1231@2024/28",
+    "Nacional. Total. Total. 089 Industrias extractivas n.c.o.p.. = 133@2025/28, 139@2024/28",
+    "Nacional. Total. Total. 09 Actividades de apoyo a las industrias extractivas. = 59@2025/28, 60@2024/28"
+   ],
+   "ult": [
+    "Melilla, Ciudad Autónoma de, De 5000 o más asalariados, Total de empresas, Reparación de ordenadores y equipos de comunicación, Empresas",
+    "Melilla, Ciudad Autónoma de, De 5000 o más asalariados, Total de empresas, Reparación de efectos personales y artículos de uso doméstico, Empresas",
+    "Melilla, Ciudad Autónoma de, De 5000 o más asalariados, Total de empresas, Otros servicios personales, Empresas",
+    "Melilla, Ciudad Autónoma de, De 5000 o más asalariados, Total de empresas, Otros servicios personales, Empresas"
+   ]
+  },
+  "73022": {
+   "n": 689,
+   "s": [
+    "Nacional. Total. Total. = 3310824@2025/28, 3255276@2024/28",
+    "Nacional. Sin asalariados. Total. = 1800443@2025/28, 1692479@2024/28",
+    "Nacional. De 1 a 2 asalariados. Total. = 901955@2025/28, 955079@2024/28",
+    "Nacional. De 3 a 5 asalariados. Total. = 314941@2025/28, 316419@2024/28",
+    "Nacional. De 6 a 9 asalariados. Total. = 132013@2025/28, 131903@2024/28",
+    "Nacional. De 10 a 19 asalariados. Total. = 85467@2025/28, 84907@2024/28",
+    "Nacional. De 20 a 49 asalariados. Total. = 49359@2025/28, 48362@2024/28",
+    "Nacional. De 50 a 99 asalariados. Total. = 13130@2025/28, 13079@2024/28",
+    "Nacional. De 100 a 199 asalariados. Total. = 6758@2025/28, 6615@2024/28",
+    "Total Nacional. De 200 a 249. Total. Total CNAE. Empresas.  = 1419@2025/28, 1367@2024/28",
+    "Total Nacional. De 250 a 999. Total. Total CNAE. Empresas.  = 4047@2025/28, 3856@2024/28",
+    "Nacional. De 1000 a 4999 asalariados. Total. = 1086@2025/28, 1012@2024/28",
+    "Nacional. De 5000 o más asalariados. Total. = 206@2025/28, 198@2024/28",
+    "Total. Albacete. Total. = 24853@2025/28, 24868@2024/28"
+   ],
+   "ult": [
+    "Melilla. De 200 a 249. Total. Total CNAE. Empresas. ",
+    "Melilla. De 250 a 999. Total. Total CNAE. Empresas. ",
+    "Melilla. De 1000 a 4999 asalariados.",
+    "Melilla. De 5000 o más asalariados."
+   ]
+  },
+  "82126": {
+   "n": 600,
+   "s": [
+    "Total Nacional. Unidades legales. Total. No detectadas.  = 51355@2026/21, 70597@2026/20",
+    "Total Nacional. Unidades legales. Total. Altas.  = 70597@2026/21, 74755@2026/20",
+    "Total Nacional. Unidades legales. Total. Permanencias.  = 1151809@2026/21, 1137295@2026/20",
+    "Total Nacional. Unidades legales. Total. Reactivaciones.  = 8952@2026/21, 0@2026/20",
+    "Total Nacional. Unidades legales. Total. Bajas.  = 60241@2026/21, 65947@2026/20",
+    "Total Nacional. Unidades legales. Altas. No detectadas.  = 51355@2026/21, 70597@2026/20",
+    "Total Nacional. Unidades legales. Altas. Altas.  = ",
+    "Total Nacional. Unidades legales. Altas. Permanencias.  = ",
+    "Total Nacional. Unidades legales. Altas. Reactivaciones.  = ",
+    "Total Nacional. Unidades legales. Altas. Bajas.  = ",
+    "Total Nacional. Unidades legales. Permanencias. No detectadas.  = ",
+    "Total Nacional. Unidades legales. Permanencias. Altas.  = 52858@2026/21, 62296@2026/20",
+    "Total Nacional. Unidades legales. Permanencias. Permanencias.  = 1108480@2026/21, 1089513@2026/20",
+    "Total Nacional. Unidades legales. Permanencias. Reactivaciones.  = 6963@2026/21, 0@2026/20"
+   ],
+   "ult": [
+    "Melilla. Unidades legales. No detectadas. Altas. ",
+    "Melilla. Unidades legales. No detectadas. Permanencias. ",
+    "Melilla. Unidades legales. No detectadas. Reactivaciones. ",
+    "Melilla. Unidades legales. No detectadas. Bajas. "
+   ]
+  },
+  "82131": {
+   "n": 17172,
+   "s": [
+    "Total Nacional. Total. Altas + Reactivaciones. Unidades legales.  = 64294@2026/21, 79549@2026/20",
+    "Total Nacional. Total. Permanencias. Unidades legales.  = 1168301@2026/21, 1151809@2026/20",
+    "Total Nacional. Total. Bajas. Unidades legales.  = 63057@2026/21, 60241@2026/20",
+    "Total Nacional. Total. Tasa Neta de Crecimiento. Unidades legales.  = 0.1@2026/21, 1.49@2026/20",
+    "Total Nacional. Extracción de antracita, hulla y lignito. Altas + Reactivaciones. Unidades legales.  = 0@2026/21, 0@2026/20",
+    "Total Nacional. Extracción de antracita, hulla y lignito. Permanencias. Unidades legales.  = 14@2026/21, 15@2026/20",
+    "Total Nacional. Extracción de antracita, hulla y lignito. Bajas. Unidades legales.  = 0@2026/21, 0@2026/20",
+    "Total Nacional. Extracción de antracita, hulla y lignito. Tasa Neta de Crecimiento. Unidades legales.  = 0@2026/21, 0@2026/20",
+    "Total Nacional. Extracción de crudo de petróleo y gas natural. Altas + Reactivaciones. Unidades legales.  = 0@2026/21, 0@2026/20",
+    "Total Nacional. Extracción de crudo de petróleo y gas natural. Permanencias. Unidades legales.  = 7@2026/21, 8@2026/20",
+    "Total Nacional. Extracción de crudo de petróleo y gas natural. Bajas. Unidades legales.  = 1@2026/21, 0@2026/20",
+    "Total Nacional. Extracción de crudo de petróleo y gas natural. Tasa Neta de Crecimiento. Unidades legales.  = -12.5@2026/21, 0@2026/20",
+    "Total Nacional. Extracción de minerales metálicos. Altas + Reactivaciones. Unidades legales.  = 1@2026/21, 2@2026/20",
+    "Total Nacional. Extracción de minerales metálicos. Permanencias. Unidades legales.  = 31@2026/21, 32@2026/20"
+   ],
+   "ult": [
+    "Melilla. Servicios personales. Altas + Reactivaciones. Unidades legales. ",
+    "Melilla. Servicios personales. Permanencias. Unidades legales. ",
+    "Melilla. Servicios personales. Bajas. Unidades legales. ",
+    "Melilla. Servicios personales. Tasa Neta de Crecimiento. Unidades legales. "
+   ]
+  },
+  "82132": {
+   "n": 24399,
+   "s": [
+    "Total Nacional. Tasa Neta de Crecimiento. Unidades legales.  = 0.1@2026/21, 1.49@2026/20",
+    "Total Nacional. Tasa de Altas. Unidades legales.  = 4.96@2026/21, 6.16@2026/20",
+    "Total Nacional. Tasa de Bajas. Unidades legales.  = 4.87@2026/21, 4.66@2026/20",
+    "Ababuj. Tasa Neta de Crecimiento. Unidades legales.  = 0@2026/21, 0@2026/20",
+    "Ababuj. Tasa de Altas. Unidades legales.  = 0@2026/21, 0@2026/20",
+    "Ababuj. Tasa de Bajas. Unidades legales.  = 0@2026/21, 0@2026/20",
+    "Abades. Tasa Neta de Crecimiento. Unidades legales.  = 0@2026/21, -12.5@2026/20",
+    "Abades. Tasa de Altas. Unidades legales.  = 0@2026/21, 0@2026/20",
+    "Abades. Tasa de Bajas. Unidades legales.  = 0@2026/21, 12.5@2026/20",
+    "Abadía. Tasa Neta de Crecimiento. Unidades legales.  = -33.33@2026/21, 0@2026/20",
+    "Abadía. Tasa de Altas. Unidades legales.  = 0@2026/21, 25@2026/20",
+    "Abadía. Tasa de Bajas. Unidades legales.  = 33.33@2026/21, 25@2026/20",
+    "Abadín. Tasa Neta de Crecimiento. Unidades legales.  = 0@2026/21, 0@2026/20",
+    "Abadín. Tasa de Altas. Unidades legales.  = 2.86@2026/21, 2.86@2026/20"
+   ],
+   "ult": [
+    "Zúñiga. Tasa de Bajas. Unidades legales. ",
+    "Zurgena. Tasa Neta de Crecimiento. Unidades legales. ",
+    "Zurgena. Tasa de Altas. Unidades legales. ",
+    "Zurgena. Tasa de Bajas. Unidades legales. "
+   ]
+  }
+ },
+ "est": {
+  "env_bio4": {
+   "dims": {
+    "freq": [
+     "A=Annual"
+    ],
+    "unit": [
+     "PC=Percentage"
+    ],
+    "areaprot": [
+     "TPA=Terrestrial protected area",
+     "MPA=Marine protected area"
+    ],
+    "time": [
+     "2023=2023"
+    ],
+    "geo": [
+     "EU27_2020=European Union - 27 countries (from 2020)",
+     "BE=Belgium",
+     "BG=Bulgaria",
+     "CZ=Czechia",
+     "DK=Denmark",
+     "DE=Germany",
+     "EE=Estonia",
+     "IE=Ireland",
+     "EL=Greece",
+     "ES=Spain",
+     "FR=France",
+     "HR=Croatia",
+     "IT=Italy",
+     "CY=Cyprus",
+     "LV=Latvia",
+     "LT=Lithuania",
+     "LU=Luxembourg",
+     "HU=Hungary",
+     "MT=Malta",
+     "NL=Netherlands",
+     "AT=Austria",
+     "PL=Poland",
+     "PT=Portugal",
+     "RO=Romania",
+     "SI=Slovenia",
+     "SK=Slovakia",
+     "FI=Finland",
+     "SE=Sweden"
+    ]
+   },
+   "size": [
+    1,
+    1,
+    2,
+    1,
+    28
+   ],
+   "n": 51
+  },
+  "lan_lcv_ovw": {
+   "dims": {
+    "freq": [
+     "A=Annual"
+    ],
+    "unit": [
+     "PC=Percentage"
+    ],
+    "landcover": [
+     "TOTAL=Total area",
+     "A00=Artificial land",
+     "A10=Built-up area",
+     "A11=Buildings with 1 to 3 floors",
+     "A12=Buildings with more than 3 floors",
+     "A13=Greenhouses",
+     "A20=Artificial, non built-up area",
+     "A21=Artificial, non built-up area feature",
+     "A22=Artificial, non built-up linear feature",
+     "A30=Other artificial areas",
+     "B00=Cropland",
+     "B00_PI=Photo interpreted crops",
+     "B10-50_PI=Photo interpreted non permanent crops",
+     "B70-80_PI=Photo interpreted permanent crops",
+     "B10=Cereals",
+     "B11=Common wheat",
+     "B12=Durum wheat",
+     "B13=Barley",
+     "B14=Rye",
+     "B15=Oats",
+     "B16=Maize",
+     "B17=Rice",
+     "B18=Triticale",
+     "B19=Other cereals",
+     "B20=Root and tuber vegetables",
+     "B21=Potatoes",
+     "B22=Sugar beet",
+     "B23=Other root and tuber vegetables",
+     "B30=Non permanent industrial crops",
+     "B31=Sunflower",
+     "B32=Rape and turnip rape",
+     "B33=Soya",
+     "B34=Cotton",
+     "B35=Other fibre and oleaginous crops",
+     "B36=Tobacco",
+     "B37=Other non permanent industrial crops",
+     "B40=Dry pulses, fresh vegetables and ornamental plants",
+     "B41=Dry pulses",
+     "B42=Tomatoes",
+     "B43=Other fresh vegetables",
+     "B44=Floriculture and ornamental plants",
+     "B45=Strawberries",
+     "B50=Fodder crops",
+     "B51=Clover",
+     "B52=Lucerne",
+     "B53=Other legumes and mixtures for fodder",
+     "B54=Mixed cereals for fodder",
+     "B55=Temporary grassland",
+     "B70=Fruit trees and berries",
+     "B71=Apple trees",
+     "B72=Pear trees",
+     "B73=Cherry trees",
+     "B74=Nut trees",
+     "B75=Other fruit trees and berries",
+     "B76=Orange trees",
+     "B77=Other citrus trees",
+     "B80=Other permanent crops",
+     "B81=Olive trees",
+     "B82=Vineyard",
+     "B83=Nurseries"
+    ],
+    "geo": [
+     "EU=European Union (EU6-1958, EU9-1973, EU10-1981, EU1",
+     "EU_V=European Union (aggregate changing according to th",
+     "EU27_2020=European Union - 27 countries (from 2020)",
+     "EU28=European Union - 28 countries (2013-2020)",
+     "EU27_2007=European Union - 27 countries (2007-2013)",
+     "BE=Belgium",
+     "BE1=Région de Bruxelles-Capitale/Brussels Hoofdstedeli",
+     "BE10=Région de Bruxelles-Capitale/Brussels Hoofdstedeli",
+     "BE2=Vlaams Gewest",
+     "BE21=Prov. Antwerpen",
+     "BE22=Prov. Limburg (BE)",
+     "BE23=Prov. Oost-Vlaanderen",
+     "BE24=Prov. Vlaams-Brabant",
+     "BE25=Prov. West-Vlaanderen",
+     "BE3=Région wallonne",
+     "BE31=Prov. Brabant wallon",
+     "BE32=Prov. Hainaut",
+     "BE33=Prov. Liège",
+     "BE34=Prov. Luxembourg (BE)",
+     "BE35=Prov. Namur",
+     "BG=Bulgaria",
+     "BG3=Severna i Yugoiztochna Bulgaria",
+     "BG31=Severozapaden",
+     "BG32=Severen tsentralen",
+     "BG33=Severoiztochen",
+     "BG34=Yugoiztochen",
+     "BG4=Yugozapadna i Yuzhna tsentralna Bulgaria",
+     "BG41=Yugozapaden",
+     "BG42=Yuzhen tsentralen",
+     "CZ=Czechia",
+     "CZ0=Česko",
+     "CZ01=Praha",
+     "CZ02=Střední Čechy",
+     "CZ03=Jihozápad",
+     "CZ04=Severozápad",
+     "CZ05=Severovýchod",
+     "CZ06=Jihovýchod",
+     "CZ07=Střední Morava",
+     "CZ08=Moravskoslezsko",
+     "DK=Denmark",
+     "DK0=Danmark",
+     "DK01=Hovedstaden",
+     "DK02=Sjælland",
+     "DK03=Syddanmark",
+     "DK04=Midtjylland",
+     "DK05=Nordjylland",
+     "DE=Germany",
+     "DE1=Baden-Württemberg",
+     "DE11=Stuttgart",
+     "DE12=Karlsruhe",
+     "DE13=Freiburg",
+     "DE14=Tübingen",
+     "DE2=Bayern",
+     "DE21=Oberbayern",
+     "DE22=Niederbayern",
+     "DE23=Oberpfalz",
+     "DE24=Oberfranken",
+     "DE25=Mittelfranken",
+     "DE26=Unterfranken",
+     "DE27=Schwaben"
+    ],
+    "time": [
+     "2022=2022"
+    ]
+   },
+   "size": [
+    1,
+    1,
+    92,
+    456,
+    1
+   ],
+   "n": 20463
+  },
+  "ilc_scp03": {
+   "dims": {
+    "freq": [
+     "A=Annual"
+    ],
+    "frequenc": [
+     "NM12=Not in the last 12 months",
+     "1-3=From 1 to 3 times",
+     "GE1=At least once",
+     "GE4=At least 4 times"
+    ],
+    "acl00": [
+     "AC52A=Cultural activities (cinema, live performances or ",
+     "AC521=Cinema",
+     "AC522A=Live performances (theatre, concerts, ballet)",
+     "AC523H=Cultural sites (historical monuments, museums, art",
+     "AC525=Sports events"
+    ],
+    "isced11": [
+     "TOTAL=All ISCED 2011 levels",
+     "ED0-2=Less than primary, primary and lower secondary edu",
+     "ED3_4=Upper secondary and post-secondary non-tertiary ed",
+     "ED5-8=Tertiary education (levels 5-8)"
+    ],
+    "age": [
+     "Y16-24=From 16 to 24 years",
+     "Y16-29=From 16 to 29 years",
+     "Y16-44=From 16 to 44 years",
+     "Y16-64=From 16 to 64 years",
+     "Y_GE16=16 years or over",
+     "Y_GE18=18 years or over",
+     "Y20-64=From 20 to 64 years",
+     "Y25-29=From 25 to 29 years",
+     "Y25-34=From 25 to 34 years",
+     "Y25-64=From 25 to 64 years",
+     "Y30-54=From 30 to 54 years",
+     "Y35-44=From 35 to 44 years",
+     "Y35-49=From 35 to 49 years",
+     "Y45-54=From 45 to 54 years",
+     "Y45-64=From 45 to 64 years",
+     "Y50-64=From 50 to 64 years",
+     "Y55-64=From 55 to 64 years",
+     "Y65-74=From 65 to 74 years",
+     "Y_GE65=65 years or over",
+     "Y75-84=From 75 to 84 years",
+     "Y_GE75=75 years or over"
+    ],
+    "sex": [
+     "T=Total",
+     "M=Males",
+     "F=Females"
+    ],
+    "unit": [
+     "PC=Percentage"
+    ],
+    "geo": [
+     "EU27_2020=European Union - 27 countries (from 2020)",
+     "ES=Spain"
+    ],
+    "time": [
+     "2022=2022"
+    ]
+   },
+   "size": [
+    1,
+    4,
+    5,
+    4,
+    21,
+    3,
+    1,
+    2,
+    1
+   ],
+   "n": 5040
+  },
+  "urb_ctour": {
+   "dims": {
+    "freq": [
+     "A=Annual"
+    ],
+    "indic_ur": [
+     "CR1003V=Number of cinema seats (total capacity)",
+     "CR1005V=Cinema attendance (per year)",
+     "CR1007V=Number of museum visitors (per year)",
+     "CR1008V=Number of theatres",
+     "CR1010V=Number of public libraries (all distribution point",
+     "CR1015V=Number of public swimming pools (indoor and outdoo",
+     "CR2001V=Total nights spent in tourist accommodation establ",
+     "CR2010V=Nights spent in tourist accommodation establishmen",
+     "CR2011V=Nights spent in tourist accommodation establishmen",
+     "CR2009V=Number of bed-places in tourist accommodation esta",
+     "CR1003I=Number of cinema seats per 1000 residents",
+     "CR2011I=Total nights spent in tourist accommodation establ",
+     "CR2010I=Number of available beds per 1000 residents"
+    ],
+    "cities": [
+     "BE=Belgium",
+     "BE001C=Bruxelles/Brussel (greater city)",
+     "BE002C=Antwerpen (greater city)",
+     "BE003C=Gent",
+     "BE004C=Charleroi (greater city)",
+     "BE005C=Liège (greater city)",
+     "BE006C=Brugge",
+     "BE007C=Namur",
+     "BE008C=Leuven",
+     "BE009C=Mons (greater city)",
+     "BE010C=Kortrijk (greater city)",
+     "BE011C=Oostende (greater city)",
+     "BE012C=Mechelen",
+     "BE013C=Mouscron",
+     "BE014C=La Louvière (greater city)",
+     "BE015C=Verviers (greater city)",
+     "BG=Bulgaria",
+     "BG001C=Sofia",
+     "BG002C=Plovdiv",
+     "BG003C=Varna",
+     "BG004C=Burgas",
+     "BG005C=Pleven",
+     "BG006C=Ruse",
+     "BG007C=Vidin",
+     "BG008C=Stara Zagora",
+     "BG009C=Sliven",
+     "BG010C=Dobrich",
+     "BG011C=Shumen",
+     "BG012C=Pernik",
+     "BG013C=Yambol",
+     "BG014C=Haskovo",
+     "BG015C=Pazardzhik",
+     "BG016C=Blagoevgrad",
+     "BG017C=Veliko Tarnovo",
+     "BG018C=Vratsa",
+     "CZ=Czechia",
+     "CZ001C=Praha",
+     "CZ002C=Brno",
+     "CZ003C=Ostrava",
+     "CZ004C=Plzeň",
+     "CZ005C=Ústí nad Labem",
+     "CZ006C=Olomouc",
+     "CZ007C=Liberec (greater city)",
+     "CZ008C=České Budějovice",
+     "CZ009C=Hradec Králové",
+     "CZ010C=Pardubice",
+     "CZ011C=Zlín",
+     "CZ012C=Kladno",
+     "CZ013C=Karlovy Vary",
+     "CZ014C=Jihlava",
+     "CZ015C=Havířov",
+     "CZ016C=Most",
+     "CZ017C=Karviná",
+     "CZ018C=Chomutov-Jirkov (greater city)",
+     "DK=Denmark",
+     "DK002C=Århus",
+     "DK003C=Odense",
+     "DK004C=Aalborg",
+     "DE=Germany",
+     "DE001C=Berlin"
+    ],
+    "time": [
+     "2023=2023",
+     "2024=2024",
+     "2025=2025"
+    ]
+   },
+   "size": [
+    1,
+    13,
+    965,
+    3
+   ],
+   "n": 6946
+  },
+  "for_area": {
+   "dims": {
+    "freq": [
+     "A=Annual"
+    ],
+    "unit": [
+     "THS_HA=Thousand hectares"
+    ],
+    "indic_fo": [
+     "FOR=Forest",
+     "OWL=Other wooded land"
+    ],
+    "geo": [
+     "ES=Spain"
+    ],
+    "time": [
+     "1990=1990",
+     "2000=2000",
+     "2010=2010",
+     "2015=2015",
+     "2020=2020",
+     "2025=2025"
+    ]
+   },
+   "size": [
+    1,
+    1,
+    2,
+    1,
+    6
+   ],
+   "n": 12
+  },
+  "env_bio2": {
+   "dims": {
+    "freq": [
+     "A=Annual"
+    ],
+    "unit": [
+     "I00=Index, 2000=100"
+    ],
+    "geo": [
+     "ES=Spain"
+    ],
+    "time": [
+     "1990=1990",
+     "1991=1991",
+     "1992=1992",
+     "1993=1993",
+     "1994=1994",
+     "1995=1995",
+     "1996=1996",
+     "1997=1997",
+     "1998=1998",
+     "1999=1999",
+     "2000=2000",
+     "2001=2001",
+     "2002=2002",
+     "2003=2003",
+     "2004=2004",
+     "2005=2005",
+     "2006=2006",
+     "2007=2007",
+     "2008=2008",
+     "2009=2009",
+     "2010=2010",
+     "2011=2011",
+     "2012=2012",
+     "2013=2013",
+     "2014=2014",
+     "2015=2015",
+     "2016=2016",
+     "2017=2017",
+     "2018=2018",
+     "2019=2019",
+     "2020=2020",
+     "2021=2021",
+     "2022=2022",
+     "2023=2023",
+     "2024=2024"
+    ]
+   },
+   "size": [
+    1,
+    1,
+    1,
+    35
+   ],
+   "n": 26
+  },
+  "cult_emp_sex": {
+   "dims": {
+    "freq": [
+     "A=Annual"
+    ],
+    "sex": [
+     "T=Total"
+    ],
+    "unit": [
+     "THS_PER=Thousand persons",
+     "PC_EMP=Percentage of total employment"
+    ],
+    "geo": [
+     "EU27_2020=European Union - 27 countries (from 2020)",
+     "ES=Spain"
+    ],
+    "time": [
+     "2011=2011",
+     "2012=2012",
+     "2013=2013",
+     "2014=2014",
+     "2015=2015",
+     "2016=2016",
+     "2017=2017",
+     "2018=2018",
+     "2019=2019",
+     "2020=2020",
+     "2021=2021",
+     "2022=2022",
+     "2023=2023",
+     "2024=2024",
+     "2025=2025"
+    ]
+   },
+   "size": [
+    1,
+    1,
+    2,
+    2,
+    15
+   ],
+   "n": 60
+  },
+  "sts_rb_q": {
+   "dims": {
+    "freq": [
+     "Q=Quarterly"
+    ],
+    "indic_bt": [
+     "REG=Registrations",
+     "BKRT=Bankruptcy declarations"
+    ],
+    "nace_r2": [
+     "B-S_X_O_S94=Industry, construction and market services (except",
+     "B-E=Industry (except construction)",
+     "F=Construction",
+     "G=Wholesale and retail trade; repair of motor vehicl",
+     "H=Transportation and storage",
+     "I=Accommodation and food service activities",
+     "J=Information and communication",
+     "K-N=Financial and insurance activities; real estate ac",
+     "P-S_X_S94=Education; human health and social work activities"
+    ],
+    "s_adj": [
+     "NSA=Unadjusted data (i.e. neither seasonally adjusted ",
+     "SCA=Seasonally and calendar adjusted data"
+    ],
+    "unit": [
+     "I21=Index, 2021=100",
+     "I15=Index, 2015=100",
+     "PCH_PRE=Percentage change on previous period",
+     "PCH_SM=Percentage change compared to same period in previ"
+    ],
+    "geo": [
+     "ES=Spain"
+    ],
+    "time": [
+     "2024-Q4=2024-Q4",
+     "2025-Q1=2025-Q1",
+     "2025-Q2=2025-Q2",
+     "2025-Q3=2025-Q3",
+     "2025-Q4=2025-Q4",
+     "2026-Q1=2026-Q1",
+     "2026-Q2=2026-Q2",
+     "2026-Q3=2026-Q3"
+    ]
+   },
+   "size": [
+    1,
+    2,
+    9,
+    2,
+    4,
+    1,
+    8
+   ],
+   "n": 576
+  },
+  "bd_size": {
+   "dims": {
+    "freq": [
+     "A=Annual"
+    ],
+    "age": [
+     "TOTAL=Total",
+     "Y1=1 year",
+     "Y2=2 years",
+     "Y3=3 years",
+     "Y4=4 years",
+     "Y5=5 years"
+    ],
+    "sizeclas": [
+     "TOTAL=Total"
+    ],
+    "indic_sbs": [
+     "ENT_NR=Enterprises - number",
+     "ENT_BRTH_NR=Enterprise births - number",
+     "ENT_BRTH_EMPSIZE_NR=Size of newly born enterprises - persons employed ",
+     "ENT_DTH_EMPSIZE_NR=Employment in enterprise deaths - persons employed",
+     "ENT_DTH_NR=Enterprise deaths - number",
+     "ENT_SRVL_NR=Enterprise survivals - number",
+     "ENT_SRVL_EMPSIZE_NR=Size of survived enterprises - persons employed in",
+     "ENT_SRVLR_PC=Survived enterprises’ share of the business popula",
+     "ENT_SRVLR_BRTH_PC=Survival rate - enterprise survivals of respective",
+     "ENT_SRVLR_BRTH_CHB_PC=Survival rate - cohort of newly born enterprises i",
+     "ENT_BRTHR_DTHR_PC=Business churn - birth and death rate - percentage",
+     "ENT_BRTHR_PC=Birth rate - enterprise births divided by active e",
+     "ENT_DTHR_PC=Death rate - enterprise deaths divided by active e",
+     "ENT_BRTH_PP_PC=Proportion of enterprise births by size class - pe",
+     "ENT_DTH_PP_PC=Proportion of enterprise deaths by size class - pe",
+     "GRW_ENT_PC=Net business population growth - percentage",
+     "EMP_NR=Persons employed - number",
+     "EMP_BRTH_NR=Persons employed in newly born enterprises - numbe",
+     "EMP_BRTHR_PC=Employment share of enterprise births - persons em",
+     "EMP_DTH_NR=Persons employed in enterprise deaths - number",
+     "EMP_SRVL_NR=Persons employed in enterprise survivals - number",
+     "EMP_SRVL_YBRTH_NR=Persons employed in enterprise survivals, in the y",
+     "EMP_SRVL_CHB_NR=Persons employed in enterprise survivals, by survi",
+     "EMP_SRVL_YBRTH_CHB_NR=Persons employed in the year of birth in the cohor",
+     "EMP_DTHR_PC=Employment share of enterprise deaths - persons em",
+     "EMP_SRVLR_PC=Employment share of survived enterprises - percent",
+     "GRW_EMP_SRVL_PC=Survived enterprises employment growth rate - pers",
+     "GRW_EMP_SRVL_CHB_PC=Survived enterprises employment growth rate by age",
+     "SAL_NR=Employees - number",
+     "SAL_BRTH_NR=Employees in newly born enterprises - number",
+     "SAL_DTH_NR=Employees in enterprise deaths - number",
+     "SAL_EMP_BRTHR_PC=New enterprise paid employment rate - employees in"
+    ],
+    "nace_r2": [
+     "B-S_X_O_S94=Industry, construction and market services (except",
+     "B=Mining and quarrying",
+     "C=Manufacturing",
+     "C10-C12=Manufacture of food products; beverages and tobacc",
+     "C13_C14=Manufacture of textiles and wearing apparel",
+     "C15=Manufacture of leather and related products",
+     "C16=Manufacture of wood and of products of wood and co",
+     "C17_C18=Manufacture of paper and paper products; printing ",
+     "C19=Manufacture of coke and refined petroleum products",
+     "C20=Manufacture of chemicals and chemical products",
+     "C21=Manufacture of basic pharmaceutical products and p",
+     "C22=Manufacture of rubber and plastic products",
+     "C23=Manufacture of other non-metallic mineral products",
+     "C24_C25=Manufacture of basic metals and fabricated metal p",
+     "C26=Manufacture of computer, electronic and optical pr",
+     "C27=Manufacture of electrical equipment",
+     "C28=Manufacture of machinery and equipment n.e.c.",
+     "C29_C30=Manufacture of motor vehicles, trailers, semi-trai",
+     "C31_C32=Manufacture of furniture; other manufacturing",
+     "C33=Repair and installation of machinery and equipment",
+     "D=Electricity, gas, steam and air conditioning suppl",
+     "E=Water supply; sewerage, waste management and remed",
+     "F=Construction",
+     "G-S_X_O_S94=Services (except public administration, defence, c",
+     "G=Wholesale and retail trade; repair of motor vehicl",
+     "G45=Wholesale and retail trade and repair of motor veh",
+     "G46=Wholesale trade, except of motor vehicles and moto",
+     "G47=Retail trade, except of motor vehicles and motorcy",
+     "G471=Retail sale in non-specialised stores",
+     "G472=Retail sale of food, beverages and tobacco in spec",
+     "G473=Retail sale of automotive fuel in specialised stor",
+     "G474=Retail sale of information and communication equip",
+     "G475=Retail sale of other household equipment in specia",
+     "G476=Retail sale of cultural and recreation goods in sp",
+     "G477=Retail sale of other goods in specialised stores",
+     "G478=Retail sale via stalls and markets",
+     "G479=Retail trade not in stores, stalls or markets",
+     "H=Transportation and storage",
+     "H49=Land transport and transport via pipelines",
+     "H50=Water transport",
+     "H51=Air transport",
+     "H52=Warehousing and support activities for transportat",
+     "H53=Postal and courier activities",
+     "I=Accommodation and food service activities",
+     "I55=Accommodation",
+     "I56=Food and beverage service activities",
+     "J=Information and communication",
+     "J58=Publishing activities",
+     "J59=Motion picture, video and television programme pro",
+     "J60=Programming and broadcasting activities",
+     "J61=Telecommunications",
+     "J62=Computer programming, consultancy and related acti",
+     "J620=Computer programming, consultancy and related acti",
+     "J6201=Computer programming activities",
+     "J6202=Computer consultancy activities",
+     "J6203=Computer facilities management activities",
+     "J6209=Other information technology and computer service ",
+     "J63=Information service activities",
+     "K=Financial and insurance activities",
+     "K64=Financial service activities, except insurance and"
+    ],
+    "geo": [
+     "ES=Spain"
+    ],
+    "time": [
+     "2024=2024"
+    ]
+   },
+   "size": [
+    1,
+    6,
+    1,
+    32,
+    132,
+    1,
+    1
+   ],
+   "n": 7612
+  }
+ }
+}
