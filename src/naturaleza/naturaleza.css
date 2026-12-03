@@ -5,14 +5,22 @@
 .chips.col { flex-direction: column; align-items: stretch }
 .chips.col button { justify-content: flex-start }
 .chips.col button b { margin-left: auto }
-/* Línea del tiempo de parques */
-.linea-t { position: relative; height: 230px; margin: 10px 8px 0 }
-.lt-p { position: absolute; transform: translateX(-5px); display: flex; align-items: center; gap: 5px; padding: 0; white-space: nowrap; font-size: 12px; color: var(--muted) }
-.lt-p i { width: 10px; height: 10px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 0 3px var(--panel); flex: none }
-.lt-p.is-on, .lt-p:hover { color: var(--ink) }
-.lt-p.is-on i { box-shadow: 0 0 0 3px var(--panel), 0 0 0 5px var(--acc) }
-.lt-p:nth-child(n) span { max-width: 130px; overflow: hidden; text-overflow: ellipsis }
-.lt-eje { position: absolute; left: 0; right: 0; bottom: 0; border-top: 1px solid var(--line); display: flex; justify-content: space-between; font: 600 12px Oxanium, sans-serif; color: var(--muted); padding-top: 4px }
+/* Línea del tiempo de parques: una fila por parque, punto en el año */
+.linea-t { display: grid; gap: 2px; margin-top: 4px }
+.lt-fila { display: grid; grid-template-columns: 150px minmax(0, 1fr); align-items: center; gap: 10px; min-height: 26px; padding: 0 4px; border-radius: 3px; text-align: left; width: 100% }
+button.lt-fila:hover, .lt-fila.is-on { background: color-mix(in oklab, var(--acc) 10%, transparent) }
+.lt-n { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.lt-pista { position: relative; height: 18px }
+.lt-ejes { min-height: 18px }
+.lt-ejes em { position: absolute; transform: translateX(-50%); font: 600 11px Oxanium, sans-serif; font-style: normal; color: var(--muted) }
+.lt-raya { position: absolute; left: 0; top: 8px; height: 2px; background: color-mix(in oklab, var(--acc) 35%, transparent); transform-origin: left; animation: lt-crece .6s cubic-bezier(.2, .8, .2, 1) both }
+.lt-punto { position: absolute; top: 3px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--acc); animation: lt-pop .35s cubic-bezier(.2, 1.6, .4, 1) both }
+.lt-fila.is-on .lt-punto { box-shadow: 0 0 0 3px var(--panel), 0 0 0 5px var(--acc) }
+.lt-pista b { position: absolute; top: 0; font: 600 12px Oxanium, sans-serif; color: var(--muted) }
+@keyframes lt-crece { from { transform: scaleX(0) } }
+@keyframes lt-pop { from { transform: scale(0) } }
+@media (max-width: 700px) { .lt-fila { grid-template-columns: 108px minmax(0, 1fr); gap: 6px } .lt-n { font-size: 12px } }
+@media (prefers-reduced-motion: reduce) { .lt-raya, .lt-punto { animation: none } }
 /* Árboles */
 .arboles { display: grid; grid-template-columns: repeat(auto-fill, minmax(22px, 1fr)); gap: 4px; margin: 6px 0 4px }
 .arboles svg { width: 100%; height: auto; fill: #7ddc8c; opacity: .08; transform: scale(.6) translateY(6px); transform-origin: 50% 100%; transition: opacity .4s, transform .45s cubic-bezier(.2, 1.5, .4, 1) }

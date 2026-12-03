@@ -62,9 +62,14 @@ function Parques({ d }: { d: Datos }) {
       <Barras titulo="Superficie de cada parque nacional" fmt={v => ha(v)} limite={16} items={[...ps].sort((a, b) => b.ha - a.ha).map(p => ({ id: p.id, nombre: p.n, sub: p.año ? `desde ${p.año}` : undefined, valor: Math.round(p.ha), destacado: sel === p.id, onClick: () => { setSel(p.id); setAño(a1); scrollTo({ top: 0, behavior: 'smooth' }) } }))} />
     </Card>
     <Card t="Una línea del tiempo" lead={<>Cada punto, un parque. Hubo {(() => { let g = 0, a = a0; const s = [...años].sort((x, y) => x - y); for (let i = 1; i < s.length; i++) if (s[i] - s[i - 1] > g) { g = s[i] - s[i - 1]; a = s[i - 1] } return <>{g} años sin parques nuevos desde {a}</> })()}.</>}>
-      <div className="linea-t" role="list">
-        {ps.map((p, i) => <button key={p.id} role="listitem" className={`lt-p ${sel === p.id ? 'is-on' : ''}`} style={{ left: `${((p.año ?? a1) - a0) / (a1 - a0 || 1) * 100}%`, bottom: `${(ps.slice(0, i).filter(q => Math.abs((q.año ?? 0) - (p.año ?? 0)) < 6).length) * 22 + 8}px` }} onClick={() => setSel(sel === p.id ? null : p.id)} title={`${p.n} · ${p.año}`}><i /><span>{p.n}</span></button>)}
-        <div className="lt-eje"><span>{a0}</span><span>{Math.round((a0 + a1) / 2)}</span><span>{a1}</span></div>
+      <div className="linea-t" role="list" aria-label="Año de declaración de cada parque">
+        <div className="lt-fila lt-ejes" aria-hidden><span />{(() => { const d0 = Math.ceil(a0 / 20) * 20; return <span className="lt-pista">{Array.from({ length: Math.floor((a1 - d0) / 20) + 1 }, (_, k) => d0 + k * 20).map(x => <em key={x} style={{ left: `${(x - a0) / (a1 - a0 || 1) * 100}%` }}>{x}</em>)}</span> })()}</div>
+        {ps.map((p, i) => { const x = ((p.año ?? a1) - a0) / (a1 - a0 || 1) * 100; return (
+          <button key={p.id} role="listitem" className={`lt-fila ${sel === p.id ? 'is-on' : ''}`} onClick={() => setSel(sel === p.id ? null : p.id)} aria-label={`${p.n}, ${p.año}`}>
+            <span className="lt-n">{p.n}</span>
+            <span className="lt-pista"><i className="lt-raya" style={{ width: `${x}%`, animationDelay: `${i * 50}ms` }} /><i className="lt-punto" style={{ left: `${x}%`, animationDelay: `${i * 50 + 300}ms` }} /><b style={x > 82 ? { right: `${100 - x}%`, marginRight: 12 } : { left: `${x}%`, marginLeft: 12 }}>{p.año}</b></span>
+          </button>
+        ) })}
       </div>
     </Card>
   </div>

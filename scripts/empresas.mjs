@@ -2,7 +2,9 @@
 // INE: Directorio Central de Empresas (DIRCE: tabla 302 por provincia desde 1999, 39374 por provincia y estrato de asalariados),
 // Sociedades mercantiles (13913 constituidas y 13915 disueltas, mensual desde 1995; 13916 por provincia; 24463 saldo por sector),
 // Índice de Producción Industrial corregido de calendario y estacionalidad (60280).
-// Eurostat: índices trimestrales de altas de empresas y declaraciones de quiebra (sts_rb_q).
+// Eurostat: índices trimestrales de altas de empresas y declaraciones de quiebra (sts_rb_q); valor añadido por actividad (nama_10_a64) y
+// contribución de cada sector al crecimiento (nama_10_a10). INE: Encuesta Industrial Anual de Productos (80327/79268) e IPI por rama (60282).
+// Wikidata (CC0): ingresos declarados de las grandes empresas españolas.
 // Escribe public/empresas/data/empresas.json, resumen.empresas y fuentes/empresas-log.json.
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
@@ -99,6 +101,96 @@ try {
   const ts = [...new Set(filas.map(f => f.time))].sort()
   datos.quiebras = { trimestres: ts, altas: ts.map(t => filas.find(f => f.time === t && f.indic_bt === 'REG')?.v ?? null), quiebras: ts.map(t => filas.find(f => f.time === t && f.indic_bt === 'BKRT')?.v ?? null) }
 } catch (e) { log.avisos.push('quiebras: ' + e.message) }
+
+// 5) Qué producimos: valor añadido de cada actividad desde 1995 (Eurostat nama_10_a64, millones de euros corrientes),
+// agrupado en diez grandes sectores, y contribución de cada sector al crecimiento del PIB (nama_10_a10).
+const ARBOL = [
+  ['A', 'Agricultura y pesca', { A01: 'Agricultura y ganadería', A02: 'Silvicultura', A03: 'Pesca y acuicultura' }],
+  ['B-E', 'Industria y energía', { B: 'Minería', 'C10-C12': 'Alimentación, bebidas y tabaco', 'C13-C15': 'Textil, confección y calzado', C16: 'Madera y corcho', C17: 'Papel', C18: 'Artes gráficas', C19: 'Refino de petróleo', C20: 'Química', C21: 'Farmacia', C22: 'Caucho y plásticos', C23: 'Cerámica, vidrio y cemento', C24: 'Metalurgia', C25: 'Productos metálicos', C26: 'Electrónica e informática', C27: 'Material eléctrico', C28: 'Maquinaria', C29: 'Automóvil', C30: 'Trenes, barcos y aviones', C31_C32: 'Muebles y otras manufacturas', C33: 'Reparación e instalación de maquinaria', D35: 'Electricidad y gas', E36: 'Agua', 'E37-E39': 'Residuos y saneamiento' }],
+  ['F', 'Construcción', { F: 'Construcción' }],
+  ['G-I', 'Comercio, transporte y hostelería', { G45: 'Venta y reparación de vehículos', G46: 'Comercio mayorista', G47: 'Comercio minorista', H49: 'Transporte por tierra', H50: 'Transporte marítimo', H51: 'Transporte aéreo', H52: 'Almacenes y logística', H53: 'Correos y mensajería', I: 'Hostelería' }],
+  ['J', 'Información y comunicaciones', { J58: 'Edición', J59_J60: 'Cine, televisión y radio', J61: 'Telecomunicaciones', J62_J63: 'Programación e informática' }],
+  ['K', 'Finanzas y seguros', { K64: 'Banca', K65: 'Seguros', K66: 'Otros servicios financieros' }],
+  ['L', 'Inmobiliarias', { L68: 'Inmobiliarias' }],
+  ['M_N', 'Servicios profesionales', { M69_M70: 'Jurídicos, contables y consultoría', M71: 'Arquitectura e ingeniería', M72: 'Investigación', M73: 'Publicidad', M74_M75: 'Otros profesionales y veterinarios', N77: 'Alquiler', N78: 'Empleo y selección', N79: 'Agencias de viajes', 'N80-N82': 'Seguridad, limpieza y apoyo a empresas' }],
+  ['O-Q', 'Administración, educación y sanidad', { O84: 'Administración pública y defensa', P85: 'Educación', Q86: 'Sanidad', Q87_Q88: 'Servicios sociales' }],
+  ['R-U', 'Ocio y otros servicios', { 'R90-R92': 'Cultura y juego', R93: 'Deporte y ocio', S94: 'Asociaciones', S95: 'Reparación de ordenadores y enseres', S96: 'Otros servicios personales', T: 'Hogares que emplean' }],
+]
+async function est(code, q) {
+  const d = await get(`https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/${code}?lang=en&geo=ES&${q}`)
+  const ids = d.id, cats = ids.map(k => Object.keys(d.dimension[k].category.index)), size = d.size, filas = []
+  for (const [k, v] of Object.entries(d.value ?? {})) { let i = +k; const f = { v }; for (let j = ids.length - 1; j >= 0; j--) { f[ids[j]] = cats[j][i % size[j]]; i = Math.floor(i / size[j]) } filas.push(f) }
+  return filas
+}
+try {
+  const f = await est('nama_10_a64', 'na_item=B1G&unit=CP_MEUR')
+  const años = [...new Set(f.map(x => x.time))].sort()
+  const val = (c) => años.map(t => { const v = f.find(x => x.nace_r2 === c && x.time === t)?.v; return v == null ? null : Math.round(v) })
+  datos.vab = { años, total: val('TOTAL'), grupos: ARBOL.map(([id, n, hojas]) => {
+    const g = val(id), hs = Object.entries(hojas).map(([h, hn]) => ({ id: h, n: hn, v: h === id ? g : val(h) }))
+    // si las hojas no suman el grupo (años sin detalle), la diferencia va a «Otros»
+    const resto = años.map((_, i) => { const s = hs.reduce((a, x) => a + (x.v[i] ?? 0), 0); return g[i] != null && g[i] - s > Math.abs(g[i]) * 0.005 ? g[i] - s : 0 })
+    if (resto.some(x => x > 0)) hs.push({ id: id + '_x', n: 'Sin detalle', v: resto })
+    return { id, n, v: g, hojas: hs }
+  }) }
+  log.vab = { años: [años[0], años.at(-1)], grupos: datos.vab.grupos.length }
+} catch (e) { log.avisos.push('vab: ' + e.message) }
+try {
+  const f = await est('nama_10_a10', 'na_item=B1G&unit=CON_PPCH_PRE')
+  const años = [...new Set(f.map(x => x.time))].sort().filter(t => +t >= 1996)
+  datos.tiran = { años, sectores: ARBOL.map(([id, n]) => ({ id, n, v: años.map(t => f.find(x => x.nace_r2 === id && x.time === t)?.v ?? null) })), total: años.map(t => f.find(x => x.nace_r2 === 'TOTAL' && x.time === t)?.v ?? null) }
+} catch (e) { log.avisos.push('tiran: ' + e.message) }
+
+// 6) Lo que sale de las fábricas: Encuesta Industrial Anual de Productos (valor en miles de euros y cantidad)
+try {
+  let mejor = null
+  for (const id of [80327, 79268]) {
+    try { const d = await tabla(id, 20); const años = new Set(d.flatMap(s => (s.Data ?? []).map(v => v.Anyo))); log['eiap' + id] = [...años].sort(); if (!mejor || años.size > mejor.años.size) mejor = { id, d, años } } catch (e) { log.avisos.push('eiap ' + id + ': ' + e.message) }
+  }
+  if (mejor) {
+    const años = [...mejor.años].sort()
+    const m = new Map()
+    for (const s of mejor.d) {
+      const mm = s.Nombre.match(/^(.*) - ([^.]+?)\. Total Nacional\. (Dato base|Valor total)\.?\s*$/); if (!mm) continue
+      const [, nombre, unidad, tipo] = mm
+      const p = m.get(nombre) ?? { n: nombre.replace(/\s+/g, ' ').trim(), u: unidad.trim(), valor: años.map(() => null), cant: años.map(() => null) }
+      for (const v of s.Data ?? []) { const i = años.indexOf(v.Anyo); if (i >= 0) (tipo === 'Valor total' ? p.valor : p.cant)[i] = v.Valor }
+      m.set(nombre, p)
+    }
+    const k = años.length - 1
+    const ps = [...m.values()].filter(p => (p.valor[k] ?? 0) > 0).sort((a, b) => b.valor[k] - a.valor[k])
+    datos.productos = { tabla: mejor.id, años, total: ps.length, lista: ps.slice(0, 400) }
+    log.productos = { años: [años[0], años[k]], n: ps.length, top: ps.slice(0, 8).map(p => p.n.slice(0, 50) + ' ' + p.valor[k]) }
+  }
+} catch (e) { log.avisos.push('productos: ' + e.message) }
+
+// 7) Producción industrial por rama, mensual (corregida de calendario y estacionalidad)
+try {
+  const d = await tabla(60282, 450)
+  const ind = d.filter(s => /Total Nacional/.test(s.Nombre) && /Índice/.test(s.Nombre) && !/Variaci/.test(s.Nombre))
+  const meses = [...new Set(ind.flatMap(s => s.Data.map(mes)))].sort()
+  datos.ipiRamas = { meses, series: ind.map(s => { const m = new Map(s.Data.map(v => [mes(v), v.Valor])); return { n: s.Nombre.split('.').map(x => x.trim()).find(x => x && !/Total Nacional|Índice|orregid|Original|ajustados/.test(x)) ?? s.Nombre, v: meses.map(x => m.get(x) ?? null) } }).filter(s => s.v.filter(x => x != null).length > 24) }
+  log.ipiRamas = datos.ipiRamas.series.length
+} catch (e) { log.avisos.push('ipiRamas: ' + e.message) }
+
+// 8) Las grandes: empresas de España con ingresos declarados en Wikidata (CC0), en euros (las pesetas, convertidas)
+try {
+  const UA = { 'User-Agent': 'espana-en-datos/1.0 (https://github.com/Sermase/Espana-en-datos)', accept: 'application/sparql-results+json' }
+  const q = `SELECT ?c ?cLabel ?v ?u ?t WHERE { VALUES ?u { wd:Q4916 wd:Q61871 } ?st psv:P2139 [wikibase:quantityAmount ?v; wikibase:quantityUnit ?u]. FILTER(?v > 500000000)
+    ?c p:P2139 ?st. ?st pq:P585 ?t. ?c wdt:P17 wd:Q29. SERVICE wikibase:label { bd:serviceParam wikibase:language "es". } }`
+  let j = null
+  for (let i = 0; i < 3 && !j; i++) { try { const r = await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q), { headers: UA, signal: AbortSignal.timeout(90000) }); const t = await r.text(); j = JSON.parse(t) } catch (e) { log.avisos.push('grandes intento ' + i + ': ' + e.message.slice(0, 80)); await espera(8000) } }
+  if (j) {
+    const m = new Map()
+    for (const x of j.results.bindings) {
+      const id = x.c.value.split('/').pop(), a = +x.t.value.slice(0, 4), eur = x.u.value.endsWith('Q61871') ? +x.v.value / 166.386 : +x.v.value
+      if (/^Q\d+$/.test(x.cLabel.value) || a < 1990) continue
+      const e = m.get(id) ?? { id, n: x.cLabel.value, v: {} }; e.v[a] = Math.max(e.v[a] ?? 0, Math.round(eur / 1e6)); m.set(id, e)
+    }
+    datos.grandes = [...m.values()].filter(e => Object.keys(e.v).length >= 1)
+    log.grandes = { n: datos.grandes.length, top: datos.grandes.map(e => [e.n, Math.max(...Object.values(e.v))]).sort((a, b) => b[1] - a[1]).slice(0, 25) }
+  }
+} catch (e) { log.avisos.push('grandes: ' + e.message) }
 
 writeFileSync(here('../public/empresas/data/empresas.json'), JSON.stringify(datos))
 try {
