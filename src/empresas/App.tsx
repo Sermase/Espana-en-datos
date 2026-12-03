@@ -78,7 +78,7 @@ function Tamano({ d }: { d: Datos }) {
   const sin = E.find(e => /^Sin/.test(e.n))!
   const tt = d.total, i0 = tt[0]
   return <div className="graficos">
-    <Card t="Si España fuera cien empresas" wide lead={<>Hay <b>{nf(tot)}</b> empresas ({t.año}). {nf(Math.round(sin.v / tot * 100))} de cada cien no tienen ningún asalariado: son autónomos o sociedades sin empleados. Solo {nf(grandes)} tienen mil asalariados o más, y {nf(gigantes)} más de cinco mil. Toca un color.</>}>
+    <Card t="Si España fuera cien empresas" wide lead={<>Hay <b>{nf(tot)}</b> empresas ({t.año}). {nf(Math.round(sin.v / tot * 100))} de cada cien no tienen ningún asalariado: son autónomos o sociedades sin empleados. Solo {nf(grandes)} tienen mil asalariados o más; de ellas, {nf(gigantes)} pasan de cinco mil. Toca un color.</>}>
       <div className="gofre-fila">
         <Gofre titulo="Empresas por número de asalariados" partes={grupos} sel={sel} onSel={setSel} />
         <div>

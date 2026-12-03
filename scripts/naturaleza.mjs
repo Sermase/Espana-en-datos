@@ -44,7 +44,7 @@ try {
     const c = celdas(f); if (c.length < 5) continue
     const l = c[0].match(/\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/); if (!l || !/[Pp]arque/.test(l[1])) continue
     const año = c[2].match(/\b(19\d\d|20\d\d)\b/)
-    const sup = c[4].replace(/<ref[\s\S]*?(<\/ref>|\/>)/g, '').replace(/&nbsp;|\s/g, '').split('/').map(x => +x.replace(/\(.*$/, '').replace(/[^\d]/g, '')).filter(x => x > 0)
+    const sup = c[4].replace(/<ref[\s\S]*?(<\/ref>|\/>)/g, '').replace(/&nbsp;|\s/g, '').split('/').filter(x => !/\((Pp|ZPP)\)/i.test(x)).map(x => +x.replace(/\(.*$/, '').replace(/[^\d]/g, '')).filter(x => x > 0)
     ps.push({ titulo: l[1].trim(), n: (l[2] ?? l[1]).replace(/^Parque [Nn]acional (de (la |los |las )?|del )?/, '').trim(), año: año ? +año[1] : null, ha: sup.length ? sup[sup.length - 1] : 0 })
   }
   log.parquesWiki = ps.map(p => `${p.n} ${p.año} ${p.ha}`)
@@ -53,6 +53,13 @@ try {
   const red = Object.fromEntries([...(api.query.normalized ?? []), ...(api.query.redirects ?? [])].map(x => [x.from, x.to]))
   const pos = Object.fromEntries(Object.values(api.query.pages).filter(p => p.coordinates).map(p => [p.title, [p.coordinates[0].lon, p.coordinates[0].lat]]))
   for (const p of ps) { let t = p.titulo; for (let k = 0; k < 3 && red[t]; k++) t = red[t]; p.xy = pos[t] ?? null; p.id = t }
+  // Sin coordenadas en el artículo: las de Wikidata del mismo artículo
+  const faltan = ps.filter(p => !p.xy)
+  if (faltan.length) {
+    const b = await sparql(`SELECT ?t ?c WHERE { VALUES ?t { ${faltan.map(p => `"${p.id.replace(/"/g, '')}"@es`).join(' ')} } ?art schema:name ?t; schema:isPartOf <https://es.wikipedia.org/>; schema:about ?i. ?i wdt:P625 ?c }`)
+    for (const p of faltan) p.xy = coord(b.find(y => y.t.value === p.id)?.c.value) ?? null
+    log.sinCoordenadas = faltan.map(p => `${p.id}: ${p.xy ? 'Wikidata' : 'nada'}`)
+  }
   datos.parques = ps.filter(p => p.xy).map(({ titulo: _t, ...p }) => p).sort((a, b) => (a.año ?? 9999) - (b.año ?? 9999))
   log.parques = datos.parques.map(p => `${p.n} ${p.año} ${Math.round(p.ha)} ${p.xy}`)
 } catch (e) { log.avisos.push('parques: ' + e.message) }
