@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03T19:24:34.113Z",
+ "fecha": "2026-12-03T19:26:39.063Z",
  "avisos": [],
  "t302": 530,
  "nombres302": [
@@ -16,7 +16,8 @@
   "Total. Albacete. Total.",
   "Total. Albacete. Sociedades anónimas."
  ],
- "provincias": 45,
+ "provincias": 48,
+ "sinProv": [],
  "t39374": 689,
  "nombres39374": [
   "Albacete. Sin asalariados.",
@@ -45,13 +46,13 @@
   "Total Nacional. Variación mensual. Datos ajustados de estacionalidad y calendario. Bienes de equipo. "
  ],
  "ipi": [
-  "Datos ajustados de estacionalidad y calendario",
-  "Datos ajustados de estacionalidad y calendario",
-  "Datos ajustados de estacionalidad y calendario",
-  "Datos ajustados de estacionalidad y calendario",
-  "Datos ajustados de estacionalidad y calendario",
-  "Datos ajustados de estacionalidad y calendario",
-  "Datos ajustados de estacionalidad y calendario"
+  "Total industria",
+  "Bienes de consumo",
+  "Bienes de consumo duradero",
+  "Bienes de consumo no duradero",
+  "Bienes de equipo",
+  "Bienes intermedios",
+  "Energía"
  ],
  "resumen": {
   "total": 3310824,
