@@ -1,0 +1,83 @@
+{
+ "fecha": "2026-12-03T19:21:11.475Z",
+ "avisos": [],
+ "parques": [
+  "Picos de Europa 1918 67127",
+  "Ordesa y Monte Perdido 1918 15691",
+  "Teide 1954 18990",
+  "Caldera de Taburiente 1954 4398",
+  "Aigüestortes 1955 40852",
+  "Doñana 1969 54252",
+  "Tablas de Daimiel 1973 3030",
+  "Timanfaya 1974 5177",
+  "Garajonay 1981 3950",
+  "Sierra de las Nieves 1989 22980",
+  "marítimo-terrestre del Archipiélago de Cabrera 1991 91420",
+  "Cabañeros 1995 40900",
+  "y natural de Sierra Nevada 1999 172238",
+  "Illas Cíes 2004 446",
+  "Monfragüe 2007 18010"
+ ],
+ "biosfera": 62,
+ "protegida": {
+  "filas": 502
+ },
+ "bosque": {
+  "filas": 12
+ },
+ "suelo": {
+  "año": "2022",
+  "regiones": 17
+ },
+ "aves": {
+  "filas": 26
+ },
+ "resumen": {
+  "parques": 15,
+  "protegidaPct": 28.1,
+  "protegidaAño": "2023",
+  "bosque": [
+   [
+    "1990",
+    13904.66
+   ],
+   [
+    "2000",
+    17093.93
+   ],
+   [
+    "2010",
+    18566.19
+   ],
+   [
+    "2015",
+    18575.35
+   ],
+   [
+    "2020",
+    18982.06
+   ],
+   [
+    "2025",
+    19132.78
+   ]
+  ],
+  "parquesAños": [
+   1918,
+   1918,
+   1954,
+   1954,
+   1955,
+   1969,
+   1973,
+   1974,
+   1981,
+   1989,
+   1991,
+   1995,
+   1999,
+   2004,
+   2007
+  ]
+ }
+}
