@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03T20:08:55.348Z",
+ "fecha": "2026-12-03T20:15:07.119Z",
  "avisos": [],
  "t302": 530,
  "nombres302": [
@@ -61,6 +61,45 @@
   ],
   "grupos": 10
  },
+ "eiapOp": [
+  93,
+  "EIAP",
+  "Encuesta Industrial Anual de Productos"
+ ],
+ "eiapTablas": [
+  [
+   79268,
+   "Producción propia (valor y cantidad) por sector y producto"
+  ],
+  [
+   79279,
+   "Resultados detallados por Comunidades y Ciudades Autónomas. Producción Propia a nivel de Clase. (CNAE4D)"
+  ],
+  [
+   80178,
+   "Errores de muestreo producción propia (valor) a 4 dígitos (Clase), 6 dígitos (CPA) y 10 dígitos (producto)"
+  ],
+  [
+   79338,
+   "Producción propia (valor) a 4 dígitos (Clase), 6 dígitos (CPA) y 10 dígitos (producto)"
+  ],
+  [
+   80179,
+   "Errores de muestreo producción Propia a nivel de Grupo (CNAE4D) por Comunidades y Ciudades Autónomas"
+  ],
+  [
+   80327,
+   "Producción propia (valor y cantidad) por sector y producto"
+  ],
+  [
+   80328,
+   "Producción propia (valor) a 4 dígitos (Clase), 6 dígitos (CPA) y 10 dígitos (producto)"
+  ],
+  [
+   80329,
+   "Resultados detallados por Comunidades y Ciudades Autónomas. Producción Propia a nivel de Clase. (CNAE4D)"
+  ]
+ ],
  "t80327": 8408,
  "eiap80327": [
   2025
@@ -69,12 +108,22 @@
  "eiap79268": [
   2025
  ],
+ "t80178": 5945,
+ "eiap80178": [],
+ "t79338": 5945,
+ "eiap79338": [
+  2025
+ ],
+ "t80328": 5945,
+ "eiap80328": [
+  2025
+ ],
  "productos": {
   "años": [
    2025,
    2025
   ],
-  "n": 2906,
+  "n": 2856,
   "top": [
    "Gasoleo combustible diesel (diesel para vehiculos  17407990",
    "Vehiculos de gasolina exclusivamente, para el tran 15738195",
@@ -112,10 +161,6 @@
     32100
    ],
    [
-    "Grupo Danone",
-    27661
-   ],
-   [
     "Endesa",
     25460
    ],
@@ -126,10 +171,6 @@
    [
     "SEAT S.A.",
     8784
-   ],
-   [
-    "Caja de Ingenieros",
-    7771
    ],
    [
     "Grifols",
@@ -190,8 +231,160 @@
    [
     "CIE Automotive",
     3270
+   ],
+   [
+    "Sanitas",
+    3228
+   ],
+   [
+    "OHLA",
+    3008
    ]
   ]
+ },
+ "sondaGrandes": [
+  [
+   "Q174747",
+   "Repsol",
+   "61810000000",
+   "dólar estadounidense",
+   "2024"
+  ],
+  [
+   "Q762330",
+   "Banco Sabadell",
+   "6284000000",
+   "Euro",
+   "2025"
+  ],
+  [
+   "Q339142",
+   "Acciona",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q377705",
+   "Mercadona",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q474690",
+   "Naturgy",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q608819",
+   "Moeve",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q623133",
+   "El Corte Inglés",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q847225",
+   "CaixaBank",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q1094313",
+   "Banco Santander",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q1408037",
+   "Ferrovial",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q6496310",
+   "Banco Santander",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q19826726",
+   "Aena",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q20987149",
+   "Mapfre",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q25479292",
+   "El Corte Inglés",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q25479415",
+   "El Corte Inglés",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q28059371",
+   "Ferrovial",
+   null,
+   null,
+   null
+  ],
+  [
+   "Q102007097",
+   "BBVA",
+   null,
+   null,
+   null
+  ]
+ ],
+ "sondaWiki": {
+  "es": [
+   "Moeve",
+   "Fiat S.p.A.",
+   "Lerma (España)",
+   "La Flor Burgalesa",
+   "Historieta en España",
+   "Río Grande del Sur",
+   "Mercado de trabajo en España",
+   "Moratoria nuclear"
+  ],
+  "en": [
+   "List of largest Spanish companies",
+   "List of companies of Spain",
+   "List of largest retail companies",
+   "List of largest companies in Europe by revenue",
+   "Lists of companies",
+   "List of largest banks",
+   "List of largest European manufacturing companies by revenue",
+   "List of largest financial services companies by revenue"
+  ],
+  "enRaw": "<!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { display: flex; flex-direction: column; min-height: 100vh; background: #fff; font: 14px/22px system-ui, -apple-system, 'Segoe UI', Roboto, Lato, Helvetica, Arial, sans-serif; color: #202122; }\n.content { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px; margin: 0 auto; padding: 32px; max-width: 640px; text-align: center; }\n.footer { border-top: 1px solid #eaecf0; background: #f8f9fa; padding: 2em 1em; font-size: 12px; text-align: center; }\n#logo { display: block; }\na img { border: 0; }\n.content-text { display: flex; flex-direction: column; gap: 8px; }\nh1 { font-size: 18px; line-height: 28px; font-weight: bold; }\na { color: #36c; text-decoration: none; }\na:hover { text-decoration: underline; }\ncode { font-family: inherit; }\nsummary { font-weight: bold; cursor: pointer; }\ndetails[open] { background: #970302; color: #dfdedd; }\n.text-muted { color: #777; }\n.external { display: inline-flex; align-items: center; gap: 4px; }\n.external svg { width: 14px; height: 14px; fill: currentColor; }\n@media (prefers-color-scheme: dark) {\n  body { background: #101418; color: #eaecf0; }\n  a { color: #88a3e8; }\n  .footer { border-top: 1px solid #54595d; background: #202122; }\n    #logo[src$=\"-logo.svg\"], #wmfLogo { filter: invert(1) hue-rotate(180deg); }\n  .text-muted { color: #888; }\n}\n</style>\n<meta name=\"color-scheme\" content=\"light dark\">\n<div class=\"content\" role=\"main\">\n<a href=\"https://www.wikimedia.org\"><img id=\"logo\" src=\"https://www.wikimedia.org/static/images/footer/wikimedia.svg\" alt=\"Wikimedia\" width=\"120\" height=\"120\">\n</a>\n<script>\nif ( /(^|\\.)wikipedia\\.org$/.test( location.hostname ) ) {\n\tdocument.getElementById( 'logo' ).outerHTML = '<picture>' +\n\t\t'<source media=\"(max-width: 639px)\" srcset=\"https://www.wikimedia.org/static/images/errorpages/baby-globe-phone-250px.png\">' +\n\t\t'<img id=\"logo\" src=\"https://www.wikimedia.org/static/images/errorpages/baby-globe-laptop-250px.png\" alt=\"Wikipedia\" width=\"120\" height=\"120\">' +\n\t\t'</picture>';\n}\n</script>\n<div class=\"content-text\">\n<h1>Error</h1>\n\n<p>Not Found</p>\n</div>\n<a class=\"external\" href=\"https://www.wikimediastatus.net/\">Wikimedia Status <svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M17 17H3V3h5V1H3a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-5h-2z\"/><path d=\"M11 1l3.29 3.29-5.73 5.73 1.42 1.42 5.73-5.72L19 9V1z\"/></svg></a>\n<a href=\"https://wikimediafoundation.org/\"><img id=\"wmfLogo\" src=\"https://www.wikimedia.org/static/images/wmf.png\" srcset=\"https://www.wikimedia.org/static/images/wmf-2x.png 2x\" alt=\"Wikimedia Foundation\" width=\"86\" height=\"86\"></a>\n</div>\n<div class=\"footer\"><p>If you report this error to the Wikimedia System Administrators, please include the details below.</p><p class=\"text-muted\"><code>Request served via cp4047 cp4047, Varnish XID 735021280<br>Upstream caches: cp4047 int<br>Error: 404, Not Found at Thu, 03 Dec 2026 20:16:31 GMT<br><details><summary>Sensitive client information</summary>IP address: 52.241.30.76</details></code></p>\n</div>\n</html>\n"
  },
  "resumen": {
   "total": 3310824,
