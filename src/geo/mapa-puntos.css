@@ -1,0 +1,21 @@
+.mpu { position: relative; width: 100% }
+.mpu > div { position: relative }
+.mpu svg { display: block; width: 100%; height: auto; touch-action: manipulation }
+.mpu-prov path { fill: rgba(255, 255, 255, .025); stroke: rgba(255, 255, 255, .13); stroke-width: .6 }
+.mpu-ctra { fill: none; stroke: #ffd27a; stroke-opacity: .2; stroke-width: .8; stroke-linecap: round }
+.mpu-canarias { fill: none; stroke: rgba(255, 255, 255, .15); stroke-dasharray: 3 3 }
+.mpu-ciu circle { fill: rgba(255, 255, 255, .55) }
+.mpu-ciu text { font-size: 10px; fill: rgba(255, 255, 255, .45); pointer-events: none }
+.mpu-p { cursor: pointer; outline: none; transition: opacity .25s }
+.mpu-p.is-off { opacity: .35 }
+.mpu-p circle:not(.mpu-hit), .mpu-p rect { stroke: rgba(4, 16, 22, .9); stroke-width: 1; fill-opacity: .88; transition: transform .2s }
+.mpu-p.is-on circle:not(.mpu-hit), .mpu-p.is-on rect { stroke: #fff; stroke-width: 2; fill-opacity: 1 }
+.mpu-p:focus-visible circle:not(.mpu-hit) { stroke: #fff; stroke-width: 2 }
+.mpu-hit { fill: transparent }
+.mpu-pre { opacity: 0 }
+.mpu-in { animation: mpu-pop .45s cubic-bezier(.2, 1.6, .4, 1) both }
+@keyframes mpu-pop { from { opacity: 0; transform: scale(0) } }
+.mpu-ficha { position: absolute; transform: translate(-50%, calc(-100% - 14px)); background: #0b1b26; border: 1px solid rgba(255, 255, 255, .18); border-radius: 4px; padding: 7px 10px; display: grid; gap: 2px; font-size: 13px; max-width: 230px; pointer-events: none; box-shadow: 0 6px 18px rgba(0, 0, 0, .45); z-index: 2 }
+.mpu-ficha b { font-size: 14px }
+.mpu-ficha span { color: #a9c2cc; font-size: 12.5px; line-height: 1.35 }
+@media (prefers-reduced-motion: reduce) { .mpu-in { animation: none } .mpu-pre { opacity: 1 } }
