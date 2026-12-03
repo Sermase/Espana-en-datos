@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03T19:32:34.367Z",
+ "fecha": "2026-12-03T19:36:13.837Z",
  "avisos": [],
  "t302": 530,
  "nombres302": [
@@ -17,7 +17,20 @@
   "Total. Albacete. Sociedades anónimas."
  ],
  "provincias": 48,
- "sinProv": [],
+ "sinProv": [
+  "Total. Illes Balears. Total.",
+  "Total. Illes Balears. Sociedades anónimas.",
+  "Total. Illes Balears. Sociedades de responsabilidad limitada.",
+  "Total. Illes Balears. Sociedades colectivas.",
+  "Total. Illes Balears. Sociedades comanditarias.",
+  "Total. Illes Balears. Comunidades de bienes.",
+  "Total. Illes Balears. Sociedades cooperativas.",
+  "Total. Illes Balears. Asociaciones y otros tipos.",
+  "Total. Illes Balears. Organismos autónomos y otros.",
+  "Total. Illes Balears. Personas físicas.",
+  "Total. A Coruña. Total.",
+  "Total. A Coruña. Sociedades anónimas."
+ ],
  "t39374": 689,
  "nombres39374": [
   "Albacete. Sin asalariados.",

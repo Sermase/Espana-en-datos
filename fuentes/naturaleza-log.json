@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-03T19:31:55.709Z",
+ "fecha": "2026-12-03T19:36:09.321Z",
  "avisos": [],
  "parquesWiki": [
   "Picos de Europa 1918 67455",
   "Ordesa y Monte Perdido 1918 15608",
   "Teide 1954 18990",
-  "Caldera de Taburiente 1954 5956",
+  "Caldera de Taburiente 1954 4690",
   "Aiguas Tortas y Lago de San Mauricio 1955 14119",
-  "Doñana 1969 74279",
-  "Tablas de Daimiel 1973 5410",
+  "Doñana 1969 54252",
+  "Tablas de Daimiel 1973 1928",
   "Timanfaya 1974 5107",
   "Garajonay 1981 3984",
   "Archipiélago de Cabrera 1991 1318",
@@ -19,17 +19,31 @@
   "Sierra de Guadarrama 2013 33960",
   "Sierra de las Nieves 2021 2297976"
  ],
+ "sinCoordenadas": [
+  "Parque nacional de los Picos de Europa: Wikidata",
+  "Parque nacional de las Tablas de Daimiel: Wikidata",
+  "Parque nacional y natural de Sierra Nevada: Wikidata",
+  "Parque nacional de Monfragüe: Wikidata",
+  "Parque nacional de la Sierra de Guadarrama: Wikidata",
+  "Parque nacional de la Sierra de las Nieves: Wikidata"
+ ],
  "parques": [
+  "Picos de Europa 1918 67455 -4.84,43.21",
   "Ordesa y Monte Perdido 1918 15608 0.05555556,42.67166667",
   "Teide 1954 18990 -16.64266919,28.27645506",
-  "Caldera de Taburiente 1954 5956 -17.88471944,28.75392778",
+  "Caldera de Taburiente 1954 4690 -17.88471944,28.75392778",
   "Aiguas Tortas y Lago de San Mauricio 1955 14119 0.94777778,42.57722222",
-  "Doñana 1969 74279 -6.44,37.02",
+  "Doñana 1969 54252 -6.44,37.02",
+  "Tablas de Daimiel 1973 1928 -3.702,39.1449",
   "Timanfaya 1974 5107 -13.77972222,29.01138889",
   "Garajonay 1981 3984 -17.23722222,28.12625",
   "Archipiélago de Cabrera 1991 1318 2.96666667,39.15833333",
   "Cabañeros 1995 39687 -4.48722222,39.39638889",
-  "Islas Atlánticas de Galicia 2002 7200 -8.93333333,42.38055556"
+  "Sierra Nevada 1999 70953 -3.09,37.1",
+  "Islas Atlánticas de Galicia 2002 7200 -8.93333333,42.38055556",
+  "Monfragüe 2007 17852 -5.97,39.82",
+  "Sierra de Guadarrama 2013 33960 -3.98333333,40.78333333",
+  "Sierra de las Nieves 2021 2297976 -4.98,36.73"
  ],
  "protegida": {
   "filas": 502
@@ -45,7 +59,7 @@
   "filas": 26
  },
  "resumen": {
-  "parques": 10,
+  "parques": 16,
   "protegidaPct": 28.1,
   "protegidaAño": "2023",
   "bosque": [
@@ -76,15 +90,21 @@
   ],
   "parquesAños": [
    1918,
+   1918,
    1954,
    1954,
    1955,
    1969,
+   1973,
    1974,
    1981,
    1991,
    1995,
-   2002
+   1999,
+   2002,
+   2007,
+   2013,
+   2021
   ]
  }
 }
