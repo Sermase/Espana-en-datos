@@ -1,15 +1,15 @@
 {
  "avisos": [],
- "tiempo": "fetch failed",
  "ree": [
   "PVPC: 24",
   "Precio mercado spot: 96"
  ],
- "fecha": "2026-12-03T07:46:21.827Z",
+ "fecha": "2026-12-03T19:07:32.020Z",
  "claves": [
   "actualizado",
   "sismos",
   "avisos",
+  "tiempo",
   "boe",
   "mercado"
  ]
