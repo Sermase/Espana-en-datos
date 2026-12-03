@@ -44,7 +44,7 @@ try {
     const c = celdas(f); if (c.length < 5) continue
     const l = c[0].match(/\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/); if (!l || !/[Pp]arque/.test(l[1])) continue
     const año = c[2].match(/\b(19\d\d|20\d\d)\b/)
-    const sup = c[4].replace(/<ref[\s\S]*?(<\/ref>|\/>)/g, '').replace(/&nbsp;|\s/g, '').split('/').filter(x => !/\((Pp|ZPP)\)/i.test(x)).map(x => +x.replace(/\(.*$/, '').replace(/[^\d]/g, '')).filter(x => x > 0)
+    const sup = c[4].replace(/<ref[\s\S]*?(<\/ref>|\/>)/g, '').replace(/&nbsp;|\s/g, '').split('/').filter(x => !/\((Pp|ZPP)\)/i.test(x)).map(x => parseFloat(x.replace(/\(.*$/, '').replace(/[^\d,]/g, '').replace(',', '.'))).filter(x => x > 0)
     ps.push({ titulo: l[1].trim(), n: (l[2] ?? l[1]).replace(/^Parque [Nn]acional (de (la |los |las )?|del )?/, '').trim(), año: año ? +año[1] : null, ha: sup.length ? sup[sup.length - 1] : 0 })
   }
   log.parquesWiki = ps.map(p => `${p.n} ${p.año} ${p.ha}`)

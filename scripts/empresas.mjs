@@ -31,6 +31,7 @@ const ALIAS = {
 function codProv(nombre) {
   for (let p of nombre.split('/').map(norm)) {
     const m = p.match(/^(.*) (a|el|la|las|los|illes)$/); if (m) p = m[1]
+    p = p.replace(/^(a|el|la|las|los|illes) /, '')
     if (ALIAS[p]) return ALIAS[p]
     const k = Object.keys(ALIAS).find(a => p === a || p.startsWith(a + ' ')); if (k) return ALIAS[k]
   }
@@ -48,7 +49,7 @@ try {
   const provDe = (s) => { const t = trozos(s), c = t.map(codProv).find(Boolean); return c && t.filter(x => !codProv(x)).every(x => /^(Total|Illes|A|La|Las|El|Los)$|^Total/.test(x)) ? c : null }
   log.nombres302 = d.slice(0, 12).map(s => s.Nombre)
   datos.provincias = Object.fromEntries(d.map(s => [provDe(s), s]).filter(([c]) => c).map(([c, s]) => [c, s.Data.map(v => [v.Anyo, v.Valor]).sort((a, b) => a[0] - b[0]).slice(-2)]))
-  log.provincias = Object.keys(datos.provincias).length; log.sinProv = d.filter(s => /Balears|Coru|Rioja|Palmas/.test(s.Nombre)).map(s => s.Nombre).slice(0, 12)
+  log.provincias = Object.keys(datos.provincias).length; log.sinProv = d.filter(s => !provDe(s) && !/^Nacional/.test(s.Nombre)).map(s => s.Nombre).filter(n => / Total\.?\s*$/.test(n)).slice(0, 8)
 } catch (e) { log.avisos.push('dirce: ' + e.message) }
 try {
   const d = await tabla(39374, 2)

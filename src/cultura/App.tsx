@@ -100,9 +100,10 @@ function Publico({ d }: { d: Datos }) {
 function Ciudades({ d }: { d: Datos }) {
   const [i, setI] = useState(0)
   const c = d.ciudades[i]
+  const años = c.filas.map(f => +f.año), moda = años.sort((a, b) => años.filter(x => x === b).length - años.filter(x => x === a).length)[0]
   const fmt = c.id === 'CR1003I' ? (v: number) => nf(v, 1) : (v: number) => nf(v)
   return <div className="graficos">
-    <Card t="Las ciudades, cara a cara" wide lead={<>{c.n}: lidera <b>{c.filas[0].n}</b> ({fmt(c.filas[0].v)}), seguida de {c.filas[1].n} ({fmt(c.filas[1].v)}). Elige qué comparar:</>}>
+    <Card t="Las ciudades, cara a cara" wide lead={<>{c.n}: lidera <b>{c.filas[0].n}</b> ({fmt(c.filas[0].v)}), seguida de {c.filas[1].n} ({fmt(c.filas[1].v)}). La mayoría de los datos son de {moda}. Elige qué comparar:</>}>
       <div className="chips">{d.ciudades.map((x, j) => <button key={x.id} className={j === i ? 'is-on' : ''} aria-pressed={j === i} onClick={() => setI(j)}>{x.n}</button>)}</div>
       <Barras titulo={c.n} fmt={fmt} limite={15} items={c.filas.map(f => ({ id: f.id, nombre: f.n, sub: f.año, valor: f.v, color: ACC }))} />
       <p className="nota">Auditoría Urbana de Eurostat: el último año que cada ciudad tiene dato (lo pone debajo del nombre). No todas las ciudades responden todos los años.</p>
