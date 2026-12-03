@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+/* Empresas e industria: gris acero */
+:root { --acc: #9fb3c8 }
+.chips.col { flex-direction: column; align-items: stretch }
+.chips.col button { justify-content: flex-start }
+.chips.col button b { margin-left: auto }
+/* El latido */
+.latido { width: 100% }
+.latido svg { display: block; width: 100%; height: auto; touch-action: pan-y }
+.lt-grid { stroke: rgba(255,255,255,.06) }
+.lt-cero { stroke: rgba(255,255,255,.5) }
+.lt-y, .lt-x { font: 500 11px Oxanium, sans-serif; fill: var(--muted) }
+.lt-y { text-anchor: end }
+.lt-cursor { stroke: #fff; stroke-opacity: .6; stroke-dasharray: 3 3 }
+.lt-in rect { animation: lt-sube .5s cubic-bezier(.2, .8, .2, 1) both; transform-box: fill-box; transform-origin: bottom }
+.lt-in rect.lt-abajo { transform-origin: top }
+.lt-pre rect { opacity: 0 }
+@keyframes lt-sube { from { transform: scaleY(0) } }
+.lt-tip { position: absolute; top: 4px; transform: translateX(-50%); background: #0b1b26; border: 1px solid rgba(255,255,255,.18); border-radius: 4px; padding: 6px 10px; display: grid; gap: 2px; font-size: 13px; pointer-events: none; white-space: nowrap }
+.lt-tip i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px }
+@media (prefers-reduced-motion: reduce) { .lt-in rect { animation: none } }

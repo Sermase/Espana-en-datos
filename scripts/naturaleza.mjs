@@ -1,5 +1,5 @@
 // Naturaleza: espacios protegidos, bosques y de qué está cubierto el suelo.
-// Wikipedia (CC BY-SA): lista de parques nacionales con año y superficie; Wikidata (CC0): sus puntos.
+// Wikipedia (CC BY-SA): lista de parques nacionales con año, superficie y coordenadas.
 // Eurostat: superficie protegida terrestre y marina de cada país (env_bio4), bosque y otras tierras arboladas (for_area),
 // cubierta del suelo por región NUTS 2 (lan_lcv_ovw, encuesta LUCAS) e índice de aves comunes ligadas al campo (env_bio2).
 // Escribe public/naturaleza/data/naturaleza.json, resumen.naturaleza y fuentes/naturaleza-log.json.
@@ -32,32 +32,28 @@ const HA = { Q35852: 1, Q712226: 100, Q25343: 1e-4, Q232291: 258.999 } // hectá
 const datos = { fecha: new Date().toISOString().slice(0, 10) }
 
 // 1) Parques nacionales: la lista, el año de declaración y la superficie salen de la tabla del artículo
-// «Parques nacionales de España» de Wikipedia (CC BY-SA); el punto, de Wikidata por el título de cada artículo.
+// «Parques nacionales de España» de Wikipedia (CC BY-SA); el punto, de la API de Wikipedia (coordenadas de cada artículo).
 try {
   const r = await fetch('https://es.wikipedia.org/w/index.php?action=raw&title=' + encodeURIComponent('Parques nacionales de España'), { headers: UA, signal: AbortSignal.timeout(60000) })
   const t = await r.text()
   const tab = t.slice(t.indexOf('{|'), t.indexOf('\n|}', t.indexOf('{|')))
   const filas = tab.split(/\n\|-[^\n]*/).slice(1)
   const ps = []
+  const celdas = (f) => { const out = []; for (const ln of f.split('\n')) { if (/^\|[-}+]/.test(ln)) continue; if (/^[|!]/.test(ln)) out.push(...ln.slice(1).split('||')); else if (out.length) out[out.length - 1] += '\n' + ln } return out }
   for (const f of filas) {
-    const l = f.match(/\[\[(Parque [Nn]acional[^|\]]*)(?:\|([^\]]+))?\]\]/); if (!l) continue
-    const plano = f.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g, '').replace(/\{\{\s*(?:esd|nts)\s*\}\}/gi, '')
-    const años = [...plano.matchAll(/\b(19[0-9]{2}|20[0-2][0-9])\b/g)].map(m => +m[1])
-    const ha = [...plano.matchAll(/(\d[\d .,]{2,})\s*(?:&nbsp;)?\s*ha\b/g)].map(m => +m[1].replace(/[ .]/g, '').replace(',', '.'))
-    ps.push({ titulo: l[1].trim(), n: (l[2] ?? l[1]).replace(/^Parque [Nn]acional (de (la |los |las )?|del )?/, '').trim(), año: años.length ? Math.min(...años) : null, ha: ha.length ? Math.max(...ha) : 0 })
+    const c = celdas(f); if (c.length < 5) continue
+    const l = c[0].match(/\[\[([^|\]]+)(?:\|([^\]]+))?\]\]/); if (!l || !/[Pp]arque/.test(l[1])) continue
+    const año = c[2].match(/\b(19\d\d|20\d\d)\b/)
+    const sup = c[4].replace(/<ref[\s\S]*?(<\/ref>|\/>)/g, '').replace(/&nbsp;|\s/g, '').split('/').map(x => +x.replace(/\(.*$/, '').replace(/[^\d]/g, '')).filter(x => x > 0)
+    ps.push({ titulo: l[1].trim(), n: (l[2] ?? l[1]).replace(/^Parque [Nn]acional (de (la |los |las )?|del )?/, '').trim(), año: año ? +año[1] : null, ha: sup.length ? sup[sup.length - 1] : 0 })
   }
-  log.parquesTabla = tab.slice(0, 6000)
   log.parquesWiki = ps.map(p => `${p.n} ${p.año} ${p.ha}`)
-  const vals = ps.map(p => `"${p.titulo.replace(/"/g, '')}"@es`).join(' ')
-  const b = await sparql(`SELECT ?t ?c ?a ?u WHERE { VALUES ?t { ${vals} } ?art schema:name ?t; schema:isPartOf <https://es.wikipedia.org/>; schema:about ?i.
-    OPTIONAL { ?i wdt:P625 ?c } OPTIONAL { ?i p:P2046/psv:P2046 [wikibase:quantityAmount ?a; wikibase:quantityUnit ?u] } }`)
-  for (const p of ps) {
-    const x = b.filter(y => y.t.value === p.titulo)
-    p.xy = coord(x.find(y => y.c)?.c.value)
-    if (!p.ha) for (const y of x) { const u = y.u?.value.split('/').pop(); if (y.a && HA[u]) p.ha = Math.max(p.ha, +y.a.value * HA[u]) }
-    p.id = p.titulo
-  }
-  datos.parques = ps.filter(p => p.xy).map(({ titulo, ...p }) => p).sort((a, b) => (a.año ?? 9999) - (b.año ?? 9999))
+  // Coordenadas de cada artículo (siguiendo redirecciones) con la API de Wikipedia
+  const api = await get('https://es.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=coordinates&titles=' + encodeURIComponent(ps.map(p => p.titulo).join('|')))
+  const red = Object.fromEntries([...(api.query.normalized ?? []), ...(api.query.redirects ?? [])].map(x => [x.from, x.to]))
+  const pos = Object.fromEntries(Object.values(api.query.pages).filter(p => p.coordinates).map(p => [p.title, [p.coordinates[0].lon, p.coordinates[0].lat]]))
+  for (const p of ps) { let t = p.titulo; for (let k = 0; k < 3 && red[t]; k++) t = red[t]; p.xy = pos[t] ?? null; p.id = t }
+  datos.parques = ps.filter(p => p.xy).map(({ titulo: _t, ...p }) => p).sort((a, b) => (a.año ?? 9999) - (b.año ?? 9999))
   log.parques = datos.parques.map(p => `${p.n} ${p.año} ${Math.round(p.ha)} ${p.xy}`)
 } catch (e) { log.avisos.push('parques: ' + e.message) }
 await espera(1500)

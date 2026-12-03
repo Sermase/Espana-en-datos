@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+/* Cultura: rosa del área de ocio */
+:root { --acc: #f78fb3 }
+.chips button:disabled { cursor: default }
+.lista-bienes { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; max-height: 420px; overflow-y: auto }
+.lista-bienes button { display: flex; gap: 10px; width: 100%; text-align: left; padding: 6px 8px; border-radius: 3px; font-size: 14px }
+.lista-bienes button span { font: 600 13px Oxanium, sans-serif; color: var(--acc); min-width: 3em }
+.lista-bienes button:hover, .lista-bienes button.is-on { background: color-mix(in oklab, var(--acc) 12%, transparent) }
+/* España frente a la UE */
+.duelo { display: grid; gap: 14px; margin-top: 6px }
+.duelo-ley { display: flex; gap: 16px; font-size: 13px; color: var(--muted) }
+.duelo-ley i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px }
+.duelo-f { display: grid; grid-template-columns: 210px minmax(0, 1fr) 76px; align-items: center; gap: 12px }
+.duelo-n { font-size: 15px; display: flex; gap: 8px; align-items: center }
+.duelo-n em { font-style: normal; font-size: 20px }
+.duelo-t { position: relative; height: 30px; background: rgba(255,255,255,.04); border-radius: 3px; overflow: hidden }
+.duelo-b { position: absolute; left: 0; border-radius: 3px }
+.duelo-b.ue { top: 0; bottom: 0; background: #8aa0ab; opacity: .35 }
+.duelo-b.es { top: 7px; bottom: 7px; background: var(--acc) }
+.duelo-v { display: grid; text-align: right; font-family: Oxanium, sans-serif }
+.duelo-v b { font-size: 19px }
+.duelo-v small { color: var(--muted); font-size: 12px }
+@media (max-width: 700px) { .duelo-f { grid-template-columns: 1fr 64px; } .duelo-n { grid-column: 1 / -1 } }

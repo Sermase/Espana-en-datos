@@ -104,6 +104,28 @@ export function Micro({ id, c }: { id: string; c: string }) {
         {up.map((v, i) => <rect key={'u' + i} x={8 + i * w} y={38 - (v / mx) * 30} width={w - 1.5} height={(v / mx) * 30} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.06}s` }} />)}
         {dn.map((v, i) => <rect key={'d' + i} x={8 + i * w} y={38} width={w - 1.5} height={(v / mx) * 30} fill="#ff9f6e" fillOpacity=".75" />)}</S>
     }
+    case 'naturaleza': {
+      // Un árbol por parque nacional, en el orden en que se declararon: cuanto más reciente, más brillante
+      const as = ((R.naturaleza?.parquesAños as (number | null)[] | undefined) ?? []).filter((a): a is number => a != null)
+      const a0 = Math.min(...as), a1 = Math.max(...as)
+      return <S><line x1="6" y1="62" x2="90" y2="62" stroke={c} strokeOpacity=".35" />
+        {as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 60 - (as.slice(0, i).filter(b => Math.abs(b - a) < 8).length) * 11
+          return <path key={i} d={`M${x} ${y - 10} L${x + 5} ${y} H${x - 5} Z`} fill={c} fillOpacity={0.4 + (i / as.length) * 0.6} className="mi-sube" style={{ animationDelay: `${i * 0.07}s` }} /> })}</S>
+    }
+    case 'cultura': {
+      // Los bienes Patrimonio de la Humanidad acumulados año a año, como una escalera de rombos
+      const as = ((R.cultura?.unescoAños as (number | null)[] | undefined) ?? []).filter((a): a is number => a != null).sort((a, b) => a - b)
+      const a0 = as[0] ?? 1984, a1 = as.at(-1) ?? 2025, n = as.length || 1
+      return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
+        return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
+    }
+    case 'empresas': {
+      // Latido de dos años: creadas hacia arriba, disueltas hacia abajo
+      const se = (R.empresas?.serie as [number, number | null][] | undefined) ?? []
+      const mx = Math.max(1, ...se.map(x => x[0])), w = 80 / Math.max(1, se.length)
+      return <S><line x1="6" y1="48" x2="90" y2="48" stroke={c} strokeOpacity=".4" />
+        {se.map(([a, b], i) => <g key={i}><rect x={8 + i * w} y={48 - (a / mx) * 40} width={w - 1} height={(a / mx) * 40} fill="#7ee0b5" className="mi-sube" style={{ animationDelay: `${i * 0.04}s` }} /><rect x={8 + i * w} y={48} width={w - 1} height={((b ?? 0) / mx) * 40} fill="#ff9f6e" fillOpacity=".8" /></g>)}</S>
+    }
     case 'elecciones': {
       // Mini hemiciclo: 70 puntos en cuatro filas, cada uno cinco escaños, con el color de cada partido
       const ps = (R.elecciones?.partidos as { id: string; e: number; c: string | null }[] | undefined) ?? []

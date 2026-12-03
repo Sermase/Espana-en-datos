@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+/* Naturaleza: verde hoja */
+:root { --acc: #7ddc8c }
+.chips.col { flex-direction: column; align-items: stretch }
+.chips.col button { justify-content: flex-start }
+.chips.col button b { margin-left: auto }
+/* Línea del tiempo de parques */
+.linea-t { position: relative; height: 230px; margin: 10px 8px 0 }
+.lt-p { position: absolute; transform: translateX(-5px); display: flex; align-items: center; gap: 5px; padding: 0; white-space: nowrap; font-size: 12px; color: var(--muted) }
+.lt-p i { width: 10px; height: 10px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 0 3px var(--panel); flex: none }
+.lt-p.is-on, .lt-p:hover { color: var(--ink) }
+.lt-p.is-on i { box-shadow: 0 0 0 3px var(--panel), 0 0 0 5px var(--acc) }
+.lt-p:nth-child(n) span { max-width: 130px; overflow: hidden; text-overflow: ellipsis }
+.lt-eje { position: absolute; left: 0; right: 0; bottom: 0; border-top: 1px solid var(--line); display: flex; justify-content: space-between; font: 600 12px Oxanium, sans-serif; color: var(--muted); padding-top: 4px }
+/* Árboles */
+.arboles { display: grid; grid-template-columns: repeat(auto-fill, minmax(22px, 1fr)); gap: 4px; margin: 6px 0 4px }
+.arboles svg { width: 100%; height: auto; fill: #7ddc8c; opacity: .08; transform: scale(.6) translateY(6px); transform-origin: 50% 100%; transition: opacity .4s, transform .45s cubic-bezier(.2, 1.5, .4, 1) }
+.arboles svg.is-on { opacity: 1; transform: none }
+@media (prefers-reduced-motion: reduce) { .arboles svg { transition: none } }

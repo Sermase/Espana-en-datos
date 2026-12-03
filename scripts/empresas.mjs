@@ -45,7 +45,7 @@ try {
   datos.total = nac.Data.map(v => [v.Anyo, v.Valor]).sort((a, b) => a[0] - b[0])
   // Cada serie: sus trozos separados por punto; la provincia es el trozo que se reconoce y el resto debe ser «Total»
   const trozos = (s) => s.Nombre.split('.').map(x => x.trim()).filter(Boolean)
-  const provDe = (s) => { const t = trozos(s), c = t.map(codProv).find(Boolean); return c && t.filter(x => !codProv(x)).every(x => /^Total/.test(x)) ? c : null }
+  const provDe = (s) => { const t = trozos(s), c = t.map(codProv).find(Boolean); return c && t.filter(x => !codProv(x)).every(x => /^(Total|Illes|A|La|Las|El|Los)$|^Total/.test(x)) ? c : null }
   log.nombres302 = d.slice(0, 12).map(s => s.Nombre)
   datos.provincias = Object.fromEntries(d.map(s => [provDe(s), s]).filter(([c]) => c).map(([c, s]) => [c, s.Data.map(v => [v.Anyo, v.Valor]).sort((a, b) => a[0] - b[0]).slice(-2)]))
   log.provincias = Object.keys(datos.provincias).length; log.sinProv = d.filter(s => !provDe(s) && !/^Nacional/.test(s.Nombre) && / Total\. Total\./.test(s.Nombre)).map(s => s.Nombre).slice(0, 10)

@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { niceTicks, useInView, useWidth } from './util'
 import { sitioTip } from './tip'
 
-export type Columna = { x: string; valor: number; color?: string; destacado?: boolean }
+export type Columna = { x: string; valor: number; color?: string; destacado?: boolean; onClick?: () => void }
 
 /**
  * Columnas verticales (años, tramos de precio…): suben desde la base al aparecer,
@@ -41,7 +41,7 @@ export function Columnas({ items, fmt, titulo, alto = 170, cadaX = 1, etiqueta, 
               <motion.path d={d} style={{ fill: c.color, originY: `${base}px` }} initial={{ scaleY: 0 }} animate={{ scaleY: seen ? 1 : 0 }} transition={{ duration: .7, delay: Math.min(.9, i * (0.9 / items.length)), ease: [0.2, 0.8, 0.2, 1] }} />
               {(i % paso === 0 || (c.destacado && paso === cadaX)) && <text className="g-ax" x={x + bw / 2} y={H - 6} textAnchor="middle">{c.x}</text>}
               {c.destacado && etiqueta && <text className="g-mlabel" x={x + bw / 2} y={(neg ? base + h + 12 : top - 5)} textAnchor="middle">{etiqueta(c)}</text>}
-              <rect className="g-hit" x={L + i * band} y={T} width={band} height={H - T - B} tabIndex={-1} onPointerEnter={() => setHover(i)} onPointerLeave={e => e.pointerType !== 'touch' && setHover(null)} />
+              <rect className="g-hit" x={L + i * band} y={T} width={band} height={H - T - B} tabIndex={-1} onPointerEnter={() => setHover(i)} onClick={() => items[i].onClick?.()} style={items[i].onClick ? { cursor: "pointer" } : undefined} onPointerLeave={e => e.pointerType !== 'touch' && setHover(null)} />
             </g>
           })}
         </svg>}
