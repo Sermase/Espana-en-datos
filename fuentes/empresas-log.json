@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03T19:39:48.938Z",
+ "fecha": "2026-12-03T20:08:55.348Z",
  "avisos": [],
  "t302": 530,
  "nombres302": [
@@ -54,6 +54,145 @@
   "Bienes intermedios",
   "Energía"
  ],
+ "vab": {
+  "años": [
+   "1995",
+   "2025"
+  ],
+  "grupos": 10
+ },
+ "t80327": 8408,
+ "eiap80327": [
+  2025
+ ],
+ "t79268": 8408,
+ "eiap79268": [
+  2025
+ ],
+ "productos": {
+  "años": [
+   2025,
+   2025
+  ],
+  "n": 2906,
+  "top": [
+   "Gasoleo combustible diesel (diesel para vehiculos  17407990",
+   "Vehiculos de gasolina exclusivamente, para el tran 15738195",
+   "Produccion de energia de fuentes no renovables: El 6146512",
+   "Gasolina para motores, sin plomo 6119229",
+   "Carne de porcino fresca o refrigerada n.c.o.p. 6047495",
+   "Produccion de energia de fuentes no renovables: El 4990286",
+   "Bebidas no alcoholicas que no contienen grasa lact 4868922",
+   "Productos elaborados para alimentacion de animales 4518027"
+  ]
+ },
+ "t60282": 112,
+ "ipiRamas": 26,
+ "grandes": {
+  "n": 55,
+  "top": [
+   [
+    "Telefónica",
+    62356
+   ],
+   [
+    "Iberdrola",
+    53949
+   ],
+   [
+    "Grupo ACS",
+    34900
+   ],
+   [
+    "Inditex",
+    32569
+   ],
+   [
+    "International Airlines Group",
+    32100
+   ],
+   [
+    "Grupo Danone",
+    27661
+   ],
+   [
+    "Endesa",
+    25460
+   ],
+   [
+    "Siemens Gamesa Renewable Energy",
+    10200
+   ],
+   [
+    "SEAT S.A.",
+    8784
+   ],
+   [
+    "Caja de Ingenieros",
+    7771
+   ],
+   [
+    "Grifols",
+    7212
+   ],
+   [
+    "Banco Sabadell",
+    6284
+   ],
+   [
+    "Grupo Occident",
+    5998
+   ],
+   [
+    "Amadeus IT Group",
+    5578
+   ],
+   [
+    "Iberostar Hotels & Resorts",
+    5100
+   ],
+   [
+    "Puig",
+    5042
+   ],
+   [
+    "Indra Sistemas",
+    4922
+   ],
+   [
+    "Alcampo",
+    4662
+   ],
+   [
+    "Gupo Vall Companys",
+    4626
+   ],
+   [
+    "Siemens Gamesa",
+    4612
+   ],
+   [
+    "Iberia",
+    4268
+   ],
+   [
+    "Grupo Cobega",
+    4230
+   ],
+   [
+    "Müller",
+    3553
+   ],
+   [
+    "Mango",
+    3340
+   ],
+   [
+    "CIE Automotive",
+    3270
+   ]
+  ]
+ },
  "resumen": {
   "total": 3310824,
   "año": 2025,
