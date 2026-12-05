@@ -136,3 +136,30 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sala .note { grid-column: 1 / -1; margin: 0 }
 @media (max-width: 900px) { .frontera { grid-template-columns: 80px minmax(0, 1fr) 105px } }
 .sala-dato span b { color: #fff }
+
+/* El listón (src/comun/Liston.tsx) */
+.liston svg { display: block; width: 100%; height: auto; overflow: visible }
+.li-regla { stroke: rgba(255,255,255,.35) }
+.li-t { font: 500 11px Oxanium, sans-serif; fill: var(--muted); text-anchor: middle }
+.li-meta { stroke: #ffd166; stroke-dasharray: 4 4 }
+.li-meta-t { font: 600 11px Oxanium, sans-serif; fill: #ffd166 }
+.li-cuenta { transition: transform .65s cubic-bezier(.2, .8, .2, 1); cursor: pointer }
+.li-n { font: 600 12px Barlow, sans-serif; fill: #c7dde4; text-anchor: middle; transition: transform .65s cubic-bezier(.2, .8, .2, 1) }
+.li-n.li-es { fill: var(--acc) }
+.li-ley { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--muted); margin-top: 4px }
+.li-ley i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px }
+@media (prefers-reduced-motion: reduce) { .li-cuenta, .li-n { transition: none } }
+
+.reproducir { display: flex; align-items: center; gap: 12px; margin: 4px 0 8px }
+.reproducir button { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--acc); color: var(--acc); flex: none }
+.reproducir input[type=range] { flex: 1; accent-color: var(--acc); min-width: 0 }
+.reproducir output { font: 700 24px Oxanium, sans-serif; min-width: 3.2em; text-align: right; font-variant-numeric: tabular-nums }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 12px }
+.chips button { display: inline-flex; align-items: center; gap: 7px; padding: 7px 11px; border: 1px solid var(--line); border-radius: 3px; font-size: 13.5px; transition: border-color .2s, background .2s }
+.chips button i { width: 10px; height: 10px; border-radius: 2px; background: var(--c, var(--acc)) }
+.chips button b { font-family: Oxanium, sans-serif; font-variant-numeric: tabular-nums }
+.chips button.is-on { border-color: var(--c, var(--acc)); background: color-mix(in oklab, var(--c, var(--acc)) 16%, var(--panel)) }
+
+.nota { color: var(--muted); font-size: 12.5px; margin: 8px 0 0; line-height: 1.45 }
+.nota { color: var(--muted); font-size: 12.5px; margin: 8px 0 0; line-height: 1.45 }

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
-import { Activity, ArrowLeftRight, ChevronLeft, ChevronRight, CloudFog, Euro, Factory, Flame, Gauge, Zap } from 'lucide-react'
+import { Activity, ArrowLeftRight, ChevronLeft, ChevronRight, CloudFog, Euro, Factory, Flame, Gauge, Globe, Zap } from 'lucide-react'
+import { Europa } from './Europa'
 import { Fronteras, GasPetroleo, Ire, Sectores, useExtra } from './Extra'
 import { Apiladas, Barras, Columnas, CountUp, LineChart, nf } from '../graficos'
 import { Holo3D } from '../holo3d/Holo3D'
@@ -18,6 +19,7 @@ const SECCIONES = [
   { id: 'fronteras', nombre: 'Fronteras', icon: ArrowLeftRight },
   { id: 'gas', nombre: 'Gas y petróleo', icon: Flame },
   { id: 'emisiones', nombre: 'Emisiones', icon: CloudFog },
+  { id: 'europa', nombre: 'Largo plazo y Europa', icon: Globe },
 ] as const
 type Sec = (typeof SECCIONES)[number]['id']
 
@@ -262,6 +264,7 @@ export default function App() {
         {sec === 'gas' && <GasPetroleo e={extra} />}
         {sec === 'precios' && <PreciosV2 hoy={hoy} hist={hist} extra={extra} />}
         {sec === 'emisiones' && hist && <Emisiones hist={hist} desde={desde} />}
+        {sec === 'europa' && <Europa />}
       </motion.div>
       <Fuentes ids={['ree', 'ree_generacion', 'ree_demanda', 'ree_mercados', 'ree_balance']} />
       <p className="src">Lo de hoy se pide en directo a Red Eléctrica cada 5 minutos; el histórico (desde 2007) lo descarga un robot cada día. Datos nacionales salvo el consumo en tiempo real, que es peninsular.</p>

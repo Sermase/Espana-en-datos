@@ -45,12 +45,13 @@ await espera(800)
 try {
   const { filas } = await est('renovables', 'nrg_ind_ren', 'unit=PC', ['nrg_bal'])
   const años = añosDe(filas, 2004)
-  datos.renovables = { años, nombres: PAIS, tipos: Object.fromEntries(['REN', 'REN_ELC', 'REN_TRA', 'REN_HEAT'].map(t => [t, porPais(filas.filter(f => f.nrg_bal === t), años)])) }
+  datos.renovables = { años, nombres: PAIS, tipos: Object.fromEntries(['REN', 'REN_ELC', 'REN_TRA', 'REN_HEAT_CL'].map(t => [t, porPais(filas.filter(f => f.nrg_bal === t), años)])) }
 } catch (e) { log.avisos.push('renovables: ' + e.message) }
 await espera(800)
 const FUENTES = { 'C0000X0350-0370': 'Carbón', 'O4000XBIO': 'Petróleo', G3000: 'Gas natural', N900H: 'Nuclear', RA000: 'Renovables', E7000: 'Electricidad importada (saldo)', 'W6100_6220': 'Residuos no renovables' }
 try {
-  const { filas } = await est('primaria', 'nrg_bal_c', `geo=ES&nrg_bal=GIEC&unit=KTOE&${Object.keys(FUENTES).map(s => 'siec=' + encodeURIComponent(s)).join('&')}`, ['siec'])
+  const { filas } = await est('primaria', 'nrg_bal_c', 'geo=ES&nrg_bal=GIEC&unit=KTOE', ['siec'])
+  log.siec = [...new Set(filas.map(f => f.siec))].slice(0, 80)
   const años = añosDe(filas, 1990)
   datos.primaria = { años, lista: Object.entries(FUENTES).map(([id, n]) => ({ id, n, v: serie(filas.filter(f => f.siec === id), años, v => v == null ? null : Math.round(v)) })).filter(x => x.v.some(v => v)) }
 } catch (e) { log.avisos.push('primaria: ' + e.message) }
