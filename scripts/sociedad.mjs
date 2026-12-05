@@ -59,8 +59,8 @@ try {
   const L = etiquetas.indic_de ?? {}
   log.nupcialidadCodigos = L
   const busca = (re) => Object.keys(L).find(c => re.test(L[c]))
-  for (const [k, re] of [['bodas', /crude marriage rate/i], ['bodaEdadM', /mean age.*first marriage.*(women|females)/i], ['bodaEdadH', /mean age.*first marriage.*(men|males)$/i]]) {
-    const c = busca(re); if (!c) continue
+  for (const [k, c0, re] of [['bodas', 'GNUPRT', /crude marriage rate/i], ['bodaEdadM', 'FAGEMAR1', /first marriage - females/i], ['bodaEdadH', 'MAGEMAR1', /first marriage - males/i]]) {
+    const c = L[c0] ? c0 : busca(re); if (!c) continue
     const f = filas.filter(x => x.indic_de === c), años = añosDe(f, 1975)
     datos[k] = { años, series: porPais(f, años), nombres: PAIS }
   }

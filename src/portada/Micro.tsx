@@ -119,6 +119,13 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'sociedad': {
+      // Una línea de edad con los tres hitos: irse de casa, casarse y el primer hijo
+      const h = (R.sociedad?.hitos as Record<string, number | null> | undefined) ?? {}
+      const x = (a: number) => 8 + (a - 24) / 12 * 80, cs = ['#ff9ecf', '#ffd166', '#7cc8ff']
+      return <S><line x1="8" y1="40" x2="88" y2="40" stroke={c} strokeOpacity=".4" />
+        {(['casa', 'boda', 'hijo'] as const).map((k, i) => h[k] != null ? <circle key={k} cx={x(h[k]!)} cy={40} r={5} fill={cs[i]} className="mi-sube" style={{ animationDelay: `${i * 0.15}s` }} /> : null)}</S>
+    }
     case 'derechos': {
       // Escalera: pobreza sin prestaciones, con pensiones y con todas
       const r = R.derechos ?? {}, v = [Number(r.sin ?? 0), Number(r.con ?? 0)], mx = Math.max(1, ...v)

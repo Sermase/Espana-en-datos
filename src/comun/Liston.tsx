@@ -8,10 +8,12 @@ import { useWidth } from '../graficos/util'
  * Al reproducir, las cuentas se deslizan año a año; España y la UE van marcadas y la meta del 3 % es una raya.
  * Tocar una cuenta la elige y deja su nombre fijo.
  */
-export function Liston({ años, series, nombres, meta = null, metaTxt = '', acc, frase, dec = 2, paso = 1, titulo }: {
+export function Liston({ años, series, nombres, meta = null, metaTxt = '', acc, frase, dec = 2, paso = 1, titulo, unidad = ' %', desde = 0 }: {
   años: string[]; series: Record<string, (number | null)[]>; nombres: Record<string, string>; meta?: number | null; metaTxt?: string; acc: string
   /** texto de cabecera: España, su valor, su puesto y cuántos países hay */
   frase: (año: string, v: number | null, puesto: number, total: number) => ReactNode; dec?: number; paso?: number; titulo: string
+  /** texto tras cada número de la regla (' %' por defecto) y dónde empieza la regla */
+  unidad?: string; desde?: number
 }) {
   const [ref, W] = useWidth<HTMLDivElement>()
   const n = años.length
@@ -26,7 +28,7 @@ export function Liston({ años, series, nombres, meta = null, metaTxt = '', acc,
   }, [play, fin])
   const w = Math.max(300, W || 800), L = 14, R = 14
   const max = Math.ceil(Math.max(meta != null ? meta * 1.15 : 0, ...Object.values(series).flatMap(s => s.filter((v): v is number => v != null))) / paso) * paso
-  const x = (v: number) => L + v / max * (w - L - R)
+  const x = (v: number) => L + (Math.max(desde, v) - desde) / (max - desde || 1) * (w - L - R)
   // valor de cada país este año (o el último que tenga, hasta dos años atrás)
   const val = (g: string) => { for (let k = i; k >= Math.max(0, i - 2); k--) { const v = series[g][k]; if (v != null) return v } return null }
   const puntos = Object.keys(series).map(g => ({ g, v: val(g) })).filter((p): p is { g: string; v: number } => p.v != null).sort((a, b) => a.v - b.v)
@@ -46,17 +48,17 @@ export function Liston({ años, series, nombres, meta = null, metaTxt = '', acc,
         <input type="range" min={0} max={fin} value={i} onChange={e => { setPlay(false); setI(+e.target.value) }} aria-label="Año" />
         <output>{años[i]}</output>
       </div>}
-      <p className="lead" aria-live="polite">{frase(años[i], es?.v ?? null, rank, total)} {m && marca !== 'ES' && <> {nombres[marca]}: {nf(m.v, dec)} %.</>}</p>
+      <p className="lead" aria-live="polite">{frase(años[i], es?.v ?? null, rank, total)} {m && marca !== 'ES' && <> {nombres[marca]}: {nf(m.v, dec)}{unidad}.</>}</p>
       <svg width={w} height={H} viewBox={`0 0 ${w} ${H}`} role="img" aria-label={`${titulo}, ${años[i]}`}>
         <line x1={L} x2={w - R} y1={base} y2={base} className="li-regla" />
-        {Array.from({ length: Math.floor(max / paso) + 1 }, (_, t) => t * paso).map(t => <g key={t}><line x1={x(t)} x2={x(t)} y1={base} y2={base + 5} className="li-regla" /><text x={x(t)} y={base + 18} className="li-t">{t} %</text></g>)}
+        {Array.from({ length: Math.floor((max - desde) / paso) + 1 }, (_, t) => desde + t * paso).map(t => <g key={t}><line x1={x(t)} x2={x(t)} y1={base} y2={base + 5} className="li-regla" /><text x={x(t)} y={base + 18} className="li-t">{t}{unidad}</text></g>)}
         {meta != null && <><line x1={x(meta)} x2={x(meta)} y1={8} y2={base} className="li-meta" />
         <text x={x(meta) + 5} y={16} className="li-meta-t">{metaTxt}</text></>}
         {puntos.map((p, k) => {
           const esp = p.g === 'ES', ue = p.g === 'EU27_2020', on = p.g === sel
           return <g key={p.g} className="li-cuenta" style={{ transform: `translate(${x(p.v)}px, ${base - 8 - filas[k] * 13}px)` }} onClick={() => setSel(on ? null : p.g)}>
             <circle r={esp || ue ? 7 : 5.5} fill={esp ? acc : ue ? '#fff' : 'rgba(200,225,235,.35)'} stroke={on ? '#fff' : 'none'} strokeWidth={2} />
-            <title>{nombres[p.g]}: {nf(p.v, dec)} %</title>
+            <title>{nombres[p.g]}: {nf(p.v, dec)}{unidad}</title>
           </g>
         })}
         {es && <text className="li-n li-es" style={{ transform: `translate(${x(es.v)}px, ${base + 36}px)` }}>España</text>}

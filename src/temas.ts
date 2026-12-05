@@ -32,7 +32,7 @@ export const AREAS: { id: AreaId; nombre: string; lema: string; color: string }[
 export const TEMAS: Tema[] = [
   // Gente
   { id: 'poblacion', area: 'gente', nombre: 'Población', lema: 'Los 8.000 municipios en un mapa, y gráficos e históricos desde 1971: cuántos somos, dónde vivimos y cómo envejecemos.', color: '#c49bff', vista: 'pirámide', ruta: './poblacion/index.html' },
-  { id: 'sociedad', area: 'gente', nombre: 'Sociedad', lema: 'Hogares, familias, desigualdad y cómo usamos el tiempo.', color: '#ff9ecf', vista: 'consola', plan: 'Tamaño de los hogares, personas que viven solas, renta por hogar y desigualdad por provincia.' },
+  { id: 'sociedad', area: 'gente', nombre: 'Sociedad', lema: 'A qué edad nos vamos de casa, nos casamos y tenemos hijos, cómo son cien hogares y cómo de satisfechos estamos, frente a Europa.', color: '#ff9ecf', vista: 'consola', ruta: './sociedad/index.html' },
   { id: 'seguridad', area: 'gente', nombre: 'Seguridad', lema: 'Los delitos que conoce la policía en cada provincia desde 2010 y en tu ciudad: qué sube, qué baja y dónde.', color: '#7b86ff', vista: 'mapa', ruta: './seguridad/index.html' },
   { id: 'igualdad', area: 'gente', nombre: 'Igualdad', lema: 'Monitor de desigualdad: brecha salarial, techo de cristal, paro juvenil y pobreza por edad y por origen.', color: '#c98cff', vista: 'consola', ruta: './igualdad/index.html' },
   { id: 'sanidad', area: 'gente', nombre: 'Sanidad y salud', lema: 'Cuánto vivimos en cada comunidad, de qué morimos desde 1980, el pulso de las muertes semana a semana, y médicos, camas, gasto y listas de espera.', color: '#ff7b7b', vista: 'consola', ruta: './sanidad/index.html' },
