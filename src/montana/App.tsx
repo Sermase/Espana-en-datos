@@ -30,7 +30,7 @@ function Cumbres({ d }: { d: Datos }) {
   const vis = c.filter(p => p.alt >= min)
   const mil3 = c.filter(p => p.alt >= 3000).length
   return <div className="graficos">
-    <Card t="La silueta de España" wide lead={<>La cumbre más alta de cada sierra, a escala. El techo de España es el <b>{c[0]?.n}</b> ({nf(c[0]?.alt ?? 0)} m, en Tenerife); en la península, el {c.find(p => p.lat > 35)?.n} ({nf(c.find(p => p.lat > 35)?.alt ?? 0)} m). Hay {mil3} cumbres de más de 3.000 m anotadas en Wikidata.</>}>
+    <Card t="La silueta de España" wide lead={<>La cumbre más alta de cada sierra, a escala desde los 1.500 m. El techo de España es el <b>{c[0]?.n}</b> ({nf(c[0]?.alt ?? 0)} m, en Tenerife); en la península, el {c.find(p => p.lat > 35)?.n} ({nf(c.find(p => p.lat > 35)?.alt ?? 0)} m). Hay {mil3} cumbres de más de 3.000 m anotadas en Wikidata.</>}>
       <Silueta picos={picos} acc={ACC} />
     </Card>
     <Card t="Dónde están" wide lead={<>{nf(vis.length)} cumbres de {nf(min)} m o más. Mueve el listón de altura o toca una.</>}>
