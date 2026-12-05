@@ -39,16 +39,20 @@ const porPais = (filas, años) => Object.fromEntries(Object.keys(PAIS).map(g => 
 const r0 = v => v == null ? null : Math.round(v)
 const TOT = (cats) => cats.find(c => /^(F00|TOTAL|SPECIES_TOT|F_TOT)$/i.test(c)) ?? null
 
-// 1) Capturas totales (toneladas de peso vivo) por país, y por especie en España
+// 1) Capturas totales (toneladas de peso vivo) por país, y por especie en España (dos llamadas: la tabla entera da 413)
+const especie = (c) => !/^F\d+$/.test(c) && c !== 'TOTAL'
 try {
-  const { filas, etiquetas } = await est('capturas', 'fish_ca_main', 'unit=TLW', ['species'])
-  const sp = [...new Set(filas.map(f => f.species))], t = TOT(sp); log.capturasTotal = t
-  const tot = filas.filter(f => f.species === t), años = añosDe(tot, 1990)
-  datos.capturas = { años, series: porPais(tot, años), nombres: PAIS }
-  const es = filas.filter(f => f.geo === 'ES' && f.species !== t), a2 = añosDe(es, 1990), k = a2.length - 1
-  const ult = Object.entries(Object.groupBy(es.filter(f => f.time === a2[k]), f => f.species)).map(([c, l]) => [c, l[0].v]).filter(([c]) => !/^F\d/.test(c) || c.length > 3).sort((a, b) => b[1] - a[1]).slice(0, 15)
-  datos.especies = { año: a2[k], lista: ult.map(([c, v]) => ({ id: c, n: etiquetas.species?.[c] ?? c, v: r0(v) })) }
+  const { filas } = await est('capturas', 'fish_ca_main', 'unit=TLW&species=F00')
+  const años = añosDe(filas, 1990)
+  datos.capturas = { años, series: porPais(filas, años), nombres: PAIS }
 } catch (e) { log.avisos.push('capturas: ' + e.message) }
+await espera(800)
+try {
+  const { filas, etiquetas } = await est('capturasEs', 'fish_ca_main', 'unit=TLW&geo=ES', ['species'])
+  const es = filas.filter(f => especie(f.species)), a2 = añosDe(es, 1990), k = a2.length - 1
+  const ult = Object.entries(Object.groupBy(es.filter(f => f.time === a2[k]), f => f.species)).map(([c, l]) => [c, l[0].v]).sort((a, b) => b[1] - a[1]).slice(0, 15)
+  datos.especies = { año: a2[k], lista: ult.map(([c, v]) => ({ id: c, n: etiquetas.species?.[c] ?? c, v: r0(v) })) }
+} catch (e) { log.avisos.push('capturasEs: ' + e.message) }
 await espera(800)
 
 // 2) Acuicultura: toneladas y euros, España por especie y países en total
@@ -59,7 +63,7 @@ try {
   const T = us.find(u => /TLW/.test(u)) ?? us[0], E = us.find(u => /EUR/.test(u))
   const tot = filas.filter(f => f.species === t && f.unit === T), años = añosDe(tot, 1990)
   datos.acuicultura = { años, series: porPais(tot, años), nombres: PAIS, valor: E ? serie(filas.filter(f => f.geo === 'ES' && f.species === t && f.unit === E), años, r0) : null, unidadValor: E ?? null }
-  const es = filas.filter(f => f.geo === 'ES' && f.species !== t && f.unit === T), a2 = añosDe(es, 1990), k = a2.length - 1
+  const es = filas.filter(f => f.geo === 'ES' && especie(f.species) && f.unit === T), a2 = añosDe(es, 1990), k = a2.length - 1
   const top = Object.entries(Object.groupBy(es.filter(f => f.time === a2[k]), f => f.species)).map(([c, l]) => [c, l[0].v]).sort((a, b) => b[1] - a[1]).slice(0, 10)
   datos.acuiEspecies = { año: a2[k], lista: top.map(([c, v]) => ({ id: c, n: etiquetas.species?.[c] ?? c, v: r0(v) })) }
 } catch (e) { log.avisos.push('acuicultura: ' + e.message) }
