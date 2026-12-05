@@ -36,6 +36,7 @@ const serie = (filas, años, red = r1) => años.map(a => red(filas.find(x => x.t
 const datos = { fecha: new Date().toISOString().slice(0, 10) }
 const PAIS = { EU27_2020: 'UE', BE: 'Bélgica', BG: 'Bulgaria', CZ: 'Chequia', DK: 'Dinamarca', DE: 'Alemania', EE: 'Estonia', IE: 'Irlanda', EL: 'Grecia', ES: 'España', FR: 'Francia', HR: 'Croacia', IT: 'Italia', CY: 'Chipre', LV: 'Letonia', LT: 'Lituania', LU: 'Luxemburgo', HU: 'Hungría', MT: 'Malta', NL: 'Países Bajos', AT: 'Austria', PL: 'Polonia', PT: 'Portugal', RO: 'Rumanía', SI: 'Eslovenia', SK: 'Eslovaquia', FI: 'Finlandia', SE: 'Suecia', NO: 'Noruega' }
 const NUTS = { ES11: 'Galicia', ES12: 'Asturias', ES13: 'Cantabria', ES21: 'País Vasco', ES22: 'Navarra', ES23: 'La Rioja', ES24: 'Aragón', ES30: 'Madrid', ES41: 'Castilla y León', ES42: 'Castilla-La Mancha', ES43: 'Extremadura', ES51: 'Cataluña', ES52: 'C. Valenciana', ES53: 'Illes Balears', ES61: 'Andalucía', ES62: 'Murcia', ES63: 'Ceuta', ES64: 'Melilla', ES70: 'Canarias' }
+const porPais = (filas, años) => Object.fromEntries(Object.keys(PAIS).map(g => [g, serie(filas.filter(f => f.geo === g), años)]).filter(([, s]) => s.some(v => v != null)))
 const ES_NOMBRE = { '01000': 'Cereales', '02000': 'Plantas industriales', '03000': 'Forrajes', '04000': 'Hortalizas y flores', '05000': 'Patatas', '06000': 'Frutas', '07000': 'Vino', '08000': 'Aceite de oliva', '09000': 'Otros cultivos', '11000': 'Animales', '12000': 'Productos animales', '13000': 'Servicios agrarios', '14000': 'Actividades secundarias',
   '01100': 'Trigo', '01200': 'Centeno', '01300': 'Cebada', '01400': 'Avena', '01500': 'Maíz', '01600': 'Arroz', '01900': 'Otros cereales', '02100': 'Oleaginosas', '02200': 'Proteaginosas', '02300': 'Tabaco', '02400': 'Remolacha', '02900': 'Otras industriales',
   '04100': 'Hortalizas frescas', '04200': 'Plantas y flores', '06100': 'Fruta fresca', '06200': 'Cítricos', '06300': 'Frutas tropicales', '06400': 'Uva', '06500': 'Aceitunas', '07100': 'Vino de calidad', '07200': 'Otros vinos',
@@ -44,7 +45,15 @@ const TOT = { '18000': 'Producción de la rama agraria' }
 
 // 1) Valor de la producción agraria por producto, España y UE (millones de euros, precios básicos)
 try {
-  const { filas, etiquetas } = await est('cuentas', 'aact_eaa01', 'geo=ES&geo=EU27_2020&unit=MIO_EUR&indic_ag=PROD_BP', ['itm_newa'])
+  let r = null
+  for (const q of ['geo=ES&geo=EU27_2020&unit=MIO_EUR&indic_ag=PROD_BP', 'geo=ES&geo=EU27_2020&unit=MIO_EUR', 'geo=ES&geo=EU27_2020']) {
+    try { r = await est('cuentas', 'aact_eaa01', q, ['itm_newa', 'indic_ag', 'unit']); log.cuentasQ = q; break } catch (e) { log.avisos.push('cuentas ' + q + ': ' + e.message); await espera(600) }
+  }
+  if (!r) throw new Error('sin cuentas')
+  const ind = log.cuentas.dims.indic_ag ?? [], uni = log.cuentas.dims.unit ?? []
+  const I = ['PROD_BP', 'PROD_PP'].find(x => ind.includes(x)) ?? ind[0], U = ['MIO_EUR'].find(x => uni.includes(x)) ?? uni[0]
+  log.cuentasElegido = [I, U]
+  const filas = r.filas.filter(f => (!f.indic_ag || f.indic_ag === I) && (!f.unit || f.unit === U)), etiquetas = r.etiquetas
   const años = añosDe(filas, 2000)
   const L = etiquetas.itm_newa ?? {}
   log.codigos = Object.entries(L).filter(([c]) => /^\d{5}$/.test(c)).map(([c, n]) => c + ' ' + n).slice(0, 80)
@@ -81,7 +90,14 @@ await espera(600)
 
 // 3) Producción de la rama agraria por comunidad (millones de euros)
 try {
-  const { filas } = await est('regiones', 'agr_r_accts', 'unit=MIO_EUR&indic_ag=PROD_BP&itm_newa=18000')
+  let filas = null
+  for (const code of ['agr_r_accts', 'aact_eaa04', 'aact_eaa05']) {
+    try { filas = (await est('regiones_' + code, code, 'unit=MIO_EUR&itm_newa=18000', ['indic_ag'])).filas; if (filas.length) { log.regionesTabla = code; break } } catch (e) { log.avisos.push('regiones ' + code + ': ' + e.message) }
+    await espera(600)
+  }
+  if (!filas?.length) throw new Error('sin tabla regional')
+  const inds = [...new Set(filas.map(f => f.indic_ag))]; const I = ['PROD_BP', 'PROD_PP'].find(x => inds.includes(x)) ?? inds[0]
+  filas = filas.filter(f => !f.indic_ag || f.indic_ag === I)
   const f = filas.filter(x => NUTS[x.geo]), años = añosDe(f, 2000)
   datos.regiones = { años, v: Object.fromEntries(Object.entries(NUTS).map(([k, n]) => [n, serie(f.filter(x => x.geo === k), años, v => v == null ? null : Math.round(v))])) }
 } catch (e) { log.avisos.push('regiones: ' + e.message) }

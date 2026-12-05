@@ -14,7 +14,7 @@ const mill = (v: number) => v >= 1000 ? `${nf(v / 1000, v >= 1e5 ? 0 : 1)} mil M
  * El deslizador mueve el año y los rectángulos se recolocan con una transición; tocar un sector entra en él
  * y enseña sus actividades en grande. Todo con divs y transiciones CSS.
  */
-export function Mosaico({ años, grupos, total }: { años: string[]; grupos: Grupo[]; total: (number | null)[] }) {
+export function Mosaico({ años, grupos, total, que = 'de valor añadido', todo = 'Toda la economía', de = 'lo que produce España', colores = COLORES }: { años: string[]; grupos: Grupo[]; total: (number | null)[]; que?: string; todo?: string; de?: string; colores?: string[] }) {
   const [ref, W] = useWidth<HTMLDivElement>()
   const n = años.length
   const [i, setI] = useState(n - 1), [play, setPlay] = useState(false), [zoom, setZoom] = useState<string | null>(null), [ojo, setOjo] = useState<string | null>(null)
@@ -42,17 +42,17 @@ export function Mosaico({ años, grupos, total }: { años: string[]; grupos: Gru
         <input type="range" min={0} max={n - 1} value={i} onChange={e => { setPlay(false); setI(+e.target.value) }} aria-label="Año" />
         <output>{años[i]}</output>
       </div>
-      <p className="lead" aria-live="polite">{zg ? <><button className="volver" onClick={() => setZoom(null)}><ArrowLeft size={15} /> Toda la economía</button> <b>{zg.n}</b>: {mill(sumZ)}, el {nf(sumZ / tot * 100, 1)} % de lo que produce España en {años[i]}.</> : <>España produjo <b>{mill(tot)}</b> de valor añadido en {años[i]}. Toca un sector para entrar.</>}</p>
+      <p className="lead" aria-live="polite">{zg ? <><button className="volver" onClick={() => setZoom(null)}><ArrowLeft size={15} /> {todo}</button> <b>{zg.n}</b>: {mill(sumZ)}, el {nf(sumZ / tot * 100, 1)} % de {de} en {años[i]}.</> : <>España produjo <b>{mill(tot)}</b> {que} en {años[i]}. Toca un grupo para entrar.</>}</p>
       <div className="mo-lienzo" style={{ height: h }} role="img" aria-label={`Valor añadido por actividad en ${años[i]}`} onPointerLeave={() => setOjo(null)}>
         {cajas.map(b => { const pct = b.v / tot * 100, grande = b.w > 70 && b.h > 34; return (
-          <button key={b.id} className={`mo-caja ${ojo === b.id ? 'is-on' : ''}`} style={{ left: b.x, top: b.y, width: b.w, height: b.h, background: COLORES[b.g % COLORES.length] }}
+          <button key={b.id} className={`mo-caja ${ojo === b.id ? 'is-on' : ''}`} style={{ left: b.x, top: b.y, width: b.w, height: b.h, background: colores[b.g % colores.length] }}
             onPointerEnter={() => setOjo(b.id)} onFocus={() => setOjo(b.id)} onClick={() => (zoom ? setOjo(b.id) : setZoom(b.gid))} aria-label={`${b.n}: ${mill(b.v)}`}>
             {grande && <><span>{b.n}</span><b>{nf(pct, 1)} %</b></>}
           </button>
         ) })}
       </div>
-      <div className="mo-pie">{c ? <><i style={{ background: COLORES[c.g % COLORES.length] }} /><b>{c.n}</b> · {c.grupo} · {mill(c.v)} ({nf(c.v / tot * 100, 1)} % del total)</> : 'Pasa el dedo por una caja para ver su cifra.'}</div>
-      {!zoom && <div className="chips mo-ley">{grupos.map((g, k) => <button key={g.id} onClick={() => setZoom(g.id)} style={{ ['--c' as string]: COLORES[k % COLORES.length] }}><i />{g.n}</button>)}</div>}
+      <div className="mo-pie">{c ? <><i style={{ background: colores[c.g % colores.length] }} /><b>{c.n}</b> · {c.grupo} · {mill(c.v)} ({nf(c.v / tot * 100, 1)} % del total)</> : 'Pasa el dedo por una caja para ver su cifra.'}</div>
+      {!zoom && <div className="chips mo-ley">{grupos.map((g, k) => <button key={g.id} onClick={() => setZoom(g.id)} style={{ ['--c' as string]: colores[k % colores.length] }}><i />{g.n}</button>)}</div>}
     </div>
   )
 }

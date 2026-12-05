@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "../comun/base.css";
+@import "./empresas-mosaico.css";
 /* Empresas e industria: gris acero */
 :root { --acc: #9fb3c8 }
 .chips.col { flex-direction: column; align-items: stretch }
@@ -20,17 +21,6 @@
 .lt-tip { position: absolute; top: 4px; transform: translateX(-50%); background: #0b1b26; border: 1px solid rgba(255,255,255,.18); border-radius: 4px; padding: 6px 10px; display: grid; gap: 2px; font-size: 13px; pointer-events: none; white-space: nowrap }
 .lt-tip i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px }
 @media (prefers-reduced-motion: reduce) { .lt-in rect { animation: none } }
-/* Mosaico */
-.mosaico .lead { margin: 4px 0 10px }
-.volver { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border: 1px solid var(--acc); border-radius: 3px; font-size: 13px; color: var(--acc); margin-right: 6px }
-.mo-lienzo { position: relative; width: 100%; overflow: hidden; border-radius: 3px }
-.mo-caja { position: absolute; display: flex; flex-direction: column; justify-content: space-between; padding: 5px 6px; overflow: hidden; text-align: left; color: #061018; border-radius: 2px; transition: left .6s cubic-bezier(.2, .8, .2, 1), top .6s cubic-bezier(.2, .8, .2, 1), width .6s cubic-bezier(.2, .8, .2, 1), height .6s cubic-bezier(.2, .8, .2, 1), filter .2s }
-.mo-caja span { font-size: 12px; font-weight: 600; line-height: 1.2 }
-.mo-caja b { font: 700 13px Oxanium, sans-serif }
-.mo-caja:hover, .mo-caja.is-on { filter: brightness(1.18); outline: 2px solid #fff; outline-offset: -2px; z-index: 1 }
-.mo-pie { margin-top: 8px; min-height: 22px; font-size: 13.5px; color: #c7dde4 }
-.mo-pie i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px }
-.mo-ley { margin-top: 8px }
 /* Quién tira */
 .tiran svg { display: block; width: 100%; height: auto; touch-action: pan-y }
 .ti-grid { stroke: rgba(255,255,255,.06) } .ti-cero { stroke: rgba(255,255,255,.55) }

@@ -119,6 +119,11 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'agricultura': {
+      // Los seis grandes grupos de la producción agraria como barras tumbadas
+      const g = (R.agricultura?.grupos as [string, number][] | undefined) ?? [], mx = Math.max(1, ...g.map(x => x[1]))
+      return <S>{g.map(([, v], i) => <rect key={i} x={8} y={8 + i * 10} width={(v / mx) * 80} height={7} rx={2} fill={c} fillOpacity={1 - i * 0.12} className="mi-sube" style={{ animationDelay: `${i * 0.08}s` }} />)}</S>
+    }
     case 'clima': {
       // Rayas del calentamiento de los últimos sesenta años
       const v = (R.clima?.rayas as (number | null)[] | undefined) ?? [], w = 84 / Math.max(1, v.length)
