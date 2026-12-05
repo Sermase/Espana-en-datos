@@ -1,54 +1,297 @@
 {
- "fecha": "2026-12-05T08:03:17.191Z",
- "paginas": {
-  "conprel": {
+ "fecha": "2026-12-05T08:17:10.204Z",
+ "ficheros": {
+  "presNacional2025": {
+   "u": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Consulta/DescargaFichero?CCAA=0&TipoDato=Presupuestos&Ejercicio=2025&TipoPublicacion=Definitiva",
    "estado": 200,
-   "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
-   "bytes": 40803,
-   "cookies": null,
-   "formularios": [
-    "EjercicioSeleccionado",
-    "TipoDato",
-    "CCAASeleccionado"
-   ],
-   "rutas": [
-    "/Consulta/RecargarComboEjercicioPorPublicacion",
-    "/Consulta/DescargaFichero?CCAA=",
-    "/Consulta/DescargaFicheroMetodologico?idFichero=",
-    "/Consulta/ExisteFichero"
+   "tipo": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "disp": "attachment; filename=EP2025C00.xlsx",
+   "bytes": 255539,
+   "magia": "504b030414000600",
+   "zip": "Archive:  /tmp/sonda-pres/presNacional2025.bin\n  Length      Date    Time    Name\n---------  ---------- -----   ----\n     6712  1980-01-01 00:00   [Content_Types].xml\n      588  1980-01-01 00:00   _rels/.rels\n     7047  1980-01-01 00:00   xl/workbook.xml\n     4966  1980-01-01 00:00   xl/_rels/workbook.xml.rels\n     1457  1980-01-01 00:00   xl/worksheets/sheet4.xml\n    11374  1980-01-01 00:00   xl/worksheets/sheet5.xml\n     2177  1980-01-01 00:00   xl/worksheets/sheet6.xml\n     1564  1980-01-01 00:00   xl/worksheets/sheet7.xml\n     9344  1980-01-01 00:00   xl/worksheets/sheet8.xml\n    27093  1980-01-01 00:00   xl/worksheets/sheet9.xml\n    77386  1980-01-01 00:00   xl/worksheets/sheet10.xml\n    58679  1980-01-01 00:00   xl/worksheets/sheet11.xml\n    30102  1980-01-01 00:00   xl/worksheets/sheet12.xml\n    26071  1980-01-01 00:00   xl/worksheets/sheet13.xml\n    25584  1980-01-01 00:00   xl/worksheets/sheet14.xml\n    24723  1980-01-01 00:00   xl/worksheets/sheet15.xml\n    23887  1980-01-01 00:00   xl/worksheets/sheet16.xml\n    23606  1980-01-01 00:00   xl/worksheets/sheet17.xml\n    24416  1980-01-01 00:00   xl/worksheets/sheet18.xml\n    23401  1980-01-01 00:00   xl/worksheets/sheet19.xml\n    24125  1980-01-01 00:00   xl/worksheets/sheet20.xml\n    22943  1980-01-01 00:00   xl/worksheets/sheet21.xml\n    24214  1980-01-01 00:00   xl/worksheets/sheet22.xml\n    22737  1980-01-01 00:00   xl/worksheets/sheet23.xml\n    23748  1980-01-01 00:00   xl/worksheets/sheet24.xml\n    26437  1980-01-01 00:00   xl/worksheets/sheet25.xml\n    62813  1980-01-01 00:00   xl/worksheets/sheet26.xml\n    49845  1980-01-01 00:00   xl/worksheets/sheet27.xml\n    23050  1980-01-01 00:00   xl/worksheets/sheet28.xml\n    48681  1980-01-01 00:00   xl/worksheets/sheet29.xml\n    55491  1980-01-01 00:00   xl/worksheets/sheet30.xml\n     6784  1980-01-01 00:00   xl/theme/theme1.xml\n   118488  1980-01-01 00:00   xl/styles.xml\n    49505  1980-01-01 00:00   xl/sharedStrings.xml\n     1974  1980-01-01 00:00   xl/drawings/drawing1.xml\n     1394  1980-01-01 00:00   xl/worksheets/sheet1.xml\n     1828  1980-01-01 00:00   xl/worksheets/sheet2.xml\n     1837  1980-01-01 00:00   xl/worksheets/sheet3.xml\n      429  1980-01-01 00:00   xl/worksheets/_rels/sheet2.xml.rels\n    45388  1980-01-01 00:00   xl/media/image1.png\n      293  1980-01-01 00:00   xl/worksheets/_rels/sheet4.xml.rels\n      293  1980-01-01 00:00   xl/worksheets/_rels/sheet5.xml.rels\n      565  1980-01-01 00:00   xl/worksheets/_rels/sheet6.xml.rels\n      294  1980-01-01 00:00   xl/worksheets/_rels/sheet7.xml.rels\n      299  1980-01-01 00:00   xl/worksheets/_rels/sheet8.xml.rels\n      292  1980-01-01 00:00   xl/drawings/_rels/drawing1.xml.rels\n      429  1980-01-01 00:00   xl/worksheets/_rels/sheet3.xml.rels\n      645  1980-01-01 00:00   docProps/core.xml\n     3216  1980-01-01 00:00   docProps/app.xml\n     1078  1980-01-01 00:00   xl/tables/table3.xml\n      990  1980-01-01 00:00   xl/tables/table4.xml\n     1182  1980-01-01 00:00   xl/tables/table5.xml\n     1086  1980-01-01 00:00   xl/tables/table6.xml\n     1085  1980-01-01 00:00   xl/tables/table7.xml\n     1085  1980-01-01 00:00   xl/tables/table8.xml\n     1085  1980-01-01 00:00   xl/tables/table9.xml\n     1471  1980-01-01 00:00   xl/tables/table10.xml\n     1082  1980-01-01 00:00   xl/tables/table1.xml\n      994  1980-01-01 00:00   xl/tables/table2.xml\n     1258  1980-01-01 00:00   xl/calcChain.xml\n---------                     -------\n  1040610                     60 files\n",
+   "dentro": [
+    [
+     "/[Content_Types].xml",
+     6712
+    ],
+    [
+     "/_rels/.rels",
+     588
+    ],
+    [
+     "/docProps/app.xml",
+     3216
+    ],
+    [
+     "/docProps/core.xml",
+     645
+    ],
+    [
+     "/xl/_rels/workbook.xml.rels",
+     4966
+    ],
+    [
+     "/xl/calcChain.xml",
+     1258
+    ],
+    [
+     "/xl/drawings/_rels/drawing1.xml.rels",
+     292
+    ],
+    [
+     "/xl/drawings/drawing1.xml",
+     1974
+    ],
+    [
+     "/xl/media/image1.png",
+     45388
+    ],
+    [
+     "/xl/sharedStrings.xml",
+     49505
+    ],
+    [
+     "/xl/styles.xml",
+     118488
+    ],
+    [
+     "/xl/tables/table1.xml",
+     1082
+    ],
+    [
+     "/xl/tables/table10.xml",
+     1471
+    ],
+    [
+     "/xl/tables/table2.xml",
+     994
+    ],
+    [
+     "/xl/tables/table3.xml",
+     1078
+    ],
+    [
+     "/xl/tables/table4.xml",
+     990
+    ],
+    [
+     "/xl/tables/table5.xml",
+     1182
+    ],
+    [
+     "/xl/tables/table6.xml",
+     1086
+    ],
+    [
+     "/xl/tables/table7.xml",
+     1085
+    ],
+    [
+     "/xl/tables/table8.xml",
+     1085
+    ],
+    [
+     "/xl/tables/table9.xml",
+     1085
+    ],
+    [
+     "/xl/theme/theme1.xml",
+     6784
+    ],
+    [
+     "/xl/workbook.xml",
+     7047
+    ],
+    [
+     "/xl/worksheets/_rels/sheet2.xml.rels",
+     429
+    ],
+    [
+     "/xl/worksheets/_rels/sheet3.xml.rels",
+     429
+    ],
+    [
+     "/xl/worksheets/_rels/sheet4.xml.rels",
+     293
+    ],
+    [
+     "/xl/worksheets/_rels/sheet5.xml.rels",
+     293
+    ],
+    [
+     "/xl/worksheets/_rels/sheet6.xml.rels",
+     565
+    ],
+    [
+     "/xl/worksheets/_rels/sheet7.xml.rels",
+     294
+    ],
+    [
+     "/xl/worksheets/_rels/sheet8.xml.rels",
+     299
+    ],
+    [
+     "/xl/worksheets/sheet1.xml",
+     1394
+    ],
+    [
+     "/xl/worksheets/sheet10.xml",
+     77386
+    ],
+    [
+     "/xl/worksheets/sheet11.xml",
+     58679
+    ],
+    [
+     "/xl/worksheets/sheet12.xml",
+     30102
+    ],
+    [
+     "/xl/worksheets/sheet13.xml",
+     26071
+    ],
+    [
+     "/xl/worksheets/sheet14.xml",
+     25584
+    ],
+    [
+     "/xl/worksheets/sheet15.xml",
+     24723
+    ],
+    [
+     "/xl/worksheets/sheet16.xml",
+     23887
+    ],
+    [
+     "/xl/worksheets/sheet17.xml",
+     23606
+    ],
+    [
+     "/xl/worksheets/sheet18.xml",
+     24416
+    ],
+    [
+     "/xl/worksheets/sheet19.xml",
+     23401
+    ],
+    [
+     "/xl/worksheets/sheet2.xml",
+     1828
+    ],
+    [
+     "/xl/worksheets/sheet20.xml",
+     24125
+    ],
+    [
+     "/xl/worksheets/sheet21.xml",
+     22943
+    ],
+    [
+     "/xl/worksheets/sheet22.xml",
+     24214
+    ],
+    [
+     "/xl/worksheets/sheet23.xml",
+     22737
+    ],
+    [
+     "/xl/worksheets/sheet24.xml",
+     23748
+    ],
+    [
+     "/xl/worksheets/sheet25.xml",
+     26437
+    ],
+    [
+     "/xl/worksheets/sheet26.xml",
+     62813
+    ],
+    [
+     "/xl/worksheets/sheet27.xml",
+     49845
+    ],
+    [
+     "/xl/worksheets/sheet28.xml",
+     23050
+    ],
+    [
+     "/xl/worksheets/sheet29.xml",
+     48681
+    ],
+    [
+     "/xl/worksheets/sheet3.xml",
+     1837
+    ],
+    [
+     "/xl/worksheets/sheet30.xml",
+     55491
+    ],
+    [
+     "/xl/worksheets/sheet4.xml",
+     1457
+    ],
+    [
+     "/xl/worksheets/sheet5.xml",
+     11374
+    ],
+    [
+     "/xl/worksheets/sheet6.xml",
+     2177
+    ],
+    [
+     "/xl/worksheets/sheet7.xml",
+     1564
+    ],
+    [
+     "/xl/worksheets/sheet8.xml",
+     9344
+    ],
+    [
+     "/xl/worksheets/sheet9.xml",
+     27093
+    ]
    ]
   },
-  "conprelJs": {
+  "liqNacional2023": {
+   "u": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Consulta/DescargaFichero?CCAA=0&TipoDato=Liquidaciones&Ejercicio=2023&TipoPublicacion=Definitiva",
    "estado": 200,
-   "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Scripts/mapaEs.js",
-   "bytes": 1406,
-   "cookies": null,
-   "formularios": [],
-   "rutas": []
+   "tipo": "application/vnd.ms-excel",
+   "disp": "attachment; filename=EL2023C00.xls",
+   "bytes": 1069056,
+   "magia": "d0cf11e0a1b11ae1"
   },
-  "ccaaDescargaPres": {
+  "liqMadrid2023": {
+   "u": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Consulta/DescargaFichero?CCAA=12&TipoDato=Liquidaciones&Ejercicio=2023&TipoPublicacion=Definitiva",
    "estado": 200,
-   "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionPresupuestos/html/sesion_expirada.htm",
-   "bytes": 1338,
-   "cookies": null,
-   "formularios": [],
-   "rutas": []
+   "tipo": "application/vnd.ms-excel",
+   "disp": "attachment; filename=EL2023C12.xls",
+   "bytes": 884224,
+   "magia": "d0cf11e0a1b11ae1"
   },
-  "ccaaDescargaLiq": {
-   "estado": 404,
-   "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionLiquidaciones/html/sesion_expirada.htm",
-   "bytes": 1245,
-   "cookies": null,
-   "formularios": [],
-   "rutas": []
-  },
-  "ccaaDescargaLiqF": {
-   "estado": 404,
-   "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionLiquidaciones/html/sesion_expirada.htm",
-   "bytes": 1245,
-   "cookies": null,
-   "formularios": [],
-   "rutas": []
+  "presAccess2025": {
+   "u": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Consulta/DescargaFichero?CCAA=&TipoDato=Presupuestos&Ejercicio=2025&TipoPublicacion=Access",
+   "estado": 200,
+   "tipo": "application/x-zip-compressed",
+   "disp": "attachment; filename=Presupuestos2025.zip",
+   "bytes": 31507889,
+   "magia": "504b030414000800",
+   "zip": "Archive:  /tmp/sonda-pres/presAccess2025.bin\n  Length      Date    Time    Name\n---------  ---------- -----   ----\n294670336  2025-12-15 20:31   Presupuestos2025.accdb\n---------                     -------\n294670336                     1 file\n",
+   "dentro": [
+    [
+     "/Presupuestos2025.accdb",
+     294670336
+    ]
+   ],
+   "tablas": "tb_CCAA\ntb_cuentasEconomica\ntb_cuentasProgramas\ntb_economica\ntb_funcional\ntb_funcional_cons\ntb_inventario\ntb_Provincias\ntb_economica_cons\n",
+   "t_tb_CCAA": "CCAA,Nombre\n\"01\",\"Andalucía                 \"\n\"02\",\"Aragón                    \"\n\"03\",\"Principado de Asturias    \"\n\"04\",\"Illes Balears             \"\n\"05\",\"Canarias                  \"\n\"06\",\"Cantabria                 \"\n\"07\",\"Castilla y León           \"\n\"08\",\"Castilla-La Mancha        \"\n\"09\",\"Cataluña                  \"\n\"10\",\"Extremadura               \"\n\"11\",\"Galicia                   \"\n\"12\",\"Comunidad de Madrid       \"\n\"13\",\"Región de Murcia          \"\n\"14\",\"Cdad. Foral de Navarra    \"\n\"15\",\"País Vasco                \"\n\"16\",\"La Rioja                  \"\n\"17\",\"Comunitat Valenciana      \"\n\"18\",\"Ceuta                     \"\n\"19\",\"Melilla                   \"\n",
+   "t_tb_cuentasEconomica": "tipreig,cdcta,nombre\n\"G\",\"1     \",\"CAP. I GASTOS DE PERSONAL                                                                                                    \"\n\"G\",\"10    \",\"Órganos de gobierno y personal directivo                                                                                     \"\n\"G\",\"100   \",\"Retribuciones básicas y otras remuneraciones de los miembros de los órganos de gobierno                                      \"\n\"G\",\"100.00\",\"Retribuciones básicas                                                                                                        \"\n\"G\",\"100.01\",\"Otras remuneraciones                                                                                                         \"\n\"G\",\"101   \",\"Retribuciones básicas y otras remuneraciones del personal directivo                                                          \"\n\"G\",\"101.00\",\"Retribuciones básicas                                                                                                        \"\n\"G\",\"101.01\",\"Otras remuneraciones                                                                                                         \"\n\"G\",\"107   \",\"Contribuciones a planes y fondos de pensiones                                                                                \"\n\"G\",\"107.00\",\"De los miembros de los órganos de gobierno                                                                                   \"\n\"G\",\"107.01\",\"Del personal directivo                                 ",
+   "t_tb_cuentasProgramas": "cdfgr,nombre\n\"011   \",\"Deuda Pública                                                                                                                \"\n\"2     \",\"ACTUACIONES DE PROTECCIÓN Y PROMOCIÓN SOCIAL                                                                                 \"\n\"433   \",\"Desarrollo empresarial                                                                                                       \"\n\"44    \",\"Transporte público                                                                                                           \"\n\"450   \",\"Administración General de Infraestructuras                                                                                   \"\n\"46    \",\"Investigación, desarrollo e innovación                                                                                       \"\n\"491   \",\"Sociedad de la información                                                                                                   \"\n\"931   \",\"Política económica y fiscal                                                                                                  \"\n\"932   \",\"Gestión del sistema tributario                                                                                               \"\n\"934   \",\"Gestión de la deuda y de la tesorería                                                                                        \"\n\"150   \",\"Administración General de Vivienda y urbanismo                                                             ",
+   "t_tb_economica": "id,idente,tipreig,cdcta,importe\n6857,6857,\"G\",\"226.06\",300.00\n6857,6857,\"G\",\"225.02\",1900.00\n6857,6857,\"G\",\"46    \",43200.00\n6857,6857,\"I\",\"319   \",1632.00\n6857,6857,\"I\",\"392.11\",100.00\n6857,6857,\"I\",\"76    \",81600.00\n6857,6857,\"I\",\"55    \",120000.00\n6857,6857,\"G\",\"222.03\",100.00\n6857,6857,\"G\",\"226.07\",300.00\n6857,6857,\"G\",\"359   \",800.00\n6857,6857,\"G\",\"4     \",43200.00\n6880,6880,\"I\",\"54    \",85000.00\n6880,6880,\"G\",\"14    \",35000.00\n6880,6880,\"G\",\"121.01\",5000.00\n6880,6880,\"I\",\"750.80\",35000.00\n6880,6880,\"G\",\"7     \",11100.00\n6884,6884,\"I\",\"550   \",1000.00\n6884,6884,\"I\",\"750   \",8000.00\n6884,6884,\"I\",\"115   \",10000.00\n6884,6884,\"I\",\"1     \",55000.00\n6884,6884,\"G\",\"6     \",145000.00\n7019,7019,\"G\",\"225.01\",750.00\n7019,7019,\"G\",\"121   \",4600.00\n7019,7019,\"G\",\"46    \",5350.00\n7019,7019,\"G\",\"212   \",3000.00\n7019,7019,\"G\",\"226.02\",2000.00\n7019,7019,\"I\",\"130   \",45000.00\n7019,7019,\"I\",\"3     \",17425.00\n7060,7060,\"G\",\"22    \",15130.00\n7060,7060,\"I\",\"420   \",14807.00\n7060,7060,\"I\",\"42    \",14807.00\n7060,7060,\"I\",\"420.90\",1687.00\n7060,7060,\"G\",\"622   \",7140.00\n7060,7060,\"I\",\"46    \",10684.00\n7105,7105,\"G\",\"15    \",1400.00\n7105,7105,\"G\",\"220.00\",300.00\n7105,7105,\"I\",\"450   \",6000.00\n7105,7105,\"I\",\"52    \",200.00\n7105,7105,\"G\",\"12    \",5200.00\n7105,7105,\"G\",\"120   \",2500.00\n7105,7105,\"I\",\"461   \",7000.00\n7105,7105,\"I\",\"61    \",19600.00\n7105,7105,\"I\",\"72    \",3700.00\n7105,7105,\"I\",\"39    \",1500.00\n7105,7105,\"G\",\"231.00\",200.00\n7114,7114,\"G\",\"120   \",15700.00\n7114,7114,\"I\",\"39    \",3600.00",
+   "t_tb_funcional": "id,idente,cdcta,cdfgr,importe\n11017,11017,\"2     \",\"34    \",801000.00\n11017,11017,\"3     \",\"01    \",10000.00\n11017,11017,\"5     \",\"92    \",25386.82\n11017,11017,\"6     \",\"333   \",10000.00\n11017,11017,\"7     \",\"942   \",28995000.00\n11017,11017,\"1     \",\"4     \",6837370.00\n11017,11017,\"1     \",\"93    \",4508792.00\n23738,23738,\"2     \",\"1     \",106000.00\n23738,23738,\"2     \",\"2     \",27896.00\n23738,23738,\"4     \",\"9     \",52625.00\n23738,23738,\"4     \",\"32    \",600.00\n23738,23738,\"6     \",\"920   \",12625.00\n23738,23738,\"1     \",\"91    \",24000.00\n11025,11025,\"2     \",\"1621  \",6697420.50\n11025,11025,\"4     \",\"1622  \",37852.50\n11025,11025,\"4     \",\"1621  \",124372.50\n11025,24032,\"1     \",\"16    \",598485.00\n11033,11033,\"2     \",\"454   \",75200.00\n11033,11033,\"2     \",\"9     \",36217.95\n11033,11033,\"2     \",\"91    \",2920.00\n11033,11033,\"6     \",\"92    \",10.00\n11089,11089,\"3     \",\"01    \",300.00\n23833,23833,\"6     \",\"1     \",105000.00\n1137,1137,\"2     \",\"91    \",1800.00\n1137,1137,\"2     \",\"16    \",119300.00\n1137,1137,\"3     \",\"93    \",1500.00\n1137,1137,\"3     \",\"01    \",1500.00\n1137,1137,\"6     \",\"459   \",15000.00\n1137,1137,\"6     \",\"9     \",22500.00\n1137,1137,\"2     \",\"920   \",6800.00\n1148,1148,\"2     \",\"9     \",253260.38\n1148,1148,\"2     \",\"337   \",3038.72\n1148,1148,\"2     \",\"92    \",215200.38\n1148,1148,\"2     \",\"34    \",15000.00\n1148,1148,\"4     \",\"1     \",40296.27\n1148,1148,\"4     \",\"33    \",31000.00\n1148,1148,\"4     \",\"912   \",5580.00\n1148,1148,\"4     \",\"15    \",40296.27\n1148,1148,\"4   ",
+   "t_tb_funcional_cons": "id,cdcta,cdfgr,importe\n18569,\"2     \",\"1621  \",6505146.00\n18569,\"2     \",\"4412  \",1348311.00\n18569,\"2     \",\"23    \",128406364.00\n18569,\"3     \",\"430   \",3000.00\n18569,\"3     \",\"2     \",11000.00\n18569,\"3     \",\"459   \",15000.00\n18569,\"4     \",\"1721  \",387808.00\n18569,\"4     \",\"44    \",10232346.00\n18569,\"4     \",\"93    \",52000.00\n18569,\"4     \",\"2     \",61854546.00\n18569,\"4     \",\"94    \",2646676967.00\n18569,\"4     \",\"3321  \",24000.00\n18569,\"5     \",\"929   \",0.01\n18569,\"6     \",\"2     \",11902750.00\n18569,\"6     \",\"43    \",190000.00\n18569,\"6     \",\"4412  \",2349400.00\n18569,\"6     \",\"92    \",19168554.99\n18569,\"6     \",\"49    \",2215784.00\n18569,\"7     \",\"172   \",1550000.00\n18569,\"7     \",\"452   \",750000.00\n18569,\"7     \",\"442   \",100000.00\n18569,\"8     \",\"433   \",1304142.00\n18569,\"8     \",\"13    \",20000.00\n18569,\"9     \",\"0     \",70948939.00\n18569,\"1     \",\"430   \",645700.00\n18569,\"1     \",\"932   \",18932461.00\n18569,\"1     \",\"334   \",745116.00\n18569,\"1     \",\"151   \",1415216.00\n18569,\"1     \",\"340   \",656080.00\n10872,\"2     \",\"33    \",77200.00\n10872,\"2     \",\"241   \",680.00\n10872,\"2     \",\"912   \",4700.00\n10872,\"2     \",\"334   \",35900.00\n10872,\"6     \",\"454   \",23840.00\n10872,\"1     \",\"2     \",52887.00\n10872,\"1     \",\"332   \",14915.00\n10876,\"2     \",\"160   \",160000.00\n10876,\"2     \",\"450   \",11038.00\n10876,\"2     \",\"23    \",6310203.13\n10876,\"2     \",\"925   \",96000.00\n10876,\"2     \",\"931   \",20000.00\n10876,\"3     \",\"334   \",2000.00\n10876,\"4     \",\"46    \",36000.00\n10876,\"4     \",\"",
+   "t_tb_inventario": "id,codbdgel,nombreppal,idente,codente,nombreente,nsec,poblacion,estado\n8616,\"24207AA000\",\"Villademor de la Vega                                                 \",8616,\"24207AA000\",\"Villademor de la Vega                                                 \",1,289,\"C\"\n8650,\"24214AA000\",\"Villamejil                                                            \",8650,\"24214AA000\",\"Villamejil                                                            \",1,653,\"C\"\n8662,\"24216AA000\",\"Villamontán de la Valduerna                                           \",8662,\"24216AA000\",\"Villamontán de la Valduerna                                           \",1,678,\"C\"\n8670,\"24217AA000\",\"Villamoratiel de las Matas                                            \",8670,\"24217AA000\",\"Villamoratiel de las Matas                                            \",1,121,\"C\"\n8728,\"24227AA000\",\"Villaturiel                                                           \",8728,\"24227AA000\",\"Villaturiel                                                           \",1,1818,\"C\"\n8742,\"24228AA000\",\"Villazala                                                             \",8742,\"24228AA000\",\"Villazala                                                             \",1,560,\"C\"\n8749,\"24229AA000\",\"Villazanzo de Valderaduey                                             \",8749,\"24229AA000\",\"Villazanzo de Valderaduey                                             \",1,360,\"C\"\n8763,\"24901AA000\",\"Villamanín                                                       ",
+   "t_tb_Provincias": "Provincia,Nombre,CCAA\n\"01\",\"Araba/Álava\",\"15\"\n\"02\",\"Albacete              \",\"08\"\n\"03\",\"Alicante / Alacant    \",\"17\"\n\"04\",\"Almería               \",\"01\"\n\"05\",\"Avila                 \",\"07\"\n\"06\",\"Badajoz               \",\"10\"\n\"07\",\"Illes Balears         \",\"04\"\n\"08\",\"Barcelona             \",\"09\"\n\"09\",\"Burgos                \",\"07\"\n\"10\",\"Cáceres               \",\"10\"\n\"11\",\"Cádiz                 \",\"01\"\n\"12\",\"Castellón / Castelló  \",\"17\"\n\"13\",\"Ciudad Real           \",\"08\"\n\"14\",\"Córdoba               \",\"01\"\n\"15\",\"Coruña, A             \",\"11\"\n\"16\",\"Cuenca                \",\"08\"\n\"17\",\"Girona                \",\"09\"\n\"18\",\"Granada               \",\"01\"\n\"19\",\"Guadalajara           \",\"08\"\n\"20\",\"Gipuzkoa\",\"15\"\n\"21\",\"Huelva                \",\"01\"\n\"22\",\"Huesca                \",\"02\"\n\"23\",\"Jaén                  \",\"01\"\n\"24\",\"León                  \",\"07\"\n\"25\",\"Lleida                \",\"09\"\n\"26\",\"Rioja, La             \",\"16\"\n\"27\",\"Lugo                  \",\"11\"\n\"28\",\"Madrid                \",\"12\"\n\"29\",\"Málaga                \",\"01\"\n\"30\",\"Murcia                \",\"13\"\n\"31\",\"Navarra               \",\"14\"\n\"32\",\"Ourense               \",\"11\"\n\"33\",\"Asturias              \",\"03\"\n\"34\",\"Palencia              \",\"07\"\n\"35\",\"Palmas, Las           \",\"05\"\n\"36\",\"Pontevedra            \",\"11\"\n\"37\",\"Salamanca             \",\"07\"\n\"38\",\"Santa Cruz de Tenerife\",\"05\"\n\"39\",\"Cantabria             \",\"06\"\n\"40\",\"Segovia               \",\"07\"\n\"41\",\"Sevilla               \",\"01\"\n\"42\",\"Soria                 \",\"07\"\n\"43\",\"Tarragona             \",\"09",
+   "t_tb_economica_cons": "id,tipreig,cdcta,importe\n13549,\"G\",\"222.03\",3000.00\n13549,\"I\",\"30    \",1500001.00\n13549,\"I\",\"338   \",75000.00\n13549,\"G\",\"21    \",1632388.46\n13549,\"G\",\"226.06\",20000.00\n13549,\"I\",\"349   \",108378.55\n13549,\"I\",\"319   \",2013.79\n13549,\"I\",\"344   \",10600.00\n13549,\"I\",\"392.10\",25000.00\n13549,\"G\",\"162   \",75405.00\n13549,\"G\",\"226.03\",9400.00\n13549,\"I\",\"1     \",24380000.00\n13549,\"I\",\"2     \",2125093.76\n13555,\"G\",\"151   \",34600.00\n13555,\"G\",\"641   \",13000.00\n13555,\"I\",\"113   \",3028000.00\n13555,\"G\",\"61    \",577198.22\n13555,\"I\",\"398   \",3000.00\n13555,\"G\",\"202   \",12750.00\n13555,\"I\",\"112   \",51800.00\n13555,\"G\",\"31    \",116500.00\n13555,\"G\",\"63    \",1021000.00\n13555,\"G\",\"911   \",100000.00\n13555,\"G\",\"110.00\",27073.04\n13555,\"G\",\"221   \",563968.36\n13555,\"G\",\"622   \",180000.00\n13555,\"I\",\"290   \",115000.00\n13555,\"I\",\"391.90\",24300.00\n13555,\"I\",\"393   \",25000.00\n13559,\"G\",\"34    \",2500.00\n13559,\"I\",\"302   \",1567373.90\n13559,\"G\",\"91    \",320000.00\n13559,\"I\",\"397   \",54000.00\n13559,\"G\",\"225.01\",1600.00\n13559,\"G\",\"226.99\",135939.00\n13559,\"I\",\"391.90\",263706.00\n13559,\"I\",\"391.10\",36500.00\n13559,\"I\",\"399   \",92700.00\n13559,\"I\",\"42    \",9248627.25\n13559,\"I\",\"450.80\",184499.63\n13559,\"G\",\"130.01\",42557.40\n13559,\"G\",\"35    \",11500.00\n13559,\"I\",\"322   \",100.00\n13559,\"G\",\"150   \",75812.88\n13559,\"G\",\"203   \",2100.00\n13559,\"G\",\"215   \",1040.00\n13559,\"G\",\"231   \",2500.00\n13559,\"I\",\"391.20\",460000.00\n13565,\"G\",\"227.00\",356249.07\n13565,\"G\",\"221.02\",18650.00\n13565,\"G\",\"22    \",1089729.07\n13565,\"I\",\"75    \",428806."
   }
  }
 }
