@@ -32,6 +32,8 @@ const ORG = [
   [/fomento\.gob\.es$|mivau\.gob\.es$|transportes\.gob\.es$/, 'Vivienda', 'Ministerio de Vivienda y Agenda Urbana', AGE],
   [/wikipedia\.org$/, 'Wikipedia', 'Wikipedia (recoge el escrutinio provisional del Ministerio del Interior)', 'CC BY-SA 4.0'],
   [/(^|\.)renfe\.com$/, 'Renfe', 'Renfe (horarios GTFS, data.renfe.com)', 'CC BY 4.0'],
+  [/(^|\.)contrataciondelsectorpublico\.gob\.es$|(^|\.)contrataciondelestado\.es$/, 'Ministerio de Hacienda', 'Plataforma de Contratación del Sector Público', 'Reutilización libre (Ley 37/2007)'],
+
   [/ncei\.noaa\.gov$/, 'NOAA', 'NOAA, GHCN-Daily (datos diarios de los observatorios de AEMET)', 'Dominio público (datos del Gobierno de EE. UU.)'],
   [/wikidata\.org$/, 'Wikidata', 'Wikidata (datos de apoyo: nombres y enlaces)', 'CC0'],
 ]
