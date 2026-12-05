@@ -119,6 +119,11 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'presupuestos': {
+      // Un tique: renglones con el peso de las cinco políticas que más se llevan
+      const t = (R.presupuestos?.top as [string, number][] | undefined) ?? [], mx = Math.max(1, ...t.map(x => x[1]))
+      return <S><rect x={22} y={4} width={56} height={66} rx={2} fill={c} fillOpacity={0.12} stroke={c} strokeOpacity={0.5} />{t.map(([, v], i) => <rect key={i} x={28} y={12 + i * 11} width={Math.max(4, v / mx * 44)} height={4} rx={2} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.08}s` }} />)}</S>
+    }
     case 'contratos': {
       // Lluvia: gotas que caen en columnas según el reparto por tipo de contrato
       const t = (R.contratos?.tipos as [string, number][] | undefined) ?? [], mx = Math.max(1, ...t.map(x => x[1]))

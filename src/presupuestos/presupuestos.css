@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+:root { --acc: #9fc5ff }
+.buscador { position: relative; max-width: 520px }
+.buscador input { width: 100%; padding: 12px 14px; font-size: 16px; background: rgba(200,225,235,.05); border: 1px solid var(--line); border-radius: 4px; color: inherit }
+.buscador input:focus-visible { outline: 2px solid var(--acc); outline-offset: 1px }
+.buscador ul { list-style: none; margin: 6px 0 0; padding: 0; border: 1px solid var(--line); border-radius: 4px; background: #0b1820 }
+.buscador li button { width: 100%; text-align: left; padding: 10px 14px; font-size: 15px } .buscador li button:hover, .buscador li button:focus-visible { background: rgba(159,197,255,.1) }
+.buscador li span { color: #8aa3ad; font-size: 13px; margin-left: 6px }
+.tu-doble { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start }
+.sub { font-size: 15px; font-weight: 600; margin: 4px 0 10px; color: #e6f1f4 }
+.tique { background: #f3efe4; color: #23262a; border-radius: 3px; padding: 18px 18px 14px; font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 12.5px; box-shadow: 0 8px 24px rgba(0,0,0,.35);
+  -webkit-mask: radial-gradient(circle 5px at 8px 100%, transparent 98%, #000) -8px 0 / 16px 100% repeat-x; mask: linear-gradient(#000, #000) }
+.tq-cab { text-align: center; display: grid; gap: 2px } .tq-cab b { font-size: 15px; text-transform: uppercase; letter-spacing: .04em } .tq-cab span { color: #5d6166 }
+.tq-raya { border-top: 1.5px dashed #9a9a90; margin: 10px 0 }
+.tq-l { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 0 6px; padding: 3px 0 }
+.tq-p { border-bottom: 1.5px dotted #b3b0a4; transform: translateY(-3px) }
+.tq-v { font-weight: 700 }
+.tq-b { grid-column: 1 / -1; position: relative; height: 4px; background: #e2ddcf; margin-top: 3px; border-radius: 2px }
+.tq-b i { position: absolute; inset: 0 auto 0 0; background: #3f6fb3; border-radius: 2px }
+.tq-b em { position: absolute; top: -3px; width: 2px; height: 10px; background: #23262a; margin-left: -1px }
+.tq-tot { display: flex; justify-content: space-between; font-size: 15px } .tq-tot b { font-size: 18px }
+.tq-pie { margin: 10px 0 0; color: #5d6166; font-size: 11.5px; font-family: Inter, sans-serif }
+.aviso { max-width: 900px; margin-top: 22px }
+@media (max-width: 800px) { .tu-doble { grid-template-columns: 1fr } }

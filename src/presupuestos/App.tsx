@@ -1,0 +1,156 @@
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { motion } from 'motion/react'
+import { Landmark, MapPin, PieChart, Receipt, Ruler } from 'lucide-react'
+import { Barras, Columnas, nf } from '../graficos'
+import { Fuentes } from '../Fuentes'
+import { MapaProvincias } from '../geo/MapaProvincias'
+import { PROV } from '../poblacion/geo'
+import { Tique, type Linea } from './Tique'
+
+// [nombre, provincia, población, gasto, ingreso, IBI, gasto por capítulo ×9, ingreso por capítulo ×9, por política, por área] (miles de €)
+type Muni = [string, string, number, number, number, number, number[], number[], number[], number[]]
+type Datos = { fecha: string; año: number; tipo: string; politicas: [string, string][]; areas: [string, string][]; capG: string[]; capI: string[]; provincias: Record<string, { pob: number; gasto: number; n: number }>; munis: Muni[] }
+const SECCIONES = [
+  { id: 'tu', nombre: 'Tu ayuntamiento', icon: Receipt },
+  { id: 'tamano', nombre: 'Por tamaño', icon: Ruler },
+  { id: 'mapa', nombre: 'Por provincia', icon: MapPin },
+  { id: 'reparto', nombre: 'En qué se va', icon: PieChart },
+] as const
+type Sec = (typeof SECCIONES)[number]['id']
+const ACC = '#9fc5ff'
+const TRAMOS: [number, number, string][] = [[0, 1000, 'Menos de 1.000'], [1000, 5000, '1.000 a 5.000'], [5000, 20000, '5.000 a 20.000'], [20000, 50000, '20.000 a 50.000'], [50000, 100000, '50.000 a 100.000'], [100000, 500000, '100.000 a 500.000'], [500000, 1e9, 'Más de 500.000']]
+const tramoDe = (p: number) => TRAMOS.findIndex(([a, b]) => p >= a && p < b)
+const ph = (miles: number, pob: number) => miles * 1000 / pob
+const mediana = (a: number[]) => { if (!a.length) return 0; const s = [...a].sort((x, y) => x - y); return s[Math.floor(s.length / 2)] }
+const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+const M = (miles: number) => miles >= 1e6 ? `${nf(miles / 1e6, 1)} mil M€` : miles >= 1e3 ? `${nf(miles / 1e3, 0)} M€` : `${nf(miles)} mil €`
+// "Coruña (A)" o "Rozas de Madrid (Las)" → "A Coruña", "Las Rozas de Madrid"
+const bonito = (s: string) => s.replace(/^(.*)\s*\((.+)\)$/, (_, a, b) => `${b}${/['’]$/.test(b) ? '' : ' '}${a}`).replace(/^(.*), (El|La|Los|Las|A|O|Os|As|L'|Els|Les|Es|Sa|Ses)$/, '$2 $1')
+
+function Card({ t, lead, children, wide }: { t: string; lead?: ReactNode; children: ReactNode; wide?: boolean }) {
+  return <section className={`gcard ${wide ? 'is-wide' : ''}`}><h2>{t}</h2>{lead && <p className="lead">{lead}</p>}{children}</section>
+}
+
+function Tu({ d, refs }: { d: Datos; refs: Refs }) {
+  const [q, setQ] = useState(''), [sel, setSel] = useState(0)
+  const m = d.munis[sel], t = tramoDe(m[2]), r = refs[t]
+  const res = useMemo(() => { const n = norm(q.trim()); if (n.length < 2) return []; return d.munis.map((x, i) => [i, norm(bonito(x[0]))] as const).filter(([, s]) => s.includes(n)).sort((a, b) => (a[1].startsWith(n) ? 0 : 1) - (b[1].startsWith(n) ? 0 : 1)).slice(0, 8).map(([i]) => i) }, [q, d.munis])
+  const tot = ph(m[3], m[2]), dif = r.total ? (tot / r.total - 1) * 100 : 0
+  const lineas: Linea[] = d.politicas.map(([id, n], j) => ({ id, n, v: Math.round(ph(m[8][j], m[2])), ref: Math.round(r.pol[j]) })).filter(l => l.v >= 1).sort((a, b) => b.v - a.v)
+  const resto = lineas.splice(11)
+  if (resto.length) lineas.push({ id: 'resto', n: `Otras ${resto.length} políticas`, v: resto.reduce((s, l) => s + l.v, 0) })
+  const sinPol = Math.round(tot - lineas.reduce((s, l) => s + l.v, 0))
+  if (sinPol > tot * 0.05) lineas.push({ id: 'sin', n: 'Sin desglosar por política', v: sinPol })
+  const ingresos = d.capI.map((n, j) => ({ id: String(j), nombre: n, valor: Math.round(ph(m[7][j], m[2])), color: ACC })).filter(x => x.valor > 0)
+  return <div className="graficos">
+    <Card t="Busca tu ayuntamiento" wide lead={<>{d.munis.length.toLocaleString('es-ES')} ayuntamientos con su presupuesto de {d.año}. Escribe el nombre.</>}>
+      <div className="buscador">
+        <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Por ejemplo, Zamora" aria-label="Nombre del municipio" />
+        {res.length > 0 && <ul role="listbox">{res.map(i => <li key={i}><button onClick={() => { setSel(i); setQ('') }}>{bonito(d.munis[i][0])} <span>{PROV[d.munis[i][1]] ?? ''} · {nf(d.munis[i][2])} hab.</span></button></li>)}</ul>}
+      </div>
+    </Card>
+    <Card t={bonito(m[0])} wide lead={<>{PROV[m[1]] ?? ''}, {nf(m[2])} habitantes. Presupuesta <b>{nf(Math.round(tot))} € por vecino</b>, {Math.abs(dif) < 1 ? 'casi lo mismo' : <>un {nf(Math.abs(Math.round(dif)))} % {dif >= 0 ? 'más' : 'menos'}</>} que lo normal en los municipios de {TRAMOS[t][2].toLowerCase()} habitantes ({nf(Math.round(r.total))} €).</>}>
+      <div className="tu-doble">
+        <Tique titulo={bonito(m[0])} sub={`Presupuesto ${d.año} · por habitante`} lineas={lineas} total={Math.round(tot)} pie="La rayita oscura de cada línea es lo normal (la mediana) en los municipios de su tamaño." />
+        <div>
+          <h3 className="sub">De dónde sale el dinero</h3>
+          <Barras titulo={`Ingresos presupuestados por habitante, ${bonito(m[0])}`} fmt={v => `${nf(v)} €`} limite={9} items={ingresos} />
+          {m[5] > 0 && <p className="nota">El IBI, la contribución, supone {nf(Math.round(ph(m[5], m[2])))} € por habitante (lo normal en su tamaño, {nf(Math.round(r.ibi))} €).</p>}
+          <h3 className="sub">Cómo se gasta</h3>
+          <Barras titulo={`Gasto por capítulos por habitante, ${bonito(m[0])}`} fmt={v => `${nf(v)} €`} limite={9} items={d.capG.map((n, j) => ({ id: String(j), nombre: n, valor: Math.round(ph(m[6][j], m[2])), color: j === 5 ? '#ffd166' : ACC })).filter(x => x.valor > 0)} />
+        </div>
+      </div>
+    </Card>
+  </div>
+}
+
+type Refs = { total: number; ibi: number; pol: number[]; n: number }[]
+
+function Tamano({ d, refs }: { d: Datos; refs: Refs }) {
+  const [t, setT] = useState(3)
+  const grandes = d.munis.filter(m => m[2] >= 20000).map(m => ({ m, v: ph(m[3], m[2]) })).sort((a, b) => b.v - a.v)
+  const g0 = refs.reduce((a, r, i) => r.total > refs[a].total ? i : a, 0)
+  return <div className="graficos">
+    <Card t="Lo normal según el tamaño" wide lead={<>Gasto presupuestado por habitante en el municipio mediano de cada tamaño. Donde más, en los de <b>{TRAMOS[g0][2].toLowerCase()}</b> habitantes ({nf(Math.round(refs[g0].total))} €). Los pueblos pequeños pagan servicios mínimos entre pocos vecinos; las ciudades grandes tienen más servicios.</>}>
+      <Columnas titulo="Gasto por habitante del municipio mediano, por tamaño" fmt={v => `${nf(v)} €`} items={refs.map((r, i) => ({ x: TRAMOS[i][2], valor: Math.round(r.total), color: ACC, destacado: i === t, onClick: () => setT(i) }))} />
+      <p className="nota">{nf(refs[t].n)} municipios de {TRAMOS[t][2].toLowerCase()} habitantes. Toca una columna.</p>
+    </Card>
+    <Card t={`En qué gasta un municipio de ${TRAMOS[t][2].toLowerCase()}`} lead="Mediana por habitante de cada política de gasto.">
+      <Barras titulo={`Gasto por habitante por política, municipios de ${TRAMOS[t][2]}`} fmt={v => `${nf(v)} €`} limite={10} items={d.politicas.map(([id, n], j) => ({ id, nombre: n, valor: Math.round(refs[t].pol[j]), color: ACC })).filter(x => x.valor > 0).sort((a, b) => b.valor - a.valor)} />
+    </Card>
+    <Card t="Las ciudades que más y menos presupuestan por vecino" lead="Municipios de 20.000 habitantes o más.">
+      <Barras titulo="Más gasto presupuestado por habitante (20.000 habitantes o más)" fmt={v => `${nf(v)} €`} limite={8} items={grandes.slice(0, 8).map(({ m, v }) => ({ id: m[0] + m[1], nombre: bonito(m[0]), sub: PROV[m[1]], valor: Math.round(v), color: ACC }))} />
+      <Barras titulo="Menos gasto presupuestado por habitante (20.000 habitantes o más)" fmt={v => `${nf(v)} €`} limite={8} items={grandes.slice(-8).reverse().map(({ m, v }) => ({ id: m[0] + m[1], nombre: bonito(m[0]), sub: PROV[m[1]], valor: Math.round(v), color: '#5f7480' }))} />
+      <p className="nota">Un año con una gran obra o con deuda que se devuelve sube mucho el gasto de un año.</p>
+    </Card>
+  </div>
+}
+
+function Mapa({ d }: { d: Datos }) {
+  const [sel, setSel] = useState<string | null>(null)
+  const v = (c: string) => { const p = d.provincias[c]; return p && p.pob ? p.gasto * 1000 / p.pob : null }
+  const l = Object.keys(d.provincias).map(c => ({ c, v: v(c)! })).filter(x => x.v).sort((a, b) => b.v - a.v)
+  return <div className="graficos">
+    <Card t="Gasto de los ayuntamientos por habitante" wide lead={<>Suma de los presupuestos de los ayuntamientos de cada provincia entre sus vecinos. Más en <b>{PROV[l[0]?.c]}</b> ({nf(Math.round(l[0]?.v ?? 0))} €) y menos en {PROV[l.at(-1)?.c ?? '']} ({nf(Math.round(l.at(-1)?.v ?? 0))} €).</>}>
+      <MapaProvincias valor={v} fmt={x => `${nf(Math.round(x))} €`} titulo={`Gasto presupuestado de los ayuntamientos por habitante, ${d.año}`} color={ACC} sel={sel} onSel={setSel} nota={sel ? `${PROV[sel]}: ${nf(Math.round(v(sel) ?? 0))} € por habitante en ${nf(d.provincias[sel]?.n ?? 0)} ayuntamientos` : 'Toca una provincia.'} />
+      <p className="nota">Solo ayuntamientos: no entran diputaciones, cabildos ni consejos insulares, que en algunas provincias hacen mucho del trabajo. Sin los ayuntamientos que no enviaron su presupuesto.</p>
+    </Card>
+  </div>
+}
+
+function Reparto({ d }: { d: Datos }) {
+  const tot = d.munis.reduce((s, m) => s + m[3], 0), pob = d.munis.reduce((s, m) => s + m[2], 0)
+  const pol = d.politicas.map(([id, n], j) => ({ id, nombre: n, valor: d.munis.reduce((s, m) => s + m[8][j], 0), color: ACC })).filter(x => x.valor > 0).sort((a, b) => b.valor - a.valor)
+  const cap = d.capG.map((n, j) => ({ id: String(j), nombre: n, valor: d.munis.reduce((s, m) => s + m[6][j], 0), color: j === 5 ? '#ffd166' : ACC }))
+  const ing = d.capI.map((n, j) => ({ id: String(j), nombre: n, valor: d.munis.reduce((s, m) => s + m[7][j], 0), color: ACC }))
+  return <div className="graficos">
+    <Card t="Todos los ayuntamientos juntos" wide lead={<>Presupuestan <b>{M(tot)}</b> para {d.año}: {nf(Math.round(tot * 1000 / pob))} € por habitante. Lo que más se lleva: {pol[0]?.nombre.toLowerCase()}.</>}>
+      <Barras titulo={`Gasto presupuestado de los ayuntamientos por política, ${d.año}`} fmt={M} suma limite={12} items={pol} />
+    </Card>
+    <Card t="Por capítulos" lead={<>El personal se lleva el {Math.round(cap[0].valor / tot * 100)} % y las inversiones el {Math.round(cap[5].valor / tot * 100)} %.</>}>
+      <Barras titulo="Gasto presupuestado por capítulo" fmt={M} suma limite={9} items={cap.filter(x => x.valor > 0)} />
+    </Card>
+    <Card t="De dónde sale" lead={<>Los impuestos propios (capítulos 1 y 2) son el {Math.round((ing[0].valor + ing[1].valor) / (ing.reduce((s, x) => s + x.valor, 0) || 1) * 100)} % de los ingresos; las transferencias del Estado y las comunidades, el {Math.round((ing[3].valor + ing[6].valor) / (ing.reduce((s, x) => s + x.valor, 0) || 1) * 100)} %.</>}>
+      <Barras titulo="Ingresos presupuestados por capítulo" fmt={M} suma limite={9} items={ing.filter(x => x.valor > 0)} />
+    </Card>
+  </div>
+}
+
+export default function App() {
+  const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
+  useEffect(() => { fetch('./data/presupuestos.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
+  const h0 = location.hash.slice(1)
+  const [sec, setSec] = useState<Sec>(SECCIONES.some(x => x.id === h0) ? h0 as Sec : 'tu')
+  const go = (s: Sec) => { setSec(s); history.replaceState(null, '', `#${s}`); scrollTo({ top: 0, behavior: 'smooth' }) }
+  const refs = useMemo<Refs>(() => !d ? [] : TRAMOS.map((_, t) => {
+    const ms = d.munis.filter(m => tramoDe(m[2]) === t)
+    return { n: ms.length, total: mediana(ms.map(m => ph(m[3], m[2]))), ibi: mediana(ms.map(m => ph(m[5], m[2]))), pol: d.politicas.map((_, j) => mediana(ms.map(m => ph(m[8][j], m[2])))) }
+  }), [d])
+  if (err) return <main className="eco boot"><p>No se han podido cargar los datos. Vuelve a intentarlo en un rato.</p></main>
+  if (!d) return <main className="eco boot"><Landmark size={28} /><p>Cargando…</p></main>
+  const tot = d.munis.reduce((s, m) => s + m[3], 0), pob = d.munis.reduce((s, m) => s + m[2], 0)
+  return (
+    <main className="eco">
+      <header className="top"><div className="brand">
+        <a className="home-link" href="../index.html">España en datos</a>
+        <h1>Presupuestos</h1>
+        <p>El presupuesto de tu ayuntamiento, euro a euro por vecino, comparado con los de su tamaño</p>
+      </div></header>
+      <div className="kpis">
+        <div className="kpi"><span className="kpi-l">Ayuntamientos</span><span className="kpi-v">{nf(d.munis.length)}</span><span className="kpi-d">con presupuesto de {d.año}</span></div>
+        <div className="kpi"><span className="kpi-l">Presupuestan</span><span className="kpi-v">{M(tot)}</span><span className="kpi-d">entre todos</span></div>
+        <div className="kpi"><span className="kpi-l">Por habitante</span><span className="kpi-v">{nf(Math.round(tot * 1000 / pob))} €</span><span className="kpi-d">de media</span></div>
+      </div>
+      <nav className="menu" aria-label="Secciones">{SECCIONES.map(x => <button key={x.id} className={sec === x.id ? 'is-on' : ''} onClick={() => go(x.id)} aria-current={sec === x.id ? 'page' : undefined}><x.icon size={17} />{x.nombre}</button>)}</nav>
+      <motion.div key={sec} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .3 }}>
+        {sec === 'tu' && <Tu d={d} refs={refs} />}
+        {sec === 'tamano' && <Tamano d={d} refs={refs} />}
+        {sec === 'mapa' && <Mapa d={d} />}
+        {sec === 'reparto' && <Reparto d={d} />}
+      </motion.div>
+      <p className="nota aviso">Son presupuestos iniciales: lo que cada ayuntamiento prevé gastar e ingresar a principio de año, consolidado con sus organismos y empresas, no lo que gasta al final. Faltan los ayuntamientos que no lo enviaron a Hacienda. Por habitante, con la población que da el propio inventario de Hacienda.</p>
+      <Fuentes ids={[]} pre="Fuentes" extra={[{ n: `Ministerio de Hacienda · CONPREL, presupuestos de las entidades locales ${d.año}`, u: 'https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL' }]} />
+      <p className="src">Datos revisados cada semana.</p>
+    </main>
+  )
+}

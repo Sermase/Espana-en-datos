@@ -65,7 +65,7 @@ try {
       deportes.push({ n: nom, oro: +o || 0, plata: +(campo(blk, n, 'silver') ?? 0) || 0, bronce: +(campo(blk, n, 'bronze') ?? 0) || 0 })
     }
   }
-  if (!deportes.length) { const i = t.search(/Medals by sport/i); log.rawDeporte = i >= 0 ? t.slice(i, i + 2500) : null }
+  if (!deportes.length) { log.rawDeporte = [...t.matchAll(/by (?:summer |winter )?sport|\{\{Medals table|medals_by_sport|sport_medals/gi)].slice(0, 8).map(m => t.slice(Math.max(0, m.index - 100), m.index + 1500)); log.largo = t.length }
   datos.deportes = deportes
   log.deportes = deportes.length
 } catch (e) { log.avisos.push('medallas: ' + e.message) }
