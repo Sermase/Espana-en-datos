@@ -1,8 +1,6 @@
 {
- "fecha": "2026-12-05T07:11:18.656Z",
- "avisos": [
-  "muertos: HTTP 404"
- ],
+ "fecha": "2026-12-05T07:14:58.780Z",
+ "avisos": [],
  "regiones": {
   "filas": 28589,
   "fijo": {},
@@ -24,11 +22,9 @@
   "P_MHAB"
  ],
  "usuarios": {
-  "filas": 26,
+  "filas": 1040,
   "fijo": {
-   "sex": "T",
-   "age": "TOTAL",
-   "pers_cat": "TOTAL"
+   "sex": "T"
   },
   "dims": {
    "freq": [
@@ -62,7 +58,6 @@
    ]
   }
  },
- "usuariosDim": "pers_inv",
  "autopistas": {
   "filas": 2118,
   "fijo": {},
