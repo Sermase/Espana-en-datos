@@ -13,7 +13,7 @@ const espera = (ms) => new Promise(s => setTimeout(s, ms))
 const UA = { 'User-Agent': 'espana-en-datos/1.0 (https://github.com/Sermase/Espana-en-datos)' }
 const MAX_PAGINAS = +(process.env.CONTRATOS_PAGINAS ?? 45), DIAS = 31
 // Cada página son unos 5 MB y el servidor va lento: tope de tiempo por fuente (minutos)
-const MINUTOS = { plataforma: 9, agregadas: 6 }, t0 = Date.now()
+const MINUTOS = { plataforma: 12, agregadas: 5 }, t0 = Date.now()
 const FEEDS = {
   plataforma: 'https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom',
   agregadas: 'https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom',
@@ -43,6 +43,7 @@ const sube = (o, k) => { o[k] = (o[k] ?? 0) + 1 }
 
 const exp = new Map()   // expediente → último estado
 let muestra = null, hasta = null, desde = null
+const desdeFeed = {}
 for (const [feed, inicio] of Object.entries(FEEDS)) {
   let url = inicio, n = 0, limite = null
   const fin = Date.now() + MINUTOS[feed] * 60000
@@ -64,6 +65,7 @@ for (const [feed, inicio] of Object.entries(FEEDS)) {
       if (!limite) { limite = new Date(d.getTime() - DIAS * 864e5); if (!hasta || d > hasta) hasta = d }
       if (d < limite) { viejas++; continue }
       if (!desde || d < desde) desde = d
+      if (!desdeFeed[feed] || d < desdeFeed[feed]) desdeFeed[feed] = d
       const id = uno(e, 'cbc:ContractFolderID') + '|' + (uno(e, 'id') ?? '')
       if (exp.has(id)) continue   // ya tenemos un estado más reciente
       const estado = uno(e, 'cbc-place-ext:ContractFolderStatusCode') ?? '?'
@@ -100,8 +102,14 @@ for (const [feed, inicio] of Object.entries(FEEDS)) {
 }
 log.expedientes = exp.size
 
+// Las dos fuentes llegan a fechas distintas: se corta en el día siguiente a la más tardía de sus primeras fechas,
+// para que el periodo sea el mismo para todas
+const fechas = Object.values(desdeFeed).map(d => d.getTime())
+if (fechas.length) desde = new Date(Math.max(...fechas) + 864e5)
+const corte = desde?.toISOString().slice(0, 10) ?? ''
+log.desdeFeed = Object.fromEntries(Object.entries(desdeFeed).map(([k, v]) => [k, v.toISOString()])); log.corte = corte
 // Agregados
-const lista = [...exp.values()]
+const lista = [...exp.values()].filter(x => x.fecha >= corte)
 const adjTodo = lista.filter(x => (x.estado === 'ADJ' || x.estado === 'RES') && x.res.some(r => r.importe))
 // Los acuerdos marco fijan techos de gasto para años, no gasto: van aparte
 const adj = adjTodo.filter(x => !x.am), marco = adjTodo.filter(x => x.am)
