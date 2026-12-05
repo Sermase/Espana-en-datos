@@ -1,0 +1,61 @@
+{
+ "fecha": "2026-12-05T06:29:27.860Z",
+ "avisos": [],
+ "dependencia": {
+  "filas": 1332,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "siec": [
+    "TOTAL"
+   ],
+   "unit": [
+    "PC"
+   ]
+  }
+ },
+ "renovables": {
+  "filas": 3179,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "nrg_bal": [
+    "REN",
+    "REN_TRA",
+    "REN_ELC",
+    "REN_HEAT_CL",
+    "REN_HEAT_CL_WHC",
+    "REN_WHC_DHEAT_DCL"
+   ],
+   "unit": [
+    "PC"
+   ]
+  }
+ },
+ "primaria": {
+  "filas": 0,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "nrg_bal": [],
+   "siec": [
+    "C0000X0350-0370",
+    "G3000",
+    "O4000XBIO",
+    "RA000",
+    "W6100_6220",
+    "N900H",
+    "E7000"
+   ],
+   "unit": [
+    "KTOE"
+   ]
+  }
+ }
+}
