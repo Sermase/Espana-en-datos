@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+:root { --acc: #8fb4ff }
+.vias svg { display: block; width: 100%; height: auto }
+.vi-prov { fill: rgba(160,220,240,.04); stroke: rgba(160,220,240,.12); stroke-width: .5 }
+.vi-tramo { stroke: rgba(230,240,245,.22); stroke-width: 1 }
+.vi-sel { stroke: var(--acc); stroke-width: 2.5 }
+.vi-tren { stroke: #061018; stroke-width: 1; cursor: pointer; transition: cx .9s linear, cy .9s linear }
+.vi-tren.is-parado { opacity: .55 }
+.vi-estado { flex: 1; font-size: 13px; color: var(--muted) } .vi-estado b { color: #e6f1f4 }
+.vi-ficha { margin-top: 8px; font-size: 13px; color: #c7dde4; line-height: 1.6 }
+@media (prefers-reduced-motion: reduce) { .vi-tren { transition: none } }

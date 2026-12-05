@@ -60,6 +60,9 @@ try {
     }
     trenes.push({ t: rutas[v.route_id] ?? '', n: v.trip_short_name || v.trip_id.slice(0, 8), p })
   }
+  // el mismo tren sale a veces repetido (varios servicios para el mismo día): uno por número, hora de salida y destino
+  const vistos = new Set(), unicos = trenes.filter(t => { const k = t.n + '|' + t.p[0][2] + '|' + t.p.at(-1)[0]; if (vistos.has(k)) return false; vistos.add(k); return true })
+  trenes.length = 0; trenes.push(...unicos)
   datos.gtfs = { dia: hoy, paradas, trenes }
   log.trenesHoy = trenes.length
   log.tipos = [...new Set(trenes.map(t => t.t))].slice(0, 30)
