@@ -68,22 +68,21 @@ function Tu({ d, refs }: { d: Datos; refs: Refs }) {
 }
 
 function Liquidacion({ m, año }: { m: Muni; año: number }) {
-  const [dG, oG, dInv, oInv, dI, rI, rt] = m[10] as number[]
+  const [dG, oG, dInv, oInv, dI, rI] = m[10] as number[]
   const eG = dG ? oG / dG * 100 : 0, eI = dInv ? oInv / dInv * 100 : 0, res = (rI ?? 0) - (oG ?? 0)
   return <Card t={`Lo presupuestado y lo gastado en ${año}`} wide lead={<>Con las cuentas cerradas de {año}: de cada 100 € que tenía para gastar (créditos definitivos) gastó <b>{nf(Math.round(eG))}</b>{dInv ? <>, y de cada 100 € para inversiones, <b>{nf(Math.round(eI))}</b></> : null}. Ingresó {nf(Math.round(rI / (dI || 1) * 100))} de cada 100 € previstos y cerró con un {res >= 0 ? 'superávit' : 'déficit'} de {M(Math.abs(res))} ({nf(Math.abs(Math.round(ph(res, m[2]))))} € por vecino).</>}>
     <Vasos vasos={[{ n: 'Todo el gasto', v: eG }, ...(dInv ? [{ n: 'Inversiones', v: eI }] : [])]} />
-    {rt != null && <p className="nota">Remanente de tesorería para gastos generales al cerrar {año}: {M(rt)} ({nf(Math.round(ph(rt, m[2])))} € por vecino). Es el dinero que le sobra y puede usar el año siguiente si lo permiten las reglas fiscales; negativo es un agujero.</p>}
   </Card>
 }
 
 function Gastado({ d }: { d: Datos }) {
   const con = d.munis.filter(m => m[10] && (m[10] as number[])[0])
   const S = (j: number) => con.reduce((s, m) => s + ((m[10] as number[])[j] ?? 0), 0)
-  const eG = S(1) / (S(0) || 1) * 100, eI = S(3) / (S(2) || 1) * 100, rt = con.reduce((s, m) => s + ((m[10] as (number | null)[])[6] ?? 0), 0)
+  const eG = S(1) / (S(0) || 1) * 100, eI = S(3) / (S(2) || 1) * 100
   const porT = TRAMOS.map((_, t) => { const ms = con.filter(m => tramoDe(m[2]) === t && (m[10] as number[])[2] > 0); return { n: ms.length, inv: mediana(ms.map(m => (m[10] as number[])[3] / (m[10] as number[])[2] * 100)) } })
   const peor = con.filter(m => m[2] >= 20000 && (m[10] as number[])[2] > 500).map(m => ({ m, e: (m[10] as number[])[3] / (m[10] as number[])[2] * 100 })).sort((a, b) => a.e - b.e)
   return <div className="graficos">
-    <Card t={`Lo que se gasta de verdad (${d.añoLiq})`} wide lead={<>Con las cuentas cerradas de {d.añoLiq} de {nf(con.length)} ayuntamientos: gastaron {nf(Math.round(eG))} de cada 100 € que tenían para gastar, pero solo <b>{nf(Math.round(eI))} de cada 100 €</b> de las inversiones. Al cerrar el año les quedaba un remanente para gastos generales de {M(rt)}.</>}>
+    <Card t={`Lo que se gasta de verdad (${d.añoLiq})`} wide lead={<>Con las cuentas cerradas de {d.añoLiq} de {nf(con.length)} ayuntamientos: gastaron {nf(Math.round(eG))} de cada 100 € que tenían para gastar, pero solo <b>{nf(Math.round(eI))} de cada 100 €</b> de las inversiones.</>}>
       <Vasos vasos={[{ n: 'Todo el gasto', v: eG }, { n: 'Inversiones', v: eI }]} />
     </Card>
     <Card t="Las inversiones, según el tamaño" lead="Mediana de lo gastado en inversiones sobre lo que había para invertir.">
@@ -181,8 +180,8 @@ export default function App() {
         {sec === 'reparto' && <Reparto d={d} />}
         {sec === 'gastado' && (d.añoLiq ? <Gastado d={d} /> : <p className="nota">Las cuentas cerradas llegan en la próxima actualización.</p>)}
       </motion.div>
-      <p className="nota aviso">Son presupuestos iniciales: lo que cada ayuntamiento prevé gastar e ingresar a principio de año, consolidado con sus organismos y empresas, no lo que gasta al final. Faltan los ayuntamientos que no lo enviaron a Hacienda. Por habitante, con la población que da el propio inventario de Hacienda.</p>
-      <Fuentes ids={[]} pre="Fuentes" extra={[{ n: `Ministerio de Hacienda · CONPREL, presupuestos de las entidades locales ${d.año}`, u: 'https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL' }]} />
+      <p className="nota aviso">Son presupuestos iniciales: lo que cada ayuntamiento prevé gastar e ingresar a principio de año, consolidado con sus organismos y empresas, no lo que gasta al final. Faltan los ayuntamientos que no lo enviaron a Hacienda. Por habitante, con la población que da el propio inventario de Hacienda.{d.añoLiq ? ` Lo gastado de verdad sale de la liquidación de ${d.añoLiq}, con las cuentas ya cerradas.` : ''}</p>
+      <Fuentes ids={[]} pre="Fuentes" extra={[{ n: `Ministerio de Hacienda · CONPREL, presupuestos de las entidades locales ${d.año}${d.añoLiq ? ` y liquidaciones ${d.añoLiq}` : ''}`, u: 'https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL' }]} />
       <p className="src">Datos revisados cada semana.</p>
     </main>
   )
