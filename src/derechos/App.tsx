@@ -89,11 +89,13 @@ function Pobreza({ d }: { d: Datos }) {
 }
 
 function Pensiones({ d }: { d: Datos }) {
-  const s = d.sustitucion, p = d.pensiones
+  const s0 = d.sustitucion, p = d.pensiones
+  // Eurostat da la tasa como proporción (0,8): se pasa a porcentaje
+  const s = s0 && { ...s0, series: Object.fromEntries(Object.entries(s0.series).map(([g, v]) => [g, v.map(x => x == null ? null : Math.max(...Object.values(s0.series).flat().filter((y): y is number => y != null)) <= 3 ? Math.round(x * 1000) / 10 : x)])) }
   return <div className="graficos">
     {s && s.series.ES && <Card t="La pensión frente al último sueldo" wide lead={<>Pensión mediana de quienes tienen de 65 a 74 años, en porcentaje de los ingresos de quienes trabajan y tienen de 50 a 59. Cuanto más a la derecha, más se parece la pensión a lo que se cobraba trabajando.</>}>
       <Liston años={s.años} series={s.series} nombres={s.nombres} acc={ACC} titulo="Tasa de sustitución de las pensiones" dec={0} paso={20}
-        frase={(a, v, r, t) => v != null ? <>En {a}, en España la pensión equivale al <b>{nf(v * (v <= 2 ? 100 : 1), 0)} %</b> de esos ingresos: puesto {r} de {t}.</> : <>Sin dato de España en {a}.</>} />
+        frase={(a, v, r, t) => v != null ? <>En {a}, en España la pensión equivale al <b>{nf(v, 0)} %</b> de esos ingresos: puesto {r} de {t}.</> : <>Sin dato de España en {a}.</>} />
       <p className="nota">Eurostat, tasa de sustitución agregada (ilc_pnp3). Compara grupos de edad distintos el mismo año, no a la misma persona antes y después.</p>
     </Card>}
     {p && (() => { const l = p.lista.filter(x => TIPO[x.id]), tot = p.lista.find(x => x.id === 'TOTAL'), u = ult(tot?.v), i0 = tot ? tot.v.findIndex(v => v != null) : -1

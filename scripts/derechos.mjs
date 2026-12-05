@@ -74,7 +74,8 @@ await espera(800)
 try {
   const { filas } = await est('sustitucion', 'ilc_pnp3', 'sex=T')
   const años = añosDe(filas, 2005)
-  datos.sustitucion = { años, series: porPais(filas, años), nombres: PAIS }
+  // es una proporción (0,52): con dos decimales, no uno
+  datos.sustitucion = { años, series: Object.fromEntries(Object.keys(PAIS).map(g => [g, serie(filas.filter(f => f.geo === g), años, v => v == null ? null : Math.round(v * 1000) / 1000)]).filter(([, x]) => x.some(v => v != null))), nombres: PAIS }
 } catch (e) { log.avisos.push('sustitucion: ' + e.message) }
 await espera(800)
 

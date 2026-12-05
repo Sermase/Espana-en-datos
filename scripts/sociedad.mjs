@@ -38,10 +38,10 @@ const PAIS = { EU27_2020: 'UE', BE: 'Bélgica', BG: 'Bulgaria', CZ: 'Chequia', D
 const NUTS = { ES11: 'Galicia', ES12: 'Asturias', ES13: 'Cantabria', ES21: 'País Vasco', ES22: 'Navarra', ES23: 'La Rioja', ES24: 'Aragón', ES30: 'Madrid', ES41: 'Castilla y León', ES42: 'Castilla-La Mancha', ES43: 'Extremadura', ES51: 'Cataluña', ES52: 'C. Valenciana', ES53: 'Illes Balears', ES61: 'Andalucía', ES62: 'Murcia', ES63: 'Ceuta', ES64: 'Melilla', ES70: 'Canarias' }
 const porPais = (filas, años) => Object.fromEntries(Object.keys(PAIS).map(g => [g, serie(filas.filter(f => f.geo === g), años)]).filter(([, s]) => s.some(v => v != null)))
 /** Un indicador con todos los países, como serie por año */
-async function paises(nombre, code, q, desde = 1990, libres = [], filtro = () => true) {
+async function paises(nombre, code, q, desde = 1990, libres = [], filtro = () => true, dec = 1) {
   const { filas } = await est(nombre, code, q, libres)
-  const f = filas.filter(filtro), años = añosDe(f, desde)
-  return { años, series: porPais(f, años), nombres: PAIS }
+  const f = filas.filter(filtro), años = añosDe(f, desde), m = 10 ** dec
+  return { años, series: Object.fromEntries(Object.keys(PAIS).map(g => [g, serie(f.filter(x => x.geo === g), años, v => v == null ? null : Math.round(v * m) / m)]).filter(([, x]) => x.some(v => v != null))), nombres: PAIS }
 }
 
 // 1) Edad media al irse de casa de los padres, por sexo
@@ -49,21 +49,32 @@ try { datos.emancipacion = await paises('emancipacion', 'yth_demo_030', 'sex=T',
 await espera(600)
 // 2) Fecundidad: hijos por mujer, edad media de la madre y al primer hijo, hijos fuera del matrimonio
 for (const [k, ind] of [['hijos', 'TOTFERRT'], ['edadMadre', 'AGEMOTH'], ['primerHijo', 'AGEMOTH1'], ['fueraMatrimonio', 'NMARPCT']]) {
-  try { datos[k] = await paises(k, 'demo_find', `indic_de=${ind}`, 1975) } catch (e) { log.avisos.push(k + ': ' + e.message) }
+  try { datos[k] = await paises(k, 'demo_find', `indic_de=${ind}`, 1975, [], () => true, k === 'hijos' ? 2 : 1) } catch (e) { log.avisos.push(k + ': ' + e.message) }
   await espera(500)
 }
 // 3) Bodas y divorcios por cada mil habitantes, y edad al primer matrimonio
-for (const [k, code, ind] of [['bodas', 'demo_nind', 'GNMARRT'], ['divorcios', 'demo_ndivind', 'GDIVRT'], ['bodaEdadM', 'demo_nind', 'AGEMAR1F'], ['bodaEdadH', 'demo_nind', 'AGEMAR1M']]) {
-  try { datos[k] = await paises(k, code, `indic_de=${ind}`, 1975) } catch (e) { log.avisos.push(k + ': ' + e.message) }
-  await espera(500)
-}
+try {
+  // los códigos de demo_nind cambian: se baja todo y se buscan por la etiqueta
+  const { filas, etiquetas } = await est('nupcialidad', 'demo_nind', '', ['indic_de'])
+  const L = etiquetas.indic_de ?? {}
+  log.nupcialidadCodigos = L
+  const busca = (re) => Object.keys(L).find(c => re.test(L[c]))
+  for (const [k, re] of [['bodas', /crude marriage rate/i], ['bodaEdadM', /mean age.*first marriage.*(women|females)/i], ['bodaEdadH', /mean age.*first marriage.*(men|males)$/i]]) {
+    const c = busca(re); if (!c) continue
+    const f = filas.filter(x => x.indic_de === c), años = añosDe(f, 1975)
+    datos[k] = { años, series: porPais(f, años), nombres: PAIS }
+  }
+} catch (e) { log.avisos.push('nupcialidad: ' + e.message) }
+await espera(500)
+try { datos.divorcios = await paises('divorcios', 'demo_ndivind', 'indic_de=GDIVRT', 1975) } catch (e) { log.avisos.push('divorcios: ' + e.message) }
+await espera(500)
 // 4) Hogares: tamaño medio y reparto por tipo (España y UE)
 try { datos.tamHogar = await paises('tamHogar', 'ilc_lvph01', 'unit=AVG', 2005) } catch (e) { log.avisos.push('tamHogar: ' + e.message) }
 await espera(600)
 try {
-  const { filas, etiquetas } = await est('tiposHogar', 'ilc_lvph02', 'geo=ES&geo=EU27_2020', ['hhtyp'])
-  const años = añosDe(filas, 2005), cods = [...new Set(filas.map(f => f.hhtyp))]
-  datos.tiposHogar = { años, lista: cods.map(c => ({ id: c, n: etiquetas.hhtyp?.[c] ?? c, es: serie(filas.filter(f => f.geo === 'ES' && f.hhtyp === c), años), ue: serie(filas.filter(f => f.geo === 'EU27_2020' && f.hhtyp === c), años) })) }
+  const { filas, etiquetas } = await est('tiposHogar', 'ilc_lvph02', 'geo=ES&geo=EU27_2020', ['hhcomp'])
+  const años = añosDe(filas, 2005), cods = ['A1_LT65', 'A1_GE65', 'A1_DCH', 'A2', 'A2_2LT65', 'A2_GE1_GE65', 'A2_DCH1', 'A2_DCH2', 'A2_DCH_GE3', 'A_GE3', 'A_GE3_DCH', 'A1', 'TOTAL']
+  datos.tiposHogar = { años, lista: cods.filter(c => filas.some(f => f.hhcomp === c)).map(c => ({ id: c, n: etiquetas.hhcomp?.[c] ?? c, es: serie(filas.filter(f => f.geo === 'ES' && f.hhcomp === c), años), ue: serie(filas.filter(f => f.geo === 'EU27_2020' && f.hhcomp === c), años) })) }
 } catch (e) { log.avisos.push('tiposHogar: ' + e.message) }
 await espera(600)
 // 5) Satisfacción con la vida (de 0 a 10)

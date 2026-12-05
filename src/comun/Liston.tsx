@@ -32,7 +32,7 @@ export function Liston({ años, series, nombres, meta = null, metaTxt = '', acc,
   const puntos = Object.keys(series).map(g => ({ g, v: val(g) })).filter((p): p is { g: string; v: number } => p.v != null).sort((a, b) => a.v - b.v)
   // se apilan en filas para que no se pisen
   const filas: number[] = [], ocup: number[][] = []
-  puntos.forEach((p, k) => { const px = x(p.v); let f = 0; while ((ocup[f] ?? []).some(q => Math.abs(q - px) < 13)) f++; (ocup[f] ??= []).push(px); filas[k] = f })
+  puntos.forEach((p, k) => { const px = x(p.v); let f = 0; while (f < 6 && (ocup[f] ?? []).some(q => Math.abs(q - px) < 13)) f++; (ocup[f] ??= []).push(px); filas[k] = f })
   const H = 150, base = 96 // las filas apiladas caben de sobra con ~30 países
   const pos = puntos.findIndex(p => p.g === 'ES'), es = puntos[pos]
   const rank = [...puntos].filter(p => p.g !== 'EU27_2020').sort((a, b) => b.v - a.v).findIndex(p => p.g === 'ES') + 1
