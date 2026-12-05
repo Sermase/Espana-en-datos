@@ -119,6 +119,13 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'educacion': {
+      // El abandono temprano cayendo: columnas cada vez más bajas hacia la raya del 9 %
+      const se = ((R.educacion?.serie as (number | null)[] | undefined) ?? []).filter((v): v is number => v != null)
+      const mx = Math.max(32, ...se), w = 80 / Math.max(1, se.length), y = (v: number) => 62 - (v / mx) * 54
+      return <S><line x1="6" y1={y(9)} x2="90" y2={y(9)} stroke="#ffd166" strokeDasharray="3 3" strokeOpacity=".8" />
+        {se.map((v, i) => <rect key={i} x={8 + i * w} y={y(v)} width={w - 1.2} height={62 - y(v)} fill={c} fillOpacity={0.45 + (i / se.length) * 0.55} className="mi-sube" style={{ animationDelay: `${i * 0.04}s` }} />)}</S>
+    }
     case 'digital': {
       // Seis columnas de casillas, una por edad: tantas encendidas como por ciento usa internet
       const ed = Object.values((R.digital?.edad as Record<string, number | null> | undefined) ?? {})

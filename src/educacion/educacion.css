@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+/* Educación: azul cielo */
+:root { --acc: #7cc8ff }
+/* El reloj de arena */
+.reloj { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; align-items: end }
+.reloj-f { margin: 0; text-align: center }
+.reloj-f svg { width: 100%; max-width: 340px; height: auto; display: block; margin: 0 auto }
+.reloj-f figcaption { font: 600 15px Barlow, sans-serif; margin-top: 4px }
+.reloj-rampa { fill: rgba(200, 230, 240, .08); transition: all .6s cubic-bezier(.2, .8, .2, 1) }
+.reloj-franja { cursor: pointer; transition: opacity .25s }
+.reloj-franja.is-off { opacity: .25 }
+.reloj-franja rect { transition: x .6s cubic-bezier(.2, .8, .2, 1), width .6s cubic-bezier(.2, .8, .2, 1) }
+.reloj-v { font: 700 24px Oxanium, sans-serif; fill: #061018; text-anchor: middle; paint-order: stroke; stroke: rgba(255,255,255,.35); stroke-width: 2px }
+.reloj-ley { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px }
+.reloj-ley button { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; padding: 4px 8px; border-radius: 3px }
+.reloj-ley button.is-on { background: color-mix(in oklab, var(--acc) 15%, transparent) }
+.reloj-ley i { width: 11px; height: 11px; border-radius: 2px }
+@media (max-width: 600px) { .reloj { gap: 8px } .reloj-v { font-size: 34px } }
+/* Duelo de barras */
+.duelo { display: grid; gap: 14px }
+.duelo-f > span { font-weight: 600; font-size: 14px }
+.duelo-b { position: relative; display: flex; align-items: center; gap: 8px; height: 24px; margin-top: 4px }
+.duelo-b i { height: 14px; border-radius: 0 3px 3px 0; transition: width .6s }
+.duelo-b b { font-family: Oxanium, sans-serif } .duelo-b small { color: var(--muted) }
+/* Campos de estudio */
+.campos { display: grid; gap: 10px; margin-top: 8px }
+.campo { display: grid; grid-template-columns: minmax(150px, 260px) 1fr auto; gap: 10px; align-items: center; font-size: 13.5px }
+.campo-b { display: flex; height: 16px; border-radius: 3px; overflow: hidden; transition: width .6s }
+.campo-b i { height: 100% }
+.campo b { font: 500 12.5px Oxanium, sans-serif; color: var(--muted); white-space: nowrap }
+@media (max-width: 700px) { .campo { grid-template-columns: 1fr; gap: 4px } }
+@media (prefers-reduced-motion: reduce) { .reloj-rampa, .reloj-franja rect, .duelo-b i, .campo-b { transition: none } }
