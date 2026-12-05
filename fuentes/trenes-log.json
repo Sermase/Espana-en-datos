@@ -1,0 +1,47 @@
+{
+ "fecha": "2026-12-05T06:04:55.201Z",
+ "avisos": [],
+ "recursos": [
+  {
+   "p": "incidencias-avisos",
+   "n": "alerts.pb - GTFS Realtime",
+   "u": "https://gtfsrt.renfe.com/alerts.pb"
+  },
+  {
+   "p": "incidencias-avisos",
+   "n": "alerts.json",
+   "u": "https://gtfsrt.renfe.com/alerts.json"
+  },
+  {
+   "p": "horarios-viaje-cercanias",
+   "n": "trip_updates.pb - GTFS Realtime",
+   "u": "https://gtfsrt.renfe.com/trip_updates.pb"
+  },
+  {
+   "p": "horarios-viaje-cercanias",
+   "n": "trip_updates.json",
+   "u": "https://gtfsrt.renfe.com/trip_updates.json"
+  },
+  {
+   "p": "ubicacion-vehiculos",
+   "n": "vehicle_positions.pb - GTFS Realtime",
+   "u": "https://gtfsrt.renfe.com/vehicle_positions.pb"
+  },
+  {
+   "p": "ubicacion-vehiculos",
+   "n": "vehicle_positions.json",
+   "u": "https://gtfsrt.renfe.com/vehicle_positions.json"
+  }
+ ],
+ "gtfs": "https://ssl.renfe.com/gtransit/Fichero_AV_LD/google_transit.zip",
+ "trenesHoy": 1231,
+ "tipos": [
+  "Intercity",
+  "AVE Euromed",
+  "AVE",
+  "AVLO",
+  "AVANT",
+  "Regional",
+  "AVANT EXP"
+ ]
+}
