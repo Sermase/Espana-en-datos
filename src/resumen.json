@@ -629,5 +629,12 @@
    1.84,
    1.81
   ]
+ },
+ "agricultura": {
+  "total": null,
+  "año": null,
+  "pctUE": null,
+  "cerdos": 33646,
+  "grupos": []
  }
 }

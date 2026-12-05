@@ -1,0 +1,162 @@
+{
+ "fecha": "2026-12-05T05:37:24.892Z",
+ "avisos": [
+  "cuentas: HTTP 400",
+  "regiones: HTTP 404",
+  "eco: porPais is not defined"
+ ],
+ "cab_cerdos": {
+  "filas": 1872,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "month": [
+    "M04",
+    "M05_M06",
+    "M08",
+    "M11_M12"
+   ],
+   "animals": [
+    "A3100",
+    "A3105",
+    "A3110",
+    "A3120_3133",
+    "A3120",
+    "A3120K",
+    "A3120KA",
+    "A3120L",
+    "A3120LA",
+    "A3131",
+    "A3132",
+    "A3132X",
+    "A3132Y",
+    "A3132Z",
+    "A3133"
+   ],
+   "unit": [
+    "THS_HD"
+   ]
+  }
+ },
+ "cab_vacas": {
+  "filas": 2477,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "month": [
+    "M05_M06",
+    "M11_M12"
+   ],
+   "animals": [
+    "A2000",
+    "A2010",
+    "A2010B",
+    "A2010C",
+    "A2020",
+    "A2030",
+    "A2110C",
+    "A2120",
+    "A2130",
+    "A2230_2330",
+    "A2210C",
+    "A2220",
+    "A2220B",
+    "A2220C",
+    "A2230",
+    "A2230B",
+    "A2230C",
+    "A2300",
+    "A2300F",
+    "A2300G",
+    "A2400",
+    "A2410",
+    "A2420"
+   ],
+   "unit": [
+    "THS_HD"
+   ]
+  }
+ },
+ "cab_ovejas": {
+  "filas": 225,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "month": [
+    "M05_M06",
+    "M11_M12"
+   ],
+   "animals": [
+    "A4100",
+    "A4110K",
+    "A4110KC",
+    "A4110KD",
+    "A4120",
+    "A4200"
+   ],
+   "unit": [
+    "THS_HD"
+   ]
+  }
+ },
+ "cab_cabras": {
+  "filas": 215,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "month": [
+    "M05_M06",
+    "M11_M12"
+   ],
+   "animals": [
+    "A4200",
+    "A4210",
+    "A4210K",
+    "A4210KA",
+    "A4210KB",
+    "A4220"
+   ],
+   "unit": [
+    "THS_HD"
+   ]
+  }
+ },
+ "poblacion": {
+  "filas": 12,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "indic_de": [
+    "JAN"
+   ]
+  }
+ },
+ "eco": {
+  "filas": 456,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "PC_UAA"
+   ],
+   "crops": [
+    "UAAXK0000"
+   ],
+   "agprdmet": [
+    "TOTAL"
+   ]
+  }
+ }
+}
