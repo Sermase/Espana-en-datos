@@ -1,67 +1,67 @@
 {
- "fecha": "2026-12-05T11:36:14.932Z",
+ "fecha": "2026-12-05T16:01:07.942Z",
  "avisos": [],
  "paginas": {
-  "plataforma": 41,
+  "plataforma": 43,
   "agregadas": 45
  },
  "codigos": {
   "estado": {
-   "RES": 10918,
-   "EV": 7514,
-   "ADJ": 5982,
-   "PUB": 6446,
-   "PRE": 99,
+   "RES": 11251,
+   "EV": 7611,
+   "ADJ": 6074,
+   "PUB": 6672,
+   "PRE": 105,
    "ANUL": 49
   },
   "tipo": {
-   "1": 9971,
-   "2": 14281,
-   "3": 5453,
-   "7": 125,
-   "8": 412,
+   "1": 10244,
+   "2": 14560,
+   "3": 5613,
+   "7": 127,
+   "8": 423,
    "21": 11,
-   "22": 293,
+   "22": 299,
    "32": 17,
    "40": 1,
-   "50": 292,
+   "50": 315,
    "999": 152
   },
   "proc": {
-   "1": 15904,
-   "2": 1070,
-   "3": 1804,
-   "4": 58,
+   "1": 16240,
+   "2": 1101,
+   "3": 1839,
+   "4": 60,
    "5": 1,
-   "7": 187,
+   "7": 191,
    "8": 45,
-   "9": 9375,
+   "9": 9712,
    "13": 104,
    "14": 185,
-   "100": 470,
+   "100": 479,
    "999": 1803,
    "?": 2
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 14035,
-   "Otros": 2293,
-   "Empresas y entes públicos": 3103,
-   "Estado": 1999,
-   "Universidades": 2126,
-   "Comunidades autónomas": 7452
+   "Ayuntamientos y entes locales": 14425,
+   "Otros": 2312,
+   "Empresas y entes públicos": 3248,
+   "Estado": 2099,
+   "Universidades": 2144,
+   "Comunidades autónomas": 7534
   },
   "sistema": {
-   "0": 26694,
-   "1": 722,
-   "2": 126,
-   "3": 2801,
-   "4": 651,
+   "0": 27316,
+   "1": 725,
+   "2": 128,
+   "3": 2903,
+   "4": 676,
    "?": 14
   },
   "sistemaAM": {
-   "0": 61,
-   "1": 438,
-   "3": 759
+   "0": 62,
+   "1": 441,
+   "3": 793
   }
  },
  "cadenas": {
@@ -126,11 +126,11 @@
   "Comunidades autónomas · Comunidad Valenciana / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Conselleria de Industria, Turismo, Innovación y Comercio de la Generalitat Valenciana",
   "Ayuntamientos y entes locales · SOCIEDADES, FUNDACIONES Y CONSORCIOS COMUNIDADES AUTÓNOMAS / OTRAS ENTIDADES DEL SECTOR PÚBLICO / Sector Público": "Vicepresidente de la Comunitat Valenciana Auditorio de la Diputación de Alicante ADDA"
  },
- "segundos": 1020,
- "expedientes": 31008,
+ "segundos": 913,
+ "expedientes": 31762,
  "desdeFeed": {
-  "plataforma": "2026-11-20T08:06:05.514Z",
+  "plataforma": "2026-11-19T15:28:12.428Z",
   "agregadas": "2026-11-10T05:00:33.154Z"
  },
- "corte": "2026-11-21"
+ "corte": "2026-11-20"
 }
