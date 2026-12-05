@@ -40,7 +40,12 @@ const porPais = (filas, años) => Object.fromEntries(Object.keys(PAIS).map(g => 
 // 1) Gasto en protección social por función, % del PIB, España y UE (y el total de todos los países)
 const FUN = { OLD: 'Jubilación', SURVIV: 'Viudedad y orfandad', SICK: 'Sanidad', DISA: 'Discapacidad', UNEMPLOY: 'Desempleo', FAM: 'Familia e hijos', HOUSE: 'Vivienda', EXCLU: 'Exclusión social' }
 try {
-  const { filas } = await est('gasto', 'spr_exp_sum', 'unit=PC_GDP', ['spfunc'])
+  let filas = null
+  for (const code of ['spr_exp_func', 'spr_exp_sum', 'spr_exp_gdp']) {
+    try { filas = (await est('gasto_' + code, code, 'unit=PC_GDP', ['spfunc'])).filas; if (filas.length) { log.gastoTabla = code; break } } catch (e) { log.avisos.push('gasto ' + code + ': ' + e.message) }
+    await espera(600)
+  }
+  if (!filas?.length) throw new Error('sin tabla de gasto')
   const años = añosDe(filas, 1995)
   const tot = filas.filter(f => f.spfunc === 'TOTAL')
   datos.gasto = { años, total: porPais(tot, años), nombres: PAIS, funciones: Object.entries(FUN).map(([id, n]) => ({ id, n, es: serie(filas.filter(f => f.geo === 'ES' && f.spfunc === id), años), ue: serie(filas.filter(f => f.geo === 'EU27_2020' && f.spfunc === id), años) })).filter(x => x.es.some(v => v != null)) }
@@ -50,11 +55,11 @@ await espera(800)
 // 2) Cuánta pobreza quitan las prestaciones: riesgo de pobreza sin ninguna prestación (ni pensiones),
 // con pensiones pero sin las demás, y con todas
 try {
-  const sin = await est('sinNada', 'ilc_li09', 'unit=PC&sex=T&age=TOTAL')
+  const sin = await est('sinNada', 'ilc_li09', 'unit=PC&sex=T&age=TOTAL&rskpovth=B_60&statinfo=MED_EI')
   await espera(600)
-  const pen = await est('conPensiones', 'ilc_li10', 'unit=PC&sex=T&age=TOTAL')
+  const pen = await est('conPensiones', 'ilc_li10', 'unit=PC&sex=T&age=TOTAL&rskpovth=B_60&statinfo=MED_EI')
   await espera(600)
-  const con = await est('conTodo', 'ilc_li02', 'unit=PC&sex=T&age=TOTAL')
+  const con = await est('conTodo', 'ilc_li02', 'unit=PC&sex=T&age=TOTAL&rskpovth=A_60&statinfo=MED_EI')
   const años = añosDe(con.filas, 2005)
   const tres = (g) => ({ sin: serie(sin.filas.filter(f => f.geo === g), años), pen: serie(pen.filas.filter(f => f.geo === g), años), con: serie(con.filas.filter(f => f.geo === g), años) })
   datos.pobreza = { años, paises: Object.fromEntries(Object.keys(PAIS).map(g => [g, tres(g)]).filter(([, t]) => t.con.some(v => v != null))), nombres: PAIS }
@@ -71,8 +76,8 @@ await espera(800)
 
 // 4) Pensiones: personas que cobran una pensión, por tipo (España)
 try {
-  const { filas, etiquetas } = await est('pensiones', 'spr_pns_ben', 'geo=ES', ['spdepb', 'spdepm', 'pension', 'spdep'])
-  const dim = ['spdepb', 'spdepm', 'pension', 'spdep'].find(k => log.pensiones.dims[k])
+  const { filas, etiquetas } = await est('pensiones', 'spr_pns_ben', 'geo=ES&sex=T', ['spdepb'])
+  const dim = 'spdepb'
   const años = añosDe(filas, 2000)
   const cods = dim ? [...new Set(filas.map(f => f[dim]))] : []
   datos.pensiones = { años, dim, lista: cods.map(c => ({ id: c, n: etiquetas[dim]?.[c] ?? c, v: serie(filas.filter(f => f[dim] === c), años, v => v == null ? null : Math.round(v)) })).filter(x => x.v.some(v => v)) }
