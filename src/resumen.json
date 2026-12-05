@@ -551,5 +551,16 @@
    "HOU": 0.1,
    "EXCL": 0.5
   }
+ },
+ "sociedad": {
+  "emancipacion": 30.2,
+  "emAño": "2025",
+  "hijos": 1.1,
+  "hijosAño": "2024",
+  "hitos": {
+   "casa": 30.2,
+   "boda": null,
+   "hijo": 31.5
+  }
  }
 }
