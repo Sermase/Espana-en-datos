@@ -119,6 +119,11 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'derechos': {
+      // Escalera: pobreza sin prestaciones, con pensiones y con todas
+      const r = R.derechos ?? {}, v = [Number(r.sin ?? 0), Number(r.con ?? 0)], mx = Math.max(1, ...v)
+      return <S>{v.map((x, i) => <rect key={i} x={20 + i * 34} y={62 - (x / mx) * 50} width={24} height={(x / mx) * 50} rx={2} fill={c} fillOpacity={i ? 1 : 0.45} className="mi-sube" style={{ animationDelay: `${i * 0.2}s` }} />)}</S>
+    }
     case 'educacion': {
       // El abandono temprano cayendo: columnas cada vez más bajas hacia la raya del 9 %
       const se = ((R.educacion?.serie as (number | null)[] | undefined) ?? []).filter((v): v is number => v != null)

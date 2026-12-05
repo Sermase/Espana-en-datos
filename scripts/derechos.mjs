@@ -38,7 +38,7 @@ const NUTS = { ES11: 'Galicia', ES12: 'Asturias', ES13: 'Cantabria', ES21: 'Paí
 const porPais = (filas, años) => Object.fromEntries(Object.keys(PAIS).map(g => [g, serie(filas.filter(f => f.geo === g), años)]).filter(([, s]) => s.some(v => v != null)))
 
 // 1) Gasto en protección social por función, % del PIB, España y UE (y el total de todos los países)
-const FUN = { OLD: 'Jubilación', SURVIV: 'Viudedad y orfandad', SICK: 'Sanidad', DISA: 'Discapacidad', UNEMPLOY: 'Desempleo', FAM: 'Familia e hijos', HOUSE: 'Vivienda', EXCLU: 'Exclusión social' }
+const FUN = { OLD: 'Jubilación', SRV: 'Viudedad y orfandad', SICK: 'Sanidad', DIS: 'Discapacidad', UNE: 'Desempleo', FAM: 'Familia e hijos', HOU: 'Vivienda', EXCL: 'Exclusión social' }
 try {
   let filas = null
   for (const code of ['spr_exp_func', 'spr_exp_sum', 'spr_exp_gdp']) {
@@ -59,7 +59,11 @@ try {
   await espera(600)
   const pen = await est('conPensiones', 'ilc_li10', 'unit=PC&sex=T&age=TOTAL&rskpovth=B_60&statinfo=MED_EI')
   await espera(600)
-  const con = await est('conTodo', 'ilc_li02', 'unit=PC&sex=T&age=TOTAL&rskpovth=A_60&statinfo=MED_EI')
+  const conT = await est('conTodo', 'ilc_li02', 'unit=PC&sex=T&age=TOTAL&statinfo=MED_EI', ['rskpovth'])
+  const cuenta = {}; conT.filas.forEach(f => { cuenta[f.rskpovth] = (cuenta[f.rskpovth] ?? 0) + 1 }); log.conTodoCodigos = cuenta
+  const c60 = Object.keys(cuenta).filter(c => /60/.test(c)).sort((a, b) => cuenta[b] - cuenta[a])[0]
+  log.conTodoUmbral = c60
+  const con = { filas: conT.filas.filter(f => f.rskpovth === c60) }
   const años = añosDe(con.filas, 2005)
   const tres = (g) => ({ sin: serie(sin.filas.filter(f => f.geo === g), años), pen: serie(pen.filas.filter(f => f.geo === g), años), con: serie(con.filas.filter(f => f.geo === g), años) })
   datos.pobreza = { años, paises: Object.fromEntries(Object.keys(PAIS).map(g => [g, tres(g)]).filter(([, t]) => t.con.some(v => v != null))), nombres: PAIS }
