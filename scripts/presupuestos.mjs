@@ -33,8 +33,8 @@ if (!db) { log.avisos.push('Sin fichero de presupuestos'); writeFileSync(here('.
 log.año = año
 
 // Lee una tabla de Access fila a fila (CSV de mdb-export: comillas dobles, sin comas dentro de los números)
-async function tabla(nombre, fila) {
-  const p = spawn('mdb-export', [db, nombre])
+async function tabla(nombre, fila, base = db) {
+  const p = spawn('mdb-export', [base, nombre])
   const rl = createInterface({ input: p.stdout, crlfDelay: Infinity })
   let cab = null, n = 0
   for await (const l of rl) {
@@ -44,7 +44,7 @@ async function tabla(nombre, fila) {
     if (!cab) { cab = c; continue }
     const o = {}; cab.forEach((k, i) => o[k] = c[i]?.trim()); fila(o); n++
   }
-  log['filas_' + nombre] = n
+  log['filas_' + nombre + (base === db ? '' : '_liq')] = n
 }
 
 // 2) Inventario: ayuntamientos (tipo AA en el código) con su población
@@ -84,7 +84,38 @@ const AREA = { 0: 'Deuda pública', 1: 'Servicios públicos básicos', 2: 'Prote
 const lect = { todo: 0, nivel1: 0, ninguna: 0 }
 try { rmSync(tmp, { recursive: true, force: true }) } catch {}
 
-// 3) Ayuntamientos: [nombre, provincia, población, gasto total, ingreso total, IBI, gasto por capítulo 1-9, ingreso por capítulo 1-9, gasto por política, gasto por área]
+// 2 bis) Liquidación más reciente (lo gastado de verdad): créditos definitivos (imported) frente a obligaciones
+// reconocidas (importer) y previsiones definitivas frente a derechos reconocidos, más el remanente de tesorería
+// para gastos generales (código 0). Se cruza con el presupuesto por el código de la entidad (codbdgel).
+const liq = new Map(); let añoLiq = null
+const tmpL = '/tmp/liquidaciones'; mkdirSync(tmpL, { recursive: true })
+for (let a = año - 1; a >= año - 3 && !añoLiq; a--) {
+  try {
+    const r = await fetch(`${B}?CCAA=&TipoDato=Liquidaciones&Ejercicio=${a}&TipoPublicacion=Access`, { headers: UA, signal: AbortSignal.timeout(600000) })
+    const buf = Buffer.from(await r.arrayBuffer())
+    log['liqIntento' + a] = [r.status, buf.length]
+    if (!r.ok || buf.subarray(0, 2).toString('hex') !== '504b') continue
+    writeFileSync(`${tmpL}/l.zip`, buf)
+    execFileSync('unzip', ['-o', '-q', `${tmpL}/l.zip`, '-d', tmpL])
+    const f = readdirSync(tmpL).find(x => /\.(accdb|mdb)$/i.test(x)); if (!f) continue
+    const base = `${tmpL}/${f}`, cod = new Map()
+    await tabla('tb_inventario', (o) => { if (o.id === o.idente && o.codbdgel?.slice(5, 7) === 'AA') cod.set(o.id, o.codbdgel) }, base)
+    const L = (id) => { const c = cod.get(id); if (!c) return null; let x = liq.get(c); if (!x) liq.set(c, x = { dG: 0, oG: 0, dInv: 0, oInv: 0, dI: 0, rI: 0, rtgg: null }); return x }
+    await tabla('tb_economica_cons', (o) => {
+      const c = o.cdcta ?? ''; if (c.length !== 1) return
+      const x = L(o.id); if (!x) return
+      const d = +o.imported || 0, r2 = +o.importer || 0
+      if (o.tipreig === 'G') { x.dG += d; x.oG += r2; if (c === '6') { x.dInv += d; x.oInv += r2 } } else { x.dI += d; x.rI += r2 }
+    }, base)
+    await tabla('tb_remanente', (o) => { if ((o.cdrmte ?? '') === '0') { const x = L(o.id); if (x) x.rtgg = +o.importe || 0 } }, base)
+    añoLiq = a
+  } catch (e) { log.avisos.push(`liquidación ${a}: ${e.message}`) }
+}
+try { rmSync(tmpL, { recursive: true, force: true }) } catch {}
+log.añoLiq = añoLiq; log.liquidaciones = liq.size; log.conRemanente = [...liq.values()].filter(x => x.rtgg != null).length
+
+// 3) Ayuntamientos: [nombre, provincia, población, gasto total, ingreso total, IBI, gasto por capítulo 1-9, ingreso por capítulo 1-9, gasto por política, gasto por área,
+//    liquidación de añoLiq: [créditos definitivos, obligaciones reconocidas, inversiones definitivas, inversiones reconocidas, previsiones de ingreso, derechos reconocidos, remanente para gastos generales] o null]
 const k = (v) => Math.round(v / 1000)   // miles de euros
 const munis = [], provs = {}, areas = Object.keys(AREA)
 for (const [id, e] of ent) {
@@ -99,13 +130,13 @@ for (const [id, e] of ent) {
   else if (cerca(a.f1)) { fa = a.fa1; fp = a.fp2; lect.nivel1++ }
   else { fa = a.fa; fp = a.fp; lect.ninguna++ }
   const pv = e.cod.slice(0, 2)
-  munis.push([e.nombre.replace(/\s+/g, ' ').trim(), pv, e.pob, k(g), k(i), k(a.ibi3 || a.ibiSub), [1, 2, 3, 4, 5, 6, 7, 8, 9].map(c => k(capG(c))), [1, 2, 3, 4, 5, 6, 7, 8, 9].map(c => k(capI(c))), pols.map(p => k(fp[p] ?? 0)), areas.map(x => k(fa[x] ?? 0))])
+  munis.push([e.nombre.replace(/\s+/g, ' ').trim(), pv, e.pob, k(g), k(i), k(a.ibi3 || a.ibiSub), [1, 2, 3, 4, 5, 6, 7, 8, 9].map(c => k(capG(c))), [1, 2, 3, 4, 5, 6, 7, 8, 9].map(c => k(capI(c))), pols.map(p => k(fp[p] ?? 0)), areas.map(x => k(fa[x] ?? 0)), (() => { const x = liq.get(e.cod); return x && x.dG ? [k(x.dG), k(x.oG), k(x.dInv), k(x.oInv), k(x.dI), k(x.rI), x.rtgg == null ? null : k(x.rtgg)] : null })()])
   const P = provs[pv] ??= { pob: 0, gasto: 0, n: 0 }; P.pob += e.pob; P.gasto += g; P.n++
 }
 log.lectura = lect
 munis.sort((a, b) => b[2] - a[2])
 log.ayuntamientos = munis.length; log.muestra = munis.slice(0, 3)
-const datos = { fecha: new Date().toISOString(), año, tipo: 'Presupuestos iniciales consolidados', politicas: pols.map(p => [p, POL[p]]), areas: areas.map(x => [x, AREA[x]]), capG: Object.values(CAPG), capI: Object.values(CAPI),
+const datos = { fecha: new Date().toISOString(), año, añoLiq, tipo: 'Presupuestos iniciales consolidados', politicas: pols.map(p => [p, POL[p]]), areas: areas.map(x => [x, AREA[x]]), capG: Object.values(CAPG), capI: Object.values(CAPI),
   provincias: Object.fromEntries(Object.entries(provs).map(([p, v]) => [p, { pob: v.pob, gasto: k(v.gasto), n: v.n }])), munis }
 if (munis.length > 1000) writeFileSync(here('../public/presupuestos/data/presupuestos.json'), JSON.stringify(datos))
 else log.avisos.push('Pocos ayuntamientos: no se sobrescribe')

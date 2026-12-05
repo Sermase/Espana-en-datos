@@ -23,3 +23,6 @@
 .tq-pie { margin: 10px 0 0; color: #5d6166; font-size: 11.5px; font-family: Inter, sans-serif }
 .aviso { max-width: 900px; margin-top: 22px }
 @media (max-width: 800px) { .tu-doble { grid-template-columns: 1fr } }
+.vasos { display: flex; flex-wrap: wrap; gap: 10px 34px; align-items: flex-end }
+.vaso { display: grid; justify-items: center; gap: 2px } .vaso b { font: 700 22px Oxanium, sans-serif } .vaso span { font-size: 13px; color: #8aa3ad }
+.vasos .nota { flex-basis: 100% }

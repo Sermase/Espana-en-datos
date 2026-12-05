@@ -1,20 +1,22 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
-import { Landmark, MapPin, PieChart, Receipt, Ruler } from 'lucide-react'
+import { GlassWater, Landmark, MapPin, PieChart, Receipt, Ruler } from 'lucide-react'
 import { Barras, Columnas, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { MapaProvincias } from '../geo/MapaProvincias'
 import { PROV } from '../poblacion/geo'
 import { Tique, type Linea } from './Tique'
+import { Vasos } from './Vasos'
 
 // [nombre, provincia, población, gasto, ingreso, IBI, gasto por capítulo ×9, ingreso por capítulo ×9, por política, por área] (miles de €)
-type Muni = [string, string, number, number, number, number, number[], number[], number[], number[]]
-type Datos = { fecha: string; año: number; tipo: string; politicas: [string, string][]; areas: [string, string][]; capG: string[]; capI: string[]; provincias: Record<string, { pob: number; gasto: number; n: number }>; munis: Muni[] }
+type Muni = [string, string, number, number, number, number, number[], number[], number[], number[], ((number | null)[] | null)?]
+type Datos = { fecha: string; año: number; añoLiq?: number | null; tipo: string; politicas: [string, string][]; areas: [string, string][]; capG: string[]; capI: string[]; provincias: Record<string, { pob: number; gasto: number; n: number }>; munis: Muni[] }
 const SECCIONES = [
   { id: 'tu', nombre: 'Tu ayuntamiento', icon: Receipt },
   { id: 'tamano', nombre: 'Por tamaño', icon: Ruler },
   { id: 'mapa', nombre: 'Por provincia', icon: MapPin },
   { id: 'reparto', nombre: 'En qué se va', icon: PieChart },
+  { id: 'gastado', nombre: 'Lo que se gasta de verdad', icon: GlassWater },
 ] as const
 type Sec = (typeof SECCIONES)[number]['id']
 const ACC = '#9fc5ff'
@@ -60,6 +62,36 @@ function Tu({ d, refs }: { d: Datos; refs: Refs }) {
           <Barras titulo={`Gasto por capítulos por habitante, ${bonito(m[0])}`} fmt={v => `${nf(v)} €`} limite={9} items={d.capG.map((n, j) => ({ id: String(j), nombre: n, valor: Math.round(ph(m[6][j], m[2])), color: j === 5 ? '#ffd166' : ACC })).filter(x => x.valor > 0)} />
         </div>
       </div>
+    </Card>
+    {m[10] && d.añoLiq && <Liquidacion m={m} año={d.añoLiq} />}
+  </div>
+}
+
+function Liquidacion({ m, año }: { m: Muni; año: number }) {
+  const [dG, oG, dInv, oInv, dI, rI, rt] = m[10] as number[]
+  const eG = dG ? oG / dG * 100 : 0, eI = dInv ? oInv / dInv * 100 : 0, res = (rI ?? 0) - (oG ?? 0)
+  return <Card t={`Lo presupuestado y lo gastado en ${año}`} wide lead={<>Con las cuentas cerradas de {año}: de cada 100 € que tenía para gastar (créditos definitivos) gastó <b>{nf(Math.round(eG))}</b>{dInv ? <>, y de cada 100 € para inversiones, <b>{nf(Math.round(eI))}</b></> : null}. Ingresó {nf(Math.round(rI / (dI || 1) * 100))} de cada 100 € previstos y cerró con un {res >= 0 ? 'superávit' : 'déficit'} de {M(Math.abs(res))} ({nf(Math.abs(Math.round(ph(res, m[2]))))} € por vecino).</>}>
+    <Vasos vasos={[{ n: 'Todo el gasto', v: eG }, ...(dInv ? [{ n: 'Inversiones', v: eI }] : [])]} />
+    {rt != null && <p className="nota">Remanente de tesorería para gastos generales al cerrar {año}: {M(rt)} ({nf(Math.round(ph(rt, m[2])))} € por vecino). Es el dinero que le sobra y puede usar el año siguiente si lo permiten las reglas fiscales; negativo es un agujero.</p>}
+  </Card>
+}
+
+function Gastado({ d }: { d: Datos }) {
+  const con = d.munis.filter(m => m[10] && (m[10] as number[])[0])
+  const S = (j: number) => con.reduce((s, m) => s + ((m[10] as number[])[j] ?? 0), 0)
+  const eG = S(1) / (S(0) || 1) * 100, eI = S(3) / (S(2) || 1) * 100, rt = con.reduce((s, m) => s + ((m[10] as (number | null)[])[6] ?? 0), 0)
+  const porT = TRAMOS.map((_, t) => { const ms = con.filter(m => tramoDe(m[2]) === t && (m[10] as number[])[2] > 0); return { n: ms.length, inv: mediana(ms.map(m => (m[10] as number[])[3] / (m[10] as number[])[2] * 100)) } })
+  const peor = con.filter(m => m[2] >= 20000 && (m[10] as number[])[2] > 500).map(m => ({ m, e: (m[10] as number[])[3] / (m[10] as number[])[2] * 100 })).sort((a, b) => a.e - b.e)
+  return <div className="graficos">
+    <Card t={`Lo que se gasta de verdad (${d.añoLiq})`} wide lead={<>Con las cuentas cerradas de {d.añoLiq} de {nf(con.length)} ayuntamientos: gastaron {nf(Math.round(eG))} de cada 100 € que tenían para gastar, pero solo <b>{nf(Math.round(eI))} de cada 100 €</b> de las inversiones. Al cerrar el año les quedaba un remanente para gastos generales de {M(rt)}.</>}>
+      <Vasos vasos={[{ n: 'Todo el gasto', v: eG }, { n: 'Inversiones', v: eI }]} />
+    </Card>
+    <Card t="Las inversiones, según el tamaño" lead="Mediana de lo gastado en inversiones sobre lo que había para invertir.">
+      <Columnas titulo="Ejecución de las inversiones del municipio mediano, por tamaño" fmt={v => `${nf(v)} %`} items={porT.map((x, i) => ({ x: TRAMOS[i][2], valor: Math.round(x.inv), color: '#ffd166' }))} />
+    </Card>
+    <Card t="Las ciudades que menos invierten de lo que pueden" lead="Municipios de 20.000 habitantes o más: inversiones gastadas sobre las disponibles.">
+      <Barras titulo={`Ejecución de las inversiones en ${d.añoLiq}, las más bajas`} fmt={v => `${nf(v)} %`} max={100} limite={10} items={peor.slice(0, 10).map(({ m, e }) => ({ id: m[0] + m[1], nombre: bonito(m[0]), sub: PROV[m[1]], valor: Math.round(e), color: '#ffd166' }))} />
+      <p className="nota">Lo que no se gasta en un año puede pasar al siguiente (remanentes de crédito): una ejecución baja no siempre es dinero perdido.</p>
     </Card>
   </div>
 }
@@ -147,6 +179,7 @@ export default function App() {
         {sec === 'tamano' && <Tamano d={d} refs={refs} />}
         {sec === 'mapa' && <Mapa d={d} />}
         {sec === 'reparto' && <Reparto d={d} />}
+        {sec === 'gastado' && (d.añoLiq ? <Gastado d={d} /> : <p className="nota">Las cuentas cerradas llegan en la próxima actualización.</p>)}
       </motion.div>
       <p className="nota aviso">Son presupuestos iniciales: lo que cada ayuntamiento prevé gastar e ingresar a principio de año, consolidado con sus organismos y empresas, no lo que gasta al final. Faltan los ayuntamientos que no lo enviaron a Hacienda. Por habitante, con la población que da el propio inventario de Hacienda.</p>
       <Fuentes ids={[]} pre="Fuentes" extra={[{ n: `Ministerio de Hacienda · CONPREL, presupuestos de las entidades locales ${d.año}`, u: 'https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL' }]} />
