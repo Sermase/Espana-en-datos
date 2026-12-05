@@ -79,7 +79,8 @@ for (const [feed, inicio] of Object.entries(FEEDS)) {
       const tp = e.match(/<cac:TenderingProcess>([\s\S]*?)<\/cac:TenderingProcess>/)?.[1] ?? ''
       const proc = uno(tp, 'cbc:ProcedureCode'), sistema = uno(e, 'cbc:ContractingSystemCode') ?? '?'
       const titulo = deco(uno(e, 'title'))
-      const am = sistema === '1' || /acuerdos? marco|^\s*a\.?m\.?h?\b/i.test(titulo ?? '')
+      // 1 = se establece un acuerdo marco (techo); 3 = contrato basado en un acuerdo marco (gasto de verdad)
+      const am = sistema === '1' || (sistema !== '3' && /acuerdos? marco|^\s*a\.?m\.?h?\b/i.test(titulo ?? ''))
       sube(log.codigos.sistema, sistema); if (/acuerdos? marco/i.test(titulo ?? '')) sube(log.codigos.sistemaAM, sistema)
       const res = bloques(e, 'cac:TenderResult').map(b => {
         const w = b.match(/<cac:WinningParty>([\s\S]*?)<\/cac:WinningParty>/)?.[1] ?? ''
