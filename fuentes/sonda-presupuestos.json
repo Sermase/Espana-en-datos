@@ -1,178 +1,54 @@
 {
- "fecha": "2026-12-05T07:13:15.661Z",
+ "fecha": "2026-12-05T08:03:17.191Z",
  "paginas": {
   "conprel": {
    "estado": 200,
    "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
-   "tipo": "text/html; charset=utf-8",
-   "largo": "40865",
    "bytes": 40803,
-   "enlaces": [
-    "/SGFAL/CONPREL/Content/css?v=ZZYKcNdM1ljq_PyKntr3wpVaCBoObby45Tmp4r1Hd0Y1",
-    "/SGFAL/CONPREL/bundles/jquery?v=uTAcyTiTZE9mwLxQs1MjLK2am6kX1LR3CmyOzZIBUpw1",
-    "/SGFAL/CONPREL/Marco/bundles/js?v=G6bQ-kGWy1hccp6FbgDwdeFm-_FAw8T-48PYlQVrVp81",
-    "/SGFAL/CONPREL/Marco/bundles/css?v=sN0roQSAvz_xsIS70n7dO2X8UejwnmFpY1qDid3hlec1",
-    "/SGFAL/CONPREL/Content/jquery-ui.css",
-    "/SGFAL/CONPREL/Content/Site.css",
-    "/SGFAL/CONPREL/Scripts/mapaEs.js",
-    "/SGFAL/CONPREL/Scripts/jquery-ui.js",
-    "/SGFAL/CONPREL/Scripts/jquery.maphilight.js",
-    "/SGFAL/CONPREL/Scripts/jquery.form.js",
-    "/SGFAL/CONPREL/signalr/hubs",
-    "//serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Marco/img/favicon.ico",
-    "/SGFAL/CONPREL/Marco/img/EscudoH.png",
-    "/SGFAL/CONPREL/Marco/img/Acciones/excel_icon.png",
-    "/SGFAL/CONPREL/Marco/img/Acciones/Icon_Access.png",
-    "/SGFAL/CONPREL/Marco/img/mapaes.png",
-    "/SGFAL/CONPREL/Marco/img/Acciones/IconoZip.png",
-    "mailto:sugerencias.presupuestoseell@hacienda.gob.es",
-    "/SGFAL/CONPREL/Navegacion/Accesibilidad",
-    "http://jigsaw.w3.org/css-validator/validator?profile=css3&uri=https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
-    "/SGFAL/CONPREL/Marco/img/ministerio/css.gif",
-    "http://jvalidator.w3.org/check?uri=https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
-    "/SGFAL/CONPREL/Marco/img/ministerio/xhtml.gif",
-    "/SGFAL/CONPREL/Marco/img/ministerio/wcag2.1AA-blue-v.gif"
+   "cookies": null,
+   "formularios": [
+    "EjercicioSeleccionado",
+    "TipoDato",
+    "CCAASeleccionado"
    ],
-   "inicio": "\r\n<!DOCTYPE html>\r\n<html lang=\"es-ES\" xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"es-ES\" xmlns:og=\"http://ogp.me/ns#\">\r\n<head>\r\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\" />\r\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\r\n    <meta charset=\"utf-8\" />\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title></title>\r\n\r\n    \r\n    <link href=\"/SGFAL/CONPREL/Content/css?v=ZZYKcNdM1ljq_PyKntr3wpVaCBoObby45Tmp4r1Hd0Y1\" rel=\"stylesheet\"/>\r\n\r\n    <script src=\"/SGFAL/CONPREL/bundles/jquery?v=uTAcyTiTZE9mwLxQs1MjLK2am6kX1LR3CmyOzZIBUpw1\"></script>\r\n\r\n    <script src=\"/SGFAL/CONPREL/Marco/bundles/js?v=G6bQ-kGWy1hccp6FbgDwdeFm-_FAw8T-48PYlQVrVp81\"></script>\r\n\r\n    <link href=\"/SGFAL/CONPREL/Marco/bundles/css?v=sN0roQSAvz_xsIS70n7dO2X8UejwnmFpY1qDid3hlec1\" rel=\"stylesheet\"/>\r\n\r\n    <link href=\"/SGFAL/CONPREL/Content/jquery-ui.css\" rel=\"stylesheet\"/>\r\n\r\n    <link href=\"/SGFAL/CONPREL/Content/Site.css\" rel=\"stylesheet\"/>\r\n\r\n    <link href=\"/SGFAL/CONPREL/Scripts/mapaEs.js\" rel=\"stylesheet\"/>\r\n\r\n    <script src=\"/SGFAL/CONPREL/Scripts/jquery-ui.js\"></script>\r\n\r\n    <script src=\"/SGFAL/CONPREL/Scripts/jquery.maphilight.js\"></script>\r\n\r\n    <script src=\"/SGFAL/CONPREL/Scripts/jquery.form.js\"></script>\r\n\r\n\r\n\r\n    \r\n    <script src=\"/SGFAL/CONPREL/signalr/hubs\"></script>\r\n\r\n    <!-- Foralización de la página maestra -->\r\n    <link id=\"Favicon1\" rel=\"shortcut icon\" href=\"//serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Marco/img/favicon.ico\" type=\"image/x-icon\" />\r\n    <link id=\"Favicon2\" rel=\"icon\" href=\"//serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Marco/img/favicon.ico\" type=\"image/ico\" />\r\n    <!-- Metadatos HTML -->\r\n    <meta name=\"application-name\" lang=\"es\" content=\"CONPREL: Consulta Presupuestos y Liquidaciones de EELL\" />\r\n    <meta name=\"title\" lang=\"es\" content=\"CONPREL: Consulta Presupuestos y Liquidaciones de EELL\" />\r\n    <meta name=\"description\" lang=\"es\" content=\"Aplicación informática CONPREL: Consulta Presupuestos y Liquidaciones de EELL\" />\r\n    <meta name=\"keywords\" lang=\"es\" content=\"SGFAL, MINHAFP, EELL, Entidades Locales, CCAA, Comunidades Autónomas, Secretaría General de Financiación Autonómica y Local, CONPREL Consulta Presupuestos y Liquidaciones de EELL\" />\r\n    <meta name=\"author\" lang=\"es\" content=\"SGFAL\" />\r\n    <!-- Metadatos DublinCore (DCMI) -->\r\n    <meta name=\"DC.subject\" lang=\"es\" content=\"CONPREL: Consulta Presupuestos y Liquidaciones de EELL\" />\r\n    <meta name=\"DC.title\" lang=\"es\" content=\"CONPREL: Consulta Presupuestos y Liquidaciones de EELL\" />\r\n    <meta name=\"DC.description\" lang=\"es\" content=\"CONPREL: Consulta Presupuestos y Liquidaciones de EELL\" />\r\n    <meta name=\"DC.language\" scheme=\"RFC1766\" content=\"es\" />\r\n    <meta name=\"DC.creator\" content=\"SGFAL\" />\r\n\r\n    <script type=\"text/javascript\">\r\n        var config = {\r\n            base: '/SGFAL/CONPREL/'\r\n        };\r\n    </script>\r\n\r\n</head>\r\n<body id=\"home\">\r\n\r\n    <!-- loader -->\r\n    <div class=\"row MarcoLoader justify-content-center\" id=\"loading\" style=\"display:none;\">\r\n        <div class=\"col-lg-2 align-self-center\">\r\n            <div class=\"loader\"></div>\r\n        </div>\r\n    </div>\r\n\r\n    <!-- 1. Contenido Página -->\r\n    <div class=\"contenedor\">\r\n        <!-- 1.1. Cabecera -->\r\n        <div class=\"cabecera\">\r\n            <h1 class=\"oculto\">\r\n                <span>Ministerio de Hacienda</span>\r\n            </h1>\r\n            <!-- 1.1.1 Parte superior de cabecera: idiomas y enlaces de ayuda -->\r\n            <!--  1.1.2 Parte central de la cabecera: imagen y escudo institucional  -->\r\n            <div id=\"imagenEscudo\" class='cab_b'>\r\n                <div class=\"titulocab\">\r\n                    <div class=\"escudo\">\r\n                        <a id=\"referencia_escudo\" title='Ir a la p&#225;gina del Ministerio' href='https://www.hacienda.gob.es'\r\n                           target=\"_blank\">\r\n                            <img id=\"Image1\" alt='Escudo G",
-   "entradas": 0
+   "rutas": [
+    "/Consulta/RecargarComboEjercicioPorPublicacion",
+    "/Consulta/DescargaFichero?CCAA=",
+    "/Consulta/DescargaFicheroMetodologico?idFichero=",
+    "/Consulta/ExisteFichero"
+   ]
   },
-  "conprelDescargas": {
+  "conprelJs": {
+   "estado": 200,
+   "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Scripts/mapaEs.js",
+   "bytes": 1406,
+   "cookies": null,
+   "formularios": [],
+   "rutas": []
+  },
+  "ccaaDescargaPres": {
+   "estado": 200,
+   "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionPresupuestos/html/sesion_expirada.htm",
+   "bytes": 1338,
+   "cookies": null,
+   "formularios": [],
+   "rutas": []
+  },
+  "ccaaDescargaLiq": {
    "estado": 404,
-   "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Consulta/DescargaFicheros",
-   "tipo": "text/html; charset=utf-8",
-   "largo": "1963",
-   "bytes": 1963,
-   "enlaces": [],
-   "inicio": "<!DOCTYPE html>\r\n<html>\r\n    <head>\r\n        <title>The resource cannot be found.</title>\r\n        <meta name=\"viewport\" content=\"width=device-width\" />\r\n        <style>\r\n         body {font-family:\"Verdana\";font-weight:normal;font-size: .7em;color:black;} \r\n         p {font-family:\"Verdana\";font-weight:normal;color:black;margin-top: -5px}\r\n         b {font-family:\"Verdana\";font-weight:bold;color:black;margin-top: -5px}\r\n         H1 { font-family:\"Verdana\";font-weight:normal;font-size:18pt;color:red }\r\n         H2 { font-family:\"Verdana\";font-weight:normal;font-size:14pt;color:maroon }\r\n         pre {font-family:\"Consolas\",\"Lucida Console\",Monospace;font-size:11pt;margin:0;padding:0.5em;line-height:14pt}\r\n         .marker {font-weight: bold; color: black;text-decoration: none;}\r\n         .version {color: gray;}\r\n         .error {margin-bottom: 10px;}\r\n         .expandable { text-decoration:underline; font-weight:bold; color:navy; cursor:pointer; }\r\n         @media screen and (max-width: 639px) {\r\n          pre { width: 440px; overflow: auto; white-space: pre-wrap; word-wrap: break-word; }\r\n         }\r\n         @media screen and (max-width: 479px) {\r\n          pre { width: 280px; }\r\n         }\r\n        </style>\r\n    </head>\r\n\r\n    <body bgcolor=\"white\">\r\n\r\n            <span><H1>Server Error in '/SGFAL/CONPREL' Application.<hr width=100% size=1 color=silver></H1>\r\n\r\n            <h2> <i>The resource cannot be found.</i> </h2></span>\r\n\r\n            <font face=\"Arial, Helvetica, Geneva, SunSans-Regular, sans-serif \">\r\n\r\n            <b> Description: </b>HTTP 404. The resource you are looking for (or one of its dependencies) could have been removed, had its name changed, or is temporarily unavailable. &nbsp;Please review the following URL and make sure that it is spelled correctly.\r\n            <br><br>\r\n\r\n            <b> Requested URL: </b>/SGFAL/CONPREL/Consulta/DescargaFicheros<br><br>\r\n\r\n            </font>\r\n\r\n    </body>\r\n</html>\r\n",
-   "entradas": 0
+   "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionLiquidaciones/html/sesion_expirada.htm",
+   "bytes": 1245,
+   "cookies": null,
+   "formularios": [],
+   "rutas": []
   },
-  "ccaaPresupuestos": {
-   "estado": 200,
-   "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionPresupuestos/aspx/inicio.aspx",
-   "tipo": "text/html; charset=utf-8",
-   "largo": "9664",
-   "bytes": 9631,
-   "enlaces": [
-    "../aspx/MenuREP.aspx",
-    "../aspx/menuIC.aspx",
-    "../aspx/Ayudas.aspx?opcion=PR",
-    "../aspx/Ayudas.aspx?opcion=AV",
-    "../aspx/Ayudas.aspx?opcion=DC",
-    "../aspx/SelconsultaDC.aspx",
-    "../aspx/SelDescargaDC.aspx",
-    "../aspx/Ayudas.aspx?opcion=DS",
-    "../aspx/SelconsultaDCF.aspx",
-    "../aspx/SeldescargaDF.aspx",
-    "../aspx/menuConsultaAvanzada.aspx",
-    "../aspx/inicio.aspx",
-    "../aspx/MapaWeb.aspx",
-    "../aspx/Accesibilidad.aspx",
-    "../aspx/Sel_Proyecto.aspx",
-    "../aspx/Sel_Avance.aspx"
-   ],
-   "inicio": "\r\n\r\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-ES\" xml:lang=\"es-ES\">\r\n\r\n    <head id=\"Head1\"><meta http-equiv=\"Content-Type\" content=\"text/html; charset=iso-8859-1\" /><meta name=\"keywords\" content=\"Presupuestos, CCAA, Comunidades Autónomas \" /><meta name=\"description\" content=\"Aplicación de acceso a los datos de los presupuestos de las CCAA\" /><link href=\"../App_Themes/Estilos/estilos_PP.css\" type=\"text/css\" rel=\"stylesheet\" media=\"screen\" /><link href=\"../App_Themes/Estilos/estilos_PP_imprimir.css\" type=\"text/css\" rel=\"stylesheet\" media=\"print\" />\r\n                <!-- Favicon -->\r\n        <link id=\"Favicon1\" rel=\"shortcut icon\" href=\"../App_Themes/imgs/favicon.ico\" type=\"image/x-icon\" /><link id=\"Favicon2\" rel=\"icon\" href=\"../App_Themes/imgs/favicon.ico\" type=\"image/ico\" /><title>\r\n\tInicio\r\n</title></head>\r\n\r\n    <body>\r\n\r\n        <div id=\"contenedor_raiz\">\r\n        \r\n            <form method=\"post\" action=\"./inicio.aspx\" id=\"form1\">\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"/wEPDwUJNzIyMTU4ODI2D2QWAmYPZBYCAgMPZBYCAgMPZBYIAgUPDxYCHgdWaXNpYmxlaGRkAgcPFgIfAGhkAgwPDxYCHwBoZGQCDg8WAh8AaGRkg90sOtoV7wK6G6IA3Xc3oYJH5V/K8b6raW2hWIqmtpc=\" />\r\n\r\n<input type=\"hidden\" name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\" value=\"EFABFB3F\" />\r\n<input type=\"hidden\" name=\"__EVENTVALIDATION\" id=\"__EVENTVALIDATION\" value=\"/wEdAAKmJJ568qN+LY8eb6QhdGbA3ArMRrq5HBMoH9wVMHNM++76jkiPuutiktCG08G+72de6mCQtNvRf34OcuHVHy2n\" />\r\n            \r\n                <div id=\"cabecera_pagina\">   \r\n                    <div id=\"escudo\">\r\n                        <img src=\"../App_Themes/imgs/escudo.PNG\" title=\"Escudo Ministerio de Hacienda\" alt=\"Escudo Ministerio de Hacienda\"/>                \r\n                    </div>                                             \r\n                    \r\n                    <div id=\"app\">Presupuestos de las Comunidades Autónomas</div>                                            \r\n                </div>\r\n\r\n                <div id=\"franjaMigas\">                \r\n                    <span class=\"migas\">\r\n                        <span id=\"SiteMapPath1\" class=\"breadcrumb\"><span>Inicio</span></span>\r\n                    </span>                    \r\n                </div>\r\n                        \r\n                <div id=\"contenido\">\r\n                    \r\n\r\n\r\n\r\n    <div class=\"titulo\">\r\n        <h1>ACCESO A DATOS DE LOS PRESUPUESTOS DE LAS COMUNIDADES AUTÓNOMAS</h1>\r\n    </div>\r\n\r\n    <div class=\"seleccion\">Seleccione una de las siguientes opciones:</div>    \r\n        <div><br />\r\n            <img style=\"vertical-align: middle;\" alt=\"\" src=\"../App_Themes/Imgs/informes.png\"/>&nbsp;&nbsp;<a style=\"vertical-align:middle;\" href=\"../aspx/MenuREP.aspx\">Informes de Presupuestos</a>\r\n        </div> \r\n        <ul class=\"menu_inicio\"> \r\n            \r\n            <li>\r\n                <input type=\"submit\" name=\"ctl00$MainContent$btnNotasMetodologicas\" value=\"Notas Metodológicas\" id=\"MainContent_btnNotasMetodologicas\" title=\"Se abrirá una nueva ventana con la información sobre Notas Metodológicas\" class=\"botonFichero1\" onmouseover=\"this.style.color=&#39;red&#39;\" onmouseout=\"this.style.color=&#39;&#39;\" />   \r\n            </li> \r\n\r\n              <li>\r\n                  <a href=\"../aspx/menuIC.aspx\" target=\"_blank\" title=\"Se abrirá una ventana con la Información Complementaria\" rel=\"opener\"> Información complementaria</a>\r\n              </li>\r\n\r\n            <li>\r\n                \r\n                <span id=\"MainContent_Lbl_no_hay_proyecto\">PROYECTOS DE PRESUPUESTOS</span>\r\n                    <!--<a class=\"hipervinculo_mas\" href=\"../aspx/Ayudas.aspx?opcion=PR\" target=\"_blank\" title=\"Se abrirá una ventana con la información sobre Proyectos de Presupuestos\"></a>-->\r\n                    (No disponible)                           \r\n               \r\n            </li>\r\n            <li>\r\n                <s",
-   "entradas": 0
-  },
-  "ccaaLiquidaciones": {
-   "estado": 200,
-   "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionLiquidaciones/aspx/menuInicio.aspx",
-   "tipo": "text/html; charset=utf-8",
-   "largo": "8640",
-   "bytes": 8603,
-   "enlaces": [
-    "../aspx/MenuIC.aspx",
-    "../aspx/Ayudas.aspx?opcion=AV",
-    "../aspx/Ayudas.aspx?opcion=DC",
-    "../aspx/SelconsultaDC.aspx",
-    "../aspx/SelDescargaDC.aspx",
-    "../aspx/Ayudas.aspx?opcion=DS",
-    "../aspx/SelconsultaDCF.aspx",
-    "../aspx/SeldescargaDF.aspx",
-    "../aspx/menuinicio.aspx",
-    "../aspx/MapaWeb.aspx",
-    "../aspx/Accesibilidad.aspx",
-    "../aspx/Sel_Avance.aspx",
-    "../aspx/menuConsultaAvanzada.aspx"
-   ],
-   "inicio": "\r\n\r\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es-ES\" xml:lang=\"es-ES\">\r\n\r\n<head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=iso-8859-1\" /><meta name=\"keywords\" content=\"liquidación de presupuestos, CCAA\" /><meta name=\"description\" content=\"Aplicación de acceso a los datos de la liquidación de los presupuestos de las CCAA\" /><link href=\"../App_Themes/Estilos/estilos_PL.css\" type=\"text/css\" rel=\"stylesheet\" media=\"screen\" /><link href=\"../App_Themes/Estilos/estilos_PL_imprimir.css\" type=\"text/css\" rel=\"stylesheet\" media=\"print\" />\r\n\r\n            <!-- Favicon -->\r\n    <link id=\"Favicon1\" rel=\"shortcut icon\" href=\"../App_Themes/imgs/favicon.ico\" type=\"image/x-icon\" /><link id=\"Favicon2\" rel=\"icon\" href=\"../App_Themes/imgs/favicon.ico\" type=\"image/ico\" /><title>\r\n\tInicio\r\n</title></head>\r\n\r\n<body>\r\n\r\n    <div id=\"contenedor_raiz\">\r\n    \r\n        <form method=\"post\" action=\"./menuInicio.aspx\" id=\"form1\">\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"/wEPDwUKMTMzMzcwNDQ4MQ9kFgJmD2QWAgIDD2QWAgIDD2QWAgIGDxYCHgdWaXNpYmxlaGRk25QjKVcGjqAj0IJzTnkxKtoaftDYgBGQ56ross8MmTg=\" />\r\n\r\n<input type=\"hidden\" name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\" value=\"9E21F70A\" />\r\n<input type=\"hidden\" name=\"__EVENTVALIDATION\" id=\"__EVENTVALIDATION\" value=\"/wEdAAPoo9uHBi07Sr5j9MCh9USZ3ArMRrq5HBMoH9wVMHNM+yhomRtdOggmZke+bRodw2VmhrX3A4LDud5xdBYA4yAhxFMhQ4n845iHei34R9y4Ig==\" />\r\n        \r\n            <div id=\"cabecera_pagina\">   \r\n                <div id=\"escudo\">\r\n                    <img src=\"../App_Themes/imgs/escudo.png\" title=\"Escudo Ministerio de Hacienda\" alt=\"Escudo Ministerio de Hacienda\"/>                \r\n                </div>                                             \r\n                    <div id=\"app\">Liquidación de los Presupuestos de las Comunidades Autónomas</div>\r\n            </div>\r\n\r\n            <div id=\"franjaMigas\">                \r\n                    <span class=\"migas\">\r\n                        <span id=\"SiteMapPath1\" class=\"breadcrumb\"><span>Inicio</span></span>\r\n                    </span>                    \r\n                </div>\r\n\r\n                    \r\n            <div id=\"contenido\">\r\n                \r\n\r\n    <div class=\"titulo\">\r\n        <h1>ACCESO A DATOS DE LA LIQUIDACIÓN DE LOS PRESUPUESTOS DE LAS COMUNIDADES AUTÓNOMAS</h1>\r\n    </div>\r\n\r\n    <div class=\"seleccion\">Seleccione una de las siguientes opciones:</div>    \r\n        \r\n        <ul class=\"menu_inicio\"> \r\n            <li>\r\n                <input type=\"submit\" name=\"ctl00$MainContent$btnNotasMetodologicas\" value=\"Notas Metodológicas\" id=\"MainContent_btnNotasMetodologicas\" title=\"Se abrirá una nueva ventana con la información sobre Notas Metodológicas\" class=\"botonFichero1\" onmouseover=\"this.style.color=&#39;red&#39;\" onmouseout=\"this.style.color=&#39;&#39;\" />  \r\n            </li> \r\n\r\n            <li>\r\n                <a href=\"../aspx/MenuIC.aspx\" title=\"Se abrirá una ventana con la Información Complementaria\" target=\"_blank\" rel=\"opener\">Información complementaria</a>\r\n\r\n            </li>\r\n\r\n\r\n            <li>\r\n                <span id=\"MainContent_Lbl_no_hay_avance\">AVANCE LIQUIDACIÓN PRESUPUESTO</span>\r\n                    <a class=\"hipervinculo_mas\" href=\"../aspx/Ayudas.aspx?opcion=AV\" target=\"_blank\" title=\"Se abrirá una ventana con la información sobre el Presupuesto Consolidado (Avance)\" rel=\"opener\"></a>\r\n                    (No disponible)                           \r\n               \r\n            </li>  \r\n           \r\n                    \r\n            <li>DATOS DEFINITIVOS LIQUIDACIÓN PRESUPUESTO   (Datos hasta 2024)                       \r\n                <ul>\r\n                    <li>DATOS CONSOLIDADOS                                 \r\n                        <a class=\"hipervinculo_mas\" href=\"../aspx/Ayudas.aspx?opcion=DC\" target=\"_blank\" title=\"Se abrirá una ventana con la información",
-   "entradas": 0
-  },
-  "placspAtom": {
-   "estado": 200,
-   "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
-   "tipo": "application/atom+xml",
-   "largo": null,
-   "bytes": 5255161,
-   "enlaces": [
-    "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
-    "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261130_201526.atom"
-   ],
-   "inicio": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\" xmlns:cbc=\"urn:dgpe:names:draft:codice:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:dgpe:names:draft:codice:schema:xsd:CommonAggregateComponents-2\" xmlns:cac-place-ext=\"urn:dgpe:names:draft:codice-place-ext:schema:xsd:CommonAggregateComponents-2\" xmlns:cbc-place-ext=\"urn:dgpe:names:draft:codice-place-ext:schema:xsd:CommonBasicComponents-2\" xmlns:at=\"http://purl.org/atompub/tombstones/1.0\" xmlns:ns7=\"urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2\">\n    <author>\n        <name>Plataforma de Contratación del Sector Público</name>\n        <uri>https://contrataciondelestado.es</uri>\n        <email>contrataciondelestado@hacienda.gob.es</email>\n    </author>\n    <id>https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom</id>\n    <link href=\"https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom\" rel=\"self\"/>\n    <link href=\"https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom\" rel=\"first\"/>\n    <link href=\"https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261130_201526.atom\" rel=\"next\"/>\n    <title>Licitaciones publicadas en la Plataforma de Contratación del Sector Público: licitacionesPerfilesContratanteCompleto v3</title>\n    <updated>2026-11-30T20:15:26.312+01:00</updated>\n    <entry>\n        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21026788</id>\n        <link href=\"https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=6bVvRutrCMnI8aL3PRS10Q%3D%3D\"/>\n        <summary type=\"text\">Id licitación: 3038056Y; Órgano de Contratación: Alcaldía del Ayuntamiento de Xirivella; Importe: 10029.15 EUR; Estado: RES</summary>\n        <title>Redacción de proyecto, dirección facultativa, coordinación de seguridad: Adecuación de parcela frente polideportivo R. Sáez (CB13)</title>\n        <updated>2026-11-30T20:07:41.554+01:00</updated>\n        <cac-place-ext:ContractFolderStatus>\n            <cbc:ContractFolderID>3038056Y</cbc:ContractFolderID>\n            <cbc-place-ext:ContractFolderStatusCode languageID=\"es\" listURI=\"https://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc\">RES</cbc-place-ext:ContractFolderStatusCode>\n            <cac-place-ext:LocatedContractingParty>\n                <cbc:ContractingPartyTypeCode listURI=\"http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc\">3</cbc:ContractingPartyTypeCode>\n                <cbc:ActivityCode listURI=\"http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc\">1</cbc:ActivityCode>\n                <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=yMKqC3nRBKsQK2TEfXGy%2BA%3D%3D</cbc:BuyerProfileURIID>\n                <cac:Party>\n                    <cbc:WebsiteURI>http://www.xirivella.es</cbc:WebsiteURI>\n                    <cac:PartyIdentification>\n                        <cbc:ID schemeName=\"DIR3\">L01461108</cbc:ID>\n                    </cac:PartyIdentification>\n                    <cac:PartyIdentification>\n                        <cbc:ID schemeName=\"NIF\">P4611200I</cbc:ID>\n                    </cac:PartyIdentification>\n                    <cac:PartyIdentification>\n                        <cbc:ID schemeName=\"ID_PLATAFORMA\">30989340142694</cbc:ID>\n                    </cac:PartyIdentification>\n                    <cac:PartyName>\n                        <cbc:Name>Alcaldía del Ayuntamiento de Xirivella</cbc:Name>\n                    </cac:PartyName>\n                    <cac:PostalAddress>\n                        <cbc:CityName>Xirivella</cbc:CityName>\n                        <cbc:PostalZone>46950</cbc:PostalZone>\n                        <cac:AddressLine>\n                            <cbc:Line>Plaza de la Concordia, s/n</cbc:Line>\n                        </cac:AddressLine>\n                        <cac:Country>\n                            <cbc:IdentificationCode listURI=\"http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc\">ES</cbc:IdentificationCode>\n                            <cbc:Name>España</cbc:Name>\n                        </cac:Country>\n                    </cac:PostalAddress>\n                    <cac:Contact>\n                        <cbc:Name>Alcaldía del Ayuntamiento de Xirivella</cbc:Name>\n                        <cbc:Telephone>963135050</cbc:Telephone>\n                        <cbc:Telefax>963703179</cbc:Telefax>\n                        <cbc:ElectronicMail>contractacio@xirivella.es</cbc:ElectronicMail>\n                    </cac:Contact>\n                </cac:Party>\n                <cac-place-ext:ParentLocatedParty>\n                    <cac:PartyName>\n                        <cbc:Name>Xirivella</cbc:Name>\n                    </cac:PartyName>\n                    <cac-place-ext:ParentLocatedParty>\n                        <cac:PartyName>\n                            <cbc:Name>Ayuntamientos</cbc:Name>\n                        </cac:PartyName>\n                        <cac-place-ext:ParentLocatedParty>\n                            <cac:PartyName>\n<cbc:Name>Valencia</cbc:Name>\n                            </cac:PartyName>\n                            <cac-place-ext:ParentLocatedParty>\n<cac:PartyName>\n    <cbc:Name>Comunidad Valenciana</cbc:Name>\n</cac:PartyName>\n<cac-place-ext:ParentLocatedParty>\n    <cac:PartyName>\n        <cbc:Name>ENTIDADES LOCALES</cbc:Name>\n    </cac:PartyName>\n    <cac-place-ext:ParentLocatedParty>\n        <cac:PartyName>\n            <cbc:Name>Sector Público</cbc:Name>\n        </cac:PartyName>\n    </cac-place-ext:ParentLocatedParty>\n</cac-place-ext:ParentLocatedParty>\n                            </cac-place-ext:ParentLocatedParty>\n                        </cac-place-ext:Paren",
-   "entradas": 183
-  }
- },
- "datosGob": {
-  "e05250001-presupuestos-y-liquidaciones-de-las-entidades-locales-datos-agregados": {
-   "estado": 200,
-   "modificado": "mié, 27 feb 2013 23:00:00 GMT+0000",
-   "dist": [
-    {
-     "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
-     "formato": "application/msaccess",
-     "titulo": "Presupuestos y liquidaciones de las Entidades Locales. Datos agregados"
-    },
-    {
-     "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
-     "formato": "Excel xlsx",
-     "titulo": "Presupuestos y liquidaciones de las Entidades Locales. Datos agregados"
-    }
-   ]
-  },
-  "e05250001-presupuestos-y-liquidaciones-de-las-entidades-locales-datos-individuales": {
-   "estado": 200,
-   "modificado": "lun, 25 mar 2013 23:00:00 GMT+0000",
-   "dist": [
-    {
-     "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
-     "formato": "application/msaccess",
-     "titulo": "Presupuestos y liquidaciones de las Entidades Locales. Datos individuales"
-    },
-    {
-     "url": "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL",
-     "formato": "Excel xlsx",
-     "titulo": "Presupuestos y liquidaciones de las Entidades Locales. Datos individuales"
-    }
-   ]
-  },
-  "e05250001-liquidacion-de-presupuestos-de-las-comunidades-y-ciudades-autonomas-base-de-datos": {
-   "estado": 200,
-   "modificado": "sáb, 02 mar 2013 23:00:00 GMT+0000",
-   "dist": [
-    {
-     "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionLiquidaciones/aspx/menuInicio.aspx",
-     "formato": "XHTML",
-     "titulo": "Liquidación de Presupuestos de las Comunidades Autónomas. Base de datos. Consultas"
-    },
-    {
-     "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionLiquidaciones/aspx/menuInicio.aspx",
-     "formato": "Excel xlsx",
-     "titulo": "Liquidación de Presupuestos de las Comunidades Autónomas. Base de datos. Descargas en Excel"
-    }
-   ]
-  }
- },
- "contratos": {
-  "placspMes": {
-   "u": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202611.zip",
-   "error": "fetch failed"
-  },
-  "placspAgregadas": {
-   "u": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
-   "error": "fetch failed"
-  },
-  "placspMenores": {
-   "u": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip",
-   "error": "fetch failed"
+  "ccaaDescargaLiqF": {
+   "estado": 404,
+   "url": "https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionLiquidaciones/html/sesion_expirada.htm",
+   "bytes": 1245,
+   "cookies": null,
+   "formularios": [],
+   "rutas": []
   }
  }
 }
