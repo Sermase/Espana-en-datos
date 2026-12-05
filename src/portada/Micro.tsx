@@ -119,6 +119,12 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'pesca': {
+      // Olas: la serie de capturas como un mar que baja
+      const se = (R.pesca?.serie as number[] | undefined) ?? [], mx = Math.max(1, ...se), mn = Math.min(...se, mx)
+      const pts = se.map((v, i) => `${6 + i * 88 / Math.max(1, se.length - 1)},${62 - (v - mn) / Math.max(1, mx - mn) * 44}`).join(' ')
+      return <S>{se.length > 1 && <><polyline points={pts} fill="none" stroke={c} strokeWidth={2} className="mi-sube" /><polygon points={`6,70 ${pts} 94,70`} fill={c} fillOpacity={0.15} /></>}</S>
+    }
     case 'presupuestos': {
       // Un tique: renglones con el peso de las cinco políticas que más se llevan
       const t = (R.presupuestos?.top as [string, number][] | undefined) ?? [], mx = Math.max(1, ...t.map(x => x[1]))

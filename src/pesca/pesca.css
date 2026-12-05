@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+:root { --acc: #5fd3e6 }
+.pu-cifra { font-size: 15px; color: #c7dde4; margin: 4px 0 10px } .pu-cifra b { font: 700 22px Oxanium, sans-serif; color: var(--acc) }
+.pu-mar { width: 100%; height: auto; display: block; background: linear-gradient(#0a1c26, #0d2a36); border-radius: 4px }

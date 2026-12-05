@@ -24,7 +24,7 @@ export const AREAS: { id: AreaId; nombre: string; lema: string; color: string }[
   { id: 'economia', nombre: 'Economía', lema: 'Lo que ganamos, lo que cuesta vivir, lo que reparte lo público y lo que vendemos al mundo.', color: '#3df5b0' },
   { id: 'publico', nombre: 'Sector público', lema: 'Lo que ingresan y gastan las administraciones, en qué, y a quién ayudan.', color: '#f2b880' },
   { id: 'saber', nombre: 'Conocimiento', lema: 'Lo que estudiamos, lo que investigamos y cómo usamos la tecnología.', color: '#c3f584' },
-  { id: 'territorio', nombre: 'Territorio', lema: 'El agua, el clima, las montañas y el campo.', color: '#3fe6ff' },
+  { id: 'territorio', nombre: 'Territorio', lema: 'El agua, el clima, las montañas, el campo y el mar.', color: '#3fe6ff' },
   { id: 'movilidad', nombre: 'Energía y movilidad', lema: 'La luz, el combustible y cómo nos movemos.', color: '#ffb02e' },
   { id: 'ocio', nombre: 'Cultura y ocio', lema: 'Nuestra historia, cine, museos, libros y deporte.', color: '#f78fb3' },
 ]
@@ -64,6 +64,7 @@ export const TEMAS: Tema[] = [
   { id: 'clima', area: 'territorio', nombre: 'Clima', lema: 'Las rayas del calentamiento de cada observatorio desde los años cincuenta, los días de 35 °C, las noches tropicales y la lluvia.', color: '#ff7a59', vista: 'mapa', ruta: './clima/index.html' },
   { id: 'montana', area: 'territorio', nombre: 'Montaña y nieve', lema: 'La silueta de las cumbres, la nieve de hoy y la prevista en cada estación de esquí y los días con nieve de cada invierno.', color: '#d6ecff', vista: 'relieve', ruta: './montana/index.html' },
   { id: 'agricultura', area: 'territorio', nombre: 'Campo', lema: 'Qué produce el campo y cuánto vale, lo que España pone en Europa, la granja de cerdos, ovejas y vacas frente a las personas y cada comunidad.', color: '#8fd16a', vista: 'mapa', ruta: './agricultura/index.html' },
+  { id: 'pesca', area: 'territorio', nombre: 'Mar y pesca', lema: 'Lo que pesca la flota española y lo que se cría, frente a Europa, y un puerto con cada año menos barcos.', color: '#5fd3e6', vista: 'consola', ruta: './pesca/index.html' },
   // Energía y movilidad
   { id: 'energia', area: 'movilidad', nombre: 'Energía', lema: 'De dónde sale la electricidad, cuánto cuesta cada hora, de dónde viene el gas y cuánto CO₂ emite. En directo.', color: '#ffb02e', vista: 'consola', ruta: './energia/index.html' },
   { id: 'gasolineras', area: 'movilidad', nombre: 'Gasolineras', lema: 'El precio de hoy en las 12.000 gasolineras: la más barata cerca de ti, por provincia y por marca.', color: '#ff5f7e', vista: 'mapa', ruta: './gasolineras/index.html' },
