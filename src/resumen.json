@@ -538,13 +538,18 @@
  "derechos": {
   "gasto": 25.3,
   "año": "2025",
-  "sin": null,
-  "con": null,
-  "pobAño": null,
+  "sin": 41.9,
+  "con": 19.5,
+  "pobAño": "2025",
   "funciones": {
    "OLD": 10.7,
+   "SRV": 2.2,
    "SICK": 7.4,
-   "FAM": 1.4
+   "DIS": 1.5,
+   "UNE": 1.5,
+   "FAM": 1.4,
+   "HOU": 0.1,
+   "EXCL": 0.5
   }
  }
 }
