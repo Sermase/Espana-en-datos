@@ -25,7 +25,7 @@ const ACC = '#5fd3e6'
 const ult = (s: S | undefined | null): [number, number] | null => { if (!s) return null; for (let i = s.length - 1; i >= 0; i--) if (s[i] != null) return [i, s[i]!]; return null }
 const prim = (s: S | undefined | null): [number, number] | null => { if (!s) return null; const i = s.findIndex(x => x != null); return i < 0 ? null : [i, s[i]!] }
 const T = (v: number) => v >= 1e6 ? `${nf(v / 1e6, 2)} M t` : `${nf(Math.round(v / 1000))} mil t`
-const ES: [RegExp, string][] = [[/skipjack/i, 'Listado'], [/yellowfin/i, 'Rabil'], [/bigeye tuna/i, 'Patudo'], [/albacore/i, 'Atún blanco (bonito del norte)'], [/bluefin/i, 'Atún rojo'], [/chub mackerel/i, 'Estornino'], [/mackerel/i, 'Caballa'], [/horse mackerel|jack mackerel/i, 'Jurel'], [/pilchard|sardine/i, 'Sardina'], [/anchov/i, 'Boquerón (anchoa)'], [/blue whiting/i, 'Bacaladilla'], [/swordfish/i, 'Pez espada'], [/blue shark/i, 'Tintorera'], [/argentine hake/i, 'Merluza argentina'], [/hake/i, 'Merluza'], [/flying squid|squid/i, 'Calamar y pota'], [/octop/i, 'Pulpo'], [/mussel/i, 'Mejillón'], [/seabream|gilthead/i, 'Dorada'], [/seabass|sea bass/i, 'Lubina'], [/rainbow trout|trout/i, 'Trucha'], [/turbot/i, 'Rodaballo'], [/meagre/i, 'Corvina'], [/oyster/i, 'Ostra'], [/clam|carpet shell/i, 'Almeja'], [/cockle/i, 'Berberecho'], [/sole/i, 'Lenguado'], [/cod/i, 'Bacalao'], [/monk|angler/i, 'Rape'], [/megrim/i, 'Gallo'], [/shrimp|prawn/i, 'Gamba y langostino'], [/cuttlefish/i, 'Sepia'], [/sardinella/i, 'Alacha'], [/tuna/i, 'Atunes']]
+const ES: [RegExp, string][] = [[/skipjack/i, 'Listado'], [/yellowfin/i, 'Rabil'], [/bigeye tuna/i, 'Patudo'], [/albacore/i, 'Atún blanco (bonito del norte)'], [/bluefin/i, 'Atún rojo'], [/chub mackerel/i, 'Estornino'], [/mackerel/i, 'Caballa'], [/horse mackerel|jack mackerel/i, 'Jurel'], [/pilchard|sardine/i, 'Sardina'], [/anchov/i, 'Boquerón (anchoa)'], [/blue whiting/i, 'Bacaladilla'], [/swordfish/i, 'Pez espada'], [/blue shark/i, 'Tintorera'], [/argentine hake/i, 'Merluza argentina'], [/hake/i, 'Merluza'], [/flying squid|squid/i, 'Calamar y pota'], [/octop/i, 'Pulpo'], [/mussel/i, 'Mejillón'], [/seabream|gilthead/i, 'Dorada'], [/seabass|sea bass/i, 'Lubina'], [/rainbow trout|trout/i, 'Trucha'], [/turbot/i, 'Rodaballo'], [/meagre/i, 'Corvina'], [/oyster/i, 'Ostra'], [/clam|carpet shell/i, 'Almeja'], [/cockle/i, 'Berberecho'], [/sole/i, 'Lenguado'], [/cod/i, 'Bacalao'], [/monk|angler/i, 'Rape'], [/megrim/i, 'Gallo'], [/shrimp|prawn/i, 'Gamba y langostino'], [/cuttlefish/i, 'Sepia'], [/sardinella/i, 'Alacha'], [/sturgeon/i, 'Esturión'], [/tench/i, 'Tenca'], [/mullet/i, 'Mújol'], [/carp/i, 'Carpa'], [/tuna/i, 'Atunes']]
 const es = (n: string) => ES.find(([re]) => re.test(n))?.[1] ?? n
 
 function Card({ t, lead, children, wide }: { t: string; lead?: ReactNode; children: ReactNode; wide?: boolean }) {
@@ -54,15 +54,16 @@ function Acuicultura({ d }: { d: Datos }) {
   const a = d.acuicultura, e = d.acuiEspecies
   if (!a?.series.ES) return <p className="nota">Sin datos de acuicultura.</p>
   const s = a.series.ES, u = ult(s)!, l = Object.entries(a.series).filter(([g]) => g !== 'EU27_2020').map(([g, x]) => ({ g, v: ult(x)?.[1] ?? 0 })).sort((x, y) => y.v - x.v)
-  const val = ult(a.valor)
+  const val = ult(a.valor), NOUE = new Set(['NO', 'IS', 'UK', 'CH', 'TR', 'RS', 'ME', 'MK', 'AL', 'BA', 'LI', 'XK', 'UA', 'MD', 'GE'])
+  const lUE = l.filter(x => !NOUE.has(x.g)), pos = lUE.findIndex(x => x.g === 'ES') + 1
   return <div className="graficos">
-    <Card t="Lo que se cría" wide lead={<>{T(u[1])} criadas en {a.años[u[0]]}{val ? <>, por {nf(Math.round(val[1] / (/THS/.test(a.unidadValor ?? '') ? 1000 : 1e6)))} millones de euros</> : null}. España es {l[0]?.g === 'ES' ? 'el primer productor' : `el ${l.findIndex(x => x.g === 'ES') + 1}.º productor`} de la UE, sobre todo por el mejillón gallego.</>}>
+    <Card t="Lo que se cría" wide lead={<>{T(u[1])} criadas en {a.años[u[0]]}{val ? <>, por {nf(Math.round(val[1] / (/THS/.test(a.unidadValor ?? '') ? 1000 : 1e6)))} millones de euros</> : null}. España es {pos === 1 ? 'el primer productor' : `el ${pos}.º productor`} de la UE, sobre todo por el mejillón gallego.</>}>
       <Columnas titulo="Acuicultura en España, toneladas" fmt={T} cadaX={5} items={a.años.map((y, i) => ({ x: y, valor: s[i] ?? 0, color: ACC, destacado: i === u[0] })).filter(x => x.valor > 0)} />
     </Card>
     {e && e.lista.length > 0 && <Card t="Qué se cría" lead={`Especies de acuicultura por toneladas, ${e.año}.`}>
       <Barras titulo={`Acuicultura por especie, ${e.año}`} fmt={T} limite={8} items={e.lista.filter(x => x.v).map(x => ({ id: x.id, nombre: es(x.n), sub: es(x.n) === x.n ? undefined : x.n, valor: x.v!, color: ACC }))} />
     </Card>}
-    <Card t="Los mayores productores de la UE" lead="Toneladas criadas, último año de cada país.">
+    <Card t="Los mayores productores de Europa" lead="Toneladas criadas, último año de cada país. Noruega no es de la UE.">
       <Barras titulo="Acuicultura por país, toneladas" fmt={T} limite={8} items={l.slice(0, 8).map(x => ({ id: x.g, nombre: a.nombres[x.g], valor: x.v, color: x.g === 'ES' ? ACC : '#5f7480', destacado: x.g === 'ES' }))} />
     </Card>
   </div>

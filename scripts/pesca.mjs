@@ -63,8 +63,16 @@ try {
   const T = us.find(u => /TLW/.test(u)) ?? us[0], E = us.find(u => /EUR/.test(u))
   const tot = filas.filter(f => f.species === t && f.unit === T), años = añosDe(tot, 1990)
   datos.acuicultura = { años, series: porPais(tot, años), nombres: PAIS, valor: E ? serie(filas.filter(f => f.geo === 'ES' && f.species === t && f.unit === E), años, r0) : null, unidadValor: E ?? null }
-  const es = filas.filter(f => f.geo === 'ES' && especie(f.species) && f.unit === T), a2 = añosDe(es, 1990), k = a2.length - 1
-  const top = Object.entries(Object.groupBy(es.filter(f => f.time === a2[k]), f => f.species)).map(([c, l]) => [c, l[0].v]).sort((a, b) => b[1] - a[1]).slice(0, 10)
+  // Por especie, España: el mejillón no trae la fila «total» de entorno y método, así que se toma la fila total si existe
+  // y si no se suman las de detalle
+  const { filas: fe, etiquetas: le } = await est('acuiEs', 'fish_aq2a', `geo=ES&unit=${T}`, ['species', 'aquaenv', 'aquameth'])
+  const es = fe.filter(f => especie(f.species)), a2 = añosDe(es, 1990), k = a2.length - 1
+  const valor = (rows) => { const t = rows.find(r => r.aquaenv === 'TOTAL' && r.aquameth === 'TOTAL'); if (t) return t.v
+    const m = rows.filter(r => r.aquameth === 'TOTAL' && r.aquaenv !== 'TOTAL'); if (m.length) return m.reduce((a, r) => a + r.v, 0)
+    const e2 = rows.filter(r => r.aquaenv === 'TOTAL' && r.aquameth !== 'TOTAL'); if (e2.length) return e2.reduce((a, r) => a + r.v, 0)
+    return rows.filter(r => r.aquaenv !== 'TOTAL' && r.aquameth !== 'TOTAL').reduce((a, r) => a + r.v, 0) }
+  const top = Object.entries(Object.groupBy(es.filter(f => f.time === a2[k]), f => f.species)).map(([c, l]) => [c, valor(l)]).sort((a, b) => b[1] - a[1]).slice(0, 10)
+  Object.assign(etiquetas, { species: { ...(etiquetas.species ?? {}), ...(le.species ?? {}) } })
   datos.acuiEspecies = { año: a2[k], lista: top.map(([c, v]) => ({ id: c, n: etiquetas.species?.[c] ?? c, v: r0(v) })) }
 } catch (e) { log.avisos.push('acuicultura: ' + e.message) }
 await espera(800)
