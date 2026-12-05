@@ -25,7 +25,7 @@ type Sec = (typeof SECCIONES)[number]['id']
 const ACC = '#7ff0e0'
 const ult = (s: S | undefined): [number, number] | null => { if (!s) return null; for (let i = s.length - 1; i >= 0; i--) if (s[i] != null) return [i, s[i]!]; return null }
 const pts = (años: string[], s: S) => años.map((a, i) => [+a, s[i]] as [number, number]).filter(x => x[1] != null)
-const TAM: Record<string, string> = { GE10_LT50: 'Pequeñas (10-49)', GE50_LT250: 'Medianas (50-249)', GE250: 'Grandes (250 o más)' }
+const TAM: Record<string, string> = { '10-49': 'Pequeñas (10-49)', '50-249': 'Medianas (50-249)', GE250: 'Grandes (250 o más)' }
 
 function Card({ t, lead, children, wide }: { t: string; lead?: ReactNode; children: ReactNode; wide?: boolean }) {
   return <section className={`gcard ${wide ? 'is-wide' : ''}`}><h2>{t}</h2>{lead && <p className="lead">{lead}</p>}{children}</section>

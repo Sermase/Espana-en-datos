@@ -73,15 +73,6 @@ await espera(800)
 try { datos.competencias = await personas('competencias', 'isoc_sk_dskl_i21', 'I_DSK2_BAB') } catch (e) { log.avisos.push('competencias: ' + e.message) }
 await espera(800)
 
-// 5) Hogares con acceso a internet
-try {
-  const { filas: todas } = await est('hogares', 'isoc_ci_in_h', 'indic_is=H_IACC&unit=PC_HH')
-  const filas = todas.filter(f => !f.hhtyp || f.hhtyp === 'TOTAL')
-  const años = añosDe(filas.filter(f => f.geo === 'ES'))
-  datos.hogares = { años, es: serie(filas.filter(f => f.geo === 'ES'), años), ue: serie(filas.filter(f => f.geo === 'EU27_2020'), años) }
-} catch (e) { log.avisos.push('hogares: ' + e.message) }
-await espera(800)
-
 // 6) Empresas que usan inteligencia artificial (10 o más empleados) y que venden por internet
 async function empresas(nombre, code, indics) {
   const { filas } = await est(nombre, code, `unit=PC_ENT&${indics.map(i => 'indic_is=' + i).join('&')}`)
@@ -93,7 +84,7 @@ async function empresas(nombre, code, indics) {
   const f = filas.filter(x => x.indic_is === ind && (!T || x.size_emp === T) && (!N || x.nace_r2 === N))
   const años = añosDe(f.filter(x => x.geo === 'ES')), ult = años.at(-1)
   // por tamaño, en España, el último año
-  const porTam = Object.fromEntries(['S_GE10_LT50', 'M_GE50_LT250', 'L_GE250', 'GE10_LT50', 'GE50_LT250', 'GE250'].filter(t => tam.includes(t)).map(t => [t.replace(/^[SML]_/, ''), r1(filas.find(x => x.indic_is === ind && x.size_emp === t && (!N || x.nace_r2 === N) && x.geo === 'ES' && x.time === ult)?.v ?? null)]))
+  const porTam = Object.fromEntries(['10-49', '50-249', 'GE250'].filter(t => tam.includes(t)).map(t => [t.replace(/^[SML]_/, ''), r1(filas.find(x => x.indic_is === ind && x.size_emp === t && (!N || x.nace_r2 === N) && x.geo === 'ES' && x.time === ult)?.v ?? null)]))
   return { indic: ind, años, es: serie(f.filter(x => x.geo === 'ES'), años), ue: serie(f.filter(x => x.geo === 'EU27_2020'), años), paises: Object.entries(PAIS).map(([g, n]) => ({ g, n, v: r1(f.find(x => x.geo === g && x.time === ult)?.v ?? null) })).filter(x => x.v != null), porTam }
 }
 try { datos.ia = await empresas('ia', 'isoc_eb_ai', ['E_AI_TANY', 'E_AI_TX', 'E_AI_T']) } catch (e) { log.avisos.push('ia: ' + e.message) }

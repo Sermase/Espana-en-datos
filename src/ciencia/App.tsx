@@ -39,7 +39,7 @@ function Card({ t, lead, children, wide }: { t: string; lead?: ReactNode; childr
 }
 
 function Esfuerzo({ d }: { d: Datos }) {
-  const p = d.pib, f = d.fondos
+  const p = d.pib, f = d.fondos?.lista.some(x => x.v.some(v => v != null)) ? d.fondos : undefined
   const [k, setK] = useState<number | null>(null), [sel, setSel] = useState<string | null>(null)
   if (!p) return <p className="nota">Sin datos.</p>
   const es = p.series.ES, ue = p.series.EU27_2020
@@ -69,7 +69,7 @@ function Quien({ d }: { d: Datos }) {
   const s = d.sectores, inv = d.investigadores, m = d.mujeres
   const [sel, setSel] = useState<string | null>(null), [sm, setSm] = useState<string | null>(null)
   return <div className="graficos">
-    {s && (() => {
+    {s && ult(s.total) && (() => {
       const u = ult(s.total)!, i0 = s.total.findIndex(v => v != null)
       const emp = s.lista.find(x => x.id === 'BES')!
       return <Card t="Quién hace la investigación" wide lead={<>España gastó <b>{mill(u[1])}</b> en I+D en {s.años[u[0]]}, {u[1] > (s.total[i0] ?? 0) ? `${nf(u[1] / (s.total[i0] ?? 1), 1)} veces lo de ${s.años[i0]}` : ''}. Las empresas hacen el {nf((emp.v[u[0]] ?? 0) / u[1] * 100, 0)} %. Toca una franja.</>}>
@@ -78,7 +78,7 @@ function Quien({ d }: { d: Datos }) {
         <p className="nota">Euros de cada año, sin descontar la inflación. Las caídas de 2009 a 2013 son la crisis: el gasto tardó una década en recuperarse.</p>
       </Card>
     })()}
-    {inv && (() => {
+    {inv && ult(inv.total) && (() => {
       const u = ult(inv.total)!, i0 = inv.total.findIndex(v => v != null)
       return <Card t="Cuántas personas investigan" lead={<><b>{nf(u[1])}</b> investigadores a jornada completa en {inv.años[u[0]]}{inv.total[i0] ? <>, frente a {nf(inv.total[i0]!)} en {inv.años[i0]}</> : null}. Universidades y empresas reúnen la mayoría.</>}>
         <LineChart titulo="Investigadores en equivalencia a jornada completa" alto={220} fy={v => nf(v)} fx={v => String(v)} yMin={0}
@@ -86,7 +86,7 @@ function Quien({ d }: { d: Datos }) {
         <p className="nota">Una persona a media jornada cuenta media. Eurostat.</p>
       </Card>
     })()}
-    {m && (() => {
+    {m && ult(m.es) && (() => {
       const u = ult(m.es)!, ue = ult(m.ue)
       return <Card t="Mujeres que investigan" lead={<>De cada 100 investigadores, <b>{nf(u[1], 0)}</b> son mujeres ({m.años[u[0]]}){ue ? <>; en la UE, {nf(ue[1], 0)}</> : null}. Por sectores: {m.sectores.filter(x => x.v != null).map((x, j) => <span key={x.id}>{j ? ', ' : ''}{x.n.toLowerCase()} {nf(x.v!, 0)} %</span>)}.</>}>
         <Gofre titulo="Mujeres y hombres entre el personal investigador" sel={sm} onSel={setSm} partes={[{ id: 'm', n: 'Mujeres', v: u[1], color: ACC }, { id: 'h', n: 'Hombres', v: 100 - u[1], color: '#5b7280' }]} />
@@ -127,7 +127,7 @@ function Estado({ d }: { d: Datos }) {
       return <Card t="En qué investiga el dinero público" wide lead={<>Lo que los presupuestos públicos destinan a I+D según su objetivo. En {o.años[k]}, {mill(t)}: lo que más, <b>{orden[0].n.toLowerCase()}</b> ({nf((orden[0].v[k] ?? 0) / t * 100, 0)} %), y después {orden[1].n.toLowerCase()} y {orden[2].n.toLowerCase()}. Toca una franja.</>}>
         <Apiladas titulo="Presupuesto público de I+D por objetivo" xs={o.años.map(Number)} fx={v => String(v)} fy={v => `${nf(v, 0)} %`} pct alto={280} sel={sel} onSel={setSel}
           capas={orden.map((x, j) => ({ id: x.id, nombre: x.n, color: PALETA[j % PALETA.length], v: x.v.map(v => v ?? 0) }))} />
-        <p className="nota">Eurostat, créditos presupuestarios públicos de I+D (clasificación NABS 2007). Es lo presupuestado por las administraciones, no lo gastado; «conocimiento» es la investigación sin aplicación fijada, sobre todo en universidades.</p>
+        <p className="nota">Eurostat, créditos presupuestarios públicos de I+D (clasificación NABS 2007). Es lo presupuestado por las administraciones, no lo gastado. «Fondos universitarios» es la parte de la financiación general de las universidades que va a investigar; «no orientada», la investigación sin una aplicación fijada.</p>
       </Card>
     })()}
     {ind && (() => {
