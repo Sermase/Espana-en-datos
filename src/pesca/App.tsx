@@ -41,11 +41,11 @@ function Capturas({ d }: { d: Datos }) {
       <Columnas titulo="Capturas de la flota española, toneladas de peso vivo" fmt={v => T(v)} cadaX={5} items={c.años.map((a, i) => ({ x: a, valor: s[i] ?? 0, color: ACC, destacado: i === u[0] })).filter(x => x.valor > 0)} />
     </Card>
     <Card t="España en Europa" wide lead="Toneladas pescadas por la flota de cada país. Dale al botón.">
-      <Liston años={c.años} series={Object.fromEntries(Object.entries(c.series).filter(([g]) => g !== 'EU27_2020').map(([g, x]) => [g, x.map(v => v == null ? null : Math.round(v / 1000))]))} nombres={c.nombres} acc={ACC} titulo="Capturas por país, miles de toneladas" dec={0} paso={100} unidad=" mil t"
+      <Liston años={c.años} series={Object.fromEntries(Object.entries(c.series).filter(([g]) => g !== 'EU27_2020').map(([g, x]) => [g, x.map(v => v == null ? null : Math.round(v / 1000))]))} nombres={c.nombres} acc={ACC} titulo="Capturas por país, miles de toneladas" dec={0} paso={500} unidad=""
         frase={(a, v, r, t) => v != null ? <>En {a}, {nf(v)} mil toneladas: España es {r === 1 ? 'la primera' : `la ${r}.ª`} de {t}.</> : null} />
     </Card>
     {e && e.lista.length > 0 && <Card t="Qué se pesca" wide lead={<>Las especies con más capturas en {e.año}: {es(e.lista[0].n).toLowerCase()}, {es(e.lista[1]?.n ?? '').toLowerCase()} y {es(e.lista[2]?.n ?? '').toLowerCase()}.</>}>
-      <Barras titulo={`Capturas de la flota española por especie, ${e.año}`} fmt={T} limite={12} items={e.lista.filter(x => x.v).map(x => ({ id: x.id, nombre: es(x.n), sub: es(x.n) === x.n ? undefined : x.n, valor: x.v!, color: ACC }))} />
+      <Barras titulo={`Capturas de la flota española por especie, ${e.año}`} fmt={T} limite={12} items={e.lista.filter(x => x.v).map(x => ({ id: x.id, nombre: es(x.n), sub: es(x.n) === x.n ? undefined : x.n.split(' (')[0], valor: x.v!, color: ACC }))} />
     </Card>}
   </div>
 }
@@ -61,7 +61,7 @@ function Acuicultura({ d }: { d: Datos }) {
       <Columnas titulo="Acuicultura en España, toneladas" fmt={T} cadaX={5} items={a.años.map((y, i) => ({ x: y, valor: s[i] ?? 0, color: ACC, destacado: i === u[0] })).filter(x => x.valor > 0)} />
     </Card>
     {e && e.lista.length > 0 && <Card t="Qué se cría" lead={`Especies de acuicultura por toneladas, ${e.año}.`}>
-      <Barras titulo={`Acuicultura por especie, ${e.año}`} fmt={T} limite={8} items={e.lista.filter(x => x.v).map(x => ({ id: x.id, nombre: es(x.n), sub: es(x.n) === x.n ? undefined : x.n, valor: x.v!, color: ACC }))} />
+      <Barras titulo={`Acuicultura por especie, ${e.año}`} fmt={T} limite={8} items={e.lista.filter(x => x.v).map(x => ({ id: x.id, nombre: es(x.n), sub: es(x.n) === x.n ? undefined : x.n.split(' (')[0], valor: x.v!, color: ACC }))} />
     </Card>}
     <Card t="Los mayores productores de Europa" lead="Toneladas criadas, último año de cada país. Noruega no es de la UE.">
       <Barras titulo="Acuicultura por país, toneladas" fmt={T} limite={8} items={l.slice(0, 8).map(x => ({ id: x.g, nombre: a.nombres[x.g], valor: x.v, color: x.g === 'ES' ? ACC : '#5f7480', destacado: x.g === 'ES' }))} />
