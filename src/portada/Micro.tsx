@@ -119,6 +119,13 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'ciencia': {
+      // La regla del I+D: la serie de España como cuentas que suben hacia la raya del 3 %
+      const se = ((R.ciencia?.serie as (number | null)[] | undefined) ?? []).filter((v): v is number => v != null)
+      const y = (v: number) => 62 - (v / 3.2) * 54, w = 80 / Math.max(1, se.length)
+      return <S><line x1="6" y1={y(3)} x2="90" y2={y(3)} stroke="#ffd166" strokeDasharray="3 3" strokeOpacity=".8" />
+        {se.map((v, i) => <circle key={i} cx={8 + i * w + w / 2} cy={y(v)} r={2.4} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.05}s` }} />)}</S>
+    }
     case 'empresas': {
       // Latido de dos años: creadas hacia arriba, disueltas hacia abajo
       const se = (R.empresas?.serie as [number, number | null][] | undefined) ?? []

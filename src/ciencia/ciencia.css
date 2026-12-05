@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+/* Ciencia e innovación: verde lima */
+:root { --acc: #c3f584 }
+.liston svg { display: block; width: 100%; height: auto; overflow: visible }
+.li-regla { stroke: rgba(255,255,255,.35) }
+.li-t { font: 500 11px Oxanium, sans-serif; fill: var(--muted); text-anchor: middle }
+.li-meta { stroke: #ffd166; stroke-dasharray: 4 4 }
+.li-meta-t { font: 600 11px Oxanium, sans-serif; fill: #ffd166 }
+.li-cuenta { transition: transform .65s cubic-bezier(.2, .8, .2, 1); cursor: pointer }
+.li-n { font: 600 12px Barlow, sans-serif; fill: #c7dde4; text-anchor: middle; transition: transform .65s cubic-bezier(.2, .8, .2, 1) }
+.li-n.li-es { fill: var(--acc) }
+.li-ley { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--muted); margin-top: 4px }
+.li-ley i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px }
+.chips small { margin-left: 6px; color: var(--muted); font-size: 11px }
+@media (prefers-reduced-motion: reduce) { .li-cuenta, .li-n { transition: none } }

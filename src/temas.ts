@@ -54,7 +54,7 @@ export const TEMAS: Tema[] = [
   { id: 'subvenciones', area: 'publico', nombre: 'Subvenciones', lema: 'Quién da ayudas públicas, a quién y para qué: Estado, comunidades y ayuntamientos.', color: '#e0a8ff', vista: 'consola', ruta: './subvenciones/index.html' },
   { id: 'contratos', area: 'publico', nombre: 'Contratos públicos', lema: 'Qué compra la administración, a quién y por cuánto.', color: '#c8b6ff', vista: 'consola', plan: 'Licitaciones y adjudicaciones de la Plataforma de Contratación del Sector Público: por órgano, sector e importe.' },
   // Conocimiento
-  { id: 'ciencia', area: 'saber', nombre: 'Ciencia e innovación', lema: 'Cuánto invertimos en investigar, quién investiga y qué patentamos.', color: '#c3f584', vista: 'consola', plan: 'Gasto en I+D por comunidad y sector, investigadores, patentes y comparación con Europa.' },
+  { id: 'ciencia', area: 'saber', nombre: 'Ciencia e innovación', lema: 'Cuánto invertimos en investigar frente a Europa, quién lo hace y quién lo paga, en qué comunidades y para qué.', color: '#c3f584', vista: 'consola', ruta: './ciencia/index.html' },
   { id: 'digital', area: 'saber', nombre: 'Tecnología', lema: 'Internet, móviles, inteligencia artificial y comercio electrónico en hogares y empresas.', color: '#7ff0e0', vista: 'consola', plan: 'Uso de internet y compras online por edad, empresas que usan inteligencia artificial, cobertura de fibra y 5G, y Europa.' },
   // Territorio
   { id: 'hoy', area: 'territorio', nombre: 'España hoy', lema: 'Lo que pasa ahora mismo: terremotos, avisos meteorológicos, la temperatura frente a lo normal, lo que publica el BOE y el precio de la luz.', color: '#ff5fd2', vista: 'mapa', ruta: './hoy/index.html' },
