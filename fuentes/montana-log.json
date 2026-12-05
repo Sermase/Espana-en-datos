@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-05T05:47:22.748Z",
+ "fecha": "2026-12-05T05:50:32.006Z",
  "avisos": [],
  "cumbres": 786,
- "esqui": 50,
+ "esqui": 47,
  "nieveCandidatas": [
   [
    "SP000008027",
@@ -55,5 +55,18 @@
    108
   ]
  ],
- "inviernos": []
+ "inviernos": [
+  [
+   "Navacerrada",
+   1894,
+   1982,
+   45
+  ],
+  [
+   "Cuenca",
+   945,
+   1983,
+   43
+  ]
+ ]
 }
