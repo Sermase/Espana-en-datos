@@ -46,7 +46,7 @@ try {
   aer = [...new Set(es.map(f => f.rep_airp))].map(c => ({ c, oaci: c.slice(3), n0: etiquetas.rep_airp?.[c] ?? c, v: serie(es.filter(f => f.rep_airp === c), años, v => v == null ? null : Math.round(v)) })).filter(a => a.v.some(x => x))
   datos.anual = { años }
   // los europeos más grandes del último año completo, para comparar
-  const k = años.length - 1, eu = filas.filter(f => f.time === años[k] && f.v != null).sort((a, b) => b.v - a.v).slice(0, 25)
+  const k = años.length - 1, eu = filas.filter(f => f.time === años[k] && f.v != null).sort((a, b) => b.v - a.v).slice(0, 40)
   datos.europa = { año: años[k], lista: eu.map(f => ({ c: f.rep_airp, n: etiquetas.rep_airp?.[f.rep_airp] ?? f.rep_airp, v: Math.round(f.v) })) }
 } catch (e) { log.avisos.push('anual: ' + e.message) }
 await espera(800)
@@ -68,19 +68,15 @@ await espera(800)
 
 // 3) Rutas: pasajeros por par de aeropuertos desde España, último año
 try {
-  const { filas, etiquetas } = await est('rutas', 'avia_par_es', `freq=A&${Q}`, ['rep_airp', 'airp_pr'])
+  const { filas, etiquetas } = await est('rutas', 'avia_par_es', `freq=A&${Q}`, ['airp_pr'])
   const años = añosDe(filas, 2015), y = años.at(-1)
   log.rutasDims = Object.keys(etiquetas)
-  const dimPar = Object.keys(etiquetas).find(k => k !== 'rep_airp' && /airp/.test(k)) ?? 'airp_pr'
-  const fy = filas.filter(f => f.time === y && f.v != null)
-  // cada ruta aparece dos veces (desde cada extremo si los dos son españoles): se deja una
-  const vistas = new Set(), rutas = []
-  for (const f of fy.sort((a, b) => b.v - a.v)) {
-    const a = f.rep_airp, b = f[dimPar]; if (!b) continue
-    const key = [a, b].sort().join('|'); if (vistas.has(key)) continue; vistas.add(key)
-    rutas.push({ a, b, n: etiquetas[dimPar]?.[b] ?? b, v: Math.round(f.v) })
-    if (rutas.length >= 120) break
-  }
+  // airp_pr es el par «ES_LEBL_ES_LEPA»: cada ruta sale dos veces, una por sentido; se suman y se deja una
+  const fy = filas.filter(f => f.time === y && f.v != null && /^[A-Z]{2}_[A-Z0-9]{4}_[A-Z]{2}_[A-Z0-9]{4}$/.test(f.airp_pr))
+  const suma = new Map()
+  for (const f of fy) { const a = f.airp_pr.slice(0, 7), b = f.airp_pr.slice(8); const key = [a, b].sort().join('|'); const o = suma.get(key) ?? { a: key.split('|')[0], b: key.split('|')[1], v: 0 }; o.v += f.v; suma.set(key, o) }
+  // las rutas entre dos aeropuertos españoles salen en los dos aeropuertos: su suma cuenta cada pasajero dos veces
+  const rutas = [...suma.values()].map(o => ({ ...o, v: Math.round(o.b.startsWith('ES_') && o.a.startsWith('ES_') ? o.v / 2 : o.v) })).sort((x, z) => z.v - x.v).slice(0, 150)
   datos.rutas = { año: y, lista: rutas }
 } catch (e) { log.avisos.push('rutas: ' + e.message) }
 await espera(800)

@@ -11,7 +11,7 @@ type Aer = { c: string; oaci: string; n: string; nombre: string; lon: number | n
 type Datos = {
   fecha: string; anual?: { años: string[] }; mensual?: { meses: string[] }; aeropuertos: Aer[]
   europa?: { año: string; lista: { c: string; n: string; v: number }[] }
-  rutas?: { año: string; lista: { a: string; b: string; n: string; v: number }[] }
+  rutas?: { año: string; lista: { a: string; b: string; v: number }[] }
   geo?: Record<string, { lon: number; lat: number; n: string | null; ciudad: string | null }>
 }
 const SECCIONES = [
@@ -58,7 +58,7 @@ function Mapa({ d }: { d: Datos }) {
       <Barras titulo={`Pasajeros por aeropuerto en ${años[k]}`} fmt={M} limite={15} items={orden.map(a => ({ id: a.c, nombre: a.n, valor: a.v[k] ?? 0, color: ACC, destacado: a.c === sel, onClick: () => setSel(a.c) }))} />
     </Card>
     {eu && <Card t="Entre los grandes de Europa" lead={<>Los 25 aeropuertos de la UE con más pasajeros en {eu.año}; en color, los españoles.</>}>
-      <Barras titulo={`Aeropuertos de la UE con más pasajeros, ${eu.año}`} fmt={M} limite={25} items={eu.lista.map(a => ({ id: a.c, nombre: d.aeropuertos.find(x => x.c === a.c)?.n ?? a.n.replace(/^.*?-\s*/, ''), valor: a.v, color: a.c.startsWith('ES_') ? ACC : '#5b7280', destacado: a.c.startsWith('ES_') }))} />
+      <Barras titulo={`Aeropuertos de la UE con más pasajeros, ${eu.año}`} fmt={M} limite={25} items={eu.lista.filter(a => !/^(TR|UK|CH|NO|IS|RS|ME|MK|AL|BA|XK)_/.test(a.c)).slice(0, 25).map(a => ({ id: a.c, nombre: d.aeropuertos.find(x => x.c === a.c)?.n ?? a.n.replace(/ airport$/i, '').toLowerCase().replace(/(^|[\s/(-])\p{L}/gu, m => m.toUpperCase()), valor: a.v, color: a.c.startsWith('ES_') ? ACC : '#5b7280', destacado: a.c.startsWith('ES_') }))} />
     </Card>}
   </div>
 }
@@ -66,6 +66,7 @@ function Mapa({ d }: { d: Datos }) {
 function Salidas({ d }: { d: Datos }) {
   const r = d.rutas
   const nombre = (c: string) => d.aeropuertos.find(a => a.c === c)?.n ?? d.geo?.[c.slice(3)]?.ciudad ?? d.geo?.[c.slice(3)]?.n ?? c.slice(3)
+  // de cada ruta: el par sale dos veces en Eurostat (una por sentido) y el script ya las ha sumado
   const top = useMemo(() => d.aeropuertos.slice(0, 8), [d])
   const [orig, setOrig] = useState('todos')
   if (!r) return <p className="nota">Sin datos de rutas.</p>

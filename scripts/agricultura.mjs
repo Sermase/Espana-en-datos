@@ -45,7 +45,7 @@ const TOT = { '18000': 'Producción de la rama agraria' }
 
 // 1) Valor de la producción agraria por producto, España y UE (millones de euros, precios básicos).
 // Códigos am_item: AM0X0000 = gran bloque (cultivos, animales…), AM0XY000 = grupo, AM0XYZ00 = producto
-const TRAD = [[/^cereals/i, 'Cereales'], [/^wheat/i, 'Trigo'], [/^rye/i, 'Centeno'], [/^barley/i, 'Cebada'], [/^oats/i, 'Avena'], [/^grain maize|^maize/i, 'Maíz'], [/^rice/i, 'Arroz'], [/other cereals/i, 'Otros cereales'],
+const TRAD = [[/^live cattle/i, 'Vacuno'], [/^live pigs/i, 'Porcino'], [/^live horses/i, 'Equino'], [/^live sheep/i, 'Ovino y caprino'], [/^live poultry/i, 'Aves'], [/^milk/i, 'Leche'], [/quality wine/i, 'Vino con denominación'], [/other wines|table wine/i, 'Otros vinos'], [/^wheat and spelt/i, 'Trigo'], [/^oilseeds/i, 'Oleaginosas'], [/subtropical/i, 'Frutas tropicales'], [/^fruit$/i, 'Frutas'], [/^potatoes/i, 'Patatas'], [/^cereals/i, 'Cereales'], [/^wheat/i, 'Trigo'], [/^rye/i, 'Centeno'], [/^barley/i, 'Cebada'], [/^oats/i, 'Avena'], [/^grain maize|^maize/i, 'Maíz'], [/^rice/i, 'Arroz'], [/other cereals/i, 'Otros cereales'],
   [/^industrial crops/i, 'Cultivos industriales'], [/oil seeds|oleaginous/i, 'Oleaginosas'], [/protein crops/i, 'Proteaginosas'], [/^raw tobacco|tobacco/i, 'Tabaco'], [/sugar beet/i, 'Remolacha'], [/other industrial/i, 'Otros industriales'],
   [/forage/i, 'Forrajes'], [/vegetables and horticultural/i, 'Hortalizas y flores'], [/fresh vegetables/i, 'Hortalizas frescas'], [/plants and flowers/i, 'Plantas y flores'], [/^potatoes/i, 'Patatas'],
   [/^fruits/i, 'Frutas'], [/fresh fruit/i, 'Fruta fresca'], [/citrus/i, 'Cítricos'], [/tropical/i, 'Frutas tropicales'], [/^grapes/i, 'Uva'], [/^olives/i, 'Aceitunas'], [/^wine/i, 'Vino'], [/olive oil/i, 'Aceite de oliva'], [/other crop/i, 'Otros cultivos'],
@@ -61,9 +61,10 @@ try {
   const años = añosDe(filas, 2000)
   const s = (g, c) => serie(filas.filter(f => f.geo === g && f.am_item === c), años, v => v == null ? null : Math.round(v))
   const cods = Object.keys(L)
-  AM_TOTAL = cods.find(c => /output of the agricultural industry/i.test(L[c]) && !/intermediate/i.test(L[c])) ?? null
-  const grupos = cods.filter(c => /^AM0[1-9][1-9]000$/.test(c)).map(c => {
-    const hijos = cods.filter(h => h.slice(0, 5) === c.slice(0, 5) && /^AM0[1-9][1-9][1-9]00$/.test(h))
+  AM_TOTAL = cods.includes('AM180000') ? 'AM180000' : cods.find(c => /output of the agricultural/i.test(L[c])) ?? null
+  const GR = ['AM010000', 'AM020000', 'AM030000', 'AM040000', 'AM050000', 'AM060000', 'AM070000', 'AM080000', 'AM090000', 'AM110000', 'AM120000', 'AM150000', 'AM170000']
+  const grupos = GR.filter(c => cods.includes(c)).map(c => {
+    const hijos = cods.filter(h => new RegExp('^' + c.slice(0, 4) + '[1-9]000$').test(h))
     return { id: c, n: trad(L[c]), v: s('ES', c), ue: s('EU27_2020', c), hojas: (hijos.length ? hijos : [c]).map(h => ({ id: h, n: trad(L[h]), v: s('ES', h), ue: s('EU27_2020', h) })).filter(h => h.v.some(x => x)) }
   }).filter(g => g.v.some(x => x))
   const tot = (g) => AM_TOTAL ? s(g, AM_TOTAL) : años.map((_, i) => grupos.reduce((a, x) => a + ((g === 'ES' ? x.v : x.ue)[i] ?? 0), 0) || null)
