@@ -65,6 +65,19 @@ try {
       deportes.push({ n: nom, oro: +o || 0, plata: +(campo(blk, n, 'silver') ?? 0) || 0, bronce: +(campo(blk, n, 'bronze') ?? 0) || 0 })
     }
   }
+  // Formato actual: «=== Medals by summer sport ===» con {{Medals table | gold_N | silver_N | bronze_N | name_N = {{GamesSport|Sailing|...}}}}
+  if (!deportes.length) {
+    const i = t.search(/=+\s*Medals by summer sport\s*=+/i)
+    const blk = i >= 0 ? (t.slice(i).match(/\{\{\s*Medals table\b([\s\S]*?)\n\s*\}\}/)?.[1] ?? '') : ''
+    const ES = { Sailing: 'Vela', Canoeing: 'Piragüismo', Cycling: 'Ciclismo', Athletics: 'Atletismo', Gymnastics: 'Gimnasia', Judo: 'Judo', Tennis: 'Tenis', Swimming: 'Natación', Taekwondo: 'Taekwondo', 'Field hockey': 'Hockey hierba', Football: 'Fútbol', Basketball: 'Baloncesto', Handball: 'Balonmano', 'Water polo': 'Waterpolo', Boxing: 'Boxeo', Rowing: 'Remo', Shooting: 'Tiro', Equestrian: 'Hípica', Wrestling: 'Lucha', 'Artistic swimming': 'Natación artística', 'Synchronized swimming': 'Natación sincronizada', Diving: 'Saltos', Triathlon: 'Triatlón', Golf: 'Golf', Fencing: 'Esgrima', 'Beach volleyball': 'Vóley playa', Volleyball: 'Voleibol', 'Sport climbing': 'Escalada', Climbing: 'Escalada', Skateboarding: 'Skate', Surfing: 'Surf', Breaking: 'Breaking', 'Table tennis': 'Tenis de mesa', Badminton: 'Bádminton', Archery: 'Tiro con arco', Weightlifting: 'Halterofilia', 'Modern pentathlon': 'Pentatlón moderno', 'Jeu de paume': 'Jeu de paume', 'Pelota': 'Pelota vasca', Polo: 'Polo', 'Basque pelota': 'Pelota vasca', Aquatics: 'Natación y saltos', 'Marathon swimming': 'Natación en aguas abiertas', Rugby: 'Rugby', 'Rugby sevens': 'Rugby 7', Softball: 'Sóftbol', Baseball: 'Béisbol', Karate: 'Kárate' }
+    for (const m of blk.matchAll(/gold_(\d+)\s*=\s*(\d+)/g)) {
+      const n = m[1], g = (k) => +(blk.match(new RegExp(`${k}_${n}\\s*=\\s*(\\d+)`))?.[1] ?? 0)
+      const raw = blk.match(new RegExp(`name_${n}\\s*=\\s*(\\{\\{[^}]*\\}\\}|[^|\\n]*)`))?.[1] ?? ''
+      const en = raw.replace(/\{\{\s*GamesSport\s*\|\s*([^|}]*)[^}]*\}\}/i, '$1').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').trim()
+      if (!en || /total/i.test(en)) continue
+      deportes.push({ n: ES[en] ?? en, oro: +m[2], plata: g('silver'), bronce: g('bronze') })
+    }
+  }
   if (!deportes.length) { log.rawDeporte = [...t.matchAll(/by (?:summer |winter )?sport|\{\{Medals table|medals_by_sport|sport_medals/gi)].slice(0, 8).map(m => t.slice(Math.max(0, m.index - 100), m.index + 1500)); log.largo = t.length }
   datos.deportes = deportes
   log.deportes = deportes.length
