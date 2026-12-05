@@ -1,11 +1,14 @@
 {
- "fecha": "2026-12-05T05:42:52.719Z",
+ "fecha": "2026-12-05T05:45:27.794Z",
  "avisos": [
-  "rutas: HTTP 400"
+  "geo: Cannot read properties of undefined (reading 'slice')"
  ],
  "anual": {
-  "filas": 0,
-  "fijo": {},
+  "filas": 12655,
+  "fijo": {
+   "schedule": "TOTAL",
+   "tra_cov": "TOTAL"
+  },
   "dims": {
    "freq": [
     "A"
@@ -58,11 +61,349 @@
     "DE_EDCG",
     "DE_EDDB"
    ],
-   "schedule": [],
+   "schedule": [
+    "TOTAL",
+    "SCHED",
+    "NSCHED",
+    "UNK"
+   ],
    "tra_cov": [
-    "TOTAL"
+    "TOTAL",
+    "NAT",
+    "INTL",
+    "INTL_IEU27_2020",
+    "INTL_IEU28",
+    "INTL_XEU27_2020",
+    "INTL_XEU28"
    ]
   }
  },
- "geo": "0 de 0"
+ "mensual0": {
+  "filas": 1548,
+  "fijo": {
+   "schedule": "TOTAL",
+   "tra_cov": "TOTAL"
+  },
+  "dims": {
+   "freq": [
+    "M"
+   ],
+   "unit": [
+    "PAS"
+   ],
+   "tra_meas": [
+    "PAS_CRD"
+   ],
+   "rep_airp": [
+    "ES_GCFV",
+    "ES_GCGM",
+    "ES_GCHI",
+    "ES_GCLA",
+    "ES_GCLP",
+    "ES_GCRR",
+    "ES_GCTS",
+    "ES_GCXO",
+    "ES_GECT",
+    "ES_GEML"
+   ],
+   "schedule": [
+    "TOTAL",
+    "SCHED",
+    "NSCHED",
+    "UNK"
+   ],
+   "tra_cov": [
+    "TOTAL",
+    "NAT",
+    "INTL",
+    "INTL_IEU27_2020",
+    "INTL_IEU28",
+    "INTL_XEU27_2020",
+    "INTL_XEU28"
+   ]
+  }
+ },
+ "mensual10": {
+  "filas": 990,
+  "fijo": {
+   "schedule": "TOTAL",
+   "tra_cov": "TOTAL"
+  },
+  "dims": {
+   "freq": [
+    "M"
+   ],
+   "unit": [
+    "PAS"
+   ],
+   "tra_meas": [
+    "PAS_CRD"
+   ],
+   "rep_airp": [
+    "ES_LEAB",
+    "ES_LEAL",
+    "ES_LEAM",
+    "ES_LEAS",
+    "ES_LEBA",
+    "ES_LEBB",
+    "ES_LEBG",
+    "ES_LEBL",
+    "ES_LEBZ",
+    "ES_LECN"
+   ],
+   "schedule": [
+    "TOTAL",
+    "SCHED",
+    "NSCHED",
+    "UNK"
+   ],
+   "tra_cov": [
+    "TOTAL",
+    "NAT",
+    "INTL",
+    "INTL_IEU27_2020",
+    "INTL_IEU28",
+    "INTL_XEU27_2020",
+    "INTL_XEU28"
+   ]
+  }
+ },
+ "mensual20": {
+  "filas": 1110,
+  "fijo": {
+   "schedule": "TOTAL",
+   "tra_cov": "TOTAL"
+  },
+  "dims": {
+   "freq": [
+    "M"
+   ],
+   "unit": [
+    "PAS"
+   ],
+   "tra_meas": [
+    "PAS_CRD"
+   ],
+   "rep_airp": [
+    "ES_LECO",
+    "ES_LECU",
+    "ES_LEFA",
+    "ES_LEGC",
+    "ES_LEGE",
+    "ES_LEGR",
+    "ES_LEIB",
+    "ES_LEJR",
+    "ES_LELC",
+    "ES_LELL"
+   ],
+   "schedule": [
+    "TOTAL",
+    "SCHED",
+    "NSCHED",
+    "UNK"
+   ],
+   "tra_cov": [
+    "TOTAL",
+    "NAT",
+    "INTL",
+    "INTL_IEU27_2020",
+    "INTL_IEU28",
+    "INTL_XEU27_2020",
+    "INTL_XEU28"
+   ]
+  }
+ },
+ "mensual30": {
+  "filas": 1056,
+  "fijo": {
+   "schedule": "TOTAL",
+   "tra_cov": "TOTAL"
+  },
+  "dims": {
+   "freq": [
+    "M"
+   ],
+   "unit": [
+    "PAS"
+   ],
+   "tra_meas": [
+    "PAS_CRD"
+   ],
+   "rep_airp": [
+    "ES_LELN",
+    "ES_LELO",
+    "ES_LEMD",
+    "ES_LEMG",
+    "ES_LEMH",
+    "ES_LEMI",
+    "ES_LEMR",
+    "ES_LEMU",
+    "ES_LEPA",
+    "ES_LEPP"
+   ],
+   "schedule": [
+    "TOTAL",
+    "SCHED",
+    "NSCHED",
+    "UNK"
+   ],
+   "tra_cov": [
+    "TOTAL",
+    "NAT",
+    "INTL",
+    "INTL_IEU27_2020",
+    "INTL_IEU28",
+    "INTL_XEU27_2020",
+    "INTL_XEU28"
+   ]
+  }
+ },
+ "mensual40": {
+  "filas": 1188,
+  "fijo": {
+   "schedule": "TOTAL",
+   "tra_cov": "TOTAL"
+  },
+  "dims": {
+   "freq": [
+    "M"
+   ],
+   "unit": [
+    "PAS"
+   ],
+   "tra_meas": [
+    "PAS_CRD"
+   ],
+   "rep_airp": [
+    "ES_LERS",
+    "ES_LESA",
+    "ES_LESB",
+    "ES_LESJ",
+    "ES_LESO",
+    "ES_LEST",
+    "ES_LETO",
+    "ES_LEVC",
+    "ES_LEVD",
+    "ES_LEVT"
+   ],
+   "schedule": [
+    "TOTAL",
+    "SCHED",
+    "NSCHED",
+    "UNK"
+   ],
+   "tra_cov": [
+    "TOTAL",
+    "NAT",
+    "INTL",
+    "INTL_IEU27_2020",
+    "INTL_IEU28",
+    "INTL_XEU27_2020",
+    "INTL_XEU28"
+   ]
+  }
+ },
+ "mensual50": {
+  "filas": 792,
+  "fijo": {
+   "schedule": "TOTAL",
+   "tra_cov": "TOTAL"
+  },
+  "dims": {
+   "freq": [
+    "M"
+   ],
+   "unit": [
+    "PAS"
+   ],
+   "tra_meas": [
+    "PAS_CRD"
+   ],
+   "rep_airp": [
+    "ES_LEVX",
+    "ES_LEXJ",
+    "ES_LEZG",
+    "ES_LEZL"
+   ],
+   "schedule": [
+    "TOTAL",
+    "SCHED",
+    "NSCHED",
+    "UNK"
+   ],
+   "tra_cov": [
+    "TOTAL",
+    "NAT",
+    "INTL",
+    "INTL_IEU27_2020",
+    "INTL_IEU28",
+    "INTL_XEU27_2020",
+    "INTL_XEU28"
+   ]
+  }
+ },
+ "rutas": {
+  "filas": 24905,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "PAS"
+   ],
+   "tra_meas": [
+    "PAS_CRD"
+   ],
+   "airp_pr": [
+    "ES_GCFV_AT_LOWS",
+    "ES_GCFV_AT_LOWW",
+    "ES_GCFV_BE_EBBR",
+    "ES_GCFV_BE_EBCI",
+    "ES_GCFV_CH_LFSB",
+    "ES_GCFV_CH_LSZH",
+    "ES_GCFV_CZ_LKPR",
+    "ES_GCFV_DE_ED90",
+    "ES_GCFV_DE_ED99",
+    "ES_GCFV_DE_EDDB",
+    "ES_GCFV_DE_EDDC",
+    "ES_GCFV_DE_EDDE",
+    "ES_GCFV_DE_EDDF",
+    "ES_GCFV_DE_EDDG",
+    "ES_GCFV_DE_EDDH",
+    "ES_GCFV_DE_EDDK",
+    "ES_GCFV_DE_EDDL",
+    "ES_GCFV_DE_EDDM",
+    "ES_GCFV_DE_EDDN",
+    "ES_GCFV_DE_EDDP",
+    "ES_GCFV_DE_EDDR",
+    "ES_GCFV_DE_EDDS",
+    "ES_GCFV_DE_EDDT",
+    "ES_GCFV_DE_EDDV",
+    "ES_GCFV_DE_EDDW",
+    "ES_GCFV_DE_EDFH",
+    "ES_GCFV_DE_EDLP",
+    "ES_GCFV_DE_EDLT",
+    "ES_GCFV_DE_EDLV",
+    "ES_GCFV_DE_EDLW",
+    "ES_GCFV_DE_EDNM",
+    "ES_GCFV_DE_EDOP",
+    "ES_GCFV_DE_EDSB",
+    "ES_GCFV_DE_EDVV",
+    "ES_GCFV_DE_ETBS",
+    "ES_GCFV_DE_ETLS",
+    "ES_GCFV_DE_ETOC",
+    "ES_GCFV_DK_EKBI",
+    "ES_GCFV_DK_EKCH",
+    "ES_GCFV_ES_GCLA"
+   ]
+  }
+ },
+ "rutasDims": [
+  "freq",
+  "unit",
+  "tra_meas",
+  "airp_pr",
+  "time"
+ ]
 }

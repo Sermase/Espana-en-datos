@@ -631,17 +631,58 @@
   ]
  },
  "agricultura": {
-  "total": null,
-  "año": null,
-  "pctUE": null,
+  "total": 36118,
+  "año": "2025",
+  "pctUE": 14.4,
   "cerdos": 33646,
-  "grupos": []
+  "grupos": [
+   [
+    "Hortalizas frescas",
+    9346
+   ],
+   [
+    "Fruta fresca",
+    5720
+   ],
+   [
+    "Plantas y flores",
+    3590
+   ],
+   [
+    "Aceitunas",
+    2742
+   ],
+   [
+    "Cítricos",
+    2720
+   ],
+   [
+    "Cebada",
+    1834
+   ]
+  ]
  },
  "aeropuertos": {
-  "total": null,
-  "año": null,
-  "primero": null,
-  "primeroV": null,
-  "serie": []
+  "total": 320338441,
+  "año": "2025",
+  "primero": "ADOLFO SUAREZ MADRID-BARAJAS",
+  "primeroV": 68043437,
+  "serie": [
+   202872216,
+   192812895,
+   186233955,
+   194455656,
+   205448442,
+   227217944,
+   245823181,
+   262648158,
+   270602519,
+   74507126,
+   118948439,
+   242574850,
+   281996348,
+   308166373,
+   320338441
+  ]
  }
 }
