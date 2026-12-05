@@ -1,0 +1,242 @@
+{
+ "fecha": "2026-12-05T05:09:03.787Z",
+ "avisos": [],
+ "abandono": {
+  "filas": 3001,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sex": [
+    "T",
+    "M",
+    "F"
+   ],
+   "wstatus": [
+    "POP"
+   ],
+   "age": [
+    "Y18-24"
+   ],
+   "unit": [
+    "PC"
+   ]
+  }
+ },
+ "abandonoReg": {
+  "filas": 10797,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "PC"
+   ],
+   "sex": [
+    "T"
+   ],
+   "age": [
+    "Y18-24"
+   ]
+  }
+ },
+ "nivel": {
+  "filas": 870,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sex": [
+    "T"
+   ],
+   "age": [
+    "Y25-34",
+    "Y25-64",
+    "Y35-44",
+    "Y45-54",
+    "Y55-64"
+   ],
+   "unit": [
+    "PC"
+   ],
+   "isced11": [
+    "ED0-2",
+    "ED3_4",
+    "ED5-8"
+   ]
+  }
+ },
+ "nini": {
+  "filas": 903,
+  "fijo": {
+   "wstatus": "NEMP"
+  },
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sex": [
+    "T"
+   ],
+   "age": [
+    "Y15-29"
+   ],
+   "training": [
+    "NO_FE_NO_NFE"
+   ],
+   "wstatus": [
+    "NEMP",
+    "UNE",
+    "INAC",
+    "WANT",
+    "NWANT"
+   ],
+   "unit": [
+    "PC"
+   ]
+  }
+ },
+ "alumnos": {
+  "filas": 90,
+  "fijo": {
+   "worktime": "TOTAL",
+   "sector": "TOT_SEC",
+   "sex": "T"
+  },
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "NR"
+   ],
+   "worktime": [
+    "TOTAL",
+    "PT",
+    "FT",
+    "TOT_FTE"
+   ],
+   "sector": [
+    "TOT_SEC",
+    "PUB",
+    "PRV",
+    "PRV_DEP",
+    "PRV_IND"
+   ],
+   "sex": [
+    "T",
+    "M",
+    "F"
+   ],
+   "isced11": [
+    "ED5-8",
+    "ED5",
+    "ED5SW",
+    "ED54",
+    "ED55",
+    "ED6",
+    "ED64",
+    "ED65",
+    "ED7",
+    "ED74",
+    "ED75",
+    "ED8"
+   ]
+  }
+ },
+ "ratio": {
+  "filas": 72,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "RT"
+   ],
+   "isced11": [
+    "ED1",
+    "ED2",
+    "ED3"
+   ]
+  }
+ },
+ "gasto": {
+  "filas": 0,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "PC_GDP"
+   ],
+   "isced11": []
+  }
+ },
+ "campos": {
+  "filas": 5067,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "NR"
+   ],
+   "isced11": [
+    "ED5-8"
+   ],
+   "iscedf13": [
+    "TOTAL",
+    "F00",
+    "F000",
+    "F001",
+    "F002",
+    "F003",
+    "F009",
+    "F01",
+    "F011",
+    "F0110",
+    "F0111",
+    "F0112",
+    "F0113",
+    "F0114",
+    "F0119",
+    "F018",
+    "F02",
+    "F020",
+    "F021",
+    "F0210",
+    "F0211",
+    "F0212",
+    "F0213",
+    "F0214",
+    "F0215",
+    "F0219",
+    "F022",
+    "F0220",
+    "F0221",
+    "F0222",
+    "F0223",
+    "F0229",
+    "F023",
+    "F0230",
+    "F0231",
+    "F0232",
+    "F0239",
+    "F028",
+    "F029",
+    "F03"
+   ],
+   "sex": [
+    "T",
+    "M",
+    "F"
+   ]
+  }
+ }
+}

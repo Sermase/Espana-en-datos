@@ -1,0 +1,290 @@
+{
+ "fecha": "2026-12-05T05:08:27.747Z",
+ "avisos": [],
+ "pib": {
+  "filas": 1299,
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sectperf": [
+    "TOTAL"
+   ],
+   "unit": [
+    "PC_GDP"
+   ]
+  }
+ },
+ "sectores": {
+  "filas": 215,
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sectperf": [
+    "TOTAL",
+    "BES",
+    "GOV",
+    "HES",
+    "PNP"
+   ],
+   "unit": [
+    "MIO_EUR"
+   ]
+  }
+ },
+ "fondos": {
+  "filas": 0,
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sectperf": [
+    "TOTAL"
+   ],
+   "sectfund": [
+    "TOTAL",
+    "BES",
+    "GOV",
+    "GOV_GUF",
+    "GOV_DIR",
+    "HES",
+    "PNP",
+    "ROW",
+    "ROW_BES",
+    "ROW_BES_IN",
+    "ROW_BES_OTH",
+    "ROW_EC",
+    "ROW_IORG",
+    "ROW_OTH"
+   ],
+   "unit": []
+  }
+ },
+ "regiones_PC_GDP": {
+  "filas": 8248,
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sectperf": [
+    "TOTAL"
+   ],
+   "unit": [
+    "PC_GDP"
+   ]
+  }
+ },
+ "regiones_EUR_HAB": {
+  "filas": 9696,
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sectperf": [
+    "TOTAL"
+   ],
+   "unit": [
+    "EUR_HAB"
+   ]
+  }
+ },
+ "investigadores": {
+  "filas": 3624,
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sectperf": [
+    "TOTAL",
+    "BES",
+    "GOV",
+    "HES",
+    "PNP"
+   ],
+   "prof_pos": [
+    "TOTAL",
+    "TOT_X_RSE",
+    "RSE",
+    "TEC",
+    "OTH"
+   ],
+   "sex": [
+    "T",
+    "F"
+   ],
+   "unit": [
+    "FTE",
+    "HC"
+   ]
+  }
+ },
+ "mujeres": {
+  "filas": 0,
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sectperf": [
+    "TOTAL",
+    "BES",
+    "GOV",
+    "HES",
+    "PNP"
+   ],
+   "unit": []
+  }
+ },
+ "objetivos": {
+  "filas": 580,
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "nabs07": [
+    "NABS01",
+    "NABS02",
+    "NABS03",
+    "NABS04",
+    "NABS05",
+    "NABS06",
+    "NABS07",
+    "NABS08",
+    "NABS09",
+    "NABS10",
+    "NABS11",
+    "NABS12",
+    "NABS121",
+    "NABS122",
+    "NABS123",
+    "NABS124",
+    "NABS125",
+    "NABS126",
+    "NABS13",
+    "NABS131",
+    "NABS132",
+    "NABS133",
+    "NABS134",
+    "NABS135",
+    "NABS136",
+    "NABS14",
+    "TOTALXNABS14",
+    "TOTAL"
+   ],
+   "unit": [
+    "MIO_EUR"
+   ]
+  }
+ },
+ "nabs": [
+  [
+   "NABS01",
+   "Exploration and exploitation of the earth"
+  ],
+  [
+   "NABS02",
+   "Environment"
+  ],
+  [
+   "NABS03",
+   "Exploration and exploitation of space"
+  ],
+  [
+   "NABS04",
+   "Transport, telecommunication and other infrastructures"
+  ],
+  [
+   "NABS05",
+   "Energy"
+  ],
+  [
+   "NABS06",
+   "Industrial production and technology"
+  ],
+  [
+   "NABS07",
+   "Health"
+  ],
+  [
+   "NABS08",
+   "Agriculture"
+  ],
+  [
+   "NABS09",
+   "Education"
+  ],
+  [
+   "NABS10",
+   "Culture, recreation, religion and mass media"
+  ],
+  [
+   "NABS11",
+   "Political and social systems, structures and processes"
+  ],
+  [
+   "NABS12",
+   "General advancement of knowledge: R&D financed from General University Funds (GUF)"
+  ],
+  [
+   "NABS13",
+   "General advancement of knowledge: R&D financed from other sources than GUF"
+  ],
+  [
+   "NABS14",
+   "Defence"
+  ]
+ ],
+ "industrias": {
+  "filas": 1490,
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "nace_r2": [
+    "TOTAL",
+    "A",
+    "B",
+    "C",
+    "C10-C12",
+    "C10_C11",
+    "C12",
+    "C13-C15",
+    "C13",
+    "C14",
+    "C15",
+    "C16-C18",
+    "C16",
+    "C17",
+    "C18",
+    "C182",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C24_FER",
+    "C24_NFER",
+    "C25",
+    "C254",
+    "C25-C30",
+    "C26",
+    "C261",
+    "C262",
+    "C263",
+    "C264",
+    "C265",
+    "C266",
+    "C267",
+    "C268",
+    "C27",
+    "C28",
+    "C29",
+    "C30"
+   ],
+   "unit": [
+    "MIO_EUR"
+   ]
+  }
+ }
+}
