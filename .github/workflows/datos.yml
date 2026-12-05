@@ -175,7 +175,7 @@ jobs:
       - name: Contratos públicos (Plataforma de Contratación, ATOM), a diario
         if: (github.event_name != 'push' && github.event.schedule != '52 */2 * * *') || contains(github.event.head_commit.message, '[contratos]')
         continue-on-error: true
-        timeout-minutes: 25
+        timeout-minutes: 15
         run: node scripts/contratos.mjs
       - name: Elecciones generales (Wikipedia, con el escrutinio de Interior), a diario
         if: (github.event_name != 'push' && github.event.schedule != '52 */2 * * *') || contains(github.event.head_commit.message, '[elecciones]')

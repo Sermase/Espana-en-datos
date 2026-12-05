@@ -119,6 +119,11 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'contratos': {
+      // Lluvia: gotas que caen en columnas según el reparto por tipo de contrato
+      const t = (R.contratos?.tipos as [string, number][] | undefined) ?? [], mx = Math.max(1, ...t.map(x => x[1]))
+      return <S>{t.map(([, v], i) => Array.from({ length: Math.max(1, Math.round(v / mx * 6)) }, (_, j) => <circle key={`${i}-${j}`} cx={18 + i * 20} cy={62 - j * 9} r={3.2} fill={c} fillOpacity={1 - i * 0.18} className="mi-sube" style={{ animationDelay: `${(i * 6 + j) * 0.05}s` }} />))}</S>
+    }
     case 'carreteras': {
       // Muertos en carretera año a año: columnas que bajan
       const se = (R.carreteras?.serie as number[] | undefined) ?? [], mx = Math.max(1, ...se), w = 84 / Math.max(1, se.length)

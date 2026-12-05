@@ -8,10 +8,12 @@ import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 const here = (p) => fileURLToPath(new URL(p, import.meta.url))
 mkdirSync(here('../public/contratos/data'), { recursive: true })
-const log = { fecha: new Date().toISOString(), avisos: [], paginas: {}, codigos: { estado: {}, tipo: {}, proc: {}, nivel: {} } }
+const log = { fecha: new Date().toISOString(), avisos: [], paginas: {}, codigos: { estado: {}, tipo: {}, proc: {}, nivel: {}, sistema: {}, sistemaAM: {} }, cadenas: {} }
 const espera = (ms) => new Promise(s => setTimeout(s, ms))
 const UA = { 'User-Agent': 'espana-en-datos/1.0 (https://github.com/Sermase/Espana-en-datos)' }
 const MAX_PAGINAS = +(process.env.CONTRATOS_PAGINAS ?? 45), DIAS = 31
+// Cada página son unos 5 MB y el servidor va lento: tope de tiempo por fuente (minutos)
+const MINUTOS = { plataforma: 9, agregadas: 6 }, t0 = Date.now()
 const FEEDS = {
   plataforma: 'https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom',
   agregadas: 'https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom',
@@ -26,6 +28,16 @@ const uno = (t, tag) => { const m = t.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([^
 const bloques = (t, tag) => [...t.matchAll(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`, 'g'))].map(m => m[1])
 const num = (s) => { const v = s == null ? NaN : parseFloat(s); return isFinite(v) ? v : null }
 const deco = (s) => s?.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)) ?? null
+// Tipo de administración: por la cadena de órganos de la Plataforma y, si no basta, por el nombre del órgano
+function nivelDe(cadena, organo) {
+  const t = cadena.join(' / '), o = organo ?? ''
+  if (/ENTIDADES LOCALES/i.test(t) || /ayuntamiento|ajuntament|concello|udala|diputaci|mancomun|comarca|cabildo|consell insular|consorci|municipal/i.test(o)) return 'Ayuntamientos y entes locales'
+  if (/universi/i.test(t + o)) return 'Universidades'
+  if (/COMUNIDADES Y CIUDADES/i.test(t) || /junta de |generalitat|xunta|gobierno vasco|eusko|gobierno de (arag|canar|navar|la rioja|cantabria|extremadura)|comunidad de madrid|consejer|conselleria|conselleria|departament|servicio (andaluz|madrile|gallego|canario|murciano|riojano|navarro|vasco|aragon|extreme|cántabro|cantabro) de salud|osakidetza|govern |principado|región de murcia|ciudad autónoma/i.test(t + ' ' + o)) return 'Comunidades autónomas'
+  if (/OTRAS ENTIDADES/i.test(t)) return 'Empresas y entes públicos'
+  if (/ministerio|secretar[ií]a (de estado|general)|subsecretar|armada|ej[ée]rcito|guardia civil|polic[ií]a|saeco|intendencia|jae |mando|cgea|acuartelamiento|instituto nacional|agencia estatal|patrimonio nacional|sepe|delegaci[oó]n del gobierno|tesorer[ií]a general|seguridad social|ingesa|aeat|agencia tributaria|confederaci[oó]n hidrogr|canales del taibilla|direcci[oó]n general|dirección provincial|estado mayor/i.test(t + ' ' + o)) return 'Estado'
+  return 'Otros'
+}
 const persona = (nif) => !nif || /^[0-9XYZKLM]/i.test(nif.trim())
 const sube = (o, k) => { o[k] = (o[k] ?? 0) + 1 }
 
@@ -33,15 +45,17 @@ const exp = new Map()   // expediente → último estado
 let muestra = null, hasta = null, desde = null
 for (const [feed, inicio] of Object.entries(FEEDS)) {
   let url = inicio, n = 0, limite = null
+  const fin = Date.now() + MINUTOS[feed] * 60000
   log.paginas[feed] = 0
-  while (url && n < MAX_PAGINAS) {
+  while (url && n < MAX_PAGINAS && Date.now() < fin) {
     let t
     try {
-      const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(120000) })
+      const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(Math.max(20000, fin - Date.now() + 30000)) })
       if (!r.ok) throw new Error('HTTP ' + r.status)
       t = await r.text()
     } catch (e) { log.avisos.push(`${feed} página ${n}: ${e.message}`); break }
-    n++; log.paginas[feed] = n
+    n++; log.paginas[feed] = n; log.segundos = Math.round((Date.now() - t0) / 1000)
+    console.log(feed, n, log.segundos + ' s')
     const sig = t.match(/<link href="([^"]+)" rel="next"\/>/)?.[1] ?? null
     let viejas = 0
     for (const e of bloques(t, 'entry')) {
@@ -56,12 +70,17 @@ for (const [feed, inicio] of Object.entries(FEEDS)) {
       const party = e.match(/<cac-place-ext:LocatedContractingParty>([\s\S]*?)<\/cac-place-ext:LocatedContractingParty>/)?.[1] ?? ''
       const organo = deco(party.match(/<cac:Party>[\s\S]*?<cac:PartyName>\s*<cbc:Name>([^<]*)<\/cbc:Name>/)?.[1] ?? null)
       const cadena = [...party.matchAll(/<cac-place-ext:ParentLocatedParty>\s*<cac:PartyName>\s*<cbc:Name>([^<]*)<\/cbc:Name>/g)].map(m => deco(m[1].trim()))
-      const nivel = cadena.length >= 2 ? cadena[cadena.length - 2] : cadena[0] ?? '?'
+      const nivel = nivelDe(cadena, organo)
+      if (Object.keys(log.cadenas).length < 60 && !log.cadenas[nivel + ' · ' + cadena.slice(-3).join(' / ')]) log.cadenas[nivel + ' · ' + cadena.slice(-3).join(' / ')] = organo
       const pp = e.match(/<cac:ProcurementProject>([\s\S]*?)<\/cac:ProcurementProject>/)?.[1] ?? ''
       const tipo = uno(pp, 'cbc:TypeCode'), cpv = uno(pp, 'cbc:ItemClassificationCode')
       const presupuesto = num(uno(pp.match(/<cac:BudgetAmount>([\s\S]*?)<\/cac:BudgetAmount>/)?.[1] ?? '', 'cbc:TaxExclusiveAmount'))
       const nuts = uno(pp.match(/<cac:RealizedLocation>([\s\S]*?)<\/cac:RealizedLocation>/)?.[1] ?? '', 'cbc:CountrySubentityCode')
-      const proc = uno(e.match(/<cac:TenderingProcess>([\s\S]*?)<\/cac:TenderingProcess>/)?.[1] ?? '', 'cbc:ProcedureCode')
+      const tp = e.match(/<cac:TenderingProcess>([\s\S]*?)<\/cac:TenderingProcess>/)?.[1] ?? ''
+      const proc = uno(tp, 'cbc:ProcedureCode'), sistema = uno(e, 'cbc:ContractingSystemCode') ?? '?'
+      const titulo = deco(uno(e, 'title'))
+      const am = sistema === '1' || /acuerdos? marco|^\s*a\.?m\.?h?\b/i.test(titulo ?? '')
+      sube(log.codigos.sistema, sistema); if (/acuerdos? marco/i.test(titulo ?? '')) sube(log.codigos.sistemaAM, sistema)
       const res = bloques(e, 'cac:TenderResult').map(b => {
         const w = b.match(/<cac:WinningParty>([\s\S]*?)<\/cac:WinningParty>/)?.[1] ?? ''
         const nif = w.match(/<cbc:ID schemeName="NIF">([^<]*)<\/cbc:ID>/)?.[1] ?? uno(w, 'cbc:ID')
@@ -71,7 +90,7 @@ for (const [feed, inicio] of Object.entries(FEEDS)) {
       })
       if (!muestra && res.some(r => r.importe)) muestra = e.slice(0, 20000)
       sube(log.codigos.estado, estado); sube(log.codigos.tipo, tipo ?? '?'); sube(log.codigos.proc, proc ?? '?'); sube(log.codigos.nivel, nivel)
-      exp.set(id, { feed, estado, titulo: deco(uno(e, 'title')), organo, nivel, tipo, cpv: cpv?.slice(0, 2) ?? null, presupuesto, ccaa: nuts ? NUTS[nuts.slice(0, 4)] ?? null : null, proc, res, fecha: upd.slice(0, 10) })
+      exp.set(id, { feed, estado, titulo, am, organo, nivel, tipo, cpv: cpv?.slice(0, 2) ?? null, presupuesto, ccaa: nuts ? NUTS[nuts.slice(0, 4)] ?? null : null, proc, res, fecha: upd.slice(0, 10) })
     }
     if (viejas > 0 && viejas >= bloques(t, 'entry').length * 0.9) break   // la página ya es casi toda anterior a la ventana
     url = sig
@@ -82,7 +101,9 @@ log.expedientes = exp.size
 
 // Agregados
 const lista = [...exp.values()]
-const adj = lista.filter(x => (x.estado === 'ADJ' || x.estado === 'RES') && x.res.some(r => r.importe))
+const adjTodo = lista.filter(x => (x.estado === 'ADJ' || x.estado === 'RES') && x.res.some(r => r.importe))
+// Los acuerdos marco fijan techos de gasto para años, no gasto: van aparte
+const adj = adjTodo.filter(x => !x.am), marco = adjTodo.filter(x => x.am)
 const lic = lista.filter(x => x.estado === 'PUB')
 const suma = (a) => a.reduce((s, x) => s + x, 0)
 const importe = (x) => suma(x.res.map(r => r.importe ?? 0))
@@ -102,7 +123,8 @@ const datos = {
   fecha: new Date().toISOString(), desde: desde?.toISOString().slice(0, 10) ?? null, hasta: hasta?.toISOString().slice(0, 10) ?? null,
   expedientes: lista.length, licitando: { n: lic.length, eur: Math.round(suma(lic.map(x => x.presupuesto ?? 0))) },
   adjudicados: { n: adj.length, lotes: lotes.length, eur: Math.round(suma(adj.map(importe))), personas: lotes.filter(r => r.persona).length },
-  porTipo: agrupa(adj, x => x.tipo, TIPO), porProc: agrupa(adj, x => x.proc, PROC), porNivel: agrupa(adj, x => x.nivel), porCcaa: agrupa(adj, x => x.ccaa), porCpv: agrupa(adj, x => x.cpv, CPV).slice(0, 15),
+  porTipo: agrupa(adj, x => TIPO[x.tipo] ? x.tipo : 'otros', { ...TIPO, otros: 'Otros' }), porProc: agrupa(adj, x => PROC[x.proc] ? x.proc : 'otros', { ...PROC, otros: 'Otros' }), porNivel: agrupa(adj, x => x.nivel), porCcaa: agrupa(adj, x => x.ccaa), porCpv: agrupa(adj, x => x.cpv, CPV).slice(0, 15),
+  marco: { n: marco.length, eur: Math.round(suma(marco.map(importe))), grandes: marco.map(x => ({ titulo: x.titulo, organo: x.organo, eur: Math.round(importe(x)), lotes: x.res.length, fecha: x.fecha })).sort((a, b) => b.eur - a.eur).slice(0, 8) },
   ofertas, conOfertas: lotes.filter(r => r.ofertas).length,
   empresas: Object.values(emp).sort((a, b) => b.eur - a.eur).slice(0, 25).map(e => ({ ...e, eur: Math.round(e.eur) })),
   organos: Object.entries(org).map(([k, v]) => ({ nombre: k, ...v, eur: Math.round(v.eur) })).sort((a, b) => b.eur - a.eur).slice(0, 20),

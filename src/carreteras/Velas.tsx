@@ -14,7 +14,7 @@ export function Velas({ años, v }: { años: string[]; v: (number | null)[] }) {
     const t = setInterval(() => setI(x => { if (x >= n - 1) { setPlay(false); return n - 1 } return x + 1 }), 500)
     return () => clearInterval(t)
   }, [play, n])
-  const max = Math.max(...v.filter((x): x is number => x != null)), cur = v[i] ?? 0
+  const max = Math.max(...v.filter((x): x is number => x != null)), cur = v[i] ?? 0, iMax = v.indexOf(max)
   // una vela cada 10 personas si son muchas, para que quepan
   const paso = max > 4000 ? 10 : max > 1500 ? 5 : 1, total = Math.ceil(max / paso), on = Math.round(cur / paso)
   return (
@@ -24,7 +24,7 @@ export function Velas({ años, v }: { años: string[]; v: (number | null)[] }) {
         <input type="range" min={0} max={n - 1} value={i} onChange={e => { setPlay(false); setI(+e.target.value) }} aria-label="Año" />
         <output>{años[i]}</output>
       </div>
-      <p className="ve-cifra" aria-live="polite"><b>{nf(cur)}</b> personas en {años[i]}{max > cur ? <> · {nf(max - cur)} menos que en el peor año</> : null}</p>
+      <p className="ve-cifra" aria-live="polite"><b>{nf(cur)}</b> personas en {años[i]}{max > cur ? <> · {nf(max - cur)} menos que en {años[iMax]}</> : null}</p>
       <div className="ve-rejilla" role="img" aria-label={`${nf(cur)} muertos en carretera en ${años[i]}`}>
         {Array.from({ length: total }, (_, k) => <i key={k} className={k < on ? 'is-on' : ''} style={{ transitionDelay: `${(k % 40) * 6}ms` }} />)}
       </div>
