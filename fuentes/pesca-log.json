@@ -1,0 +1,284 @@
+{
+ "fecha": "2026-12-05T10:01:24.103Z",
+ "avisos": [
+  "capturas: HTTP 413"
+ ],
+ "acuicultura": {
+  "filas": 55609,
+  "fijo": {
+   "aquameth": "TOTAL",
+   "aquaenv": "TOTAL",
+   "fishreg": "0"
+  },
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "aquameth": [
+    "TOTAL",
+    "PON",
+    "TNK",
+    "ENC",
+    "CAG",
+    "RES",
+    "ONB",
+    "OFB",
+    "OTH",
+    "NSP"
+   ],
+   "aquaenv": [
+    "TOTAL",
+    "FRW",
+    "SBW",
+    "SEA",
+    "BRK",
+    "NSP"
+   ],
+   "species": [
+    "F00",
+    "F01",
+    "F02",
+    "F04",
+    "F07",
+    "F08",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F25",
+    "F30",
+    "F31",
+    "F32",
+    "F33",
+    "F36",
+    "F37",
+    "F39",
+    "F40",
+    "F41",
+    "F42",
+    "F43",
+    "F45",
+    "F47",
+    "F50",
+    "F51",
+    "F52",
+    "F53",
+    "F54",
+    "F55",
+    "F56",
+    "F57",
+    "F58",
+    "F70",
+    "F71",
+    "F77"
+   ],
+   "fishreg": [
+    "0",
+    "1",
+    "4",
+    "5",
+    "9",
+    "10",
+    "27",
+    "34",
+    "37",
+    "NSP"
+   ],
+   "unit": [
+    "EUR",
+    "EUR_T",
+    "TLW"
+   ]
+  }
+ },
+ "acuiUnidades": [
+  "EUR",
+  "EUR_T",
+  "TLW"
+ ],
+ "acuiTotal": "F00",
+ "desembarques": {
+  "filas": 323576,
+  "fijo": {
+   "pres": "TOTAL",
+   "dest_use": "TOTAL"
+  },
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "pres": [
+    "TOTAL",
+    "FRE",
+    "FRE_WHL",
+    "FRE_GUT",
+    "FRE_GUH",
+    "FRE_TAL",
+    "FRE_FIL",
+    "FRE_PEL",
+    "FRE_ALI",
+    "FRE_OTH",
+    "FRE_NSP",
+    "FRO",
+    "FRO_WHL",
+    "FRO_GUT",
+    "FRO_GUH",
+    "FRO_TAL",
+    "FRO_FIL",
+    "FRO_NFL",
+    "FRO_CLE",
+    "FRO_NCL",
+    "FRO_OTH",
+    "FRO_NSP",
+    "SAL",
+    "SAL_WHL",
+    "SAL_GUT",
+    "SAL_GUH",
+    "SAL_FIL",
+    "SAL_OTH",
+    "SAL_NSP",
+    "SMO",
+    "COK",
+    "COK_FRO",
+    "DRI",
+    "DRI_WHL",
+    "DRI_GUT",
+    "DRI_GUH",
+    "DRI_FIL",
+    "DRI_OTH",
+    "DRI_NSP",
+    "CLA"
+   ],
+   "species": [
+    "F00",
+    "F01",
+    "F02",
+    "F04",
+    "F07",
+    "F08",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F30",
+    "F31",
+    "F32",
+    "F33",
+    "F34",
+    "F35",
+    "F36",
+    "F37",
+    "F38",
+    "F39",
+    "F40",
+    "F41",
+    "F42",
+    "F43",
+    "F44",
+    "F45",
+    "F46",
+    "F47",
+    "F50",
+    "F51",
+    "F52",
+    "F53",
+    "F54",
+    "F55"
+   ],
+   "natvessr": [
+    "TOTAL"
+   ],
+   "dest_use": [
+    "TOTAL",
+    "HCN",
+    "IND"
+   ],
+   "unit": [
+    "EUR",
+    "EUR_T",
+    "TPW"
+   ]
+  }
+ },
+ "desUnidades": [
+  "EUR",
+  "EUR_T",
+  "TPW"
+ ],
+ "flota": {
+  "filas": 2220,
+  "fijo": {
+   "tonnage": "TOTAL",
+   "length": "TOTAL",
+   "age": "TOTAL"
+  },
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "NR",
+    "GT",
+    "KW"
+   ],
+   "tonnage": [
+    "TOTAL",
+    "GT_LT25",
+    "GT25-49",
+    "GT50-99",
+    "GT100-149",
+    "GT150-249",
+    "GT250-499",
+    "GT500-999",
+    "GT1000-1999",
+    "GT_GE2000",
+    "UNK"
+   ],
+   "length": [
+    "TOTAL",
+    "M_LT6",
+    "M6-7",
+    "M8-9",
+    "M10-11",
+    "M12-14",
+    "M15-16",
+    "M17",
+    "M18-23",
+    "M24-29",
+    "M30-35",
+    "M36-39",
+    "M40-44",
+    "M45-59",
+    "M60-74",
+    "M75-99",
+    "M100-149",
+    "UNK"
+   ],
+   "age": [
+    "TOTAL",
+    "Y_LT5",
+    "Y5-9",
+    "Y10-14",
+    "Y15-19",
+    "Y20-24",
+    "Y_GE25",
+    "UNK"
+   ]
+  }
+ },
+ "flotaUnidades": [
+  "NR",
+  "GT",
+  "KW"
+ ]
+}

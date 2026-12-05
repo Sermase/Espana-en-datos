@@ -933,5 +933,13 @@
     6932890
    ]
   ]
+ },
+ "pesca": {
+  "capturas": null,
+  "año": null,
+  "barcos": 8324,
+  "barcosAño": "2025",
+  "barcos0": 19853,
+  "serie": []
  }
 }
