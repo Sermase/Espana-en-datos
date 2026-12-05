@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+/* Montaña y nieve: blanco azulado */
+:root { --acc: #d6ecff }
+.silueta svg { display: block; width: 100%; height: auto }
+.si-grid { stroke: rgba(255,255,255,.07); stroke-dasharray: 3 4 }
+.si-t { font: 500 11px Oxanium, sans-serif; fill: var(--muted) }
+.si-suelo { stroke: rgba(255,255,255,.4) }
+.si-pico { cursor: pointer; transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); transition: transform .7s cubic-bezier(.2, .8, .2, 1) }
+.si-pico path { transition: fill .2s }
+.silueta.is-in .si-pico { transform: none }
+.si-pie { min-height: 22px; margin: 6px 0 0; font-size: 14px; color: #c7dde4 }
+.prevision h3 { margin: 12px 0 6px; font-size: 15px }
+.pv-dias { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; height: 120px }
+.pv-d { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 3px; font-size: 12px; color: var(--muted) }
+.pv-d i { width: 70%; background: #fff; border-radius: 3px 3px 0 0; min-height: 2px; transition: height .5s }
+.pv-d b { font: 600 12px Oxanium, sans-serif; color: #e6f1f4 }
+@media (prefers-reduced-motion: reduce) { .si-pico { transition: none; transform: none } .pv-d i { transition: none } }

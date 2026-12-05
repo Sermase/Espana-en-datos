@@ -42,7 +42,9 @@ try {
   const b = await sparql(`SELECT ?e ?eLabel ?c ?alt WHERE { ?e wdt:P31/wdt:P279* wd:Q130003; wdt:P17 wd:Q29; wdt:P625 ?c. OPTIONAL { ?e wdt:P2044 ?alt } SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". } }`)
   const m = new Map()
   for (const x of b) { const id = x.e.value.split('/').pop(), n = x.eLabel.value; if (/^Q\d+$/.test(n) || m.has(id)) continue; const xy = coord(x.c.value); if (!xy) continue; m.set(id, { id, n, lon: xy[0], lat: xy[1], alt: x.alt ? Math.round(+x.alt.value) : null }) }
-  const est = [...m.values()].filter(e => e.lat > 35)
+  // fuera: Andorra (sale en Wikidata con la frontera mal puesta) y las pistas cubiertas
+  const est = [...m.values()].filter(e => e.lat > 35 && !(e.lat > 42.42 && e.lat < 42.66 && e.lon > 1.4 && e.lon < 1.79) && !/snowzone|xanadu/i.test(e.n))
+  for (const e of est) e.n = e.n.replace(/^(Estación de esquí( nórdico)? de |Centro de esquí( nórdico)? (en |de )?|centro de esquí en )/i, '').replace(/\s*\((estación de esqu[ií][^)]*)\)/i, '').trim()
   // nieve en el suelo ahora y nieve prevista para los próximos siete días (modelo de Open-Meteo, a la altitud de la estación)
   for (let i = 0; i < est.length; i += 20) {
     const l = est.slice(i, i + 20)
@@ -81,10 +83,11 @@ try {
       const temp = mo >= 10 ? y + 1 : y // el invierno se nombra por el año en que termina
       const o = (inv2[temp] ??= { n: 0, nieve: 0, max: 0 }); o.n++; if (+v > 0) o.nieve++; if (+v > o.max) o.max = +v
     }
-    const ys = Object.keys(inv2).map(Number).filter(y => inv2[y].n >= 200).sort((a, b) => a - b)
+    // muchos observatorios solo apuntan la nieve cuando la hay: un invierno cuenta si tiene algún registro
+    const ys = Object.keys(inv2).map(Number).filter(y => inv2[y].n >= 1).sort((a, b) => a - b)
     if (ys.length < 25) continue
     // la escala de SNWD en estos ficheros es mm; se pasa a cm
-    datos.inviernos.push({ id, n: ficha[id].n.toLowerCase().replace(/\b\w/g, m => m.toUpperCase()), alt: ficha[id].alt, desde: ys[0], dias: Array.from({ length: ys.at(-1) - ys[0] + 1 }, (_, k) => inv2[ys[0] + k]?.n >= 200 ? inv2[ys[0] + k].nieve : null), max: Array.from({ length: ys.at(-1) - ys[0] + 1 }, (_, k) => inv2[ys[0] + k]?.n >= 200 ? Math.round(inv2[ys[0] + k].max / 10) : null) })
+    datos.inviernos.push({ id, n: ficha[id].n.toLowerCase().replace(/\b\w/g, m => m.toUpperCase()), alt: ficha[id].alt, desde: ys[0], dias: Array.from({ length: ys.at(-1) - ys[0] + 1 }, (_, k) => inv2[ys[0] + k] ? inv2[ys[0] + k].nieve : 0), max: Array.from({ length: ys.at(-1) - ys[0] + 1 }, (_, k) => inv2[ys[0] + k] ? Math.round(inv2[ys[0] + k].max / 10) : 0) })
     await espera(500)
   }
   log.inviernos = datos.inviernos.map(x => [x.n, x.alt, x.desde, x.dias.length])

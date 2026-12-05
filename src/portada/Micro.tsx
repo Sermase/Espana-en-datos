@@ -119,6 +119,12 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'montana': {
+      // La silueta: las cuarenta cumbres más altas como dientes de sierra
+      const pf = (R.montana?.perfil as number[] | undefined) ?? [], mx = Math.max(1, ...pf), w = 84 / Math.max(1, pf.length)
+      const pts = pf.map((a, i) => `${6 + i * w + w / 2},${64 - ((a - 1800) / (mx - 1800)) * 52}`).join(' ')
+      return <S><polyline points={`6,64 ${pts} 90,64`} fill={c} fillOpacity=".35" stroke={c} strokeWidth="1.2" className="mi-sube" /></S>
+    }
     case 'aeropuertos': {
       // Pasajeros de todos los aeropuertos, año a año: la caída de 2020 y la vuelta
       const se = ((R.aeropuertos?.serie as number[] | undefined) ?? []), mx = Math.max(1, ...se), w = 80 / Math.max(1, se.length)
