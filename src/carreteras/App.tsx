@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Car, HeartCrack, MapPin } from 'lucide-react'
-import { Barras, nf } from '../graficos'
+import { Barras, Columnas, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { Liston } from '../comun/Liston'
 import { MapaProvincias, ESCALA_CALOR } from '../geo/MapaProvincias'
@@ -13,7 +13,7 @@ type Paises = { años: string[]; series: Record<string, S>; nombres: Record<stri
 type Datos = {
   fecha: string; muertos?: { años: string[]; es: S }; porMillon?: Paises
   regiones?: { años: string[]; unidad: string; v: Record<string, S> }
-  usuarios?: { años: string[]; lista: { id: string; n: string; v: S }[] }
+  usuarios?: { años: string[]; lista: { id: string; n: string; v: S }[]; edades?: { id: string; n: string; v: S }[] }
   autopistas?: Paises; coches?: Paises
 }
 const SECCIONES = [
@@ -39,7 +39,7 @@ function Vidas({ d }: { d: Datos }) {
   return <div className="graficos">
     <Card t="Las vidas que se han dejado de perder" wide lead={<>Personas muertas en las carreteras cada año: {nf(m.es[max] ?? 0)} en {m.años[max]} y <b>{nf(u[1])}</b> en {m.años[u[0]]}. Dale al botón y verás cómo se van apagando las velas.</>}>
       <Velas años={m.años.slice(i0)} v={m.es.slice(i0)} />
-      <p className="nota">Eurostat (tran_sf_roadse), con los datos de la DGT: muertos en los 30 días siguientes al accidente.</p>
+      <p className="nota">Eurostat (tran_r_acci), con los datos de la DGT: muertos en los 30 días siguientes al accidente.</p>
     </Card>
     {pm?.series.ES && <Card t="España en Europa" wide lead="Muertos en carretera por cada millón de habitantes. Cuanto más a la izquierda, mejor.">
       <Liston años={pm.años} series={pm.series} nombres={pm.nombres} acc={ACC} titulo="Muertos en carretera por millón de habitantes" dec={0} paso={50} unidad=""
@@ -47,6 +47,10 @@ function Vidas({ d }: { d: Datos }) {
     </Card>}
     {us && us.lista.length > 0 && <Card t="Quién muere" wide lead={<>Muertos en carretera en España en {us.años[uk]}, según cómo iban.</>}>
       <Barras titulo={`Muertos en carretera por tipo de usuario, ${us.años[uk]}`} fmt={x => nf(x)} items={us.lista.filter(x => x.v[uk] != null).sort((a, b) => (b.v[uk] ?? 0) - (a.v[uk] ?? 0)).map(x => ({ id: x.id, nombre: quien(x.n), valor: x.v[uk] ?? 0, color: ACC }))} />
+      {us.edades && us.edades.length > 0 && (() => { const e = us.edades.filter(x => x.v[uk] != null), m = e.reduce((a, x) => (x.v[uk] ?? 0) > (a.v[uk] ?? 0) ? x : a, e[0]); return <>
+        <p className="lead">Por edad, el grupo con más muertos es el de <b>{m?.n.toLowerCase()} años</b>. Ojo: los grupos no tienen el mismo tamaño.</p>
+        <Columnas titulo={`Muertos en carretera por edad, ${us.años[uk]}`} fmt={x => nf(x)} items={e.map(x => ({ x: x.n, valor: x.v[uk] ?? 0, color: ACC, destacado: x === m }))} />
+      </> })()}
     </Card>}
   </div>
 }
@@ -109,7 +113,7 @@ export default function App() {
         {sec === 'red' && <Red d={d} />}
       </motion.div>
       <Fuentes ids={[]} pre="Fuentes" extra={[
-        { n: 'Eurostat · seguridad vial (tran_sf_roadse, tran_sf_roadus, tran_r_acci), con datos de la DGT', u: 'https://ec.europa.eu/eurostat/web/transport/database' },
+        { n: 'Eurostat · seguridad vial (tran_r_acci, tran_sf_roadus), con datos de la DGT', u: 'https://ec.europa.eu/eurostat/web/transport/database' },
         { n: 'Eurostat · autopistas (road_if_motorwa) y turismos por habitante (road_eqs_carhab)', u: 'https://ec.europa.eu/eurostat/web/transport/database' },
       ]} />
       <p className="src">Datos revisados cada semana. Sin tráfico ni incidencias en directo: la DGT no tiene hoy una fuente abierta que responda.</p>

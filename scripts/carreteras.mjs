@@ -1,6 +1,6 @@
 // Carreteras: muertos en las carreteras desde 1990 en España y Europa y por comunidad, quién muere (conductor,
 // pasajero, peatón, ciclista…), kilómetros de autopista y coches por habitante.
-// Eurostat: tran_sf_roadse, tran_r_acci, tran_sf_roadus, road_if_motorwa, road_eqs_carhab, tps00001.
+// Eurostat: tran_r_acci, tran_sf_roadus, road_if_motorwa, road_eqs_carhab, tps00001.
 // Escribe public/carreteras/data/carreteras.json, resumen.carreteras y fuentes/carreteras-log.json.
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
@@ -37,35 +37,28 @@ const PAIS = { EU27_2020: 'UE', BE: 'Bélgica', BG: 'Bulgaria', CZ: 'Chequia', D
 const NUTS = { ES11: 'Galicia', ES12: 'Asturias', ES13: 'Cantabria', ES21: 'País Vasco', ES22: 'Navarra', ES23: 'La Rioja', ES24: 'Aragón', ES30: 'Madrid', ES41: 'Castilla y León', ES42: 'Castilla-La Mancha', ES43: 'Extremadura', ES51: 'Cataluña', ES52: 'C. Valenciana', ES53: 'Illes Balears', ES61: 'Andalucía', ES62: 'Murcia', ES63: 'Ceuta', ES64: 'Melilla', ES70: 'Canarias' }
 const porPais = (filas, años) => Object.fromEntries(Object.keys(PAIS).map(g => [g, serie(filas.filter(f => f.geo === g), años)]).filter(([, s]) => s.some(v => v != null)))
 
-// 1) Muertos en carretera: número (España) y por millón de habitantes (todos los países)
-try {
-  const { filas } = await est('muertos', 'tran_sf_roadse', '', ['unit'])
-  const us = [...new Set(filas.map(f => f.unit))]; log.unidades = us
-  const nr = filas.filter(f => f.unit === 'NR'), pm = filas.filter(f => f.unit === (us.find(u => /HAB/.test(u)) ?? 'P_MHAB'))
-  const años = añosDe(nr, 1990)
-  datos.muertos = { años, es: serie(nr.filter(f => f.geo === 'ES'), años, v => v == null ? null : Math.round(v)) }
-  const añosP = añosDe(pm, 1990)
-  datos.porMillon = { años: añosP, series: porPais(pm, añosP), nombres: PAIS }
-} catch (e) { log.avisos.push('muertos: ' + e.message) }
-await espera(800)
-
-// 2) Por comunidad: muertos por millón de habitantes
+// 1) y 2) Muertos en carretera (tran_r_acci trae países y regiones NUTS 2): número de España, por millón de habitantes
+// en todos los países y por comunidad
 try {
   const { filas } = await est('regiones', 'tran_r_acci', 'victim=KIL', ['unit'])
   const us = [...new Set(filas.map(f => f.unit))]; log.unidadesReg = us
   const U = us.find(u => /HAB/.test(u)) ?? us[0]
+  const nr = filas.filter(f => f.geo === 'ES' && f.unit === 'NR'), añosN = añosDe(nr, 1990)
+  datos.muertos = { años: añosN, es: serie(nr, añosN, v => v == null ? null : Math.round(v)) }
+  const pm = filas.filter(f => PAIS[f.geo] && f.unit === U), añosP = añosDe(pm, 1990)
+  datos.porMillon = { años: añosP, series: porPais(pm, añosP), nombres: PAIS }
   const f = filas.filter(x => NUTS[x.geo] && x.unit === U), años = añosDe(f, 2000)
   datos.regiones = { años, unidad: U, v: Object.fromEntries(Object.entries(NUTS).map(([k, n]) => [n, serie(f.filter(x => x.geo === k), años, v => v == null ? null : Math.round(v))])) }
 } catch (e) { log.avisos.push('regiones: ' + e.message) }
 await espera(800)
 
-// 3) Quién muere: por tipo de usuario de la vía (España)
+// 3) Quién muere: conductor, pasajero o peatón, y por edad (España)
 try {
-  const { filas, etiquetas } = await est('usuarios', 'tran_sf_roadus', 'geo=ES&unit=NR', ['pers_inv', 'tra_mode', 'mot_nrg'])
-  const dim = ['pers_inv', 'tra_mode'].find(k => log.usuarios.dims[k]?.length > 1) ?? 'pers_inv'
-  const años = añosDe(filas, 2010), cods = [...new Set(filas.map(f => f[dim]))].filter(c => c && c !== 'TOTAL')
-  log.usuariosDim = dim
-  datos.usuarios = { años, lista: cods.map(c => ({ id: c, n: etiquetas[dim]?.[c] ?? c, v: serie(filas.filter(f => f[dim] === c), años, v => v == null ? null : Math.round(v)) })).filter(x => x.v.some(v => v)) }
+  const { filas } = await est('usuarios', 'tran_sf_roadus', 'geo=ES&unit=NR', ['pers_cat', 'age'])
+  const años = añosDe(filas, 2010), r = v => v == null ? null : Math.round(v)
+  const cat = filas.filter(f => f.age === 'TOTAL'), ed = filas.filter(f => f.pers_cat === 'TOTAL')
+  datos.usuarios = { años, lista: ['DRIV', 'PAS', 'PED'].map(c => ({ id: c, n: { DRIV: 'Conductores', PAS: 'Pasajeros', PED: 'Peatones' }[c], v: serie(cat.filter(f => f.pers_cat === c), años, r) })).filter(x => x.v.some(v => v)),
+    edades: ['Y_LT15', 'Y15-17', 'Y18-24', 'Y25-49', 'Y50-64', 'Y_GE65'].map(c => ({ id: c, n: { Y_LT15: 'Menos de 15', 'Y15-17': '15 a 17', 'Y18-24': '18 a 24', 'Y25-49': '25 a 49', 'Y50-64': '50 a 64', Y_GE65: '65 y más' }[c], v: serie(ed.filter(f => f.age === c), años, r) })).filter(x => x.v.some(v => v)) }
 } catch (e) { log.avisos.push('usuarios: ' + e.message) }
 await espera(800)
 
