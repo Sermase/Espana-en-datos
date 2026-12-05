@@ -31,6 +31,7 @@ const ORG = [
   [/infosubvenciones\.es$/, 'BDNS', 'Base de Datos Nacional de Subvenciones (IGAE)', AGE + '; sin datos de personas físicas'],
   [/fomento\.gob\.es$|mivau\.gob\.es$|transportes\.gob\.es$/, 'Vivienda', 'Ministerio de Vivienda y Agenda Urbana', AGE],
   [/wikipedia\.org$/, 'Wikipedia', 'Wikipedia (recoge el escrutinio provisional del Ministerio del Interior)', 'CC BY-SA 4.0'],
+  [/ncei\.noaa\.gov$/, 'NOAA', 'NOAA, GHCN-Daily (datos diarios de los observatorios de AEMET)', 'Dominio público (datos del Gobierno de EE. UU.)'],
   [/wikidata\.org$/, 'Wikidata', 'Wikidata (datos de apoyo: nombres y enlaces)', 'CC0'],
 ]
 const SIN_ORG = /sermase\.github\.io|^github\.com$|wikipedia\.org$|w3\.org$|schema\.org$/
