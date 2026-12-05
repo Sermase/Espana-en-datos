@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05T05:08:27.747Z",
+ "fecha": "2026-12-05T05:11:14.027Z",
  "avisos": [],
  "pib": {
   "filas": 1299,
@@ -34,7 +34,7 @@
   }
  },
  "fondos": {
-  "filas": 0,
+  "filas": 3771,
   "dims": {
    "freq": [
     "A"
@@ -58,9 +58,18 @@
     "ROW_IORG",
     "ROW_OTH"
    ],
-   "unit": []
+   "unit": [
+    "MIO_EUR",
+    "EUR_HAB",
+    "MIO_NAC",
+    "MIO_PPS",
+    "MIO_PPS_KP05",
+    "PPS_HAB_KP05",
+    "PC_GDP"
+   ]
   }
  },
+ "fondosUnidad": "MIO_EUR",
  "regiones_PC_GDP": {
   "filas": 8248,
   "dims": {
@@ -120,7 +129,7 @@
   }
  },
  "mujeres": {
-  "filas": 0,
+  "filas": 486,
   "dims": {
    "freq": [
     "A"
@@ -132,7 +141,16 @@
     "HES",
     "PNP"
    ],
-   "unit": []
+   "prof_pos": [
+    "RSE"
+   ],
+   "sex": [
+    "T",
+    "F"
+   ],
+   "unit": [
+    "HC"
+   ]
   }
  },
  "objetivos": {

@@ -1,15 +1,17 @@
 {
- "fecha": "2026-12-05T05:08:37.502Z",
+ "fecha": "2026-12-05T05:11:25.615Z",
  "avisos": [
   "hogares: HTTP 400"
  ],
- "uso": {
-  "filas": 0,
+ "uso_I_IU3": {
+  "filas": 73544,
   "dims": {
    "freq": [
     "A"
    ],
-   "indic_is": [],
+   "indic_is": [
+    "I_IU3"
+   ],
    "unit": [
     "PC_IND"
    ],
@@ -77,6 +79,7 @@
    ]
   }
  },
+ "usoIndic": "I_IU3",
  "nunca": {
   "filas": 67774,
   "dims": {
