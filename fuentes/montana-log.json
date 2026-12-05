@@ -1,0 +1,59 @@
+{
+ "fecha": "2026-12-05T05:47:22.748Z",
+ "avisos": [],
+ "cumbres": 786,
+ "esqui": 50,
+ "nieveCandidatas": [
+  [
+   "SP000008027",
+   "SAN SEBASTIAN - IGUELDO",
+   251
+  ],
+  [
+   "SP000008202",
+   "SALAMANCA AEROPUERTO",
+   790
+  ],
+  [
+   "SP000008215",
+   "NAVACERRADA",
+   1894
+  ],
+  [
+   "SP000060010",
+   "IZANA",
+   2371
+  ],
+  [
+   "SPE00119909",
+   "BURGOS-VILLAFRIA",
+   890
+  ],
+  [
+   "SPE00119918",
+   "CACERES",
+   405
+  ],
+  [
+   "SPE00120062",
+   "CUENCA",
+   945
+  ],
+  [
+   "SPE00120188",
+   "LOGRONO-AGONCILLO",
+   353
+  ],
+  [
+   "SPE00120242",
+   "LLEIDA",
+   192
+  ],
+  [
+   "SPE00120395",
+   "PONTEVEDRA",
+   108
+  ]
+ ],
+ "inviernos": []
+}
