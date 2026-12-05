@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+:root { --acc: #ff8a5c }
+.ve-cifra { font-size: 15px; color: #c7dde4; margin: 4px 0 10px } .ve-cifra b { font: 700 22px Oxanium, sans-serif; color: var(--acc) }
+.ve-rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(9px, 1fr)); gap: 3px }
+.ve-rejilla i { aspect-ratio: 1 / 1.6; border-radius: 40% 40% 2px 2px; background: rgba(200,225,235,.1); transition: background .35s, box-shadow .35s }
+.ve-rejilla i.is-on { background: linear-gradient(#ffe7a3, var(--acc)); box-shadow: 0 0 6px rgba(255,138,92,.5) }
+@media (max-width: 700px) { .ve-rejilla { grid-template-columns: repeat(auto-fill, minmax(6px, 1fr)); gap: 2px } }
+@media (prefers-reduced-motion: reduce) { .ve-rejilla i { transition: none } }

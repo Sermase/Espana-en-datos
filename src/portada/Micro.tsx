@@ -119,6 +119,11 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'carreteras': {
+      // Muertos en carretera año a año: columnas que bajan
+      const se = (R.carreteras?.serie as number[] | undefined) ?? [], mx = Math.max(1, ...se), w = 84 / Math.max(1, se.length)
+      return <S>{se.map((v, i) => <rect key={i} x={6 + i * w} y={64 - (v / mx) * 54} width={w - 1} height={(v / mx) * 54} rx={1} fill={c} fillOpacity={0.4 + (1 - i / se.length) * 0.6} className="mi-sube" style={{ animationDelay: `${i * 0.03}s` }} />)}</S>
+    }
     case 'trenes': {
       // Viajeros de tren al año: una vía con traviesas que crecen
       const se = ((R.trenes?.serie as (number | null)[] | undefined) ?? []).filter((v): v is number => v != null), mx = Math.max(1, ...se), w = 84 / Math.max(1, se.length)

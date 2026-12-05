@@ -50,7 +50,10 @@ try {
 await espera(800)
 const FUENTES = { 'C0000X0350-0370': 'Carbón', 'O4000XBIO': 'Petróleo', G3000: 'Gas natural', N900H: 'Nuclear', RA000: 'Renovables', E7000: 'Electricidad importada (saldo)', 'W6100_6220': 'Residuos no renovables' }
 try {
-  const { filas } = await est('primaria', 'nrg_bal_c', 'geo=ES&nrg_bal=GIEC&unit=KTOE', ['siec'])
+  // GIEC no existe en nrg_bal_c: consumo interior bruto es GIC (si no, energía bruta disponible, GAE)
+  const sq = Object.keys(FUENTES).map(k => 'siec=' + encodeURIComponent(k)).join('&')
+  let filas = []
+  for (const b of ['GIC', 'GAE']) { filas = (await est('primaria', 'nrg_bal_c', `geo=ES&nrg_bal=${b}&unit=KTOE&${sq}`, ['siec'])).filas; log.balance = b; if (filas.length) break; await espera(800) }
   log.siec = [...new Set(filas.map(f => f.siec))].slice(0, 80)
   const años = añosDe(filas, 1990)
   datos.primaria = { años, lista: Object.entries(FUENTES).map(([id, n]) => ({ id, n, v: serie(filas.filter(f => f.siec === id), años, v => v == null ? null : Math.round(v)) })).filter(x => x.v.some(v => v)) }
