@@ -117,9 +117,17 @@ jobs:
         continue-on-error: true
         run: node scripts/cultura.mjs
       - name: Empresas e industria (INE y Eurostat), a diario
-        if: (github.event_name != 'push' && github.event.schedule != '52 */2 * * *') || contains(github.event.head_commit.message, '[empresas]')
+        if: (github.event_name != 'push' && github.event.schedule != '52 */2 * * *') || contains(github.event.head_commit.message, '[empresas]') || contains(github.event.head_commit.message, '[ciencia]') || contains(github.event.head_commit.message, '[digital]')
         continue-on-error: true
         run: node scripts/empresas.mjs
+      - name: Ciencia e innovación (Eurostat), cada semana
+        if: github.event.schedule == '43 15 * * 2' || contains(github.event.head_commit.message, '[ciencia]')
+        continue-on-error: true
+        run: node scripts/ciencia.mjs
+      - name: Tecnología (Eurostat), cada semana
+        if: github.event.schedule == '43 15 * * 2' || contains(github.event.head_commit.message, '[digital]')
+        continue-on-error: true
+        run: node scripts/digital.mjs
       - name: Elecciones generales (Wikipedia, con el escrutinio de Interior), a diario
         if: (github.event_name != 'push' && github.event.schedule != '52 */2 * * *') || contains(github.event.head_commit.message, '[elecciones]')
         continue-on-error: true
@@ -148,7 +156,7 @@ jobs:
         run: |
           git config user.name "datos-bot"
           git config user.email "datos-bot@users.noreply.github.com"
-          git add src/agua/data/snapshot.json src/agua/data/consumo.json src/resumen.json public/agua/data public/gasolineras/data public/poblacion/data public/economia/data public/energia/data public/comercio/data public/vivienda/data public/cuentas/data public/impuestos/data public/seguridad/data public/aire/data public/hogares/data public/coches/data public/igualdad/data public/turismo/data public/sanidad/data public/hoy/data public/historia/data public/migraciones/data public/elecciones/data public/naturaleza/data public/cultura/data public/empresas/data fuentes
+          git add src/agua/data/snapshot.json src/agua/data/consumo.json src/resumen.json public/agua/data public/gasolineras/data public/poblacion/data public/economia/data public/energia/data public/comercio/data public/vivienda/data public/cuentas/data public/impuestos/data public/seguridad/data public/aire/data public/hogares/data public/coches/data public/igualdad/data public/turismo/data public/sanidad/data public/hoy/data public/historia/data public/migraciones/data public/elecciones/data public/naturaleza/data public/cultura/data public/empresas/data public/ciencia/data public/digital/data fuentes
           git diff --cached --quiet || git commit -m "Datos del $(date -u +%Y-%m-%d)"
           for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep 10; done
       - name: Tabla interna de fuentes
