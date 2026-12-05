@@ -534,5 +534,13 @@
    13,
    12.8
   ]
+ },
+ "derechos": {
+  "gasto": null,
+  "año": null,
+  "sin": null,
+  "con": null,
+  "pobAño": null,
+  "funciones": null
  }
 }
