@@ -636,5 +636,12 @@
   "pctUE": null,
   "cerdos": 33646,
   "grupos": []
+ },
+ "aeropuertos": {
+  "total": null,
+  "año": null,
+  "primero": null,
+  "primeroV": null,
+  "serie": []
  }
 }

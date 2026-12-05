@@ -1,0 +1,68 @@
+{
+ "fecha": "2026-12-05T05:42:52.719Z",
+ "avisos": [
+  "rutas: HTTP 400"
+ ],
+ "anual": {
+  "filas": 0,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "PAS"
+   ],
+   "tra_meas": [
+    "PAS_CRD"
+   ],
+   "rep_airp": [
+    "BE_EBAW",
+    "BE_EBBR",
+    "BE_EBCI",
+    "BE_EBLG",
+    "BE_EBOS",
+    "BG_LBBG",
+    "BG_LBPD",
+    "BG_LBSF",
+    "BG_LBWN",
+    "CZ_LKCS",
+    "CZ_LKKV",
+    "CZ_LKMT",
+    "CZ_LKPD",
+    "CZ_LKPR",
+    "CZ_LKTB",
+    "DK_EKAE",
+    "DK_EKAH",
+    "DK_EKBI",
+    "DK_EKCH",
+    "DK_EKEB",
+    "DK_EKKA",
+    "DK_EKKM",
+    "DK_EKOD",
+    "DK_EKRK",
+    "DK_EKRN",
+    "DK_EKSB",
+    "DK_EKSP",
+    "DK_EKTS",
+    "DK_EKVG",
+    "DK_EKVJ",
+    "DK_EKVL",
+    "DK_EKYT",
+    "DK_EK99",
+    "DE_EDAC",
+    "DE_EDAH",
+    "DE_EDBC",
+    "DE_EDBH",
+    "DE_EDBM",
+    "DE_EDCG",
+    "DE_EDDB"
+   ],
+   "schedule": [],
+   "tra_cov": [
+    "TOTAL"
+   ]
+  }
+ },
+ "geo": "0 de 0"
+}
