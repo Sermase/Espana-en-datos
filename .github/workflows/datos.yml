@@ -164,6 +164,10 @@ jobs:
         if: (github.event_name != 'push' && github.event.schedule != '52 */2 * * *') || contains(github.event.head_commit.message, '[trenes]')
         continue-on-error: true
         run: node scripts/trenes.mjs
+      - name: Energía en Europa (Eurostat), cada semana
+        if: github.event.schedule == '43 15 * * 2' || contains(github.event.head_commit.message, '[energia]')
+        continue-on-error: true
+        run: node scripts/energia-europa.mjs
       - name: Elecciones generales (Wikipedia, con el escrutinio de Interior), a diario
         if: (github.event_name != 'push' && github.event.schedule != '52 */2 * * *') || contains(github.event.head_commit.message, '[elecciones]')
         continue-on-error: true
