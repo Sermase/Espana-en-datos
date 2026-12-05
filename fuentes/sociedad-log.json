@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05T05:24:26.188Z",
+ "fecha": "2026-12-05T05:26:31.210Z",
  "avisos": [],
  "emancipacion": {
   "filas": 777,
@@ -64,15 +64,34 @@
    ]
   }
  },
- "bodas": {
-  "filas": 0,
+ "nupcialidad": {
+  "filas": 13398,
   "fijo": {},
   "dims": {
    "freq": [
     "A"
    ],
-   "indic_de": []
+   "indic_de": [
+    "FAGEMAR1",
+    "FMAR1CUM",
+    "FMAR1PC",
+    "GNUPRT",
+    "MAGEMAR1",
+    "MARRIAGE",
+    "MMAR1CUM",
+    "MMAR1PC"
+   ]
   }
+ },
+ "nupcialidadCodigos": {
+  "FAGEMAR1": "Mean age at first marriage - females",
+  "FMAR1CUM": "Total first marriage rate - females",
+  "FMAR1PC": "Proportion of first marriages - females",
+  "GNUPRT": "Crude marriage rate",
+  "MAGEMAR1": "Mean age at first marriage - males",
+  "MARRIAGE": "Marriages",
+  "MMAR1CUM": "Total first marriage rate - males",
+  "MMAR1PC": "Proportion of first marriages - males"
  },
  "divorcios": {
   "filas": 2507,
@@ -84,26 +103,6 @@
    "indic_de": [
     "GDIVRT"
    ]
-  }
- },
- "bodaEdadM": {
-  "filas": 0,
-  "fijo": {},
-  "dims": {
-   "freq": [
-    "A"
-   ],
-   "indic_de": []
-  }
- },
- "bodaEdadH": {
-  "filas": 0,
-  "fijo": {},
-  "dims": {
-   "freq": [
-    "A"
-   ],
-   "indic_de": []
   }
  },
  "tamHogar": {
@@ -119,10 +118,8 @@
   }
  },
  "tiposHogar": {
-  "filas": 38,
-  "fijo": {
-   "hhcomp": "TOTAL"
-  },
+  "filas": 646,
+  "fijo": {},
   "dims": {
    "freq": [
     "A"
