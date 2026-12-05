@@ -43,26 +43,32 @@ const ES_NOMBRE = { '01000': 'Cereales', '02000': 'Plantas industriales', '03000
   '11100': 'Vacuno', '11200': 'Porcino', '11300': 'Equino', '11400': 'Ovino y caprino', '11500': 'Aves', '11900': 'Otros animales', '12100': 'Leche', '12200': 'Huevos', '12900': 'Otros productos animales' }
 const TOT = { '18000': 'Producción de la rama agraria' }
 
-// 1) Valor de la producción agraria por producto, España y UE (millones de euros, precios básicos)
+// 1) Valor de la producción agraria por producto, España y UE (millones de euros, precios básicos).
+// Códigos am_item: AM0X0000 = gran bloque (cultivos, animales…), AM0XY000 = grupo, AM0XYZ00 = producto
+const TRAD = [[/^cereals/i, 'Cereales'], [/^wheat/i, 'Trigo'], [/^rye/i, 'Centeno'], [/^barley/i, 'Cebada'], [/^oats/i, 'Avena'], [/^grain maize|^maize/i, 'Maíz'], [/^rice/i, 'Arroz'], [/other cereals/i, 'Otros cereales'],
+  [/^industrial crops/i, 'Cultivos industriales'], [/oil seeds|oleaginous/i, 'Oleaginosas'], [/protein crops/i, 'Proteaginosas'], [/^raw tobacco|tobacco/i, 'Tabaco'], [/sugar beet/i, 'Remolacha'], [/other industrial/i, 'Otros industriales'],
+  [/forage/i, 'Forrajes'], [/vegetables and horticultural/i, 'Hortalizas y flores'], [/fresh vegetables/i, 'Hortalizas frescas'], [/plants and flowers/i, 'Plantas y flores'], [/^potatoes/i, 'Patatas'],
+  [/^fruits/i, 'Frutas'], [/fresh fruit/i, 'Fruta fresca'], [/citrus/i, 'Cítricos'], [/tropical/i, 'Frutas tropicales'], [/^grapes/i, 'Uva'], [/^olives/i, 'Aceitunas'], [/^wine/i, 'Vino'], [/olive oil/i, 'Aceite de oliva'], [/other crop/i, 'Otros cultivos'],
+  [/^animals/i, 'Animales'], [/^cattle/i, 'Vacuno'], [/^pigs/i, 'Porcino'], [/^equines/i, 'Equino'], [/sheep and goats/i, 'Ovino y caprino'], [/^poultry/i, 'Aves'], [/other animals/i, 'Otros animales'],
+  [/^animal products/i, 'Productos animales'], [/^milk/i, 'Leche'], [/^eggs/i, 'Huevos'], [/other animal products/i, 'Otros productos animales'],
+  [/agricultural services/i, 'Servicios agrarios'], [/secondary/i, 'Actividades secundarias'], [/crop output|crop production/i, 'Cultivos'], [/animal output|animal production/i, 'Ganadería']]
+const trad = (l) => TRAD.find(([re]) => re.test(l.trim()))?.[1] ?? l
+let AM_TOTAL = null
 try {
-  let r = null
-  for (const q of ['geo=ES&geo=EU27_2020&unit=MIO_EUR&indic_ag=PROD_BP', 'geo=ES&geo=EU27_2020&unit=MIO_EUR', 'geo=ES&geo=EU27_2020']) {
-    try { r = await est('cuentas', 'aact_eaa01', q, ['itm_newa', 'indic_ag', 'unit']); log.cuentasQ = q; break } catch (e) { log.avisos.push('cuentas ' + q + ': ' + e.message); await espera(600) }
-  }
-  if (!r) throw new Error('sin cuentas')
-  const ind = log.cuentas.dims.indic_ag ?? [], uni = log.cuentas.dims.unit ?? []
-  const I = ['PROD_BP', 'PROD_PP'].find(x => ind.includes(x)) ?? ind[0], U = ['MIO_EUR'].find(x => uni.includes(x)) ?? uni[0]
-  log.cuentasElegido = [I, U]
-  const filas = r.filas.filter(f => (!f.indic_ag || f.indic_ag === I) && (!f.unit || f.unit === U)), etiquetas = r.etiquetas
+  const { filas, etiquetas } = await est('cuentas', 'aact_eaa01', 'geo=ES&geo=EU27_2020&unit=MIO_EUR', ['am_item'])
+  const L = etiquetas.am_item ?? {}
+  log.codigos = Object.entries(L).map(([c, n]) => c + ' ' + n).slice(0, 150)
   const años = añosDe(filas, 2000)
-  const L = etiquetas.itm_newa ?? {}
-  log.codigos = Object.entries(L).filter(([c]) => /^\d{5}$/.test(c)).map(([c, n]) => c + ' ' + n).slice(0, 80)
-  const s = (g, c) => serie(filas.filter(f => f.geo === g && f.itm_newa === c), años, v => v == null ? null : Math.round(v))
-  const grupos = Object.keys(L).filter(c => /^\d\d000$/.test(c) && +c < 15000).map(c => {
-    const hijos = Object.keys(L).filter(h => h.slice(0, 2) === c.slice(0, 2) && /^\d\d[1-9]00$/.test(h))
-    return { id: c, n: ES_NOMBRE[c] ?? L[c], v: s('ES', c), ue: s('EU27_2020', c), hojas: (hijos.length ? hijos : [c]).map(h => ({ id: h, n: ES_NOMBRE[h] ?? L[h], v: s('ES', h), ue: s('EU27_2020', h) })).filter(h => h.v.some(x => x)) }
+  const s = (g, c) => serie(filas.filter(f => f.geo === g && f.am_item === c), años, v => v == null ? null : Math.round(v))
+  const cods = Object.keys(L)
+  AM_TOTAL = cods.find(c => /output of the agricultural industry/i.test(L[c]) && !/intermediate/i.test(L[c])) ?? null
+  const grupos = cods.filter(c => /^AM0[1-9][1-9]000$/.test(c)).map(c => {
+    const hijos = cods.filter(h => h.slice(0, 5) === c.slice(0, 5) && /^AM0[1-9][1-9][1-9]00$/.test(h))
+    return { id: c, n: trad(L[c]), v: s('ES', c), ue: s('EU27_2020', c), hojas: (hijos.length ? hijos : [c]).map(h => ({ id: h, n: trad(L[h]), v: s('ES', h), ue: s('EU27_2020', h) })).filter(h => h.v.some(x => x)) }
   }).filter(g => g.v.some(x => x))
-  datos.produccion = { años, grupos, total: s('ES', '18000'), totalUE: s('EU27_2020', '18000') }
+  const tot = (g) => AM_TOTAL ? s(g, AM_TOTAL) : años.map((_, i) => grupos.reduce((a, x) => a + ((g === 'ES' ? x.v : x.ue)[i] ?? 0), 0) || null)
+  datos.produccion = { años, grupos, total: tot('ES'), totalUE: tot('EU27_2020') }
+  log.total = AM_TOTAL
 } catch (e) { log.avisos.push('cuentas: ' + e.message) }
 await espera(800)
 
@@ -91,8 +97,8 @@ await espera(600)
 // 3) Producción de la rama agraria por comunidad (millones de euros)
 try {
   let filas = null
-  for (const code of ['agr_r_accts', 'aact_eaa04', 'aact_eaa05']) {
-    try { filas = (await est('regiones_' + code, code, 'unit=MIO_EUR&itm_newa=18000', ['indic_ag'])).filas; if (filas.length) { log.regionesTabla = code; break } } catch (e) { log.avisos.push('regiones ' + code + ': ' + e.message) }
+  for (const code of ['aact_eaa04', 'aact_eaa05']) {
+    try { filas = (await est('regiones_' + code, code, `unit=MIO_EUR&indic_agr=PRD_BP${AM_TOTAL ? '&am_item=' + AM_TOTAL : ''}`, ['indic_ag'])).filas; if (filas.length) { log.regionesTabla = code; break } } catch (e) { log.avisos.push('regiones ' + code + ': ' + e.message) }
     await espera(600)
   }
   if (!filas?.length) throw new Error('sin tabla regional')

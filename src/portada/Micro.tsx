@@ -119,6 +119,11 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'aeropuertos': {
+      // Pasajeros de todos los aeropuertos, año a año: la caída de 2020 y la vuelta
+      const se = ((R.aeropuertos?.serie as number[] | undefined) ?? []), mx = Math.max(1, ...se), w = 80 / Math.max(1, se.length)
+      return <S>{se.map((v, i) => <rect key={i} x={8 + i * w} y={62 - (v / mx) * 52} width={w - 1.2} height={(v / mx) * 52} rx={1} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.04}s` }} />)}</S>
+    }
     case 'agricultura': {
       // Los seis grandes grupos de la producción agraria como barras tumbadas
       const g = (R.agricultura?.grupos as [string, number][] | undefined) ?? [], mx = Math.max(1, ...g.map(x => x[1]))
