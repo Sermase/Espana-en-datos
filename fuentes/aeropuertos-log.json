@@ -1,8 +1,6 @@
 {
- "fecha": "2026-12-05T05:45:27.794Z",
- "avisos": [
-  "geo: Cannot read properties of undefined (reading 'slice')"
- ],
+ "fecha": "2026-12-05T05:49:01.755Z",
+ "avisos": [],
  "anual": {
   "filas": 12655,
   "fijo": {
@@ -405,5 +403,6 @@
   "tra_meas",
   "airp_pr",
   "time"
- ]
+ ],
+ "geo": "100 de 105"
 }

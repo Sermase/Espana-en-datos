@@ -1,7 +1,6 @@
 {
- "fecha": "2026-12-05T05:44:48.214Z",
+ "fecha": "2026-12-05T05:48:52.731Z",
  "avisos": [
-  "regiones aact_eaa05: HTTP 413",
   "regiones: sin tabla regional"
  ],
  "cuentas": {
@@ -218,7 +217,7 @@
   "AM219200 Addition to the value of non-financial non-produced assets",
   "AM219210 GFCF in major land improvements"
  ],
- "total": null,
+ "total": "AM180000",
  "cab_cerdos": {
   "filas": 1872,
   "fijo": {},
@@ -357,54 +356,38 @@
  },
  "regiones_aact_eaa04": {
   "filas": 0,
-  "fijo": {
-   "am_item": "AM010000"
-  },
+  "fijo": {},
   "dims": {
    "freq": [
     "A"
    ],
    "am_item": [
-    "AM010000",
-    "AM011000",
-    "AM011100",
-    "AM011200",
-    "AM012000",
-    "AM013000",
-    "AM014000",
-    "AM015000",
-    "AM016000",
-    "AM019000",
-    "AM020000",
-    "AM021000",
-    "AM021100",
-    "AM021200",
-    "AM021300",
-    "AM021900",
-    "AM022000",
-    "AM023000",
-    "AM024000",
-    "AM029000",
-    "AM029100",
-    "AM029200",
-    "AM029900",
-    "AM030000",
-    "AM033000",
-    "AM032000",
-    "AM039000",
-    "AM040000",
-    "AM041000",
-    "AM041100",
-    "AM041200",
-    "AM041900",
-    "AM042000",
-    "AM042100",
-    "AM042200",
-    "AM042300",
-    "AM050000",
-    "AM060000",
-    "AM061000",
-    "AM061100"
+    "AM180000"
+   ],
+   "indic_agr": [
+    "PRD_BP"
+   ],
+   "unit": []
+  }
+ },
+ "regiones_aact_eaa05": {
+  "filas": 0,
+  "fijo": {
+   "p_adj": "NP"
+  },
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "p_adj": [
+    "NP",
+    "RP",
+    "NV",
+    "RV",
+    "VOL"
+   ],
+   "am_item": [
+    "AM180000"
    ],
    "indic_agr": [
     "PRD_BP"
