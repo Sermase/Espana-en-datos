@@ -30,6 +30,8 @@ const ACC = '#8fd16a'
 const PALETA = ['#e3c35a', '#8fd16a', '#c3f584', '#4fd1b0', '#c9a46a', '#ff9f6e', '#b05ea8', '#9fbf4a', '#7cc8ff', '#ff8fb1', '#f2b880', '#d9e4ec', '#9db8ff']
 const ult = (s: S | undefined): [number, number] | null => { if (!s) return null; for (let i = s.length - 1; i >= 0; i--) if (s[i] != null) return [i, s[i]!]; return null }
 const mill = (v: number) => v >= 1000 ? `${nf(v / 1000, 1)} mil M€` : `${nf(v)} M€`
+const EN: Record<string, string> = { 'Green maize': 'Maíz forrajero', 'Fodder root crops (including forage beet)': 'Raíces forrajeras', 'Other forage plants': 'Otros forrajes', 'Vegetative materials used primarily for plaiting': 'Materiales para trenzar', 'Seeds': 'Semillas', 'Renting of milk quota': 'Alquiler de cuota láctea', 'Transformation of agricultural products': 'Transformación de productos agrarios', 'Other crop products - others': 'Otros cultivos' }
+const es_ = (n: string) => EN[n] ?? n
 const ANIMAL: Record<string, [string, string]> = { cerdos: ['Cerdos', '#ff8fb1'], ovejas: ['Ovejas', '#d9e4ec'], vacas: ['Vacas y toros', '#c9a46a'], cabras: ['Cabras', '#9fbf4a'] }
 
 function Card({ t, lead, children, wide }: { t: string; lead?: ReactNode; children: ReactNode; wide?: boolean }) {
@@ -42,9 +44,9 @@ function Produce({ d }: { d: Datos }) {
   // el último año suele venir a medias: el mosaico acaba en el último con casi todos los grupos
   const lleno = (i: number) => p.grupos.filter(g => g.v[i] != null).length
   let n = p.años.length; while (n > 1 && lleno(n - 1) < lleno(n - 2)) n--
-  const grupos: Grupo[] = p.grupos.map(g => ({ id: g.id, n: g.n, v: g.v.slice(0, n), hojas: g.hojas.map(h => ({ id: h.id, n: h.n, v: h.v.slice(0, n) })) }))
+  const grupos: Grupo[] = p.grupos.map(g => ({ id: g.id, n: es_(g.n), v: g.v.slice(0, n), hojas: g.hojas.map(h => ({ id: h.id, n: es_(h.n), v: h.v.slice(0, n) })) }))
   const k = n - 1, tot = p.total[k] ?? grupos.reduce((a, g) => a + (g.v[k] ?? 0), 0)
-  const hojas = p.grupos.flatMap(g => g.hojas.map(h => ({ ...h, g: g.n }))).filter(h => h.v[k] != null && h.ue[k])
+  const hojas = p.grupos.flatMap(g => g.hojas.map(h => ({ ...h, n: es_(h.n), g: es_(g.n) }))).filter(h => h.v[k] != null && h.ue[k])
   const parte = hojas.map(h => ({ ...h, pct: (h.v[k] ?? 0) / (h.ue[k] ?? 1) * 100 })).filter(h => (h.v[k] ?? 0) > 150).sort((a, b) => b.pct - a.pct)
   const pUE = p.totalUE[k] ? tot / p.totalUE[k]! * 100 : null
   return <div className="graficos">
@@ -128,7 +130,7 @@ export default function App() {
         {ce && <div className="kpi"><span className="kpi-l">Cerdos</span><span className="kpi-v">{nf(ce[1] / 1000, 1)} M</span><span className="kpi-d">en {d.cabaña!.cerdos.años[ce[0]]}</span></div>}
         {ec && <div className="kpi"><span className="kpi-l">Ecológico</span><span className="kpi-v">{nf(ec[1], 1)} %</span><span className="kpi-d">de la superficie agraria</span></div>}
       </div>
-      <nav className="menu" aria-label="Secciones">{SECCIONES.map(x => <button key={x.id} className={sec === x.id ? 'is-on' : ''} onClick={() => go(x.id)} aria-current={sec === x.id ? 'page' : undefined}><x.icon size={17} />{x.nombre}</button>)}</nav>
+      <nav className="menu" aria-label="Secciones">{SECCIONES.filter(x => x.id !== 'territorio' || d.regiones).map(x => <button key={x.id} className={sec === x.id ? 'is-on' : ''} onClick={() => go(x.id)} aria-current={sec === x.id ? 'page' : undefined}><x.icon size={17} />{x.nombre}</button>)}</nav>
       <motion.div key={sec} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .3 }}>
         {sec === 'produce' && <Produce d={d} />}
         {sec === 'granja' && <Corral d={d} />}

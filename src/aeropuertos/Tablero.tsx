@@ -14,9 +14,9 @@ export function Tablero({ filas, clave }: { filas: { id: string; destino: string
       <div className="tb-cab" role="row"><span role="columnheader">Destino</span><span role="columnheader">Desde</span><span role="columnheader">Pasajeros al año</span></div>
       {filas.map((f, k) => (
         <button key={clave + f.id} role="row" className={`tb-fila ${sel === f.id ? 'is-on' : ''}`} onClick={() => setSel(sel === f.id ? null : f.id)}>
-          <span className="tb-dest" role="cell">{letras(f.destino, 16, k * 60)}</span>
-          <span className="tb-via" role="cell">{letras(f.via, 10, k * 60 + 120)}</span>
-          <span className="tb-v" role="cell">{letras(nf(f.v), 9, k * 60 + 200)}</span>
+          <span className="tb-dest" role="cell">{letras(f.destino, 18, k * 60)}</span>
+          <span className="tb-via" role="cell">{letras(f.via, 11, k * 60 + 120)}</span>
+          <span className="tb-v" role="cell">{letras(`${nf(f.v / 1e6, 2)} M`, 6, k * 60 + 200)}</span>
         </button>
       ))}
     </div>

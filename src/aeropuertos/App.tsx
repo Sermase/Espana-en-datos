@@ -32,7 +32,8 @@ function Card({ t, lead, children, wide }: { t: string; lead?: ReactNode; childr
 function Mapa({ d }: { d: Datos }) {
   const años = d.anual?.años ?? []
   const lleno = (i: number) => d.aeropuertos.filter(a => a.v[i] != null).length
-  const fin = (() => { const m = Math.max(...años.map((_, i) => lleno(i))); for (let i = años.length - 1; i >= 0; i--) if (lleno(i) >= m * 0.9) return i; return años.length - 1 })()
+  // el último año puede venir a medias: se usa si tiene casi tantos aeropuertos como el anterior
+  const fin = años.length > 1 && lleno(años.length - 1) < lleno(años.length - 2) * 0.8 ? años.length - 2 : años.length - 1
   const [k, setK] = useState(fin), [play, setPlay] = useState(false), [sel, setSel] = useState<string | null>(null)
   useEffect(() => {
     if (!play) return
@@ -86,7 +87,8 @@ function Meses({ d }: { d: Datos }) {
   const ms = d.mensual?.meses ?? []
   const [on, setOn] = useState<string[]>(() => d.aeropuertos.slice(0, 3).map(a => a.c))
   if (!ms.length) return <p className="nota">Sin datos mensuales.</p>
-  const tot = ms.map((_, i) => { const vs = d.aeropuertos.map(a => a.m?.[i]).filter((x): x is number => x != null); return vs.length >= d.aeropuertos.length * 0.8 ? vs.reduce((s, x) => s + x, 0) : null })
+  const conM = d.aeropuertos.filter(a => a.m?.some(x => x != null)).length
+  const tot = ms.map((_, i) => { const vs = d.aeropuertos.map(a => a.m?.[i]).filter((x): x is number => x != null); return vs.length >= conM * 0.8 ? vs.reduce((s, x) => s + x, 0) : null })
   const im = tot.reduce<number>((a, v, i) => ((v ?? 0) > (tot[a] ?? 0) ? i : a), 0)
   const flip = (c: string) => setOn(on.includes(c) ? on.filter(x => x !== c) : [...on, c].slice(-6))
   const ticks = ms.map((m, i) => [m, i] as const).filter(([m]) => m.endsWith('-01') && +m.slice(0, 4) % 2 === 0).map(([, i]) => i)
@@ -95,9 +97,9 @@ function Meses({ d }: { d: Datos }) {
       <LineChart titulo="Pasajeros al mes, todos los aeropuertos" alto={240} yMin={0} fy={M} fx={i => fmtMes(ms[i] ?? '')} fxEje={i => ms[i]?.slice(0, 4) ?? ''} ticksX={ticks} series={[{ id: 't', nombre: 'Total', color: ACC, datos: tot.map((v, i) => [i, v] as [number, number]).filter(x => x[1] != null) }]} />
     </Card>
     <Card t="Aeropuerto a aeropuerto" wide lead="Toca aeropuertos para compararlos (hasta seis). Los de islas y costa tienen picos de verano mucho más altos que Madrid.">
-      <div className="chips">{d.aeropuertos.slice(0, 20).map(a => <button key={a.c} className={on.includes(a.c) ? 'is-on' : ''} onClick={() => flip(a.c)}>{a.n}</button>)}</div>
+      <div className="chips">{d.aeropuertos.filter(a => a.m?.some(v => v != null)).slice(0, 20).map(a => <button key={a.c} className={on.includes(a.c) ? 'is-on' : ''} onClick={() => flip(a.c)}>{a.n}</button>)}</div>
       <LineChart titulo="Pasajeros al mes por aeropuerto" alto={260} yMin={0} fy={M} fx={i => fmtMes(ms[i] ?? '')} fxEje={i => ms[i]?.slice(0, 4) ?? ''} ticksX={ticks}
-        series={on.map((c, j) => { const a = d.aeropuertos.find(x => x.c === c)!; return { id: c, nombre: a.n, color: COL[j % COL.length], datos: (a.m ?? []).map((v, i) => [i, v] as [number, number]).filter(x => x[1] != null) } })} />
+        series={on.filter(c => d.aeropuertos.find(x => x.c === c)?.m?.some(v => v != null)).map((c, j) => { const a = d.aeropuertos.find(x => x.c === c)!; return { id: c, nombre: a.n, color: COL[j % COL.length], datos: (a.m ?? []).map((v, i) => [i, v] as [number, number]).filter(x => x[1] != null) } })} />
     </Card>
   </div>
 }

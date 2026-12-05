@@ -4,7 +4,7 @@
 :root { --acc: #b8a6ff }
 /* Tablero de salidas */
 .tablero { background: #05090d; border: 1px solid #1d2a33; border-radius: 6px; padding: 10px; display: grid; gap: 4px; overflow-x: auto }
-.tb-cab, .tb-fila { display: grid; grid-template-columns: minmax(0, 16fr) minmax(0, 10fr) minmax(0, 9fr); gap: 14px; align-items: center; min-width: 560px }
+.tb-cab, .tb-fila { display: grid; grid-template-columns: minmax(0, 18fr) minmax(0, 11fr) minmax(0, 7fr); gap: 14px; align-items: center; min-width: 560px }
 .tb-cab span { font: 600 11px Oxanium, sans-serif; color: #ffd166; letter-spacing: .04em }
 .tb-fila { padding: 3px 0; border-radius: 3px; text-align: left }
 .tb-fila.is-on { background: rgba(255, 209, 102, .12) }
@@ -13,5 +13,5 @@
 .tb-l::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: rgba(0,0,0,.55) }
 .tb-v .tb-l { color: #ffd166 }
 @keyframes tb-cae { 0% { transform: rotateX(90deg); opacity: .2 } 60% { transform: rotateX(-12deg) } 100% { transform: none } }
-@media (max-width: 700px) { .tb-l { font-size: 12px; width: .95em } }
+@media (max-width: 700px) { .tablero { padding: 8px 6px } .tb-cab, .tb-fila { min-width: 0; gap: 5px; grid-template-columns: auto auto auto } .tb-fila span[role=cell] { gap: 1px } .tb-l { font-size: 8.5px; width: 7.2px; height: 15px; border-radius: 1px } }
 @media (prefers-reduced-motion: reduce) { .tb-l { animation: none } }
