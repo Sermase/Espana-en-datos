@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+/* Tecnología: turquesa */
+:root { --acc: #7ff0e0 }
+/* Cien personas de cada edad */
+.ed-filas { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin-top: 8px }
+.ed-g { display: grid; gap: 4px; justify-items: center; padding: 6px; border-radius: 4px; transition: opacity .25s, background .25s }
+.ed-g.is-on { background: color-mix(in oklab, var(--acc) 10%, transparent) }
+.ed-g.is-off { opacity: .4 }
+.ed-rej { display: grid; grid-template-columns: repeat(10, 1fr); gap: 2px; width: 100%; max-width: 130px; aspect-ratio: 1; transform: scaleY(-1) }
+.ed-rej i { border-radius: 1.5px; background: rgba(200, 230, 240, .1); transition: background .4s }
+.ed-g b { font: 700 18px Oxanium, sans-serif }
+.ed-g span:last-child { font-size: 12.5px; color: var(--muted) }
+@media (max-width: 700px) { .ed-filas { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
+/* Tabla de calor */
+.calor { display: grid; gap: 2px; font-size: 13px }
+.ca-fila { display: grid; grid-template-columns: minmax(130px, 2.2fr) repeat(6, minmax(0, 1fr)) minmax(0, 1fr); gap: 2px; width: 100%; text-align: left; align-items: stretch }
+.ca-cab span { font: 600 11.5px Oxanium, sans-serif; color: var(--muted); text-align: center; padding: 2px 0 }
+.ca-cab span:first-child { text-align: left }
+.ca-fila > span:first-child { padding: 7px 8px; display: flex; align-items: center }
+.ca-c, .ca-t { display: flex; align-items: center; justify-content: center; font: 600 12.5px Oxanium, sans-serif; border-radius: 2px; background: rgba(200, 230, 240, .05); min-height: 32px }
+.ca-t { color: var(--acc) }
+.ca-bloque.is-on .ca-fila > span:first-child { color: var(--acc) }
+.ca-bloque button.ca-fila:hover > span:first-child { color: var(--acc) }
+.ca-det { padding: 6px 8px 10px; color: #c7dde4; font-size: 13.5px }
+@media (max-width: 700px) { .ca-fila { grid-template-columns: minmax(96px, 1.6fr) repeat(6, minmax(0, 1fr)) minmax(0, .9fr); font-size: 12px } .ca-c, .ca-t { font-size: 11px } }
+@media (prefers-reduced-motion: reduce) { .ed-rej i { transition: none } }

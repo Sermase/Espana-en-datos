@@ -90,7 +90,11 @@ await espera(800)
 
 // 6) Gasto público en educación, % del PIB
 try {
-  const { filas } = await est('gasto', 'educ_uoe_fine06', 'unit=PC_GDP&isced11=ED0-8')
+  const { filas: todas } = await est('gasto', 'educ_uoe_fine06', 'unit=PC_GDP', ['isced11'])
+  const cods = log.gasto.dims.isced11 ?? []
+  const N = ['ED0-8', 'ED1-8', 'ED02-8', 'ED1-6'].find(c => cods.includes(c)) ?? cods[0]
+  const filas = todas.filter(f => !f.isced11 || f.isced11 === N)
+  log.gastoNivel = N
   const años = añosDe(filas, 2012)
   datos.gasto = { años, series: porPais(filas, años) }
 } catch (e) { log.avisos.push('gasto: ' + e.message) }

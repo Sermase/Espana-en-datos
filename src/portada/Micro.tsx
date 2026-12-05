@@ -119,6 +119,11 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'digital': {
+      // Seis columnas de casillas, una por edad: tantas encendidas como por ciento usa internet
+      const ed = Object.values((R.digital?.edad as Record<string, number | null> | undefined) ?? {})
+      return <S>{ed.map((v, g) => Array.from({ length: 10 }, (_, k) => <rect key={g + '-' + k} x={10 + g * 13} y={60 - k * 5.6} width={9} height={4.2} rx={1} fill={c} fillOpacity={k < Math.round((v ?? 0) / 10) ? 1 : 0.12} className="mi-sube" style={{ animationDelay: `${(g * 10 + k) * 0.012}s` }} />))}</S>
+    }
     case 'ciencia': {
       // La regla del I+D: la serie de España como cuentas que suben hacia la raya del 3 %
       const se = ((R.ciencia?.serie as (number | null)[] | undefined) ?? []).filter((v): v is number => v != null)

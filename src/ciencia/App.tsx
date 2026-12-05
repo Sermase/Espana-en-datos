@@ -6,7 +6,7 @@ import { Fuentes } from '../Fuentes'
 import { MapaProvincias } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Gofre } from '../comun/Gofre'
-import { Liston } from './Liston'
+import { Liston } from '../comun/Liston'
 
 type S = (number | null)[]
 type Datos = {
@@ -28,7 +28,7 @@ const SECCIONES = [
 ] as const
 type Sec = (typeof SECCIONES)[number]['id']
 const ACC = '#c3f584'
-const COLOR: Record<string, string> = { BES: '#c3f584', HES: '#7cc8ff', GOV: '#f2b880', PNP: '#c49bff', ABR: '#ff8fb1' }
+const COLOR: Record<string, string> = { BES: '#c3f584', HES: '#7cc8ff', GOV: '#f2b880', PNP: '#c49bff', ROW: '#ff8fb1' }
 const PALETA = ['#c3f584', '#7cc8ff', '#f2b880', '#c49bff', '#ff8fb1', '#4fd1b0', '#ffd166', '#9db8ff', '#ff9f6e', '#a6f2d8', '#e0a8ff', '#b0a46f', '#7ee0b5', '#d9e4ec']
 const ult = (s: S | undefined): [number, number] | null => { if (!s) return null; for (let i = s.length - 1; i >= 0; i--) if (s[i] != null) return [i, s[i]!]; return null }
 const pts = (años: string[], s: S) => años.map((a, i) => [+a, s[i]] as [number, number]).filter(x => x[1] != null)
@@ -49,7 +49,7 @@ function Esfuerzo({ d }: { d: Datos }) {
   const fk = f ? (k ?? (ult(f.lista.find(x => x.id === 'BES')?.v)?.[0] ?? f.años.length - 1)) : 0
   return <div className="graficos">
     <Card t="El listón" wide lead={<>Lo que dedica cada país europeo a investigación y desarrollo, en porcentaje de su PIB. La Unión se puso como meta el 3 %. Dale al botón para ver cómo se mueven desde {p.años[0]}.</>}>
-      <Liston años={p.años} series={p.series} nombres={p.nombres} acc={ACC} />
+      <Liston años={p.años} series={p.series} nombres={p.nombres} acc={ACC} meta={3} metaTxt="meta europea: 3 %" titulo="Gasto en I+D en % del PIB por país" frase={(a, v, r, t) => v != null ? <>En {a}, España dedicó a investigar el <b>{nf(v, 2)} % de su PIB</b>: puesto {r} de {t} países.</> : <>Sin dato de España en {a}.</>} />
       <p className="nota">Eurostat, gasto interior bruto en I+D. Incluye lo que gastan empresas, universidades, Administración e instituciones sin ánimo de lucro.</p>
     </Card>
     <Card t="España frente a Europa" lead={<>España pasó del {nf(es[u0] ?? 0, 2)} % en {p.años[u0]} al {nf(u[1], 2)} % en {p.años[u[0]]}. Su máximo fue en {p.años[max]} ({nf(es[max] ?? 0, 2)} %).{uue && <> La UE está en el {nf(uue[1], 2)} %: {u[1] < uue[1] ? <>a España le faltan {nf(uue[1] - u[1], 2)} puntos para la media.</> : <>España la supera.</>}</>}</>}>

@@ -44,7 +44,10 @@ async function personas(nombre, code, indic, unit = 'PC_IND') {
 }
 
 // 1) Quién usa internet (en los últimos tres meses) y quién no lo ha usado nunca
-try { datos.uso = await personas('uso', 'isoc_ci_ifp_iu', 'I_IUSE') } catch (e) { log.avisos.push('uso: ' + e.message) }
+for (const c of ['I_IU3', 'I_ILT3', 'I_IUSE', 'I_ILT12']) {
+  try { const x = await personas('uso_' + c, 'isoc_ci_ifp_iu', c); if (x.años.length) { datos.uso = x; log.usoIndic = c; break } } catch (e) { log.avisos.push('uso ' + c + ': ' + e.message) }
+  await espera(600)
+}
 await espera(800)
 try { datos.nunca = await personas('nunca', 'isoc_ci_ifp_iu', 'I_IUX') } catch (e) { log.avisos.push('nunca: ' + e.message) }
 await espera(800)
@@ -72,7 +75,8 @@ await espera(800)
 
 // 5) Hogares con acceso a internet
 try {
-  const { filas } = await est('hogares', 'isoc_ci_in_h', 'indic_is=H_IACC&unit=PC_HH&hhtyp=TOTAL')
+  const { filas: todas } = await est('hogares', 'isoc_ci_in_h', 'indic_is=H_IACC&unit=PC_HH')
+  const filas = todas.filter(f => !f.hhtyp || f.hhtyp === 'TOTAL')
   const años = añosDe(filas.filter(f => f.geo === 'ES'))
   datos.hogares = { años, es: serie(filas.filter(f => f.geo === 'ES'), años), ue: serie(filas.filter(f => f.geo === 'EU27_2020'), años) }
 } catch (e) { log.avisos.push('hogares: ' + e.message) }

@@ -56,12 +56,17 @@ try {
 } catch (e) { log.avisos.push('sectores: ' + e.message) }
 await espera(1000)
 
-// 3) Quién lo paga (porcentaje del gasto), España y UE
+// 3) Quién lo paga (porcentaje del gasto, calculado sobre millones de euros), España y UE
+const FONDO = { BES: 'Empresas', GOV: 'Administración', HES: 'Universidades', PNP: 'Sin ánimo de lucro', ROW: 'Extranjero' }
 try {
-  const { filas } = await est('fondos', 'rd_e_gerdfund', 'geo=ES&geo=EU27_2020&sectperf=TOTAL&unit=PC_TOT')
-  const es = filas.filter(f => f.geo === 'ES'), años = añosDe(es)
-  const ue = filas.filter(f => f.geo === 'EU27_2020')
-  datos.fondos = { años, lista: Object.entries(SECTOR).map(([id, n]) => ({ id, n, v: serie(es.filter(f => f.sectfund === id), años).map(r1), ue: serie(ue.filter(f => f.sectfund === id), años).map(r1) })) }
+  const { filas } = await est('fondos', 'rd_e_gerdfund', 'geo=ES&geo=EU27_2020&sectperf=TOTAL')
+  const u = log.fondos.dims.unit ?? []
+  const unidad = ['PC_TOT', 'MIO_EUR', 'MIO_NAC'].find(x => u.includes(x)) ?? u[0]
+  const f = filas.filter(x => !x.unit || x.unit === unidad)
+  const es = f.filter(x => x.geo === 'ES'), ue = f.filter(x => x.geo === 'EU27_2020'), años = añosDe(es)
+  const parte = (fs, id) => años.map(a => { const t = fs.find(x => x.sectfund === 'TOTAL' && x.time === a)?.v, v = fs.find(x => x.sectfund === id && x.time === a)?.v; return t && v != null ? r1(unidad === 'PC_TOT' ? v : v / t * 100) : null })
+  datos.fondos = { años, lista: Object.entries(FONDO).map(([id, n]) => ({ id, n, v: parte(es, id), ue: parte(ue, id) })) }
+  log.fondosUnidad = unidad
 } catch (e) { log.avisos.push('fondos: ' + e.message) }
 await espera(1000)
 
@@ -92,11 +97,12 @@ try {
   if (act.length) datos.investigadores.porMil = { es: serie(act.filter(f => f.geo === 'ES' && f.sectperf === 'TOTAL' && (!d.sex || f.sex === 'T') && (!d.prof_pos || f.prof_pos === prof)), años).map(r2), ue: serie(act.filter(f => f.geo === 'EU27_2020' && f.sectperf === 'TOTAL' && (!d.sex || f.sex === 'T') && (!d.prof_pos || f.prof_pos === prof)), años).map(r2), unidad: act[0].unit }
 } catch (e) { log.avisos.push('investigadores: ' + e.message) }
 await espera(1000)
+// Mujeres investigadoras: de la misma tabla, mujeres sobre el total (personas físicas)
 try {
-  const { filas } = await est('mujeres', 'rd_p_femres', 'geo=ES&geo=EU27_2020&unit=PC')
+  const { filas } = await est('mujeres', 'rd_p_persocc', 'geo=ES&geo=EU27_2020&prof_pos=RSE&unit=HC')
   const es = filas.filter(f => f.geo === 'ES'), años = añosDe(es)
-  const pick = (g, s) => serie(filas.filter(f => f.geo === g && (f.sectperf ?? 'TOTAL') === s), años).map(r1)
-  datos.mujeres = { años, es: pick('ES', 'TOTAL'), ue: pick('EU27_2020', 'TOTAL'), sectores: Object.entries(SECTOR).filter(([k]) => k !== 'ABR').map(([id, n]) => ({ id, n, v: pick('ES', id).filter(v => v != null).at(-1) ?? null })) }
+  const pc = (g, s) => años.map(a => { const t = filas.find(f => f.geo === g && f.sectperf === s && f.sex === 'T' && f.time === a)?.v, m = filas.find(f => f.geo === g && f.sectperf === s && f.sex === 'F' && f.time === a)?.v; return t && m != null ? r1(m / t * 100) : null })
+  datos.mujeres = { años, es: pc('ES', 'TOTAL'), ue: pc('EU27_2020', 'TOTAL'), sectores: Object.entries(SECTOR).filter(([k]) => k !== 'ABR').map(([id, n]) => ({ id, n, v: pc('ES', id).filter(v => v != null).at(-1) ?? null })) }
 } catch (e) { log.avisos.push('mujeres: ' + e.message) }
 await espera(1000)
 

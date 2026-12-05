@@ -55,7 +55,7 @@ export const TEMAS: Tema[] = [
   { id: 'contratos', area: 'publico', nombre: 'Contratos públicos', lema: 'Qué compra la administración, a quién y por cuánto.', color: '#c8b6ff', vista: 'consola', plan: 'Licitaciones y adjudicaciones de la Plataforma de Contratación del Sector Público: por órgano, sector e importe.' },
   // Conocimiento
   { id: 'ciencia', area: 'saber', nombre: 'Ciencia e innovación', lema: 'Cuánto invertimos en investigar frente a Europa, quién lo hace y quién lo paga, en qué comunidades y para qué.', color: '#c3f584', vista: 'consola', ruta: './ciencia/index.html' },
-  { id: 'digital', area: 'saber', nombre: 'Tecnología', lema: 'Internet, móviles, inteligencia artificial y comercio electrónico en hogares y empresas.', color: '#7ff0e0', vista: 'consola', plan: 'Uso de internet y compras online por edad, empresas que usan inteligencia artificial, cobertura de fibra y 5G, y Europa.' },
+  { id: 'digital', area: 'saber', nombre: 'Tecnología', lema: 'Cien personas de cada edad conectándose desde 2006, qué hacemos en internet según la edad, compras en línea y empresas que usan inteligencia artificial, frente a Europa.', color: '#7ff0e0', vista: 'consola', ruta: './digital/index.html' },
   // Territorio
   { id: 'hoy', area: 'territorio', nombre: 'España hoy', lema: 'Lo que pasa ahora mismo: terremotos, avisos meteorológicos, la temperatura frente a lo normal, lo que publica el BOE y el precio de la luz.', color: '#ff5fd2', vista: 'mapa', ruta: './hoy/index.html' },
   { id: 'agua', area: 'territorio', nombre: 'Agua', lema: 'Embalses, ríos, lluvia, consumo y energía hidroeléctrica, semana a semana.', color: '#3fe6ff', vista: 'mapa', ruta: './agua/index.html' },
