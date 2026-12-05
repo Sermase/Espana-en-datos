@@ -536,11 +536,15 @@
   ]
  },
  "derechos": {
-  "gasto": null,
-  "año": null,
+  "gasto": 25.3,
+  "año": "2025",
   "sin": null,
   "con": null,
   "pobAño": null,
-  "funciones": null
+  "funciones": {
+   "OLD": 10.7,
+   "SICK": 7.4,
+   "FAM": 1.4
+  }
  }
 }

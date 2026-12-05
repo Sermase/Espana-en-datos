@@ -1,27 +1,48 @@
 {
- "fecha": "2026-12-05T05:19:07.389Z",
- "avisos": [
-  "gasto: HTTP 404"
- ],
+ "fecha": "2026-12-05T05:21:02.469Z",
+ "avisos": [],
+ "gasto_spr_exp_func": {
+  "filas": 12944,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "spdeps": [
+    "SPR"
+   ],
+   "spfunc": [
+    "TOTAL",
+    "SICK",
+    "DIS",
+    "OLD",
+    "SRV",
+    "FAM",
+    "UNE",
+    "HOU",
+    "EXCL",
+    "SICK_DIS",
+    "OLD_SRV",
+    "HOU_EXCL"
+   ],
+   "unit": [
+    "PC_GDP"
+   ]
+  }
+ },
+ "gastoTabla": "spr_exp_func",
  "sinNada": {
-  "filas": 854,
-  "fijo": {
-   "statinfo": "MEAN_EI",
-   "rskpovth": "B_40"
-  },
+  "filas": 886,
+  "fijo": {},
   "dims": {
    "freq": [
     "A"
    ],
    "statinfo": [
-    "MEAN_EI",
     "MED_EI"
    ],
    "rskpovth": [
-    "B_40",
-    "B_50",
-    "B_60",
-    "B_70"
+    "B_60"
    ],
    "sex": [
     "T"
@@ -35,24 +56,17 @@
   }
  },
  "conPensiones": {
-  "filas": 854,
-  "fijo": {
-   "statinfo": "MEAN_EI",
-   "rskpovth": "B_40"
-  },
+  "filas": 892,
+  "fijo": {},
   "dims": {
    "freq": [
     "A"
    ],
    "statinfo": [
-    "MEAN_EI",
     "MED_EI"
    ],
    "rskpovth": [
-    "B_40",
-    "B_50",
-    "B_60",
-    "B_70"
+    "B_60"
    ],
    "sex": [
     "T"
@@ -66,31 +80,20 @@
   }
  },
  "conTodo": {
-  "filas": 0,
-  "fijo": {
-   "statinfo": "MEAN_EI",
-   "rskpovth": "A_40"
-  },
+  "filas": 123,
+  "fijo": {},
   "dims": {
    "freq": [
     "A"
    ],
    "statinfo": [
-    "MEAN_EI",
     "MED_EI"
    ],
    "unit": [
     "PC"
    ],
    "rskpovth": [
-    "A_40",
-    "A_50",
-    "A_60",
-    "A_70",
-    "B_40",
-    "B_50",
-    "B_60",
-    "B_70"
+    "A_60"
    ],
    "sex": [
     "T"
@@ -116,9 +119,9 @@
   }
  },
  "pensiones": {
-  "filas": 347,
+  "filas": 171,
   "fijo": {
-   "sex": "T"
+   "spdepm": "TOTAL"
   },
   "dims": {
    "freq": [
@@ -146,9 +149,7 @@
     "ERLM"
    ],
    "sex": [
-    "T",
-    "M",
-    "F"
+    "T"
    ],
    "unit": [
     "PER"
