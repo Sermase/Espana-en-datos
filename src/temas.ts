@@ -74,5 +74,5 @@ export const TEMAS: Tema[] = [
   // Cultura y ocio
   { id: 'historia', area: 'ocio', nombre: 'Historia de España', lema: 'Capítulo 1, la prehistoria: del primer humano en Orce y Atapuerca a la llegada de Roma, con sus yacimientos en el mapa.', color: '#f0d9a8', vista: 'mapa', ruta: './historia/index.html' },
   { id: 'cultura', area: 'ocio', nombre: 'Cultura', lema: 'El Patrimonio de la Humanidad y los museos en el mapa, cuánto vamos al cine o al teatro frente a Europa, las ciudades y el empleo cultural.', color: '#f78fb3', vista: 'consola', ruta: './cultura/index.html' },
-  { id: 'deporte', area: 'ocio', nombre: 'Deporte', lema: 'Cuánto hacemos deporte, licencias y grandes eventos.', color: '#5ee6a8', vista: 'consola', plan: 'Licencias federativas por deporte, práctica deportiva y medallas.' },
+  { id: 'deporte', area: 'ocio', nombre: 'Deporte', lema: 'Las medallas olímpicas de España Juegos a Juegos y por deporte, los estadios con su aforo y cuánta gente trabaja en el deporte.', color: '#5ee6a8', vista: 'consola', ruta: './deporte/index.html' },
 ]

@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+/* Deporte: verde */
+:root { --acc: #5ee6a8 }
+.podio svg { display: block; width: 100%; height: auto }
+.po-torre { cursor: pointer }
+.po-moneda { stroke: rgba(0,0,0,.35); stroke-width: .8; opacity: 0 }
+.podio.is-in .po-moneda { animation: po-cae .35s cubic-bezier(.3, 1.4, .5, 1) both }
+@keyframes po-cae { from { opacity: 0; transform: translateY(-14px) } to { opacity: 1 } }
+.po-torre.is-on .po-moneda { stroke: #fff; stroke-width: 1.2 }
+.po-n { font: 700 11px Oxanium, sans-serif; fill: #e6f1f4; text-anchor: middle }
+.po-a { font: 500 10.5px Oxanium, sans-serif; fill: var(--muted); text-anchor: middle }
+.po-torre.is-on .po-a { fill: var(--acc) }
+.po-pie { min-height: 22px; margin: 6px 0 0; font-size: 14px; color: #c7dde4 }
+.dep-lista { display: grid; gap: 6px }
+.dep-f { display: grid; grid-template-columns: 150px 1fr 36px; gap: 10px; align-items: center; font-size: 13.5px }
+.dep-m { display: flex; flex-wrap: wrap; gap: 2px }
+.dep-m i { width: 11px; height: 11px; border-radius: 50%; animation: po-cae .3s both }
+.dep-m .m-o { background: #f4c542 } .dep-m .m-p { background: #c9d3dc } .dep-m .m-b { background: #cd7f4a }
+.dep-f b { font: 700 13px Oxanium, sans-serif; text-align: right }
+@media (max-width: 700px) { .dep-f { grid-template-columns: 100px 1fr 28px } .dep-m i { width: 8px; height: 8px } }
+@media (prefers-reduced-motion: reduce) { .podio.is-in .po-moneda, .dep-m i { animation: none; opacity: 1 } .po-moneda { opacity: 1 } }

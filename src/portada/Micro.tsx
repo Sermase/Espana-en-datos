@@ -119,6 +119,11 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'deporte': {
+      // Torres de medallas de los últimos Juegos de verano
+      const se = (R.deporte?.serie as [number, number, number][] | undefined) ?? [], mx = Math.max(1, ...se.map(x => x[0] + x[1] + x[2])), w = 84 / Math.max(1, se.length)
+      return <S>{se.map(([o, p, b], i) => { const h = (v: number) => (v / mx) * 54; return <g key={i} className="mi-sube" style={{ animationDelay: `${i * 0.05}s` }}><rect x={6 + i * w} y={64 - h(o)} width={w - 1.5} height={h(o)} fill="#f4c542" /><rect x={6 + i * w} y={64 - h(o + p)} width={w - 1.5} height={h(p)} fill="#c9d3dc" /><rect x={6 + i * w} y={64 - h(o + p + b)} width={w - 1.5} height={h(b)} fill="#cd7f4a" /></g> })}</S>
+    }
     case 'montana': {
       // La silueta: las cuarenta cumbres más altas como dientes de sierra
       const pf = (R.montana?.perfil as number[] | undefined) ?? [], mx = Math.max(1, ...pf), w = 84 / Math.max(1, pf.length)

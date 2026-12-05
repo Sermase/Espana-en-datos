@@ -41,35 +41,31 @@ try {
   const r = await fetch('https://en.wikipedia.org/w/index.php?action=raw&title=Spain_at_the_Olympics', { headers: UA, signal: AbortSignal.timeout(60000) })
   const t = await r.text()
   log.raw = t.slice(Math.max(0, t.search(/Medals by Summer Games/i) - 100), t.search(/Medals by Summer Games/i) + 3500)
+  // Plantillas {{Medals table country …}}: rowN_games = {{GamesName|SOG|1992}}, rowN_athletes, rowN_gold, rowN_silver, rowN_bronze
   const juegos = { verano: [], invierno: [] }
-  // cada tabla de medallas: se mira la sección en la que está (verano o invierno) por el texto anterior
-  const tablas = [...t.matchAll(/\{\|[\s\S]*?\n\|\}/g)]
-  for (const m of tablas) {
-    const antes = t.slice(Math.max(0, m.index - 600), m.index)
-    const tipo = /winter/i.test(antes.split('\n').filter(l => /^=+/.test(l)).at(-1) ?? '') ? 'invierno' : /summer/i.test(antes.split('\n').filter(l => /^=+/.test(l)).at(-1) ?? '') ? 'verano' : null
-    if (!tipo) continue
-    for (const fila of m[0].split(/\n\|-/)) {
-      const año = fila.match(/\b(18|19|20)\d\d\b/)?.[0]; if (!año) continue
-      const celdas = fila.replace(/\[\[[^\]|]*\|([^\]]*)\]\]/g, '$1').replace(/\{\{[^}]*\}\}/g, ' ').split(/\|\||\n[|!]/).map(c => c.replace(/^[^|]*\|(?!\|)/, '').trim())
-      const nums = celdas.map(c => c.replace(/[,\s]/g, '')).filter(c => /^\d+$/.test(c)).map(Number).filter(n => n !== +año)
-      // busca cuatro números seguidos con oro + plata + bronce = total
-      for (let i = 0; i + 3 < nums.length; i++) {
-        const [o, p, b, tot] = nums.slice(i, i + 4)
-        if (o + p + b === tot && tot < 100) { const sede = (fila.match(/\b(?:18|19|20)\d\d (?:Summer|Winter) Olympics\|([^\]]+)\]\]/) ?? fila.match(/\b(?:18|19|20)\d\d\s+([A-Z][A-Za-z .-]+)/))?.[1]?.trim() ?? null; juegos[tipo].push({ año: +año, sede, deportistas: i > 0 ? nums[i - 1] : null, oro: o, plata: p, bronce: b }); break }
-      }
+  const SEDE = { 1900: 'París', 1920: 'Amberes', 1924: 'París', 1928: 'Ámsterdam', 1932: 'Los Ángeles', 1948: 'Londres', 1952: 'Helsinki', 1956: 'Melbourne', 1960: 'Roma', 1964: 'Tokio', 1968: 'México', 1972: 'Múnich', 1976: 'Montreal', 1980: 'Moscú', 1984: 'Los Ángeles', 1988: 'Seúl', 1992: 'Barcelona', 1996: 'Atlanta', 2000: 'Sídney', 2004: 'Atenas', 2008: 'Pekín', 2012: 'Londres', 2016: 'Río de Janeiro', 2020: 'Tokio', 2024: 'París', 2028: 'Los Ángeles' }
+  const campo = (blk, n, k) => blk.match(new RegExp(`row${n}_${k}\\s*=\\s*([^|\\n}]*)`))?.[1]?.trim()
+  for (const m of t.matchAll(/\{\{\s*Medals table country([\s\S]*?)\n\}\}/gi)) {
+    const blk = m[1], tipo = /season\s*=\s*winter/i.test(blk) ? 'invierno' : 'verano'
+    for (const r of blk.matchAll(/row(\d+)_games\s*=\s*\{\{GamesName\|(\w+)\|(\d{4})/g)) {
+      const n = r[1], año = +r[3], o = campo(blk, n, 'gold'); if (o == null || o === '') continue
+      juegos[tipo].push({ año, sede: tipo === 'verano' ? SEDE[año] ?? null : null, deportistas: +(campo(blk, n, 'athletes') ?? '') || null, oro: +o || 0, plata: +(campo(blk, n, 'silver') ?? 0) || 0, bronce: +(campo(blk, n, 'bronze') ?? 0) || 0 })
     }
   }
   for (const k of Object.keys(juegos)) { const v = new Map(); for (const j of juegos[k]) if (!v.has(j.año)) v.set(j.año, j); juegos[k] = [...v.values()].sort((a, b) => a.año - b.año) }
   datos.medallas = juegos
   log.medallas = { verano: juegos.verano.length, invierno: juegos.invierno.length, ejemplo: juegos.verano.slice(-3) }
-  // medallas por deporte (tabla «by sport»): nombre del deporte y cuatro números que cuadren
+  // medallas por deporte: plantilla con rowN_sport (o tabla); se guarda el texto para revisar si no sale
   const deportes = []
-  const sec = t.split(/\n==+\s*Medals by sports?\s*==+/i)[1]?.split(/\n==[^=]/)[0] ?? ''
-  for (const fila of sec.split(/\n\|-/)) {
-    const nombre = fila.match(/\{\{\s*(?:ill\|)?([A-Z][A-Za-z ]+?)\s*(?:\||\}\})/)?.[1] ?? fila.match(/\[\[(?:[^\]|]*\|)?([A-Z][A-Za-z ]+)\]\]/)?.[1]
-    const nums = fila.replace(/\{\{[^}]*\}\}/g, ' ').split(/\|\||\n\|/).map(c => c.replace(/^[^|]*\|(?!\|)/, '').replace(/[,\s]/g, '')).filter(c => /^\d+$/.test(c)).map(Number)
-    for (let i = 0; i + 3 < nums.length; i++) { const [o, p, b, tot] = nums.slice(i, i + 4); if (o + p + b === tot && nombre && !/total/i.test(nombre)) { deportes.push({ n: nombre.trim(), oro: o, plata: p, bronce: b }); break } }
+  for (const m of t.matchAll(/\{\{\s*Medals table (?:sport|by sport)([\s\S]*?)\n\}\}/gi)) {
+    const blk = m[1]
+    for (const r of blk.matchAll(/row(\d+)_sport\s*=\s*([^|\n]*?(?:\{\{[^}]*\}\})?[^|\n]*)\s*\|/g)) {
+      const n = r[1], nom = r[2].replace(/\{\{[^|}]*\|([^|}]*)[^}]*\}\}/, '$1').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/, '$1').trim()
+      const o = campo(blk, n, 'gold'); if (o == null) continue
+      deportes.push({ n: nom, oro: +o || 0, plata: +(campo(blk, n, 'silver') ?? 0) || 0, bronce: +(campo(blk, n, 'bronze') ?? 0) || 0 })
+    }
   }
+  if (!deportes.length) { const i = t.search(/Medals by sport/i); log.rawDeporte = i >= 0 ? t.slice(i, i + 2500) : null }
   datos.deportes = deportes
   log.deportes = deportes.length
 } catch (e) { log.avisos.push('medallas: ' + e.message) }
