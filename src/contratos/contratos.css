@@ -13,3 +13,4 @@
 .aviso { max-width: 900px; margin-top: 22px }
 @media (max-width: 700px) { .grandes li { grid-template-columns: 1fr } .g-eur { grid-row: auto; font-size: 17px } }
 .marco { list-style: none; padding: 0; margin: 0; font-size: 13.5px; color: #c7dde4 } .marco li { padding: 7px 0; border-top: 1px solid var(--line) } .marco b { color: var(--acc); font-family: Oxanium, sans-serif; margin-right: 6px } .marco span { color: #8aa3ad }
+.kpi-v.kpi-fechas { font-size: 22px; white-space: nowrap }

@@ -130,7 +130,7 @@ export default function App() {
       <div className="kpis">
         <div className="kpi"><span className="kpi-l">Adjudicado</span><span className="kpi-v">{M(d.adjudicados.eur)}</span><span className="kpi-d">{nf(d.adjudicados.n)} adjudicaciones</span></div>
         <div className="kpi"><span className="kpi-l">Con una sola oferta</span><span className="kpi-v">{tot ? Math.round(o['1'] / tot * 100) : 0} %</span><span className="kpi-d">de los lotes</span></div>
-        <div className="kpi"><span className="kpi-l">Periodo</span><span className="kpi-v">{corta(d.desde)} – {corta(d.hasta)}</span><span className="kpi-d">lo publicado</span></div>
+        <div className="kpi"><span className="kpi-l">Periodo</span><span className="kpi-v kpi-fechas">{corta(d.desde)} – {corta(d.hasta)}</span><span className="kpi-d">lo publicado</span></div>
       </div>
       <nav className="menu" aria-label="Secciones">{SECCIONES.map(x => <button key={x.id} className={sec === x.id ? 'is-on' : ''} onClick={() => go(x.id)} aria-current={sec === x.id ? 'page' : undefined}><x.icon size={17} />{x.nombre}</button>)}</nav>
       <motion.div key={sec} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .3 }}>
