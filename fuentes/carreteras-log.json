@@ -1,0 +1,93 @@
+{
+ "fecha": "2026-12-05T07:11:18.656Z",
+ "avisos": [
+  "muertos: HTTP 404"
+ ],
+ "regiones": {
+  "filas": 28589,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "victim": [
+    "KIL"
+   ],
+   "unit": [
+    "NR",
+    "P_MHAB"
+   ]
+  }
+ },
+ "unidadesReg": [
+  "NR",
+  "P_MHAB"
+ ],
+ "usuarios": {
+  "filas": 26,
+  "fijo": {
+   "sex": "T",
+   "age": "TOTAL",
+   "pers_cat": "TOTAL"
+  },
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "sex": [
+    "T",
+    "M",
+    "F",
+    "UNK"
+   ],
+   "age": [
+    "TOTAL",
+    "Y_LT15",
+    "Y15-17",
+    "Y18-24",
+    "Y25-49",
+    "Y50-64",
+    "Y_GE65",
+    "UNK"
+   ],
+   "unit": [
+    "NR"
+   ],
+   "pers_cat": [
+    "TOTAL",
+    "PAS",
+    "DRIV",
+    "PED",
+    "UNK"
+   ]
+  }
+ },
+ "usuariosDim": "pers_inv",
+ "autopistas": {
+  "filas": 2118,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "tra_infr": [
+    "MWAY"
+   ],
+   "unit": [
+    "KM"
+   ]
+  }
+ },
+ "coches": {
+  "filas": 1294,
+  "fijo": {},
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "unit": [
+    "NR"
+   ]
+  }
+ }
+}

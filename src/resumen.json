@@ -837,5 +837,12 @@
    692,
    695
   ]
+ },
+ "carreteras": {
+  "muertos": null,
+  "año": null,
+  "primero": null,
+  "primerAño": null,
+  "serie": []
  }
 }
