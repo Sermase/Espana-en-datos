@@ -119,6 +119,12 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'clima': {
+      // Rayas del calentamiento de los últimos sesenta años
+      const v = (R.clima?.rayas as (number | null)[] | undefined) ?? [], w = 84 / Math.max(1, v.length)
+      const col = (x: number) => { const f = Math.max(-1, Math.min(1, x / 2)); return f >= 0 ? `rgba(239,59,44,${0.25 + f * 0.75})` : `rgba(63,143,197,${0.25 - f * 0.75})` }
+      return <S>{v.map((x, i) => x == null ? null : <rect key={i} x={6 + i * w} y={8} width={w + 0.3} height={56} fill={col(x)} className="mi-sube" style={{ animationDelay: `${i * 0.015}s` }} />)}</S>
+    }
     case 'sociedad': {
       // Una línea de edad con los tres hitos: irse de casa, casarse y el primer hijo
       const h = (R.sociedad?.hitos as Record<string, number | null> | undefined) ?? {}

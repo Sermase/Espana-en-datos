@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+/* Clima: rojo anaranjado */
+:root { --acc: #ff7a59 }
+.rayas { width: 100% }
+.ra-tira { display: flex; width: 100%; border-radius: 3px; overflow: hidden; cursor: pointer }
+.ra-tira span { flex: 1; transition: opacity .4s, transform .2s; opacity: 0 }
+.rayas.is-in .ra-tira span { opacity: 1 }
+.ra-tira span.is-on { outline: 2px solid #fff; outline-offset: -2px; transform: scaleY(1.04) }
+.ra-pie { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; font: 500 12px Oxanium, sans-serif; color: var(--muted) }
+.ra-pie b { font: 600 14px Barlow, sans-serif; color: #e6f1f4 }
+.rayas.is-compacta .ra-tira { cursor: inherit; border-radius: 2px }
+.ra-sel { margin-top: 12px } .ra-sel h3 { margin: 0 0 6px; font-size: 15px }
+.ra-lista { display: grid; gap: 4px }
+.ra-lista button { display: grid; grid-template-columns: minmax(120px, 220px) 46px 1fr; gap: 10px; align-items: center; padding: 2px 4px; border-radius: 3px; text-align: left; font-size: 13px }
+.ra-lista button b { font: 600 12.5px Oxanium, sans-serif; color: var(--acc); text-align: right }
+.ra-lista button:hover, .ra-lista button.is-on { background: rgba(255,255,255,.05) }
+.elige-est { background: #0d1c24; color: var(--ink); border: 1px solid var(--line); border-radius: 3px; padding: 6px 10px; font: inherit; margin-bottom: 10px; max-width: 100% }
+.dos-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px }
+@media (max-width: 700px) { .dos-col { grid-template-columns: 1fr } .ra-lista button { grid-template-columns: minmax(90px, 1fr) 40px 1.4fr; font-size: 12px } }
+@media (prefers-reduced-motion: reduce) { .ra-tira span { transition: none } }
