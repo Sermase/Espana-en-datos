@@ -1,10 +1,81 @@
 {
- "fecha": "2026-12-05T05:37:24.892Z",
+ "fecha": "2026-12-05T05:40:08.087Z",
  "avisos": [
-  "cuentas: HTTP 400",
-  "regiones: HTTP 404",
-  "eco: porPais is not defined"
+  "cuentas geo=ES&geo=EU27_2020&unit=MIO_EUR&indic_ag=PROD_BP: HTTP 400",
+  "regiones agr_r_accts: HTTP 404",
+  "regiones aact_eaa04: HTTP 413",
+  "regiones aact_eaa05: HTTP 413",
+  "regiones: sin tabla regional"
  ],
+ "cuentas": {
+  "filas": 57,
+  "fijo": {
+   "am_item": "AM010000",
+   "indic_agr": "PRD_BP"
+  },
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "am_item": [
+    "AM010000",
+    "AM011000",
+    "AM011100",
+    "AM011200",
+    "AM012000",
+    "AM013000",
+    "AM014000",
+    "AM015000",
+    "AM016000",
+    "AM019000",
+    "AM020000",
+    "AM021000",
+    "AM021100",
+    "AM021200",
+    "AM021300",
+    "AM021900",
+    "AM022000",
+    "AM023000",
+    "AM024000",
+    "AM029000",
+    "AM029100",
+    "AM029200",
+    "AM029900",
+    "AM030000",
+    "AM033000",
+    "AM032000",
+    "AM039000",
+    "AM040000",
+    "AM041000",
+    "AM041100",
+    "AM041200",
+    "AM041900",
+    "AM042000",
+    "AM042100",
+    "AM042200",
+    "AM042300",
+    "AM050000",
+    "AM060000",
+    "AM061000",
+    "AM061100"
+   ],
+   "indic_agr": [
+    "PRD_BP",
+    "PRD_PP",
+    "SUB",
+    "TAX"
+   ],
+   "unit": [
+    "MIO_EUR"
+   ]
+  }
+ },
+ "cuentasQ": "geo=ES&geo=EU27_2020&unit=MIO_EUR",
+ "cuentasElegido": [
+  null,
+  "MIO_EUR"
+ ],
+ "codigos": [],
  "cab_cerdos": {
   "filas": 1872,
   "fijo": {},
