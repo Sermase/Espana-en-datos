@@ -882,27 +882,55 @@
   ]
  },
  "contratos": {
-  "n": 13256,
-  "eur": 11917261207,
-  "desde": "2026-11-10",
+  "n": 8029,
+  "eur": 8311137668,
+  "desde": "2026-11-25",
   "hasta": "2026-12-03",
   "unaOferta": 43,
   "tipos": [
    [
     "Servicios",
-    6042336389
+    4506104238
    ],
    [
     "Obras",
-    3135570941
+    1943547464
    ],
    [
     "Suministros",
-    2246186636
+    1430534132
    ],
    [
     "Concesión de servicios",
-    260469320
+    245179318
+   ]
+  ]
+ },
+ "presupuestos": {
+  "año": 2026,
+  "porHab": 1477,
+  "n": 7242,
+  "total": 68944374,
+  "top": [
+   [
+    "Bienestar comunitario (agua, basuras, limpieza, alumbrado)",
+    10441705
+   ],
+   [
+    "Servicios de carácter general",
+    9533131
+   ],
+   [
+    "Seguridad y movilidad ciudadana",
+    7471195
+   ],
+   [
+    "Vivienda y urbanismo",
+    6953004
+   ],
+   [
+    "Servicios sociales",
+    6932890
    ]
   ]
  }
