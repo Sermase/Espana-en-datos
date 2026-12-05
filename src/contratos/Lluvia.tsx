@@ -24,7 +24,7 @@ export function Lluvia({ puntos }: { puntos: [number, number, number | null, str
   const W = Math.max(300, w), D = W < 600 ? 4 : 6, cols = Math.floor((W - 20) / D), L0 = 3, L1 = 8
   const x2c = (v: number) => Math.max(0, Math.min(cols - 1, Math.floor((Math.log10(Math.max(v, 1000)) - L0) / (L1 - L0) * cols)))
   const { pilas, k, H } = useMemo(() => {
-    const ps = puntos.filter(p => !off.has(tipoDe(p[1]).id))
+    const ps = puntos.filter(p => p[0] >= 1000 && !off.has(tipoDe(p[1]).id))
     const cnt: Record<string, number>[] = Array.from({ length: cols }, () => ({}))
     for (const p of ps) { const c = x2c(p[0]), t = tipoDe(p[1]).id; cnt[c][t] = (cnt[c][t] ?? 0) + 1 }
     const tot = cnt.map(o => Object.values(o).reduce((a, b) => a + b, 0)), mx = Math.max(1, ...tot)
@@ -34,7 +34,8 @@ export function Lluvia({ puntos }: { puntos: [number, number, number | null, str
     return { pilas, k, H: Math.min(filas, Math.ceil(mx / k)) * D + 4 }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [puntos, off, cols, W])
-  const totCol = (c: number) => puntos.filter(p => !off.has(tipoDe(p[1]).id) && x2c(p[0]) === c).length
+  const bajo = puntos.filter(p => p[0] < 1000).length
+  const totCol = (c: number) => puntos.filter(p => p[0] >= 1000 && !off.has(tipoDe(p[1]).id) && x2c(p[0]) === c).length
   const marcas = [1e3, 1e4, 1e5, 1e6, 1e7, 1e8]
   const lo = sel != null ? 10 ** (L0 + sel / cols * (L1 - L0)) : 0, hi = sel != null ? 10 ** (L0 + (sel + 1) / cols * (L1 - L0)) : 0
   const sinAnim = reduced()
@@ -54,7 +55,7 @@ export function Lluvia({ puntos }: { puntos: [number, number, number | null, str
           <text x={W - 10} y={H + 32} textAnchor="end" className="ll-eje">importe adjudicado sin IVA (escala logarítmica)</text>
         </svg>
       </div>
-      <p className="nota" aria-live="polite">{sel != null ? <><b>{nf(totCol(sel))}</b> adjudicaciones entre {eur(lo)} y {eur(hi)}.</> : <>Cada punto, {k === 1 ? 'una adjudicación' : `${k} adjudicaciones`}. Toca una columna para ver cuántas hay en ese tramo.</>}</p>
+      <p className="nota" aria-live="polite">{sel != null ? <><b>{nf(totCol(sel))}</b> adjudicaciones entre {eur(lo)} y {eur(hi)}.</> : <>Cada punto, {k === 1 ? 'una adjudicación' : `${k} adjudicaciones`}. Toca una columna para ver cuántas hay en ese tramo.{bajo ? <> No salen {nf(bajo)} de menos de 1.000 €, que suelen ser precios unitarios.</> : null}</>}</p>
     </div>
   )
 }

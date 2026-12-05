@@ -28,6 +28,8 @@ type Sec = (typeof SECCIONES)[number]['id']
 const ACC = '#c8b6ff'
 const M = (v: number) => v >= 1e9 ? `${nf(v / 1e9, 2)} mil M€` : v >= 1e6 ? `${nf(v / 1e6, v >= 1e8 ? 0 : 1)} M€` : `${nf(v / 1e3, 0)} mil €`
 const fecha = (s: string | null) => s ? new Date(s + 'T12:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long' }) : '—'
+const corta = (s: string | null) => s ? new Date(s + 'T12:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'short' }).replace('.', '') : '—'
+const may = (s: string) => s ? s.charAt(0).toUpperCase() + s.slice(1) : s
 const tit = (s: string) => s.length > 3 && s === s.toUpperCase() ? s.charAt(0) + s.slice(1).toLowerCase() : s
 const colorTipo = (n: string) => TIPOS.find(t => t.n === n)?.c ?? (/obra/i.test(n) ? TIPOS[2].c : /servicio/i.test(n) ? TIPOS[0].c : TIPOS[3].c)
 
@@ -43,7 +45,7 @@ function LluviaSec({ d }: { d: Datos }) {
       <Lluvia puntos={d.puntos} />
     </Card>
     {d.marco && d.marco.n > 0 && <Card t="Acuerdos marco, aparte" lead={<>Además se adjudicaron <b>{nf(d.marco.n)} acuerdos marco</b> por {M(d.marco.eur)}. Son techos de gasto para varios años con empresas elegidas, no gasto: no entran en las demás cifras.</>}>
-      <ul className="marco">{d.marco.grandes.slice(0, 4).map((g, i) => <li key={i}><b>{M(g.eur)}</b> {g.titulo} <span>· {tit(g.organo ?? '')}</span></li>)}</ul>
+      <ul className="marco">{d.marco.grandes.slice(0, 4).map((g, i) => <li key={i}><b>{M(g.eur)}</b> {may(g.titulo)} <span>· {tit(g.organo ?? '')}</span></li>)}</ul>
     </Card>}
     <Card t="En plazo ahora" lead={<>Licitaciones abiertas a ofertas en lo publicado: <b>{nf(d.licitando.n)}</b>, con un presupuesto de {M(d.licitando.eur)} sin IVA.</>}>
       <p className="nota">Un expediente aparece una vez, con su último estado. Importes sin IVA.</p>
@@ -100,7 +102,7 @@ function Grandes({ d }: { d: Datos }) {
       <ol className="grandes">
         {d.grandes.slice(0, n).map((g, i) => <motion.li key={i} initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: Math.min(i, 10) * 0.04 }}>
           <span className="g-eur">{M(g.eur)}</span>
-          <span className="g-tit">{g.titulo}</span>
+          <span className="g-tit">{may(g.titulo)}</span>
           <span className="g-meta">{tit(g.organo ?? '')}{g.empresa ? <> → <b>{tit(g.empresa)}</b></> : null}{g.ofertas ? <> · {g.ofertas} {g.ofertas === 1 ? 'oferta' : 'ofertas'}</> : null}{g.ccaa ? <> · {g.ccaa}</> : null} · {fecha(g.fecha)}</span>
         </motion.li>)}
       </ol>
@@ -128,7 +130,7 @@ export default function App() {
       <div className="kpis">
         <div className="kpi"><span className="kpi-l">Adjudicado</span><span className="kpi-v">{M(d.adjudicados.eur)}</span><span className="kpi-d">{nf(d.adjudicados.n)} adjudicaciones</span></div>
         <div className="kpi"><span className="kpi-l">Con una sola oferta</span><span className="kpi-v">{tot ? Math.round(o['1'] / tot * 100) : 0} %</span><span className="kpi-d">de los lotes</span></div>
-        <div className="kpi"><span className="kpi-l">Periodo</span><span className="kpi-v">{fecha(d.desde)}</span><span className="kpi-d">al {fecha(d.hasta)}</span></div>
+        <div className="kpi"><span className="kpi-l">Periodo</span><span className="kpi-v">{corta(d.desde)} – {corta(d.hasta)}</span><span className="kpi-d">lo publicado</span></div>
       </div>
       <nav className="menu" aria-label="Secciones">{SECCIONES.map(x => <button key={x.id} className={sec === x.id ? 'is-on' : ''} onClick={() => go(x.id)} aria-current={sec === x.id ? 'page' : undefined}><x.icon size={17} />{x.nombre}</button>)}</nav>
       <motion.div key={sec} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .3 }}>
