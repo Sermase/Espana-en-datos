@@ -6,6 +6,14 @@ on:
   schedule:
     - cron: '*/10 * * * *'
   workflow_dispatch:
+  # GitHub tarda a veces horas en arrancar un flujo programado nuevo y retrasa los de cada pocos minutos:
+  # también corre al cambiar el propio flujo o su script y al acabar cada «Datos y despliegue».
+  push:
+    branches: [main]
+    paths: ['.github/workflows/directo.yml', 'scripts/directo.mjs']
+  workflow_run:
+    workflows: ['Datos y despliegue']
+    types: [completed]
 permissions:
   contents: write
 concurrency: { group: directo, cancel-in-progress: true }
