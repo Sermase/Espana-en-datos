@@ -968,5 +968,13 @@
    664585.6,
    680954.9
   ]
+ },
+ "visor": {
+  "fecha": "2026-12-06T20:55:50.489Z",
+  "trenes": 103,
+  "cercanias": 289,
+  "incidencias": 748,
+  "cortes": 26,
+  "aviones": 316
  }
 }
