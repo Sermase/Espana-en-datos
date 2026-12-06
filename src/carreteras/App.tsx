@@ -1,5 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
+import { BotonVisor } from '../comun/BotonVisor'
 import { Car, HeartCrack, MapPin } from 'lucide-react'
 import { Barras, Columnas, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
@@ -101,6 +102,7 @@ export default function App() {
         <h1>Carreteras</h1>
         <p>Cuánta gente muere en la carretera y cómo ha bajado, quién, dónde, y la red de autopistas y los coches frente a Europa</p>
       </div></header>
+      <BotonVisor capa="carreteras" texto="Ver el estado de las carreteras ahora" />
       <div className="kpis">
         {u && <div className="kpi"><span className="kpi-l">Muertos en carretera</span><span className="kpi-v">{nf(u[1])}</span><span className="kpi-d">en {d.muertos!.años[u[0]]}</span></div>}
         {pm && <div className="kpi"><span className="kpi-l">Por millón de habitantes</span><span className="kpi-v">{nf(pm[1])}</span><span className="kpi-d">en {d.porMillon!.años[pm[0]]}</span></div>}
@@ -116,7 +118,7 @@ export default function App() {
         { n: 'Eurostat · seguridad vial (tran_r_acci, tran_sf_roadus), con datos de la DGT', u: 'https://ec.europa.eu/eurostat/web/transport/database' },
         { n: 'Eurostat · autopistas (road_if_motorwa) y turismos por habitante (road_eqs_carhab)', u: 'https://ec.europa.eu/eurostat/web/transport/database' },
       ]} />
-      <p className="src">Datos revisados cada semana. Sin tráfico ni incidencias en directo: la DGT no tiene hoy una fuente abierta que responda.</p>
+      <p className="src">Datos revisados cada semana. Las incidencias de tráfico de ahora mismo están en el mapa en directo.</p>
     </main>
   )
 }

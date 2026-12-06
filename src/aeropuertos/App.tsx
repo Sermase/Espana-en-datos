@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
+import { BotonVisor } from '../comun/BotonVisor'
 import { CalendarDays, MapPin, Pause, Play, PlaneTakeoff } from 'lucide-react'
 import { Barras, LineChart, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
@@ -121,6 +122,7 @@ export default function App() {
         <h1>Aeropuertos</h1>
         <p>Pasajeros de cada aeropuerto año a año y mes a mes, y las rutas con más viajeros</p>
       </div></header>
+      <BotonVisor capa="aviones" texto="Ver los aviones en el aire ahora" />
       <div className="kpis">
         <div className="kpi"><span className="kpi-l">Pasajeros</span><span className="kpi-v">{M(tot(k))}</span><span className="kpi-d">en {años[k]}, todos los aeropuertos</span></div>
         <div className="kpi"><span className="kpi-l">El primero</span><span className="kpi-v">{d.aeropuertos[0]?.n}</span><span className="kpi-d">{M(d.aeropuertos[0]?.v[k] ?? 0)} pasajeros</span></div>

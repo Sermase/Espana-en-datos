@@ -1,5 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
+import { BotonVisor } from '../comun/BotonVisor'
 import { BarChart3, TrainFront } from 'lucide-react'
 import { Barras, LineChart, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
@@ -79,6 +80,7 @@ export default function App() {
         <h1>Trenes</h1>
         <p>Los trenes de alta velocidad y larga distancia que circulan ahora según su horario, y cuánto viajamos en tren</p>
       </div></header>
+      <BotonVisor capa="trenes" texto="Ver los trenes ahora mismo" />
       <div className="kpis">
         {d.gtfs && <div className="kpi"><span className="kpi-l">Trenes con horario hoy</span><span className="kpi-v">{nf(d.gtfs.trenes.length)}</span><span className="kpi-d">alta velocidad y larga distancia de Renfe</span></div>}
         {iv >= 0 && <div className="kpi"><span className="kpi-l">Viajeros al año</span><span className="kpi-v">{nf(v!.es[iv]!)} M</span><span className="kpi-d">en {v!.años[iv]}</span></div>}

@@ -119,6 +119,13 @@ export function Micro({ id, c }: { id: string; c: string }) {
       return <S>{as.map((a, i) => { const x = 8 + ((a - a0) / (a1 - a0 || 1)) * 80, y = 64 - (i / n) * 54
         return <rect key={i} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} transform={`rotate(45 ${x} ${y})`} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.02}s` }} /> })}</S>
     }
+    case 'visor': {
+      // Radar: un barrido que gira sobre unos puntos
+      const pts = [[30, 28], [62, 22], [48, 50], [72, 52], [26, 56], [56, 36]]
+      return <S><circle cx={50} cy={40} r={30} fill="none" stroke={c} strokeOpacity={0.35} /><circle cx={50} cy={40} r={16} fill="none" stroke={c} strokeOpacity={0.25} />
+        <path d="M50 40 L50 10 A30 30 0 0 1 76 25 Z" fill={c} fillOpacity={0.25} className="mi-radar" style={{ transformOrigin: '50px 40px' }} />
+        {pts.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={2.4} fill={c} className="mi-sube" style={{ animationDelay: `${i * 0.15}s` }} />)}</S>
+    }
     case 'pesca': {
       // Olas: la serie de capturas como un mar que baja
       const se = (R.pesca?.serie as number[] | undefined) ?? [], mx = Math.max(1, ...se), mn = Math.min(...se, mx)

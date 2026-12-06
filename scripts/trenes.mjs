@@ -64,6 +64,13 @@ try {
   const vistos = new Set(), unicos = trenes.filter(t => { const k = t.n + '|' + t.p[0][2] + '|' + t.p.at(-1)[0]; if (vistos.has(k)) return false; vistos.add(k); return true })
   trenes.length = 0; trenes.push(...unicos)
   datos.gtfs = { dia: hoy, paradas, trenes }
+  // Para el visor en directo: nombre y sitio de cada estación por su código, y tipo de tren por su número
+  try {
+    mkdirSync(here('../public/visor/data'), { recursive: true })
+    writeFileSync(here('../public/visor/data/estaciones.json'), JSON.stringify({ dia: hoy,
+      est: Object.fromEntries(st.filter(s => s.stop_lat).map(s => [s.stop_id, [s.stop_name, +(+s.stop_lon).toFixed(4), +(+s.stop_lat).toFixed(4)]])),
+      tipo: Object.fromEntries(trenes.map(t => [t.n, t.t])) }))
+  } catch (e) { log.avisos.push('estaciones del visor: ' + e.message) }
   log.trenesHoy = trenes.length
   log.tipos = [...new Set(trenes.map(t => t.t))].slice(0, 30)
 } catch (e) { log.avisos.push('gtfs: ' + e.message) }

@@ -1,0 +1,31 @@
+# Visor en directo: cada ~10 minutos baja trenes, incidencias de tráfico y aviones y los deja en la rama `directo`
+# (un solo commit que se reescribe cada vez: no engorda el historial). La página los lee de raw.githubusercontent.com,
+# que permite leerlos desde cualquier web. GitHub retrasa a veces los flujos programados: decir «cada 10 minutos o así».
+name: Directo
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: directo, cancel-in-progress: true }
+jobs:
+  directo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts, fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Bajar el directo
+        run: node scripts/directo.mjs /tmp/directo
+      - name: Subir a la rama directo
+        run: |
+          cd /tmp/directo
+          git init -q -b directo
+          git config user.name "datos-bot"
+          git config user.email "datos-bot@users.noreply.github.com"
+          git add .
+          git commit -qm "Directo $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" directo

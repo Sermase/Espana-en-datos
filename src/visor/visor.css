@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "../comun/base.css";
+:root { --acc: #ffcf5c }
+html, body, #root { height: 100%; overflow: hidden }
+.visor { position: fixed; inset: 0 }
+.vs-mapa { position: absolute; inset: 0; background: #03090f }
+.vs-mapa .leaflet-control-attribution { background: rgba(3,9,15,.7); color: #86a9b5; font-size: 10px } .vs-mapa .leaflet-control-attribution a { color: #a9c9d4 }
+.vs-mapa .leaflet-control-zoom a { background: #07141d; color: #e6f6fb; border-color: var(--line) }
+.vs-barra, .vs-capas, .vs-herr, .vs-leyenda, .vs-ficha, .vs-avisos, .vs-fuentes { position: absolute; z-index: 800; background: rgba(5,15,22,.88); backdrop-filter: blur(6px); border: 1px solid var(--line); border-radius: 6px }
+.vs-barra { top: 12px; left: 12px; padding: 10px 14px 9px }
+.vs-barra h1 { font: 700 22px Oxanium, sans-serif; letter-spacing: .12em; text-transform: uppercase; margin: 2px 0 0 }
+.vs-hora { margin: 2px 0 0; font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 6px }
+.vs-hora.is-directo { color: #b8f5d2 }
+.vs-punto { width: 8px; height: 8px; border-radius: 50%; background: #4cd38a; box-shadow: 0 0 0 0 rgba(76,211,138,.6); animation: latido 2s infinite }
+@keyframes latido { 70% { box-shadow: 0 0 0 8px rgba(76,211,138,0) } 100% { box-shadow: 0 0 0 0 rgba(76,211,138,0) } }
+.vs-hora button { padding: 4px; border-radius: 4px; color: var(--muted) } .vs-hora button:hover { color: var(--ink) }
+.is-girando svg { animation: gira 1s linear infinite } @keyframes gira { to { transform: rotate(360deg) } }
+.vs-capas { top: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 4px; padding: 4px }
+.vs-capas button { display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 4px; font-size: 14px; font-weight: 600; color: var(--muted); min-height: 40px }
+.vs-capas button.is-on { background: color-mix(in oklab, var(--acc) 18%, transparent); color: var(--ink) }
+.vs-capas button span { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums }
+.vs-herr { top: 12px; right: 12px; display: flex; gap: 2px; padding: 4px }
+.vs-herr button { padding: 8px 10px; border-radius: 4px; font-size: 13px; font-weight: 600; color: var(--ink); min-height: 40px } .vs-herr button:hover { background: rgba(255,255,255,.06) }
+.vs-leyenda { left: 12px; bottom: 28px; padding: 10px 12px; display: grid; gap: 8px; font-size: 12.5px; max-width: 250px }
+.vs-leyenda summary { cursor: pointer; font-size: 12px; font-weight: 600; color: var(--muted) } .vs-leyenda:not([open]) { padding: 6px 10px } .vs-leyenda[open] summary { margin-bottom: 2px }
+.vs-leyenda > div { display: flex; flex-wrap: wrap; gap: 3px 10px } .vs-leyenda b { flex-basis: 100%; font-size: 12px; color: var(--muted); font-weight: 600 }
+.vs-leyenda span, .vs-leyenda button { display: inline-flex; align-items: center; gap: 5px; color: #c7dde4 }
+.vs-leyenda button { opacity: .45; padding: 2px 0 } .vs-leyenda button.is-on { opacity: 1 }
+.vs-leyenda i { width: 10px; height: 10px; border-radius: 50%; flex: none }
+.vs-ficha { right: 12px; bottom: 96px; width: min(360px, calc(100vw - 24px)); padding: 14px 16px }
+.vs-ficha h2 { font: 700 18px Oxanium, sans-serif; margin: 0 28px 8px 0 }
+.vs-ficha dl { margin: 0; display: grid; gap: 6px } .vs-ficha dl div { display: grid; grid-template-columns: 110px 1fr; gap: 8px; font-size: 14px }
+.vs-ficha dt { color: var(--muted) } .vs-ficha dd { margin: 0 }
+.vs-ficha a { display: inline-block; margin-top: 10px; color: var(--acc); font-size: 14px }
+.vs-ficha p { margin: 10px 0 0; font-size: 12px; color: var(--muted) }
+.vs-cerrar { position: absolute; top: 8px; right: 8px; padding: 6px; color: var(--muted) }
+.vs-avisos { right: 12px; bottom: 96px; width: min(360px, calc(100vw - 24px)); max-height: 45vh; overflow: auto; padding: 10px 14px; font-size: 13px }
+.vs-avisos summary { cursor: pointer; font-weight: 600 } .vs-avisos ul { padding-left: 16px; margin: 8px 0 0; display: grid; gap: 6px; color: #c7dde4 }
+.vs-fuentes { left: 50%; transform: translateX(-50%); bottom: 4px; padding: 3px 10px; font-size: 11px; color: var(--muted); border-radius: 4px; white-space: nowrap; max-width: calc(100vw - 120px); overflow: hidden; text-overflow: ellipsis }
+.vs-avion { background: none; border: 0 }
+@media (max-width: 760px) {
+  .vs-barra { top: 8px; left: 8px; padding: 7px 10px } .vs-barra h1 { font-size: 17px } .vs-barra .home-link { display: none }
+  .vs-herr { top: 8px; right: 8px } .vs-herr button:not(:first-child) { display: none }
+  .vs-capas { top: auto; bottom: 26px; left: 8px; right: 8px; transform: none; justify-content: space-between }
+  .vs-capas button { flex: 1; flex-direction: column; gap: 1px; padding: 6px 2px; font-size: 12px }
+  .vs-leyenda { top: 74px; bottom: auto; left: 8px; max-width: 200px; font-size: 11.5px; padding: 8px 10px }
+  .vs-ficha, .vs-avisos { left: 8px; right: 8px; width: auto; bottom: 92px }
+  .vs-fuentes { max-width: calc(100vw - 16px); font-size: 10px }
+}
+@media (prefers-reduced-motion: reduce) { .vs-punto, .is-girando svg { animation: none } }
