@@ -109,7 +109,7 @@ export default function App() {
     const g = grupos.current; if (!g) return
     g.carreteras.clearLayers()
     const rend = L.canvas({ tolerance: esMovil() ? 10 : 4 })
-    const orden: Cat[] = ['obras', 'otras', 'tiempo', 'retencion', 'accidente', 'corte']
+    const orden: Cat[] = ['obras', 'otras', 'obstaculo', 'tiempo', 'retencion', 'accidente', 'corte']
     const fichaInc = (i: Incidencia): Ficha => ({ titulo: `${i.v ?? 'Carretera'}${i.km ? `, km ${nf(i.km[0], 1)}${i.km[1] !== i.km[0] ? `–${nf(i.km[1], 1)}` : ''}` : ''}`, filas: [
       ['Qué pasa', texto(i)], ['Dónde', [i.m, i.p].filter(Boolean).join(', ')], ...(i.dir && SENTIDO[i.dir] ? [['Sentido', SENTIDO[i.dir]] as [string, string]] : []),
       ...(i.desde ? [['Desde', new Date(i.desde).toLocaleString('es-ES', { day: 'numeric', month: 'short', year: new Date(i.desde).getFullYear() === new Date().getFullYear() ? undefined : 'numeric', hour: '2-digit', minute: '2-digit' })] as [string, string]] : []),
@@ -118,7 +118,7 @@ export default function App() {
       const cat = categoria(i), c = CATS.find(x => x.id === cat)!.c
       const clic = (e: L.LeafletMouseEvent) => { L.DomEvent.stopPropagation(e); setFicha(fichaInc(i)) }
       if (i.xy.length === 2 && (i.xy[0][0] !== i.xy[1][0] || i.xy[0][1] !== i.xy[1][1])) L.polyline(i.xy, { renderer: rend, color: c, weight: cat === 'obras' ? 3 : 5, opacity: 0.9 }).on('click', clic).addTo(g.carreteras)
-      L.circleMarker(i.xy[0], { renderer: rend, radius: cat === 'obras' ? 3.5 : 5.5, weight: 1.5, color: '#03090f', fillColor: c, fillOpacity: 1 }).on('click', clic).addTo(g.carreteras)
+      L.circleMarker(i.xy[0], { renderer: rend, radius: cat === 'obras' || cat === 'obstaculo' || cat === 'otras' ? 3.5 : 6, weight: 1.5, color: '#03090f', fillColor: c, fillOpacity: 1 }).on('click', clic).addTo(g.carreteras)
     }
   }, [visibles])
 

@@ -23,19 +23,21 @@ export async function leer<T>(f: string): Promise<Lectura<T> | null> {
 }
 
 // ---- Carreteras ----
-export type Cat = 'corte' | 'accidente' | 'retencion' | 'tiempo' | 'obras' | 'otras'
+export type Cat = 'corte' | 'accidente' | 'obstaculo' | 'retencion' | 'tiempo' | 'obras' | 'otras'
 export const CATS: { id: Cat; n: string; c: string }[] = [
   { id: 'corte', n: 'Cortes', c: '#ff5b5b' },
-  { id: 'accidente', n: 'Accidentes y obstáculos', c: '#ff9a3d' },
+  { id: 'accidente', n: 'Accidentes', c: '#ff9a3d' },
+  { id: 'obstaculo', n: 'Vehículos parados y obstáculos', c: '#d9a3ff' },
   { id: 'retencion', n: 'Retenciones', c: '#ffd166' },
   { id: 'tiempo', n: 'Nieve, hielo, niebla', c: '#8fd3ff' },
   { id: 'obras', n: 'Obras', c: '#a89f8a' },
-  { id: 'otras', n: 'Otras', c: '#b9a6ff' },
+  { id: 'otras', n: 'Otras', c: '#7fa3b3' },
 ]
 export function categoria(i: Incidencia): Cat {
   const s = i.s.join(' ')
   if (/roadClosed|carriagewayClosures|closed/i.test(s)) return 'corte'
-  if (i.c === 'accident' || /Obstruction/.test(i.t) || /accident|vehicle|animal|object|obstruction/i.test(`${i.c} ${i.d}`)) return 'accidente'
+  if (i.c === 'accident' || /vehicleOnFire/.test(`${i.d} ${s}`)) return 'accidente'
+  if (/Obstruction/.test(i.t) || /vehicle|animal|object|obstruction/i.test(`${i.c} ${i.d}`)) return 'obstaculo'
   if (i.t === 'AbnormalTraffic' || /traffic|congestion|queu/i.test(`${i.c} ${s}`)) return 'retencion'
   if (/PoorEnvironment|Winter|NonWeather/.test(i.t) || /snow|ice|fog|wind|rain|flood|chain|slippery|visibility|weather/i.test(`${i.c} ${i.d} ${s}`)) return 'tiempo'
   if (i.c === 'roadMaintenance' || /roadworks|maintenance/i.test(s)) return 'obras'
@@ -50,7 +52,7 @@ const PAL: Record<string, string> = {
   strongWinds: 'Viento fuerte', heavyRain: 'Lluvia fuerte', flooding: 'Inundación', snowChainsMandatory: 'Cadenas obligatorias',
   snowChainsOrTyresRecommended: 'Cadenas recomendadas', stationaryTraffic: 'Tráfico detenido', queuingTraffic: 'Retención', slowTraffic: 'Tráfico lento',
   heavyTraffic: 'Tráfico denso', accident: 'Accidente', vehicleOnFire: 'Vehículo ardiendo', brokenDownVehicle: 'Vehículo averiado',
-  objectOnTheRoad: 'Objeto en la calzada', animalsOnTheRoad: 'Animales en la calzada', roadMaintenance: 'Mantenimiento de la vía',
+  objectOnTheRoad: 'Objeto en la calzada', vehicleStuck: 'Vehículo detenido', vehicleObstruction: 'Vehículo en la vía', obstruction: 'Obstáculo', snowfall: 'Nevada', other: 'Otra incidencia', animalsOnTheRoad: 'Animales en la calzada', roadMaintenance: 'Mantenimiento de la vía',
   infrastructureDamageObstruction: 'Daños en la vía', poorEnvironment: 'Mal tiempo', environmentalObstruction: 'Obstáculo natural',
   rockfalls: 'Desprendimientos', landslips: 'Corrimiento de tierras', slipperyRoad: 'Calzada deslizante', mudOnRoad: 'Barro en la calzada',
   overtakingBanned: 'Prohibido adelantar', trafficBeingManuallyDirected: 'Tráfico regulado por agentes', contraflow: 'Contraflujo',
