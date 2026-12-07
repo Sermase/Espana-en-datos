@@ -16,6 +16,7 @@ const SEG = 12
 const modo = location.hash.slice(1)
 const widget = modo === 'widget'
 const area = AREAS.find(a => a.id === modo)?.id ?? null
+if (widget) document.documentElement.classList.add('is-transparente')
 
 type Diapo = { t: Tema; cs: { n: number; f: (v: number) => string; l: string }[] }
 const barajar = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[b[i], b[j]] = [b[j], b[i]] } return b }

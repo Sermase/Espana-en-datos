@@ -68,4 +68,10 @@ button, a { font: inherit; color: inherit; background: none; border: 0; cursor: 
 .is-widget .pa-dibujo .micro { width: min(28vw, 38vh) }
 .is-widget .pa-resto { margin-top: 6px; font-size: 12px } .is-widget .pa-resto b { font-size: 16px }
 .is-widget .pa-abajo { font-size: 10px } .is-widget .pa-puntos { display: none }
+/* widget dentro de otra página (un iframe sobre una foto): sin fondo propio, solo el cristal */
+.is-transparente, .is-transparente body, .is-transparente #root { background: transparent } .is-transparente .pa-fondo { display: none }
+.is-transparente .pa-diapo { background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; padding: 6px 8px }
+.is-transparente .pantalla { --muted: #d6e6ec; text-shadow: 0 1px 3px rgba(0,0,0,.55) }
+.is-transparente .pa-dibujo .micro { filter: drop-shadow(0 1px 3px rgba(0,0,0,.5)) }
+.is-transparente .pa-cifra { text-shadow: 0 2px 10px rgba(0,0,0,.45), 0 0 30px color-mix(in oklab, var(--c) 40%, transparent) }
 @media (prefers-reduced-motion: reduce) { .pa-fondo i, .pa-tiempo { animation: none } .pa-tiempo { display: none } }
