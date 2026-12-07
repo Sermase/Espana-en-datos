@@ -1,0 +1,71 @@
+/* VOICE: un panel de estación, tranquilo y legible desde el sofá. IDEA: cada tema, una diapositiva de cristal con su
+   número enorme y su dibujito vivo. PICTURE: el micrográfico de la portada a tamaño grande con el brillo del tema.
+   COLOUR: casi negro azulado y el color del tema como luz de fondo. TYPE: Oxanium para cifras y reloj, Barlow para texto.
+   LAYOUT: cifra a la izquierda, dibujo a la derecha, reloj arriba; en vertical o widget, todo en columna. */
+@import "tailwindcss";
+:root { --bg: #03090f; --ink: #eaf7fb; --muted: #8fb0bb; color-scheme: dark }
+html, body, #root { height: 100%; margin: 0; overflow: hidden; background: var(--bg); color: var(--ink); font-family: Barlow, system-ui, sans-serif }
+button, a { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-decoration: none }
+.pantalla { position: fixed; inset: 0; display: grid; grid-template-rows: auto 1fr auto; padding: clamp(14px, 3.2vh, 34px) clamp(18px, 4vw, 56px); cursor: none; user-select: none; -webkit-tap-highlight-color: transparent; transition: --c 1s }
+.pantalla:hover { cursor: default }
+.pa-vacia { margin: auto; color: var(--muted) }
+
+/* luz de fondo: dos nubes suaves del color del tema y del área que se mueven despacio */
+.pa-fondo { position: absolute; inset: 0; overflow: hidden; pointer-events: none }
+.pa-fondo i { position: absolute; width: 70vmax; height: 70vmax; border-radius: 50%; filter: blur(90px); opacity: .22; transition: background 1.2s ease }
+.pa-fondo i:first-child { background: var(--c); right: -22vmax; top: -26vmax; animation: nube 38s ease-in-out infinite alternate }
+.pa-fondo i:last-child { background: var(--a); left: -30vmax; bottom: -38vmax; opacity: .12; animation: nube 46s ease-in-out infinite alternate-reverse }
+@keyframes nube { to { transform: translate(-8vmax, 6vmax) scale(1.12) } }
+
+.pa-arriba { position: relative; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px }
+.pa-marca { font: 600 clamp(12px, 1.6vh, 16px) Oxanium, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--muted) }
+.pa-reloj { display: grid; justify-items: end; color: var(--muted); font-size: clamp(13px, 2vh, 20px) }
+.pa-reloj span { display: block } .pa-reloj span::first-letter { text-transform: uppercase }
+.pa-reloj b { font: 600 clamp(34px, 8vh, 84px) / 1 Oxanium, sans-serif; color: var(--ink); letter-spacing: .02em; font-variant-numeric: tabular-nums }
+
+.pa-diapo { position: relative; align-self: center; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: auto auto; gap: 0 4vw; align-items: center;
+  padding: clamp(18px, 4vh, 44px) clamp(18px, 3.4vw, 48px); border-radius: 22px; border: 1px solid color-mix(in oklab, var(--c) 30%, transparent);
+  background: linear-gradient(135deg, rgba(255,255,255,.07), rgba(255,255,255,.015)); backdrop-filter: blur(18px) saturate(1.2); -webkit-backdrop-filter: blur(18px) saturate(1.2);
+  box-shadow: 0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.08) }
+.pa-texto { min-width: 0 }
+.pa-tema { display: flex; align-items: center; gap: 12px; margin: 0; font: 600 clamp(18px, 3.4vh, 32px) Oxanium, sans-serif; letter-spacing: .04em }
+.pa-tema svg { color: var(--c); flex: none }
+.pa-tema em { font: 500 clamp(12px, 1.7vh, 16px) Barlow, sans-serif; font-style: normal; color: var(--muted); padding: 3px 10px; border-radius: 99px; border: 1px solid rgba(255,255,255,.12) }
+.pa-cifra { margin: clamp(6px, 1.5vh, 16px) 0 0; font: 700 clamp(56px, 17vh, 190px) / .95 Oxanium, sans-serif; color: var(--c); letter-spacing: -.01em; font-variant-numeric: tabular-nums; white-space: nowrap; text-shadow: 0 0 40px color-mix(in oklab, var(--c) 45%, transparent) }
+.pa-que { margin: clamp(6px, 1.4vh, 14px) 0 0; font-size: clamp(18px, 3.4vh, 34px); line-height: 1.2; max-width: 22ch; text-wrap: balance }
+.pa-resto { list-style: none; padding: 0; margin: clamp(14px, 3vh, 30px) 0 0; display: flex; flex-wrap: wrap; gap: 10px 32px; color: var(--muted); font-size: clamp(14px, 2.2vh, 22px) }
+.pa-resto li { display: grid } .pa-resto b { font: 600 clamp(20px, 3.8vh, 38px) Oxanium, sans-serif; color: var(--ink) }
+.pa-dibujo { display: grid; place-items: center; min-width: 0 }
+.pa-dibujo .micro { width: min(100%, 46vh); height: auto; aspect-ratio: 96 / 76; filter: drop-shadow(0 0 22px color-mix(in oklab, var(--c) 55%, transparent)) }
+.pa-lema { grid-column: 1 / -1; margin: clamp(14px, 3vh, 28px) 0 0; padding-top: clamp(10px, 2vh, 18px); border-top: 1px solid rgba(255,255,255,.08); color: var(--muted); font-size: clamp(14px, 2.2vh, 20px); max-width: 70ch }
+
+.pa-abajo { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 16px; color: var(--muted); font-size: clamp(12px, 1.8vh, 16px) }
+.pa-puntos { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; max-width: 50% }
+.pa-puntos i { width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,.18) } .pa-puntos i.is-on { background: var(--c); box-shadow: 0 0 8px var(--c) }
+.pa-tiempo { position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: var(--c); opacity: .55; transform-origin: left; animation: tiempo linear forwards }
+@keyframes tiempo { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+
+.pa-mando { position: absolute; left: 50%; bottom: clamp(34px, 7vh, 64px); transform: translateX(-50%) translateY(10px); display: flex; gap: 6px; padding: 6px; border-radius: 14px;
+  background: rgba(5,15,22,.75); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.1); opacity: 0; pointer-events: none; transition: opacity .3s, transform .3s }
+.pa-mando.is-on { opacity: 1; pointer-events: auto; transform: translateX(-50%) }
+.pa-mando button, .pa-mando a { min-width: 48px; min-height: 48px; display: grid; place-items: center; border-radius: 10px; padding: 0 12px; font-weight: 600 }
+.pa-mando button:hover, .pa-mando a:hover, .pa-mando :focus-visible { background: rgba(255,255,255,.08); outline: none }
+
+/* vertical o pantalla estrecha: en columna */
+@media (max-aspect-ratio: 1/1) {
+  .pa-diapo { grid-template-columns: 1fr; gap: 2vh 0 }
+  .pa-dibujo { order: -1; justify-items: start; margin-bottom: 1vh } .pa-dibujo .micro { width: auto; height: min(14vh, 140px) }
+  .pa-cifra { font-size: clamp(48px, 10vh, 150px); white-space: normal }
+  .pa-lema { display: none } .pa-tema em { display: none }
+  .pa-arriba { align-items: center } .pa-reloj b { font-size: clamp(30px, 6vh, 84px) }
+}
+/* widget: compacto, sin reloj ni lema, la cifra manda */
+.is-widget { padding: 10px 12px; grid-template-rows: 1fr auto }
+.is-widget .pa-diapo { padding: 12px 14px; border-radius: 14px; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px }
+.is-widget .pa-cifra { font-size: clamp(30px, 22vh, 96px) }
+.is-widget .pa-que { font-size: clamp(13px, 7vh, 22px) }
+.is-widget .pa-tema { font-size: clamp(13px, 6vh, 20px) } .is-widget .pa-tema em { display: none }
+.is-widget .pa-dibujo .micro { width: min(28vw, 38vh) }
+.is-widget .pa-resto { margin-top: 6px; font-size: 12px } .is-widget .pa-resto b { font-size: 16px }
+.is-widget .pa-abajo { font-size: 10px } .is-widget .pa-puntos { display: none }
+@media (prefers-reduced-motion: reduce) { .pa-fondo i, .pa-tiempo { animation: none } .pa-tiempo { display: none } }

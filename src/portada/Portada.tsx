@@ -15,7 +15,7 @@ const reserva = (resumen.agua.a / resumen.agua.c) * 100
 
 
 /** Los datos clave de cada tema, para verlos de un vistazo sin entrar. Salen de src/resumen.json, que escriben los robots. */
-function cifras(id: string): { n: number; f: (v: number) => string; l: string }[] {
+export function cifras(id: string): { n: number; f: (v: number) => string; l: string }[] {
   const r = R[id] as Record<string, unknown> | undefined
   if (!r) return []
   const par = (k: string) => (r[k] as [string, number] | undefined)?.[1] ?? 0
@@ -65,14 +65,14 @@ function cifras(id: string): { n: number; f: (v: number) => string; l: string }[
     default: return []
   }
 }
-const FUENTE: Record<string, string> = { visor: 'Renfe, DGT y adsb.lol, cada 10 min', pesca: 'Eurostat, cada semana', presupuestos: 'Hacienda (CONPREL), cada semana', contratos: 'Plataforma de Contratación, cada día', carreteras: 'Eurostat y DGT, cada semana', trenes: 'Renfe y Eurostat, cada día', deporte: 'Wikipedia, Wikidata y Eurostat, cada semana', montana: 'Wikidata, Open-Meteo y NOAA, cada día', aeropuertos: 'Eurostat y AENA, cada semana', agricultura: 'Eurostat, cada semana', clima: 'NOAA y AEMET, cada semana', sociedad: 'Eurostat, cada semana', derechos: 'Eurostat, cada semana', educacion: 'Eurostat, cada semana', digital: 'Eurostat, cada semana', ciencia: 'Eurostat, cada semana', naturaleza: 'Wikipedia y Eurostat, cada semana', cultura: 'Wikidata y Eurostat, cada semana', empresas: 'INE y Eurostat, cada día', elecciones: 'Interior, vía Wikipedia, cada día', migraciones: 'Eurostat e INE, cada semana', historia: 'Wikidata, cada semana', hoy: 'IGN, AEMET, BOE, Red Eléctrica y BCE, cada dos horas', sanidad: 'INE y Eurostat, cada semana', turismo: 'INE y Eurostat, cada semana', igualdad: 'INE y Eurostat, cada semana', coches: 'DGT, cada mes', hogares: 'INE y Eurostat, cada semana', aire: 'Agencia Europea, cada dos horas', seguridad: 'Ministerio del Interior, cada trimestre', impuestos: 'Agencia Tributaria, cada semana', cuentas: 'Eurostat, cada semana', subvenciones: 'BDNS, cada día', vivienda: 'INE, cada semana', agua: `Datos del ${fecha}`, poblacion: 'Padrón del INE', economia: 'Eurostat, cada día', energia: 'En directo, Red Eléctrica', comercio: 'Eurostat, cada semana', gasolineras: 'Datos de hoy' }
+export const FUENTE: Record<string, string> = { visor: 'Renfe, DGT y adsb.lol, cada 10 min', pesca: 'Eurostat, cada semana', presupuestos: 'Hacienda (CONPREL), cada semana', contratos: 'Plataforma de Contratación, cada día', carreteras: 'Eurostat y DGT, cada semana', trenes: 'Renfe y Eurostat, cada día', deporte: 'Wikipedia, Wikidata y Eurostat, cada semana', montana: 'Wikidata, Open-Meteo y NOAA, cada día', aeropuertos: 'Eurostat y AENA, cada semana', agricultura: 'Eurostat, cada semana', clima: 'NOAA y AEMET, cada semana', sociedad: 'Eurostat, cada semana', derechos: 'Eurostat, cada semana', educacion: 'Eurostat, cada semana', digital: 'Eurostat, cada semana', ciencia: 'Eurostat, cada semana', naturaleza: 'Wikipedia y Eurostat, cada semana', cultura: 'Wikidata y Eurostat, cada semana', empresas: 'INE y Eurostat, cada día', elecciones: 'Interior, vía Wikipedia, cada día', migraciones: 'Eurostat e INE, cada semana', historia: 'Wikidata, cada semana', hoy: 'IGN, AEMET, BOE, Red Eléctrica y BCE, cada dos horas', sanidad: 'INE y Eurostat, cada semana', turismo: 'INE y Eurostat, cada semana', igualdad: 'INE y Eurostat, cada semana', coches: 'DGT, cada mes', hogares: 'INE y Eurostat, cada semana', aire: 'Agencia Europea, cada dos horas', seguridad: 'Ministerio del Interior, cada trimestre', impuestos: 'Agencia Tributaria, cada semana', cuentas: 'Eurostat, cada semana', subvenciones: 'BDNS, cada día', vivienda: 'INE, cada semana', agua: `Datos del ${fecha}`, poblacion: 'Padrón del INE', economia: 'Eurostat, cada día', energia: 'En directo, Red Eléctrica', comercio: 'Eurostat, cada semana', gasolineras: 'Datos de hoy' }
 
 
 
 const R = resumen as unknown as Record<string, Record<string, unknown>>
 const es = (v: number, d = 1) => v.toLocaleString('es-ES', { maximumFractionDigits: d, minimumFractionDigits: d })
 
-const ICONO: Record<string, LucideIcon> = {
+export const ICONO: Record<string, LucideIcon> = {
   poblacion: Users, sociedad: Building2, seguridad: ShieldCheck, igualdad: Scale, sanidad: HeartPulse, educacion: GraduationCap,
   economia: TrendingUp, vivienda: House, comercio: Ship, hogares: ShoppingBasket, turismo: Luggage, empresas: Factory, migraciones: Plane, derechos: HandHeart, ciencia: FlaskConical, digital: Cpu,
   cuentas: Landmark, impuestos: Receipt, presupuestos: PiggyBank, subvenciones: HandCoins, contratos: ScrollText,
@@ -86,13 +86,13 @@ const MARCA = '#3fe6ff'
 
 
 /** Lo de hoy (terremotos, avisos, temperatura): el robot lo rehace cada dos horas y no se guarda en el repositorio, así que se pide al abrir. */
-type Vivo = { actualizado: string; items: { n: string; v: string; cambio?: number }[]; num?: { sismos24h?: number; magMax24h?: number | null; naranja?: number; anom?: number | null } }
+export type Vivo = { actualizado: string; items: { n: string; v: string; cambio?: number }[]; num?: { sismos24h?: number; magMax24h?: number | null; naranja?: number; anom?: number | null } }
 function useHoy() {
   const [v, setV] = useState<Vivo | null>(null)
   useEffect(() => { fetch('./hoy/data/cinta.json').then(r => r.ok ? r.json() : null).then(setV, () => {}) }, [])
   return v
 }
-function cifrasHoy(v: Vivo | null): { n: number; f: (x: number) => string; l: string }[] {
+export function cifrasHoy(v: Vivo | null): { n: number; f: (x: number) => string; l: string }[] {
   const x = v?.num; if (!x) return []
   const out: { n: number; f: (x: number) => string; l: string }[] = []
   if (x.sismos24h != null) out.push({ n: x.sismos24h, f: v => es(v, 0), l: 'terremotos en las últimas 24 h' })

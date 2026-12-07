@@ -55,6 +55,11 @@ export default function App() {
       </section>
 
       <section className="ac-bloque">
+        <h2>Para una pantalla o un marco de fotos</h2>
+        <p>La <a href="../pantalla/index.html">pantalla de datos</a> va pasando la cifra principal de cada tema a pantalla completa, con la hora, y se renueva sola. Toca para pasar a la siguiente. Con <code>#widget</code> al final de la dirección sale compacta, sin reloj; con el nombre de un área (<code>#gente</code>, <code>#economia</code>…), solo esa área.</p>
+      </section>
+
+      <section className="ac-bloque">
         <h2>Cómo leerlos</h2>
         <ul className="ac-lista">
           <li>Cada cifra lleva su fecha. Algunas estadísticas salen con meses o años de retraso: se enseña siempre la más reciente.</li>
