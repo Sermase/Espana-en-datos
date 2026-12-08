@@ -882,27 +882,27 @@
   ]
  },
  "contratos": {
-  "n": 8029,
-  "eur": 8311137668,
-  "desde": "2026-11-25",
+  "n": 12915,
+  "eur": 11658416820,
+  "desde": "2026-11-20",
   "hasta": "2026-12-07",
   "unaOferta": 43,
   "tipos": [
    [
     "Servicios",
-    4506104238
+    6106065081
    ],
    [
     "Obras",
-    1943547464
+    2936628922
    ],
    [
     "Suministros",
-    1430534132
+    2144478903
    ],
    [
     "Concesión de servicios",
-    245179318
+    248057079
    ]
   ]
  },
@@ -970,11 +970,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-08T06:12:02.773Z",
-  "trenes": 54,
-  "cercanias": 284,
-  "incidencias": 541,
+  "fecha": "2026-12-08T14:09:21.962Z",
+  "trenes": 110,
+  "cercanias": 345,
+  "incidencias": 757,
   "cortes": 26,
-  "aviones": 200
+  "aviones": 438
  }
 }
