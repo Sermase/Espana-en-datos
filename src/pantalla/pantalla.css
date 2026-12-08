@@ -74,4 +74,23 @@ button, a { font: inherit; color: inherit; background: none; border: 0; cursor: 
 .is-transparente .pantalla { --muted: #d6e6ec; text-shadow: 0 1px 3px rgba(0,0,0,.55) }
 .is-transparente .pa-dibujo .micro { filter: drop-shadow(0 1px 3px rgba(0,0,0,.5)) }
 .is-transparente .pa-cifra { text-shadow: 0 2px 10px rgba(0,0,0,.45), 0 0 30px color-mix(in oklab, var(--c) 40%, transparent) }
+/* incrustada en una caja que no es la pantalla entera (el modo espera del marco): todo se mide con el ancho y el alto
+   de la caja, para que llene una caja ancha y baja igual que una pantalla */
+.is-incrustado:not(.is-widget) { padding: 4vh 4vw 2.5vh; grid-template-rows: 1fr auto }
+.is-incrustado:not(.is-widget) .pa-diapo { padding: 0; gap: 0 3vw; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) }
+.is-incrustado:not(.is-widget) .pa-tema { font-size: min(6.5vh, 2.6vw); gap: 1.2vw } .is-incrustado:not(.is-widget) .pa-tema svg { width: 1.1em; height: 1.1em }
+.is-incrustado:not(.is-widget) .pa-tema em { font-size: .6em }
+.is-incrustado:not(.is-widget) .pa-cifra { font-size: min(30vh, 12.5vw); margin-top: 1.5vh }
+.is-incrustado:not(.is-widget) .pa-que { font-size: min(7vh, 2.8vw); max-width: 26ch; margin-top: 1.5vh }
+.is-incrustado:not(.is-widget) .pa-resto { font-size: min(4.2vh, 1.7vw); margin-top: 3vh; gap: 1vh 3vw } .is-incrustado:not(.is-widget) .pa-resto b { font-size: min(7vh, 2.8vw) }
+.is-incrustado:not(.is-widget) .pa-dibujo .micro { width: min(100%, 80vh) }
+.is-incrustado:not(.is-widget) .pa-lema { font-size: min(3.8vh, 1.5vw); margin-top: 3vh; padding-top: 2vh }
+.is-incrustado:not(.is-widget) .pa-abajo { font-size: min(3.2vh, 1.3vw) }
+@media (max-height: 430px) { .is-incrustado:not(.is-widget) .pa-lema { display: none } }
+@media (max-aspect-ratio: 1/1) {
+  .is-incrustado:not(.is-widget) .pa-diapo { grid-template-columns: 1fr }
+  .is-incrustado:not(.is-widget) .pa-dibujo .micro { width: auto; height: 16vh }
+  .is-incrustado:not(.is-widget) .pa-tema { font-size: min(4.5vh, 6vw) } .is-incrustado:not(.is-widget) .pa-cifra { font-size: min(14vh, 20vw) }
+  .is-incrustado:not(.is-widget) .pa-que { font-size: min(4.5vh, 6vw) } .is-incrustado:not(.is-widget) .pa-resto, .is-incrustado:not(.is-widget) .pa-abajo { font-size: min(3vh, 4vw) }
+}
 @media (prefers-reduced-motion: reduce) { .pa-fondo i, .pa-tiempo { animation: none } .pa-tiempo { display: none } }

@@ -16,7 +16,10 @@ const SEG = 12
 const modo = location.hash.slice(1)
 const widget = modo === 'widget'
 const area = AREAS.find(a => a.id === modo)?.id ?? null
-if (widget) document.documentElement.classList.add('is-transparente')
+// dentro de otra página (un iframe: el panel del marco): sin reloj propio (ya lo pone la página de fuera), sin fondo y llenando la caja
+const enMarco = (() => { try { return window.self !== window.top } catch { return true } })()
+const incrustado = widget || enMarco
+if (incrustado) document.documentElement.classList.add('is-transparente')
 
 type Diapo = { t: Tema; cs: { n: number; f: (v: number) => string; l: string }[] }
 const barajar = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[b[i], b[j]] = [b[j], b[i]] } return b }
@@ -69,10 +72,10 @@ export default function App() {
   const estilo = { '--c': d.t.color, '--a': a.color } as CSSProperties
 
   return (
-    <main className={`pantalla ${widget ? 'is-widget' : ''}`} style={estilo} onPointerMove={muestra}
+    <main className={`pantalla ${widget ? 'is-widget' : ''} ${incrustado ? 'is-incrustado' : ''}`} style={estilo} onPointerMove={muestra}
       onClick={() => { despierta(); muestra(); ir(1) }} aria-live="polite">
       <div className="pa-fondo" aria-hidden><i /><i /></div>
-      {!widget && <header className="pa-arriba">
+      {!incrustado && <header className="pa-arriba">
         <span className="pa-marca">España en datos</span>
         <span className="pa-reloj"><b>{reloj.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })}</b><span>{reloj.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' })}</span></span>
       </header>}
