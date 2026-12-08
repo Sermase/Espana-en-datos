@@ -131,7 +131,7 @@
 "                        Mean and median income by group of country of birth (population aged 18 and over)"	"ilc_di16"	"dataset"	"26.10.2026"	"21.05.2026"	"2003"	"2025"	752692
 "                        Mean and median income by degree of urbanisation"	"ilc_di17"	"dataset"	"26.10.2026"	"21.05.2026"	"2003"	"2025"	278604
 "                        Income in real terms (2010 SILC=100)"	"ilc_di18"	"dataset"	"05.10.2026"	"30.04.2026"	"2011"	"2025"	498
-"                        Labour transitions from temporary to permanent contracts by sex -3-year average"	"ilc_lvhl36"	"dataset"	"20.10.2026"	"30.04.2026"	"2008"	"2025"	1800
+"                        Labour transitions from temporary to permanent contracts by sex -3-year average"	"ilc_lvhl36"	"dataset"	"07.12.2026"	"30.04.2026"	"2008"	"2025"	1833
 "                            Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"20.10.2026"	"11.06.2026"	"2003"	"2025"	120759
 "                            Overcrowding rate by household type - total population"	"ilc_lvho05b"	"dataset"	"20.10.2026"	"18.05.2026"	"2003"	"2025"	14940
 "                            Overcrowding rate by tenure status - total population"	"ilc_lvho05c"	"dataset"	"20.10.2026"	"30.04.2026"	"2003"	"2025"	3164
@@ -170,7 +170,7 @@
 "                            Housing cost overburden rate by age, sex and poverty status"	"ilc_lvho07a"	"dataset"	"29.10.2026"	"21.05.2026"	"2003"	"2025"	126859
 "                            Housing cost overburden rate by income quintile"	"ilc_lvho07b"	"dataset"	"29.10.2026"	"27.07.2026"	"2003"	"2025"	4966
 "                            Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"20.10.2026"	"11.06.2026"	"2003"	"2025"	120759
-"                    Labour transitions from temporary to permanent contracts by sex -3-year average"	"tepsr_wc230"	"table"	"20.10.2026"	"30.04.2026"	"2008"	"2025"	1620
+"                    Labour transitions from temporary to permanent contracts by sex -3-year average"	"tepsr_wc230"	"table"	"07.12.2026"	"30.04.2026"	"2008"	"2025"	1653
 "                    Mean and median income by age and sex"	"ilc_di03"	"dataset"	"20.10.2026"	"22.05.2026"	"1995"	"2025"	331404
 "                    Income quintile share ratio S80/S20 for disposable income by sex and age group"	"ilc_di11"	"dataset"	"20.10.2026"	"30.04.2026"	"2003"	"2025"	7524
 "                        Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"20.10.2026"	"11.06.2026"	"2003"	"2025"	120759
@@ -208,7 +208,7 @@
 "                    Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	712992
 "                    Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	102471
 "                    Temporary employees by country of birth - % of total employees"	"lfsa_etpgacob"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	109687
-"                    Labour transitions from temporary to permanent contracts by sex -3-year average"	"tepsr_wc230"	"table"	"20.10.2026"	"30.04.2026"	"2008"	"2025"	1620
+"                    Labour transitions from temporary to permanent contracts by sex -3-year average"	"tepsr_wc230"	"table"	"07.12.2026"	"30.04.2026"	"2008"	"2025"	1653
 "                Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	712992
 "                Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	102471
 "                Temporary employment agency workers by NACE Rev. 2 activity (2008-2026)"	"lfsa_qoe_4a6r2"	"dataset"	"30.10.2026"	"17.04.2026"	"2008"	"2025"	20975

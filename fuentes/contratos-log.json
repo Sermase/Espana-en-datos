@@ -1,67 +1,65 @@
 {
- "fecha": "2026-12-07T12:42:42.815Z",
+ "fecha": "2026-12-08T06:12:13.807Z",
  "avisos": [],
  "paginas": {
-  "plataforma": 35,
-  "agregadas": 33
+  "plataforma": 25,
+  "agregadas": 32
  },
  "codigos": {
   "estado": {
-   "RES": 8884,
-   "EV": 6568,
-   "ADJ": 4994,
-   "PUB": 5516,
-   "PRE": 85,
-   "ANUL": 40
+   "RES": 7159,
+   "EV": 5615,
+   "ADJ": 4302,
+   "PUB": 4658,
+   "PRE": 70,
+   "ANUL": 37
   },
   "tipo": {
-   "1": 8470,
-   "2": 12015,
-   "3": 4490,
-   "7": 103,
-   "8": 355,
+   "1": 7052,
+   "2": 10225,
+   "3": 3636,
+   "7": 96,
+   "8": 272,
    "21": 8,
-   "22": 256,
-   "32": 14,
-   "40": 1,
-   "50": 253,
-   "999": 122
+   "22": 217,
+   "32": 11,
+   "50": 204,
+   "999": 120
   },
   "proc": {
-   "1": 13373,
-   "2": 874,
-   "3": 1466,
-   "4": 53,
-   "5": 1,
-   "7": 146,
-   "8": 33,
-   "9": 8036,
-   "13": 73,
-   "14": 185,
-   "100": 386,
-   "999": 1459,
-   "?": 2
+   "1": 11396,
+   "2": 698,
+   "3": 1228,
+   "4": 39,
+   "7": 92,
+   "8": 28,
+   "9": 6430,
+   "13": 66,
+   "14": 164,
+   "100": 280,
+   "999": 1417,
+   "?": 3
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 11783,
-   "Otros": 1872,
-   "Empresas y entes públicos": 2704,
-   "Estado": 1787,
-   "Universidades": 1800,
-   "Comunidades autónomas": 6141
+   "Ayuntamientos y entes locales": 9592,
+   "Otros": 1753,
+   "Empresas y entes públicos": 2009,
+   "Estado": 1332,
+   "Universidades": 1587,
+   "Comunidades autónomas": 5568
   },
   "sistema": {
-   "0": 22592,
-   "1": 599,
-   "2": 108,
-   "3": 2244,
-   "4": 531,
-   "?": 13
+   "0": 18986,
+   "1": 544,
+   "2": 75,
+   "3": 1811,
+   "4": 413,
+   "?": 12
   },
   "sistemaAM": {
-   "0": 50,
-   "1": 366,
-   "3": 656
+   "0": 45,
+   "1": 330,
+   "3": 549
   }
  },
  "cadenas": {
@@ -126,11 +124,11 @@
   "Comunidades autónomas · Comunidad Valenciana / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Conselleria de Industria, Turismo, Innovación y Comercio de la Generalitat Valenciana",
   "Ayuntamientos y entes locales · SOCIEDADES, FUNDACIONES Y CONSORCIOS COMUNIDADES AUTÓNOMAS / OTRAS ENTIDADES DEL SECTOR PÚBLICO / Sector Público": "Vicepresidente de la Comunitat Valenciana Auditorio de la Diputación de Alicante ADDA"
  },
- "segundos": 1038,
- "expedientes": 26087,
+ "segundos": 1039,
+ "expedientes": 21841,
  "desdeFeed": {
-  "plataforma": "2026-11-22T12:56:51.651Z",
-  "agregadas": "2026-11-17T08:11:10.839Z"
+  "plataforma": "2026-11-24T12:38:30.326Z",
+  "agregadas": "2026-11-17T11:41:44.364Z"
  },
- "corte": "2026-11-23"
+ "corte": "2026-11-25"
 }
