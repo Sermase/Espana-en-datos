@@ -9,7 +9,12 @@ import { fileURLToPath } from 'node:url'
 
 const here = (p) => fileURLToPath(new URL(p, import.meta.url))
 const DIR = here('../public/gasolineras/data/')
-const URL_ = 'https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/'
+// En 2026 el Ministerio cambió de dirección: la antigua (sedeaplicaciones.minetur.gob.es) da 503 desde el 2 de diciembre.
+// Misma API y mismo JSON; se prueba la nueva y, si falla, la antigua por si vuelve.
+const URLS = [
+  'https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/',
+  'https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/',
+]
 
 // Combustibles que se publican: clave corta → campo del ministerio
 const FUELS = {
@@ -21,7 +26,8 @@ const FUELS = {
 }
 
 async function get() {
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < 6; i++) {
+    const URL_ = URLS[i % URLS.length]
     try {
       const r = await fetch(URL_, { headers: { Accept: 'application/json', 'User-Agent': 'espana-en-datos (GitHub Actions)' } })
       if (!r.ok) throw new Error('HTTP ' + r.status)
@@ -29,8 +35,8 @@ async function get() {
       if (!j.ListaEESSPrecio?.length) throw new Error('lista vacía')
       return j
     } catch (e) {
-      console.warn('Intento', i + 1, 'fallido:', e.message)
-      await new Promise(s => setTimeout(s, 5000 * (i + 1)))
+      console.warn('Intento', i + 1, 'fallido:', new URL(URL_).host, e.message)
+      await new Promise(s => setTimeout(s, 4000 * (i + 1)))
     }
   }
   throw new Error('El servicio de carburantes no responde')

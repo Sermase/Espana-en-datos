@@ -103,19 +103,20 @@ a { color: inherit }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important } }
 
-.resaltar { position: absolute; z-index: 500; left: 20px; bottom: 70px; width: 300px; background: rgba(7, 20, 29, .92); border: 1px solid var(--line); border-radius: 4px; padding: 10px 12px; display: grid; gap: 8px }
-.resaltar p { margin: 0; font: 600 12px Oxanium, sans-serif; letter-spacing: .04em; color: var(--muted) }
-.seg { display: flex; gap: 4px; flex-wrap: wrap }
-.seg button { padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; font-size: 13px; font-weight: 600 }
-.seg button.is-on { border-color: var(--cheap); background: color-mix(in oklab, var(--cheap) 15%, #07141d) }
-.ctl { display: grid; gap: 4px; font-size: 13px; color: #c7dde4 }
-.ctl b { color: var(--cheap) }
-.ctl input { accent-color: var(--cheap) }
-.resaltar small { font-size: 12px; color: var(--muted) }
+/* barra de precios abajo: de la más barata a la más cara; lo que queda a la izquierda del tirador se resalta */
+.precios { position: absolute; z-index: 500; left: 20px; right: 190px; bottom: 16px; max-width: 760px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 2px 14px;
+  padding: 8px 14px 10px; background: rgba(7, 20, 29, .9); border: 1px solid var(--line); border-radius: 4px }
+.precios-v { grid-column: 1 / -1; margin: 0; font-size: 13px; color: var(--muted); text-align: center }
+.precios-v b { color: var(--cheap) }
+.precios-x { display: grid; font-size: 11px; color: var(--muted); line-height: 1.15 } .precios-x.is-der { text-align: right }
+.precios-x b { font: 600 15px Oxanium, sans-serif; color: var(--ink, #eaf7fb) }
+.precios input { width: 100%; height: 30px; margin: 0; accent-color: var(--cheap); cursor: pointer }
+.legend { bottom: 100px }
+.mapa-hint { bottom: 96px }
 @media (max-width: 900px) {
-  .resaltar { left: 8px; right: 8px; width: auto; bottom: auto; top: 58px; padding: 8px 10px; gap: 6px }
-  .resaltar p { display: none }
-  .seg button { font-size: 12px; padding: 5px 8px }
+  .precios { left: 8px; right: 8px; bottom: 62px; padding: 6px 10px 8px; gap: 0 10px }
+  .precios-v { font-size: 12px }
+  .mapa-hint { bottom: 140px }
   .legend { display: none }
 }
 .src a, .pie a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--acc, #3fe6ff) 60%, transparent); text-underline-offset: 2px }

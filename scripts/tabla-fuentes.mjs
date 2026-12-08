@@ -15,7 +15,7 @@ const ORG = [
   [/(^|\.)ine\.es$/, 'INE', 'Instituto Nacional de Estadística', 'Reutilización libre citando al INE (aviso legal del INE)'],
   [/^ec\.europa\.eu$/, 'Eurostat', 'Eurostat (Comisión Europea)', 'CC BY 4.0'],
   [/(^|\.)ree\.es$/, 'REE', 'Red Eléctrica', 'Uso libre citando a Red Eléctrica (condiciones de REData)'],
-  [/(^|\.)miteco\.gob\.es$|^sedeaplicaciones\.minetur\.gob\.es$/, 'MITECO', 'Ministerio para la Transición Ecológica', AGE],
+  [/(^|\.)miteco\.gob\.es$|^sedeaplicaciones\.minetur\.gob\.es$|^energia\.serviciosmin\.gob\.es$/, 'MITECO', 'Ministerio para la Transición Ecológica', AGE],
   [/arcgis\.com$/, 'MITECO', 'Ministerio para la Transición Ecológica (boletín hidrológico, servicio ArcGIS)', AGE],
   [/(^|\.)eea\.europa\.eu$|eeadmz1-downloads/, 'AEMA', 'Agencia Europea de Medio Ambiente', 'CC BY 4.0'],
   [/(^|\.)cores\.es$/, 'CORES', 'Corporación de Reservas Estratégicas de Productos Petrolíferos', 'Reutilización citando a CORES'],

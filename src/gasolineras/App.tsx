@@ -154,10 +154,9 @@ export default function App() {
   const [near, setNear] = useState<{ lat: number; lon: number } | null>(null)
   const [geoMsg, setGeoMsg] = useState<string | null>(null)
   const api = useRef<MapaApi>(null)
-  // Resaltar: las N más baratas de cada provincia, o las que no pasen de un precio
-  const [modo, setModo] = useState<'todas' | 'top' | 'precio'>('todas')
-  const [topN, setTopN] = useState(5)
-  const [tope, setTope] = useState<number | null>(null)
+  // Barra de precios: de la más barata a la más cara; las que no pasan del precio elegido se resaltan.
+  // La barra avanza por gasolineras (cuantiles), no por céntimos, para que unas pocas carísimas no la estropeen.
+  const [pos, setPos] = useState(1000)
 
   const pick = useCallback((s: Sel) => {
     setSel(s)
@@ -191,22 +190,13 @@ export default function App() {
   }
   const nearList = useMemo(() => !d || !near ? [] : priced(d, fuel).map(s => ({ s, dk: km(near, s) })).filter(x => x.dk < 10).sort((a, b) => a.s.p[fuel]! - b.s.p[fuel]!).slice(0, 8), [d, near, fuel])
 
-  const rango = useMemo(() => {
-    if (!d) return null
-    const v = priced(d, fuel).map(s => s.p[fuel]!).sort((a, b) => a - b)
-    return v.length ? { lo: v[Math.floor(v.length * 0.005)], hi: v[Math.floor(v.length * 0.6)], mid: v[Math.floor(v.length * 0.1)] } : null
-  }, [d, fuel])
-  const limite = tope ?? rango?.mid ?? 0
+  const orden = useMemo(() => !d ? [] : priced(d, fuel).map(s => s.p[fuel]!).sort((a, b) => a - b), [d, fuel])
+  useEffect(() => setPos(1000), [fuel])
+  const limite = orden.length ? orden[Math.round((pos / 1000) * (orden.length - 1))] : 0
   const destacadas = useMemo(() => {
-    if (!d || modo === 'todas') return null
-    const list = priced(d, fuel)
-    if (modo === 'precio') return new Set(list.filter(s => s.p[fuel]! <= limite + 1e-9).map(s => s.id))
-    const by = new Map<string, Station[]>()
-    for (const s of list) { const a = by.get(s.prov) ?? []; a.push(s); by.set(s.prov, a) }
-    const out = new Set<number>()
-    for (const a of by.values()) a.sort((x, y) => x.p[fuel]! - y.p[fuel]!).slice(0, topN).forEach(s => out.add(s.id))
-    return out
-  }, [d, fuel, modo, topN, limite])
+    if (!d || pos >= 1000) return null
+    return new Set(priced(d, fuel).filter(s => s.p[fuel]! <= limite + 1e-9).map(s => s.id))
+  }, [d, fuel, pos, limite])
 
   if (err) return <main className="gas boot"><p>No se han podido cargar los precios. Vuelve a intentarlo en un rato.</p></main>
   if (!d) return <main className="gas boot"><FuelIcon size={28} /><p>Cargando los precios de hoy…</p></main>
@@ -221,7 +211,7 @@ export default function App() {
         <div className="brand">
           <a className="home-link" href="../index.html">España en datos</a>
           <h1>Gasolineras</h1>
-          <p>Precios de hoy · {fechaLarga(d.hoy.fecha)}</p>
+          <p>{Date.now() - Date.parse(d.hoy.fecha) > 30 * 3600e3 ? 'Últimos precios recibidos' : 'Precios de hoy'} · {fechaLarga(d.hoy.fecha)}</p>
         </div>
         <div className="fuels" role="radiogroup" aria-label="Combustible">
           {d.hoy.fuels.map(f => <button key={f} role="radio" aria-checked={fuel === f} className={fuel === f ? 'is-on' : ''} onClick={() => setFuel(f)}>{FUEL_SHORT[f]}<small>{eur(d.hoy.espana[f])}</small></button>)}
@@ -229,19 +219,12 @@ export default function App() {
       </header>
       <section className="stage">
         <Mapa datos={d} fuel={fuel} destacadas={destacadas} selId={st?.id ?? null} selProv={sel?.k === 'prov' ? sel.id : st?.prov ?? null} near={near} onStation={onSt} onProv={onProv} onEmpty={() => pick(null)} api={api} />
-        <div className="resaltar" role="group" aria-label="Resaltar gasolineras">
-          <p>Resaltar</p>
-          <div className="seg">
-            <button className={modo === 'todas' ? 'is-on' : ''} onClick={() => setModo('todas')}>Todas</button>
-            <button className={modo === 'top' ? 'is-on' : ''} onClick={() => setModo('top')}>Más baratas por provincia</button>
-            <button className={modo === 'precio' ? 'is-on' : ''} onClick={() => setModo('precio')}>Hasta un precio</button>
-          </div>
-          {modo === 'top' && <label className="ctl"><span>Las <b>{topN}</b> más baratas de cada provincia</span>
-            <input type="range" min={1} max={20} value={topN} onChange={e => setTopN(Number(e.target.value))} /></label>}
-          {modo === 'precio' && rango && <label className="ctl"><span>Hasta <b>{eur(limite)} €/l</b></span>
-            <input type="range" min={rango.lo} max={rango.hi} step={0.001} value={limite} onChange={e => setTope(Number(e.target.value))} /></label>}
-          {destacadas && <small>{int(destacadas.size)} gasolineras resaltadas en verde</small>}
-        </div>
+        {orden.length > 1 && <div className="precios" role="group" aria-label="Resaltar por precio">
+          <p className="precios-v" aria-live="polite">{destacadas ? <>Hasta <b>{eur(limite)} €/l</b> · {int(destacadas.size)} gasolineras</> : 'Mueve la barra para ver las que no pasan de un precio'}</p>
+          <span className="precios-x"><b>{eur(orden[0])}</b>más bajo</span>
+          <input type="range" min={0} max={1000} value={pos} onChange={e => setPos(Number(e.target.value))} aria-label="Precio máximo" aria-valuetext={`${eur(limite)} euros por litro`} />
+          <span className="precios-x is-der"><b>{eur(orden[orden.length - 1])}</b>más alto</span>
+        </div>}
         <div className="legend" aria-label="Leyenda">
           <span>Más barata</span><i /><span>Más cara</span>
           <small>que la mediana de su provincia</small>
