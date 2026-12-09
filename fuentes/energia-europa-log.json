@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05T07:11:14.957Z",
+ "fecha": "2026-12-09T02:09:18.540Z",
  "avisos": [],
  "dependencia": {
   "filas": 1332,
@@ -37,7 +37,7 @@
   }
  },
  "primaria": {
-  "filas": 245,
+  "filas": 252,
   "fijo": {},
   "dims": {
    "freq": [

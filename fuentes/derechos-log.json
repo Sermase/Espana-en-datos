@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05T05:26:25.083Z",
+ "fecha": "2026-12-09T02:06:55.705Z",
  "avisos": [],
  "gasto_spr_exp_func": {
   "filas": 12944,
@@ -32,7 +32,7 @@
  },
  "gastoTabla": "spr_exp_func",
  "sinNada": {
-  "filas": 886,
+  "filas": 897,
   "fijo": {},
   "dims": {
    "freq": [
@@ -56,7 +56,7 @@
   }
  },
  "conPensiones": {
-  "filas": 892,
+  "filas": 903,
   "fijo": {},
   "dims": {
    "freq": [
@@ -122,7 +122,7 @@
  },
  "conTodoUmbral": "B_60",
  "sustitucion": {
-  "filas": 579,
+  "filas": 590,
   "fijo": {},
   "dims": {
    "freq": [

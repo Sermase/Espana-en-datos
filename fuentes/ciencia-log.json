@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-05T05:11:14.027Z",
+ "fecha": "2026-12-09T02:06:16.210Z",
  "avisos": [],
  "pib": {
-  "filas": 1299,
+  "filas": 1302,
   "dims": {
    "freq": [
     "A"
@@ -16,7 +16,7 @@
   }
  },
  "sectores": {
-  "filas": 215,
+  "filas": 220,
   "dims": {
    "freq": [
     "A"
@@ -34,7 +34,7 @@
   }
  },
  "fondos": {
-  "filas": 3771,
+  "filas": 3783,
   "dims": {
    "freq": [
     "A"
@@ -71,7 +71,7 @@
  },
  "fondosUnidad": "MIO_EUR",
  "regiones_PC_GDP": {
-  "filas": 8248,
+  "filas": 8294,
   "dims": {
    "freq": [
     "A"
@@ -85,7 +85,7 @@
   }
  },
  "regiones_EUR_HAB": {
-  "filas": 9696,
+  "filas": 9742,
   "dims": {
    "freq": [
     "A"
@@ -99,7 +99,7 @@
   }
  },
  "investigadores": {
-  "filas": 3624,
+  "filas": 3640,
   "dims": {
    "freq": [
     "A"
@@ -253,7 +253,7 @@
   ]
  ],
  "industrias": {
-  "filas": 1490,
+  "filas": 1491,
   "dims": {
    "freq": [
     "A"

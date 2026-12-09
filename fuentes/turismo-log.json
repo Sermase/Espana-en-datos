@@ -1,16 +1,276 @@
 {
- "avisos": [
-  "tabla 10822: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/10822?nult=160: fetch failed",
-  "tabla 23984: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/23984?nult=160: fetch failed",
-  "tabla 75719: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/75719?nult=160: fetch failed",
-  "tabla 10823: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/10823?nult=160: fetch failed",
-  "tabla 23988: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/23988?nult=160: fetch failed",
-  "tabla 75720: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/75720?nult=160: fetch failed",
-  "tabla 10838: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/10838?nult=160: fetch failed",
-  "tabla 23994: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/23994?nult=160: fetch failed"
+ "avisos": [],
+ "tabla10822": {
+  "series": 64,
+  "muestra": [
+   "Total. Turista. Dato base. Total Nacional. ",
+   "Total. Turista. Tasa de variación anual. Total Nacional. ",
+   "Total. Turista. Total Nacional. Acumulado en lo que va de año. ",
+   "Total. Turista. Total Nacional. Tasa de variación acumulada. ",
+   "Alemania. Turista. Dato base. Total Nacional. ",
+   "Alemania. Turista. Tasa de variación anual. Total Nacional. ",
+   "Alemania. Turista. Total Nacional. Acumulado en lo que va de año. ",
+   "Alemania. Turista. Total Nacional. Tasa de variación acumulada. ",
+   "Resto del Mundo. Turista. Dato base. Total Nacional. ",
+   "Resto del Mundo. Turista. Tasa de variación anual. Total Nacional. ",
+   "Resto del Mundo. Turista. Total Nacional. Acumulado en lo que va de año. ",
+   "Resto del Mundo. Turista. Total Nacional. Tasa de variación acumulada. "
+  ],
+  "periodos": [
+   10,
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   12,
+   11
+  ]
+ },
+ "tabla23984": {
+  "series": 62,
+  "muestra": [
+   "Total. Turista. Total Nacional. Dato base. ",
+   "Total. Turista. Total Nacional. Tasa de variación anual. ",
+   "Alemania. Turista. Total Nacional. Dato base. ",
+   "Alemania. Turista. Total Nacional. Tasa de variación anual. ",
+   "Bélgica. Turista. Total Nacional. Dato base. ",
+   "Bélgica. Turista. Total Nacional. Tasa de variación anual. ",
+   "Francia. Turista. Total Nacional. Dato base. ",
+   "Francia. Turista. Total Nacional. Tasa de variación anual. ",
+   "Venezuela. Turista. Total Nacional. Dato base. ",
+   "Venezuela. Turista. Total Nacional. Tasa de variación anual. ",
+   "Canadá. Turista. Total Nacional. Dato base. ",
+   "Canadá. Turista. Total Nacional. Tasa de variación anual. "
+  ],
+  "periodos": [
+   28
+  ]
+ },
+ "tabla75719": {
+  "series": 64,
+  "muestra": [
+   "Total. Turista. Dato base. Total Nacional. ",
+   "Total. Turista. Tasa de variación anual. Total Nacional. ",
+   "Total. Turista. Total Nacional. Acumulado en lo que va de año. ",
+   "Total. Turista. Total Nacional. Tasa de variación acumulada. ",
+   "Alemania. Turista. Dato base. Total Nacional. ",
+   "Alemania. Turista. Tasa de variación anual. Total Nacional. ",
+   "Alemania. Turista. Total Nacional. Acumulado en lo que va de año. ",
+   "Alemania. Turista. Total Nacional. Tasa de variación acumulada. ",
+   "Resto del Mundo. Turista. Dato base. Total Nacional. ",
+   "Resto del Mundo. Turista. Tasa de variación anual. Total Nacional. ",
+   "Resto del Mundo. Turista. Total Nacional. Acumulado en lo que va de año. ",
+   "Resto del Mundo. Turista. Total Nacional. Tasa de variación acumulada. "
+  ],
+  "periodos": [
+   10,
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   12,
+   11
+  ]
+ },
+ "paises": [
+  "Total",
+  "Alemania",
+  "Bélgica",
+  "Francia",
+  "Irlanda",
+  "Italia",
+  "Países Bajos",
+  "Países Nórdicos",
+  "Portugal",
+  "Reino Unido",
+  "Rusia",
+  "Suiza",
+  "Resto de Europa",
+  "Estados Unidos de América",
+  "Resto América",
+  "Resto del Mundo",
+  "Europa menos UE28",
+  "Japón",
+  "China",
+  "Corea",
+  "Turquía",
+  "Israel",
+  "India",
+  "Arabia Saudí",
+  "Filipinas",
+  "Emiratos Árabes Unidos",
+  "Argentina",
+  "Brasil",
+  "Chile",
+  "México",
+  "Venezuela",
+  "Canadá"
  ],
- "paises": [],
- "ccaa": [],
+ "tabla10823": {
+  "series": 32,
+  "muestra": [
+   "Turista. Total Nacional. Dato base. ",
+   "Turista. Total Nacional. Tasa de variación anual. ",
+   "Turista. Total Nacional. Acumulado en lo que va de año. ",
+   "Turista. Total Nacional. Tasa de variación acumulada. ",
+   "Andalucía. Turista. Dato base. ",
+   "Andalucía. Turista. Tasa de variación anual. ",
+   "Andalucía. Turista. Acumulado en lo que va de año. ",
+   "Andalucía. Turista. Tasa de variación acumulada. ",
+   "Otras Comunidades Autónomas. Turista. Dato base. ",
+   "Otras Comunidades Autónomas. Turista. Tasa de variación anual. ",
+   "Otras Comunidades Autónomas. Turista. Acumulado en lo que va de año. ",
+   "Otras Comunidades Autónomas. Turista. Tasa de variación acumulada. "
+  ],
+  "periodos": [
+   10,
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   12,
+   11
+  ]
+ },
+ "tabla23988": {
+  "series": 40,
+  "muestra": [
+   "Turista. Total Nacional. Dato base. ",
+   "Turista. Total Nacional. Tasa de variación anual. ",
+   "Andalucía. Turista. Dato base. ",
+   "Andalucía. Turista. Tasa de variación anual. ",
+   "Aragón. Turista. Dato base. ",
+   "Aragón. Turista. Tasa de variación anual. ",
+   "Asturias, Principado de. Turista. Dato base. ",
+   "Asturias, Principado de. Turista. Tasa de variación anual. ",
+   "Ceuta. Turista. Dato base. ",
+   "Ceuta. Turista. Tasa de variación anual. ",
+   "Melilla. Turista. Dato base. ",
+   "Melilla. Turista. Tasa de variación anual. "
+  ],
+  "periodos": [
+   28
+  ]
+ },
+ "tabla75720": {
+  "series": 32,
+  "muestra": [
+   "Turista. Total Nacional. Dato base. ",
+   "Turista. Total Nacional. Tasa de variación anual. ",
+   "Turista. Total Nacional. Acumulado en lo que va de año. ",
+   "Turista. Total Nacional. Tasa de variación acumulada. ",
+   "Andalucía. Turista. Dato base. ",
+   "Andalucía. Turista. Tasa de variación anual. ",
+   "Andalucía. Turista. Acumulado en lo que va de año. ",
+   "Andalucía. Turista. Tasa de variación acumulada. ",
+   "Otras Comunidades Autónomas. Turista. Dato base. ",
+   "Otras Comunidades Autónomas. Turista. Tasa de variación anual. ",
+   "Otras Comunidades Autónomas. Turista. Acumulado en lo que va de año. ",
+   "Otras Comunidades Autónomas. Turista. Tasa de variación acumulada. "
+  ],
+  "periodos": [
+   10,
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   12,
+   11
+  ]
+ },
+ "ccaa": [
+  "Total",
+  "Andalucía",
+  "Illes Balears",
+  "Canarias",
+  "Cataluña",
+  "C. Valenciana",
+  "Madrid",
+  "Aragón",
+  "Asturias",
+  "Cantabria",
+  "Castilla y León",
+  "Castilla-La Mancha",
+  "Extremadura",
+  "Galicia",
+  "Murcia",
+  "Navarra",
+  "País Vasco",
+  "La Rioja",
+  "Ceuta",
+  "Melilla"
+ ],
+ "tabla10838": {
+  "series": 112,
+  "muestra": [
+   "Total. Turista. Gasto total. Total Nacional. Dato base. ",
+   "Total. Turista. Gasto total. Total Nacional. Tasa de variación anual. ",
+   "Total. Turista. Gasto total. Total Nacional. Acumulado en lo que va de año. ",
+   "Total. Turista. Gasto total. Total Nacional. Tasa de variación acumulada. ",
+   "Total. Turista. Gasto medio por persona. Total Nacional. Dato base. ",
+   "Total. Turista. Gasto medio por persona. Total Nacional. Tasa de variación anual. ",
+   "Total. Turista. Gasto medio por persona. Total Nacional. Acumulado en lo que va de año. ",
+   "Total. Turista. Gasto medio por persona. Total Nacional. Tasa de variación acumulada. ",
+   "Italia. Turista. Duración media de los viajes. Total Nacional. Dato base. ",
+   "Italia. Turista. Duración media de los viajes. Total Nacional. Tasa de variación anual. ",
+   "Italia. Turista. Duración media de los viajes. Total Nacional. Acumulado en lo que va de año. ",
+   "Italia. Turista. Duración media de los viajes. Total Nacional. Tasa de variación acumulada. "
+  ],
+  "periodos": [
+   10,
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   12,
+   11
+  ]
+ },
+ "tabla23994": {
+  "series": 128,
+  "muestra": [
+   "Total. Turista. Gasto total. Total Nacional. Dato base. ",
+   "Total. Turista. Gasto total. Total Nacional. Tasa de variación anual. ",
+   "Total. Turista. Gasto medio por persona. Total Nacional. Dato base. ",
+   "Total. Turista. Gasto medio por persona. Total Nacional. Tasa de variación anual. ",
+   "Total. Turista. Gasto medio diario por persona. Total Nacional. Dato base. ",
+   "Total. Turista. Gasto medio diario por persona. Total Nacional. Tasa de variación anual. ",
+   "Total. Turista. Duración media de los viajes. Total Nacional. Dato base. ",
+   "Total. Turista. Duración media de los viajes. Total Nacional. Tasa de variación anual. ",
+   "Resto del Mundo. Turista. Gasto medio diario por persona. Total Nacional. Dato base. ",
+   "Resto del Mundo. Turista. Gasto medio diario por persona. Total Nacional. Tasa de variación anual. ",
+   "Resto del Mundo. Turista. Duración media de los viajes. Total Nacional. Dato base. ",
+   "Resto del Mundo. Turista. Duración media de los viajes. Total Nacional. Tasa de variación anual. "
+  ],
+  "periodos": [
+   28
+  ]
+ },
  "tabla75715": {
   "series": 112,
   "muestra": [
@@ -49,7 +309,16 @@
   "Resto del Mundo",
   "Alemania",
   "Francia",
-  "Italia"
+  "Italia",
+  "Bélgica",
+  "Irlanda",
+  "Países Bajos",
+  "Portugal",
+  "Rusia",
+  "Suiza",
+  "Resto de Europa",
+  "Estados Unidos de América",
+  "Resto América"
  ],
  "tabla10839": {
   "series": 128,
