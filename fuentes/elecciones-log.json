@@ -1,5 +1,8 @@
 {
- "avisos": [],
+ "avisos": [
+  "2026: tabla con 349 escaños, no se usa",
+  "sin resultados de 2026: no se escribe"
+ ],
  "años": {
   "1977": [
    18,
@@ -71,11 +74,6 @@
    "PP 137, PSOE 121, Vox 33",
    66.59
   ],
-  "2026": [
-   39,
-   "PP 132, PSOE 117, Vox 52",
-   79.52
-  ],
   "2019A": [
    16,
    "PSOE 123, PP 66, Cs 57",
@@ -85,79 +83,6 @@
    19,
    "PSOE 120, PP 89, Vox 52",
    66.23
-  ]
- },
- "resumen": {
-  "fecha": "2026-11-29",
-  "participacion": 79.52,
-  "escrutado": 99.99,
-  "n": 17,
-  "partidos": [
-   {
-    "id": "PP",
-    "e": 132,
-    "c": "#1d84ce"
-   },
-   {
-    "id": "PSOE",
-    "e": 117,
-    "c": "#e30613"
-   },
-   {
-    "id": "Vox",
-    "e": 52,
-    "c": "#63be21"
-   },
-   {
-    "id": "ERC",
-    "e": 11,
-    "c": "#ffb32e"
-   },
-   {
-    "id": "FA",
-    "e": 10,
-    "c": "#f03c00"
-   },
-   {
-    "id": "EH Bildu",
-    "e": 7,
-    "c": "#00d0b6"
-   },
-   {
-    "id": "Junts",
-    "e": 5,
-    "c": "#20c0c2"
-   },
-   {
-    "id": "Adelante Andalucía",
-    "e": 4,
-    "c": "#28ca7e"
-   },
-   {
-    "id": "Compromís",
-    "e": 3,
-    "c": "#d95f02"
-   },
-   {
-    "id": "PNV",
-    "e": 3,
-    "c": "#048904"
-   },
-   {
-    "id": "BNG",
-    "e": 2,
-    "c": "#adcfef"
-   },
-   {
-    "id": "CC",
-    "e": 2,
-    "c": "#ffd700"
-   },
-   {
-    "id": "UPN",
-    "e": 2,
-    "c": "#0056a3"
-   }
   ]
  }
 }

@@ -1,20 +1,20 @@
 {
  "tiempo_real": {
-  "filas": 234,
+  "filas": 300,
   "primera": "2026-12-08 21:00",
-  "ultima": "2026-12-09 16:25",
+  "ultima": "2026-12-09 21:55",
   "claves": "ts,dem,eol,nuc,gf,car,cc,hid,aut,inter,icb,iepc,sol,solFot,solTer,bio,cogenResto,expAnd,expMar,expPor,expFra,expTot,impFra,impPor,impMar,impAnd,impTot,conb,turb,gnhd,bat,consBat,dif,vap"
  },
  "_cors": "*",
  "mix_hora": "ERROR HTTP 400 {\"errors\":[{\"status\":\"400\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
  "demanda_tr": {
-  "Prevista": "288 datos · 2026-12-09T00:00 → 2026-12-09T23:55 31017 0.339",
-  "Programada": "288 datos · 2026-12-09T00:00 → 2026-12-09T23:55 30206 0.33",
-  "Real": "196 datos · 2026-12-09T00:00 → 2026-12-09T16:15 39109 0.254",
-  "Programada total": "288 datos · 2026-12-09T00:00 → 2026-12-09T23:55 30206 0.33"
+  "Prevista": "288 datos · 2026-12-09T00:00 → 2026-12-09T23:55 31102 0.34",
+  "Programada": "288 datos · 2026-12-09T00:00 → 2026-12-09T23:55 30216 0.33",
+  "Real": "263 datos · 2026-12-09T00:00 → 2026-12-09T21:50 39008 0.252",
+  "Programada total": "288 datos · 2026-12-09T00:00 → 2026-12-09T23:55 30216 0.33"
  },
  "precios_hora": {
-  "PVPC": "48 datos · 2026-12-08T00:00 → 2026-12-09T23:00 232.72 0.506",
+  "PVPC": "72 datos · 2026-12-08T00:00 → 2026-12-10T23:00 253.18 0.52",
   "Precio mercado spot": "288 datos · 2026-12-08T00:00 → 2026-12-10T23:45 215 1"
  },
  "balance_dia": "ERROR HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
@@ -98,7 +98,7 @@
   "pedidos": 2,
   "fallos": [],
   "series": {
-   "PVPC": "2018 días · 2021-06-01T00:00 → 2026-12-09T00:00",
+   "PVPC": "2019 días · 2021-06-01T00:00 → 2026-12-10T00:00",
    "Precio mercado spot": "4727 días · 2014-01-01T00:00 → 2026-12-10T00:00"
   }
  }
