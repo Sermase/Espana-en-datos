@@ -90,7 +90,7 @@ function Gastado({ d }: { d: Datos }) {
     </Card>
     <Card t="Las ciudades que menos invierten de lo que pueden" lead="Municipios de 20.000 habitantes o más: inversiones gastadas sobre las disponibles.">
       <Barras titulo={`Ejecución de las inversiones en ${d.añoLiq}, las más bajas`} fmt={v => `${nf(v)} %`} max={100} limite={10} items={peor.slice(0, 10).map(({ m, e }) => ({ id: m[0] + m[1], nombre: bonito(m[0]), sub: PROV[m[1]], valor: Math.round(e), color: '#ffd166' }))} />
-      <p className="nota">Lo que no se gasta en un año puede pasar al siguiente (remanentes de crédito): una ejecución baja no siempre es dinero perdido.</p>
+      <p className="nota">Lo que no se gasta en un año, por regla general, se anula al cerrar el ejercicio (art. 175 de la Ley de Haciendas Locales). Solo algunos créditos pueden pasar al año siguiente como «remanentes incorporados» (art. 182), y siempre con financiación: los que ya tenían el gasto comprometido, los de inversiones, los modificados en el último trimestre y los pagados con ingresos finalistas, como una subvención, que se incorporan obligatoriamente. Una ejecución baja puede ser una obra que sigue el año siguiente o dinero que se queda sin gastar.</p>
     </Card>
   </div>
 }
