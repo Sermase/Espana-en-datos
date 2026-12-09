@@ -1,0 +1,160 @@
+{
+ "fecha": "2026-12-09T00:25:48.421Z",
+ "ficheros": {
+  "EXTRACTO ENERO 2026 (EXCEL).xlsx": "9 hojas",
+  "EXTRACTO FEBRERO 2026 (EXCEL).xlsx": "9 hojas",
+  "EXTRACTO MARZO 2026 (EXCEL).xlsx": "9 hojas",
+  "EXTRACTO ABRIL 2026 (EXCEL).xlsx": "9 hojas",
+  "EXTRACTO MAYO 2026 (EXCEL).xlsx": "9 hojas",
+  "EXTRACTO JUNIO 2026 (EXCEL).xlsx": "9 hojas",
+  "EXTRACTO JULIO 2026 (EXCEL).xlsx": "9 hojas",
+  "EXTRACTO AGOSTO 2026 (EXCEL).xlsx": "9 hojas",
+  "EXTRACTO SEPTIEMBRE 2026 (EXCEL).xlsx": "9 hojas",
+  "EXTRACTO OCTUBRE 2026 (EXCEL).xlsx": "9 hojas",
+  "MENSUAL OCTUBRE 2026.xlsx": "104 hojas",
+  "MENSUAL DICIEMBRE 2021.xlsx": "no está",
+  "MENSUAL DICIEMBRE 2022.xlsx": "no está",
+  "MENSUAL DICIEMBRE 2023.xlsx": "no está",
+  "MENSUAL DICIEMBRE 2024.xlsx": "no está",
+  "MENSUAL DICIEMBRE 2025.xlsx": "104 hojas"
+ },
+ "avisos": [],
+ "ultimo": "OCTUBRE 2026",
+ "gov_rrf_fa": {
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "finpos": [
+    "ASS",
+    "LIAB",
+    "NET"
+   ],
+   "na_item": [
+    "F2R_F4R",
+    "F2R_F4R_AP",
+    "F2",
+    "F4",
+    "F89"
+   ],
+   "fin_typ": [
+    "TOTAL",
+    "LOAN",
+    "GRNT"
+   ],
+   "stk_flow": [
+    "TRN",
+    "STK"
+   ],
+   "unit": [
+    "MIO_EUR",
+    "PC_GDP",
+    "PC_ALLOC"
+   ],
+   "geo": [
+    "EU27_2020",
+    "BE",
+    "BG",
+    "CZ",
+    "DK",
+    "DE",
+    "EE",
+    "IE",
+    "EL",
+    "ES",
+    "FR",
+    "HR",
+    "IT",
+    "CY",
+    "LV",
+    "LT",
+    "LU",
+    "HU",
+    "MT",
+    "NL",
+    "AT",
+    "PL",
+    "PT",
+    "RO",
+    "SI",
+    "SK",
+    "FI",
+    "SE"
+   ],
+   "time": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  "series": 1828
+ },
+ "gov_rrf_use": {
+  "dims": {
+   "freq": [
+    "A"
+   ],
+   "na_item": [
+    "TOTAL",
+    "CAP",
+    "CAP_OTH",
+    "CUR",
+    "P51G",
+    "D9",
+    "OTH"
+   ],
+   "fin_typ": [
+    "TOTAL",
+    "LOAN",
+    "GRNT"
+   ],
+   "unit": [
+    "MIO_EUR",
+    "PC_GDP",
+    "PC_ALLOC"
+   ],
+   "geo": [
+    "EU27_2020",
+    "BE",
+    "BG",
+    "CZ",
+    "DK",
+    "DE",
+    "EE",
+    "IE",
+    "EL",
+    "ES",
+    "FR",
+    "HR",
+    "IT",
+    "CY",
+    "LV",
+    "LT",
+    "LU",
+    "HU",
+    "MT",
+    "NL",
+    "AT",
+    "PL",
+    "PT",
+    "RO",
+    "SI",
+    "SK",
+    "FI",
+    "SE"
+   ],
+   "time": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  "series": 1270
+ }
+}
