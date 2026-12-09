@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
-import { GlassWater, Landmark, MapPin, PieChart, Receipt, Ruler } from 'lucide-react'
+import { Euro, GlassWater, Landmark, MapPin, PieChart, Receipt, Ruler } from 'lucide-react'
 import { Barras, Columnas, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { MapaProvincias } from '../geo/MapaProvincias'
 import { PROV } from '../poblacion/geo'
 import { Tique, type Linea } from './Tique'
 import { Vasos } from './Vasos'
+import { Estado, Fondos, useEstado } from './Estado'
 
 // [nombre, provincia, población, gasto, ingreso, IBI, gasto por capítulo ×9, ingreso por capítulo ×9, por política, por área] (miles de €)
 type Muni = [string, string, number, number, number, number, number[], number[], number[], number[], ((number | null)[] | null)?]
@@ -17,6 +18,8 @@ const SECCIONES = [
   { id: 'mapa', nombre: 'Por provincia', icon: MapPin },
   { id: 'reparto', nombre: 'En qué se va', icon: PieChart },
   { id: 'gastado', nombre: 'Lo que se gasta de verdad', icon: GlassWater },
+  { id: 'estado', nombre: 'El Estado', icon: Landmark },
+  { id: 'fondos', nombre: 'Fondos europeos', icon: Euro },
 ] as const
 type Sec = (typeof SECCIONES)[number]['id']
 const ACC = '#9fc5ff'
@@ -147,6 +150,13 @@ function Reparto({ d }: { d: Datos }) {
   </div>
 }
 
+function DelEstado({ sec }: { sec: 'estado' | 'fondos' }) {
+  const { d, err } = useEstado()
+  if (err) return <p className="nota">No se han podido cargar los datos del Estado. Vuelve a intentarlo en un rato.</p>
+  if (!d) return <p className="nota">Cargando…</p>
+  return sec === 'estado' ? <Estado d={d} /> : <Fondos d={d} />
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/presupuestos.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -160,28 +170,30 @@ export default function App() {
   if (err) return <main className="eco boot"><p>No se han podido cargar los datos. Vuelve a intentarlo en un rato.</p></main>
   if (!d) return <main className="eco boot"><Landmark size={28} /><p>Cargando…</p></main>
   const tot = d.munis.reduce((s, m) => s + m[3], 0), pob = d.munis.reduce((s, m) => s + m[2], 0)
+  const delEstado = sec === 'estado' || sec === 'fondos'
   return (
     <main className="eco">
       <header className="top"><div className="brand">
         <a className="home-link" href="../index.html">España en datos</a>
         <h1>Presupuestos</h1>
-        <p>El presupuesto de tu ayuntamiento, euro a euro por vecino, comparado con los de su tamaño</p>
+        <p>El presupuesto de tu ayuntamiento, euro a euro por vecino, el del Estado y los fondos europeos</p>
       </div></header>
-      <div className="kpis">
+      {!delEstado && <div className="kpis">
         <div className="kpi"><span className="kpi-l">Ayuntamientos</span><span className="kpi-v">{nf(d.munis.length)}</span><span className="kpi-d">con presupuesto de {d.año}</span></div>
         <div className="kpi"><span className="kpi-l">Presupuestan</span><span className="kpi-v">{M(tot)}</span><span className="kpi-d">entre todos</span></div>
         <div className="kpi"><span className="kpi-l">Por habitante</span><span className="kpi-v">{nf(Math.round(tot * 1000 / pob))} €</span><span className="kpi-d">de media</span></div>
-      </div>
+      </div>}
       <nav className="menu" aria-label="Secciones">{SECCIONES.map(x => <button key={x.id} className={sec === x.id ? 'is-on' : ''} onClick={() => go(x.id)} aria-current={sec === x.id ? 'page' : undefined}><x.icon size={17} />{x.nombre}</button>)}</nav>
       <motion.div key={sec} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .3 }}>
         {sec === 'tu' && <Tu d={d} refs={refs} />}
         {sec === 'tamano' && <Tamano d={d} refs={refs} />}
         {sec === 'mapa' && <Mapa d={d} />}
         {sec === 'reparto' && <Reparto d={d} />}
+        {(sec === 'estado' || sec === 'fondos') && <DelEstado sec={sec} />}
         {sec === 'gastado' && (d.añoLiq ? <Gastado d={d} /> : <p className="nota">Las cuentas cerradas llegan en la próxima actualización.</p>)}
       </motion.div>
-      <p className="nota aviso">Son presupuestos iniciales: lo que cada ayuntamiento prevé gastar e ingresar a principio de año, consolidado con sus organismos y empresas, no lo que gasta al final. Faltan los ayuntamientos que no lo enviaron a Hacienda. Por habitante, con la población que da el propio inventario de Hacienda.{d.añoLiq ? ` Lo gastado de verdad sale de la liquidación de ${d.añoLiq}, con las cuentas ya cerradas.` : ''}</p>
-      <Fuentes ids={[]} pre="Fuentes" extra={[{ n: `Ministerio de Hacienda · CONPREL, presupuestos de las entidades locales ${d.año}${d.añoLiq ? ` y liquidaciones ${d.añoLiq}` : ''}`, u: 'https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL' }]} />
+      {!delEstado && <p className="nota aviso">Son presupuestos iniciales: lo que cada ayuntamiento prevé gastar e ingresar a principio de año, consolidado con sus organismos y empresas, no lo que gasta al final. Faltan los ayuntamientos que no lo enviaron a Hacienda. Por habitante, con la población que da el propio inventario de Hacienda.{d.añoLiq ? ` Lo gastado de verdad sale de la liquidación de ${d.añoLiq}, con las cuentas ya cerradas.` : ''}</p>}
+      <Fuentes ids={[]} pre="Fuentes" extra={[{ n: `Ministerio de Hacienda · CONPREL, presupuestos de las entidades locales ${d.año}${d.añoLiq ? ` y liquidaciones ${d.añoLiq}` : ''}`, u: 'https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL' }, { n: 'IGAE (Ministerio de Hacienda) · ejecución mensual del presupuesto del Estado y del Mecanismo de Recuperación', u: 'https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Paginas/imejecucionpresupuesto.aspx' }, { n: 'Eurostat · gov_rrf_fa y gov_rrf_use, fondos del Mecanismo de Recuperación recibidos y usados', u: 'https://ec.europa.eu/eurostat/databrowser/view/gov_rrf_use/default/table' }]} />
       <p className="src">Datos revisados cada semana.</p>
     </main>
   )

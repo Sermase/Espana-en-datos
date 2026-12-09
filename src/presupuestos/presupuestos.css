@@ -26,3 +26,13 @@
 .vasos { display: flex; flex-wrap: wrap; gap: 10px 34px; align-items: flex-end }
 .vaso { display: grid; justify-items: center; gap: 2px } .vaso b { font: 700 22px Oxanium, sans-serif } .vaso span { font-size: 13px; color: #8aa3ad }
 .vasos .nota { flex-basis: 100% }
+/* fondos europeos: el embudo asignado → recibido → gastado */
+.embudo { display: grid; gap: 14px; margin: 6px 0 4px }
+.embudo-t { display: flex; justify-content: space-between; gap: 12px; align-items: baseline }
+.embudo-t b { font: 600 15px Oxanium, sans-serif } .embudo-t span { font: 600 18px Oxanium, sans-serif; color: #fff }
+.embudo-pista { height: 22px; border-radius: 3px; background: rgba(255, 255, 255, .05); overflow: hidden; margin: 5px 0 3px }
+.embudo-pista i { display: block; height: 100%; border-radius: 3px }
+.embudo-paso small { color: var(--muted, #8fb0bb); font-size: 13px }
+.lista { margin: 0; padding-left: 18px; display: grid; gap: 8px; color: #c7dde4; font-size: 15px; line-height: 1.45 }
+.dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px }
+@media (max-width: 760px) { .dos { grid-template-columns: 1fr } }
