@@ -1,65 +1,65 @@
 {
- "fecha": "2026-12-10T07:13:19.374Z",
- "avisos": [
-  "plataforma página 2: The operation was aborted due to timeout"
- ],
+ "fecha": "2026-12-10T17:43:53.257Z",
+ "avisos": [],
  "paginas": {
-  "plataforma": 2,
-  "agregadas": 3
+  "plataforma": 8,
+  "agregadas": 10
  },
  "codigos": {
   "estado": {
-   "PUB": 444,
-   "EV": 546,
-   "RES": 511,
-   "ADJ": 379,
-   "PRE": 9,
-   "ANUL": 2
+   "PUB": 1653,
+   "EV": 2248,
+   "RES": 2165,
+   "ADJ": 1566,
+   "PRE": 28,
+   "ANUL": 13
   },
   "tipo": {
-   "1": 615,
-   "2": 921,
-   "3": 278,
-   "7": 11,
-   "8": 21,
-   "21": 1,
-   "22": 18,
-   "32": 2,
-   "50": 8,
-   "999": 16
+   "1": 2360,
+   "2": 3678,
+   "3": 1331,
+   "7": 36,
+   "8": 101,
+   "21": 2,
+   "22": 68,
+   "32": 3,
+   "50": 56,
+   "999": 38
   },
   "proc": {
-   "1": 1116,
-   "2": 51,
-   "3": 105,
-   "7": 5,
-   "8": 1,
-   "9": 464,
-   "13": 3,
-   "14": 17,
-   "100": 7,
-   "999": 119,
+   "1": 4076,
+   "2": 236,
+   "3": 409,
+   "4": 21,
+   "7": 18,
+   "8": 9,
+   "9": 2200,
+   "13": 12,
+   "14": 73,
+   "100": 122,
+   "999": 494,
    "?": 3
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 797,
-   "Universidades": 220,
-   "Empresas y entes públicos": 69,
-   "Comunidades autónomas": 577,
-   "Estado": 65,
-   "Otros": 163
+   "Ayuntamientos y entes locales": 3452,
+   "Universidades": 608,
+   "Empresas y entes públicos": 622,
+   "Comunidades autónomas": 2048,
+   "Estado": 362,
+   "Otros": 581
   },
   "sistema": {
-   "0": 1665,
-   "1": 60,
-   "2": 10,
-   "3": 128,
-   "4": 28
+   "0": 6800,
+   "1": 186,
+   "2": 31,
+   "3": 508,
+   "4": 147,
+   "?": 1
   },
   "sistemaAM": {
-   "0": 2,
-   "1": 39,
-   "3": 20
+   "0": 12,
+   "1": 115,
+   "3": 94
   }
  },
  "cadenas": {
@@ -124,11 +124,11 @@
   "Comunidades autónomas · Delegación Provincial de la Consejería de Sanidad en Albacete / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Delegación Provincial de la Consejería de Sanidad en Albacete",
   "Estado · Autoridad Portuaria de Ferrol-San Cibrao / Secretaría de Estado de Transportes y Movilidad Sostenible / Sector Público": "Presidencia de la Autoridad Portuaria de Ferrol San Cibrao"
  },
- "segundos": 1065,
- "expedientes": 1891,
+ "segundos": 1033,
+ "expedientes": 7673,
  "desdeFeed": {
-  "plataforma": "2026-12-07T08:00:00.000Z",
-  "agregadas": "2026-12-02T23:26:25.465Z"
+  "plataforma": "2026-12-04T07:33:43.113Z",
+  "agregadas": "2026-11-30T10:11:54.376Z"
  },
- "corte": "2026-12-08"
+ "corte": "2026-12-05"
 }
