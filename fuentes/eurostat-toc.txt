@@ -10,8 +10,8 @@
 "                Overcrowding rate by degree of urbanisation - total population"	"ilc_lvho05d"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	2370
 "                Housing cost overburden rate by degree of urbanisation"	"ilc_lvho07d"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	3086
 "                Median of the housing cost burden distribution by degree of urbanisation"	"ilc_lvho08b"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	2325
-"                    Temporary employees by educational attainment level, country of birth and degree of urbanisation"	"lfst_r_e2tgaedcu"	"dataset"	"30.10.2026"	"10.09.2026"	"1995"	"2025"	968992
-"                    Temporary employees by educational attainment level, citizenship and degree of urbanisation"	"lfst_r_e2tgaednu"	"dataset"	"30.10.2026"	"10.09.2026"	"1995"	"2025"	903304
+"                    Temporary employees by educational attainment level, country of birth and degree of urbanisation"	"lfst_r_e2tgaedcu"	"dataset"	"10.12.2026"	"10.09.2026"	"1995"	"2025"	974164
+"                    Temporary employees by educational attainment level, citizenship and degree of urbanisation"	"lfst_r_e2tgaednu"	"dataset"	"10.12.2026"	"10.09.2026"	"1995"	"2025"	908280
 "                        Government deficit/surplus and debt - ENP-South countries"	"enps_gov_10dd"	"dataset"	"05.03.2026"	"05.03.2026"	"2005"	"2025"	173
 "                        Total economy deficit/surplus - ENP-South countries"	"enps_gov_10dde"	"dataset"	"05.03.2026"	"05.03.2026"	"2005"	"2025"	62
 "                            Income quintile share ratio - S80/S20 - ENP-South countries"	"enps_ilc_di11"	"dataset"	"05.03.2026"	"12.05.2025"	"2005"	"2023"	33
@@ -51,37 +51,37 @@
 "                    Decisions granting temporary protection by citizenship, age and sex - monthly data"	"migr_asytpfm"	"dataset"	"09.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11274172
 "                    Beneficiaries of temporary protection at the end of the month by citizenship, age and sex - monthly data"	"migr_asytpsm"	"dataset"	"09.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11242492
 "                    Decisions withdrawing temporary protection by citizenship and reason - quarterly data"	"migr_asytpwq"	"dataset"	"24.11.2026"	"09.10.2026"	"2022-Q1"	"2026-Q3"	609760
-"                        Temporary employees by educational attainment level"	"lfsa_etgaed"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	255104
-"                            Part-time employment and temporary contracts - annual data (1993–2020)"	"lfsi_pt_a_h"	"dataset"	"20.07.2026"	"08.01.2026"	"1993"	"2020"	71105
-"                            Part-time employment and temporary contracts - quarterly data (1992–2020)"	"lfsi_pt_q_h"	"dataset"	"20.07.2026"	"08.01.2026"	"1992-Q2"	"2020-Q4"	779935
-"                        Part-time employment and temporary contracts - annual data"	"lfsi_pt_a"	"dataset"	"06.11.2026"	"06.11.2026"	"2003"	"2025"	40729
-"                            Employees with temporary contracts - annual data"	"tps00073"	"table"	"06.11.2026"	"06.11.2026"	"2014"	"2025"	1601
-"                        Part-time employment and temporary contracts - quarterly data"	"lfsi_pt_q"	"dataset"	"06.11.2026"	"06.11.2026"	"2003-Q1"	"2026-Q2"	657020
+"                        Temporary employees by educational attainment level"	"lfsa_etgaed"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	256352
+"                            Part-time employment and temporary contracts - annual data (1993–2020)"	"lfsi_pt_a_h"	"dataset"	"10.12.2026"	"08.01.2026"	"1993"	"2020"	71105
+"                            Part-time employment and temporary contracts - quarterly data (1992–2020)"	"lfsi_pt_q_h"	"dataset"	"10.12.2026"	"08.01.2026"	"1992-Q2"	"2020-Q4"	779967
+"                        Part-time employment and temporary contracts - annual data"	"lfsi_pt_a"	"dataset"	"10.12.2026"	"06.11.2026"	"2003"	"2025"	41112
+"                            Employees with temporary contracts - annual data"	"tps00073"	"table"	"10.12.2026"	"06.11.2026"	"2014"	"2025"	1631
+"                        Part-time employment and temporary contracts - quarterly data"	"lfsi_pt_q"	"dataset"	"10.12.2026"	"10.12.2026"	"2003-Q1"	"2026-Q3"	676792
 "                    Temporary employment"	"lfsq_emptemp"	"folder"	" "	" "	" "	" "	
-"                        Temporary employees by educational attainment level - quarterly data"	"lfsq_etgaed"	"dataset"	"11.09.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	799258
+"                        Temporary employees by educational attainment level - quarterly data"	"lfsq_etgaed"	"dataset"	"10.12.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	803991
 "                        Temporary employees by economic activity (NACE Rev. 2.1) - quarterly data"	"lfsq_etgan21"	"dataset"	"11.09.2026"	"11.09.2026"	"2026-Q1"	"2026-Q2"	41418
-"                        Temporary employees by economic activity (NACE Rev. 2) (2008-2026) - quarterly data"	"lfsq_etgan2"	"dataset"	"11.09.2026"	"11.09.2026"	"2008-Q1"	"2026-Q2"	1644448
+"                        Temporary employees by economic activity (NACE Rev. 2) (2008-2026) - quarterly data"	"lfsq_etgan2"	"dataset"	"10.12.2026"	"11.09.2026"	"2008-Q1"	"2026-Q2"	1650697
 "                        Temporary employees by economic activity (NACE Rev. 1.1) (1998-2008) - quarterly data"	"lfsq_etgana"	"dataset"	"16.04.2026"	"07.01.2026"	"1998-Q1"	"2008-Q4"	968479
-"                        Temporary employees by occupation - quarterly data"	"lfsq_etgais"	"dataset"	"11.09.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	1618880
-"                        Temporary employees by duration of the employment contract - quarterly data"	"lfsq_etgadc"	"dataset"	"11.09.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	1500923
-"                        Temporary employees - % of total employees - quarterly data"	"lfsq_etpga"	"dataset"	"11.09.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	253755
+"                        Temporary employees by occupation - quarterly data"	"lfsq_etgais"	"dataset"	"10.12.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	1625267
+"                        Temporary employees by duration of the employment contract - quarterly data"	"lfsq_etgadc"	"dataset"	"10.12.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	1507220
+"                        Temporary employees - % of total employees - quarterly data"	"lfsq_etpga"	"dataset"	"10.12.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	255085
 "                    Temporary employment"	"lfsa_emptemp"	"folder"	" "	" "	" "	" "	
-"                        Temporary employees by educational attainment level"	"lfsa_etgaed"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	255104
-"                        Temporary employees by economic activity (NACE Rev. 2) (2008-2026)"	"lfsa_etgan2"	"dataset"	"30.10.2026"	"17.04.2026"	"2008"	"2025"	512012
+"                        Temporary employees by educational attainment level"	"lfsa_etgaed"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	256352
+"                        Temporary employees by economic activity (NACE Rev. 2) (2008-2026)"	"lfsa_etgan2"	"dataset"	"10.12.2026"	"17.04.2026"	"2008"	"2025"	513840
 "                        Temporary employees by economic activity (NACE Rev. 1.1) (1992-2008)"	"lfsa_etgana"	"dataset"	"16.04.2026"	"09.01.2026"	"1992"	"2008"	387249
-"                        Temporary employees by occupation"	"lfsa_etgais"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	540420
-"                        Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	712992
-"                        Temporary employees by duration of the employment contract"	"lfsa_etgadc"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	501046
-"                        Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	102471
-"                        Temporary employees by country of birth - % of total employees"	"lfsa_etpgacob"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	109687
+"                        Temporary employees by occupation"	"lfsa_etgais"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	542142
+"                        Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	715866
+"                        Temporary employees by duration of the employment contract"	"lfsa_etgadc"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	502855
+"                        Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"10.12.2026"	"17.04.2026"	"1995"	"2025"	103274
+"                        Temporary employees by country of birth - % of total employees"	"lfsa_etpgacob"	"dataset"	"10.12.2026"	"17.04.2026"	"1995"	"2025"	110522
 "                        Temporary employment agency workers by NACE Rev. 1.1 activity (2006-2008)"	"lfsa_qoe_4a6r1"	"dataset"	"16.04.2026"	"09.01.2026"	"2006"	"2008"	2811
-"                        Temporary employment agency workers by NACE Rev. 2 activity (2008-2026)"	"lfsa_qoe_4a6r2"	"dataset"	"30.10.2026"	"17.04.2026"	"2008"	"2025"	20975
-"                                Percentage of adult temporary employees by number of children and age of youngest child"	"lfst_hhtemchi"	"dataset"	"10.09.2026"	"03.07.2026"	"2006"	"2025"	182421
-"                            Percentage of temporary employees by household composition"	"lfst_hhtemty"	"dataset"	"10.09.2026"	"03.07.2026"	"2006"	"2025"	136000
-"                            Temporary employees by educational attainment level, country of birth and degree of urbanisation"	"lfst_r_e2tgaedcu"	"dataset"	"30.10.2026"	"10.09.2026"	"1995"	"2025"	968992
-"                            Temporary employees by educational attainment level, citizenship and degree of urbanisation"	"lfst_r_e2tgaednu"	"dataset"	"30.10.2026"	"10.09.2026"	"1995"	"2025"	903304
-"                            Temporary employees by work experience while studying (2024)"	"lfso_24lmk06"	"dataset"	"11.06.2026"	"05.01.2026"	"2024"	"2024"	8007
-"                            Employees with involuntary temporary contracts by work experience while studying (2024)"	"lfso_24lmk07"	"dataset"	"11.06.2026"	"05.01.2026"	"2024"	"2024"	1557
+"                        Temporary employment agency workers by NACE Rev. 2 activity (2008-2026)"	"lfsa_qoe_4a6r2"	"dataset"	"10.12.2026"	"17.04.2026"	"2008"	"2025"	21078
+"                                Percentage of adult temporary employees by number of children and age of youngest child"	"lfst_hhtemchi"	"dataset"	"10.12.2026"	"03.07.2026"	"2006"	"2025"	183663
+"                            Percentage of temporary employees by household composition"	"lfst_hhtemty"	"dataset"	"10.12.2026"	"03.07.2026"	"2006"	"2025"	136967
+"                            Temporary employees by educational attainment level, country of birth and degree of urbanisation"	"lfst_r_e2tgaedcu"	"dataset"	"10.12.2026"	"10.09.2026"	"1995"	"2025"	974164
+"                            Temporary employees by educational attainment level, citizenship and degree of urbanisation"	"lfst_r_e2tgaednu"	"dataset"	"10.12.2026"	"10.09.2026"	"1995"	"2025"	908280
+"                            Temporary employees by work experience while studying (2024)"	"lfso_24lmk06"	"dataset"	"10.12.2026"	"05.01.2026"	"2024"	"2024"	8008
+"                            Employees with involuntary temporary contracts by work experience while studying (2024)"	"lfso_24lmk07"	"dataset"	"10.12.2026"	"05.01.2026"	"2024"	"2024"	1558
 "                            Employees with involuntary temporary contracts by educational attainment level and work experience while studying - % of total employees with temporary contracts (2016)"	"lfso_16invtemp"	"dataset"	"03.02.2022"	"07.01.2026"	"2016"	"2016"	4279
 "                            Temporary employment agency workers by educational attainment level and work experience while studying - % of total employees (2016)"	"lfso_16agency"	"dataset"	"03.02.2022"	"07.01.2026"	"2016"	"2016"	2086
 "                        Temporary staff: labour cost, number of employees and number of hours worked by NACE Rev. 1.1 activity - LCS survey 2000"	"lc_n00temp"	"dataset"	"27.03.2009"	"14.10.2024"	"2000"	"2000"	1243
@@ -130,7 +130,7 @@
 "                        Mean and median income by group of citizenship (population aged 18 and over)"	"ilc_di15"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	634286
 "                        Mean and median income by group of country of birth (population aged 18 and over)"	"ilc_di16"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	759804
 "                        Mean and median income by degree of urbanisation"	"ilc_di17"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	281376
-"                        Income in real terms (2010 SILC=100)"	"ilc_di18"	"dataset"	"08.12.2026"	"30.04.2026"	"2011"	"2025"	509
+"                        Income in real terms (2010 SILC=100)"	"ilc_di18"	"dataset"	"10.12.2026"	"10.12.2026"	"2011"	"2025"	553
 "                        Labour transitions from temporary to permanent contracts by sex -3-year average"	"ilc_lvhl36"	"dataset"	"07.12.2026"	"30.04.2026"	"2008"	"2025"	1833
 "                            Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	120759
 "                            Overcrowding rate by household type - total population"	"ilc_lvho05b"	"dataset"	"08.12.2026"	"18.05.2026"	"2003"	"2025"	15138
@@ -165,8 +165,8 @@
 "                Housing cost overburden rate by NUTS 2 region"	"ilc_lvho07_r"	"dataset"	"20.10.2026"	"19.10.2026"	"2021"	"2025"	1600
 "                Persons at risk of poverty or social exclusion by degree of urbanisation"	"ilc_peps13n"	"dataset"	"06.10.2026"	"30.04.2026"	"2015"	"2025"	2335
 "                Housing cost overburden rate by degree of urbanisation"	"ilc_lvho07d"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	3086
-"                Temporary employees as percentage of the total number of employees"	"tesem110"	"table"	"06.11.2026"	"06.11.2026"	"2005"	"2025"	615
-"                Involuntary temporary employment"	"tesem190"	"table"	"30.10.2026"	"17.04.2026"	"2005"	"2025"	913
+"                Temporary employees as percentage of the total number of employees"	"tesem110"	"table"	"10.12.2026"	"06.11.2026"	"2005"	"2025"	620
+"                Involuntary temporary employment"	"tesem190"	"table"	"10.12.2026"	"17.04.2026"	"2005"	"2025"	926
 "                            Housing cost overburden rate by age, sex and poverty status"	"ilc_lvho07a"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	126859
 "                            Housing cost overburden rate by income quintile"	"ilc_lvho07b"	"dataset"	"08.12.2026"	"27.07.2026"	"2003"	"2025"	4966
 "                            Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	120759
@@ -176,18 +176,18 @@
 "                        Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	120759
 "                        Housing cost overburden rate by tenure status"	"ilc_lvho07c"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	3986
 "                    Temporary work"	"qol_act_qlt"	"folder"	" "	" "	" "	" "	
-"                        Part-time employment and temporary contracts - annual data"	"lfsi_pt_a"	"dataset"	"06.11.2026"	"06.11.2026"	"2003"	"2025"	40729
-"                        Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	712992
+"                        Part-time employment and temporary contracts - annual data"	"lfsi_pt_a"	"dataset"	"10.12.2026"	"06.11.2026"	"2003"	"2025"	41112
+"                        Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	715866
 "                        Mean and median income by group of citizenship (population aged 18 and over)"	"ilc_di15"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	634286
 "                        Mean and median income by group of country of birth (population aged 18 and over)"	"ilc_di16"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	759804
 "                        Persons at risk of poverty or social exclusion by age, sex and group of citizenship"	"ilc_peps05n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	138450
 "                        Persons at risk of poverty or social exclusion by group of citizenship (population aged 18 and over) - EU 2020 strategy"	"ilc_peps05"	"dataset"	"08.12.2026"	"08.12.2026"	"2003"	"2020"	95192
 "                        Persons at risk of poverty or social exclusion by age, sex and group of country of birth"	"ilc_peps06n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	183759
 "                        Persons at risk of poverty or social exclusion by group of country of birth (population aged 18 and over) - EU 2020 strategy"	"ilc_peps06"	"dataset"	"08.12.2026"	"08.12.2026"	"2003"	"2020"	144638
-"                        Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	102471
-"                        Temporary employees by country of birth - % of total employees"	"lfsa_etpgacob"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	109687
-"                        Temporary employees by educational attainment level, country of birth and degree of urbanisation"	"lfst_r_e2tgaedcu"	"dataset"	"30.10.2026"	"10.09.2026"	"1995"	"2025"	968992
-"                        Temporary employees by educational attainment level, citizenship and degree of urbanisation"	"lfst_r_e2tgaednu"	"dataset"	"30.10.2026"	"10.09.2026"	"1995"	"2025"	903304
+"                        Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"10.12.2026"	"17.04.2026"	"1995"	"2025"	103274
+"                        Temporary employees by country of birth - % of total employees"	"lfsa_etpgacob"	"dataset"	"10.12.2026"	"17.04.2026"	"1995"	"2025"	110522
+"                        Temporary employees by educational attainment level, country of birth and degree of urbanisation"	"lfst_r_e2tgaedcu"	"dataset"	"10.12.2026"	"10.09.2026"	"1995"	"2025"	974164
+"                        Temporary employees by educational attainment level, citizenship and degree of urbanisation"	"lfst_r_e2tgaednu"	"dataset"	"10.12.2026"	"10.09.2026"	"1995"	"2025"	908280
 "                Temporary protection statistics on children"	"mci_asytp"	"folder"	" "	" "	" "	" "	
 "                    Decisions granting temporary protection by citizenship, age and sex - annual aggregated data"	"migr_asytpfa"	"dataset"	"26.10.2026"	"12.01.2026"	"2022"	"2025"	807342
 "                    Decisions granting temporary protection by citizenship, age and sex - quarterly data"	"migr_asytpfq"	"dataset"	"10.11.2026"	"04.11.2026"	"2022-Q1"	"2026-Q3"	3874270
@@ -205,20 +205,20 @@
 "                    Mean and median income by group of country of birth (population aged 18 and over)"	"ilc_di16"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	759804
 "                    Mean and median income by group of citizenship (population aged 18 and over)"	"ilc_di15"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	634286
 "                    Housing cost overburden rate by age, sex and poverty status"	"ilc_lvho07a"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	126859
-"                    Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	712992
-"                    Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	102471
-"                    Temporary employees by country of birth - % of total employees"	"lfsa_etpgacob"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	109687
+"                    Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	715866
+"                    Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"10.12.2026"	"17.04.2026"	"1995"	"2025"	103274
+"                    Temporary employees by country of birth - % of total employees"	"lfsa_etpgacob"	"dataset"	"10.12.2026"	"17.04.2026"	"1995"	"2025"	110522
 "                    Labour transitions from temporary to permanent contracts by sex -3-year average"	"tepsr_wc230"	"table"	"07.12.2026"	"30.04.2026"	"2008"	"2025"	1653
-"                Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	712992
-"                Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	102471
-"                Temporary employment agency workers by NACE Rev. 2 activity (2008-2026)"	"lfsa_qoe_4a6r2"	"dataset"	"30.10.2026"	"17.04.2026"	"2008"	"2025"	20975
+"                Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	715866
+"                Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"10.12.2026"	"17.04.2026"	"1995"	"2025"	103274
+"                Temporary employment agency workers by NACE Rev. 2 activity (2008-2026)"	"lfsa_qoe_4a6r2"	"dataset"	"10.12.2026"	"17.04.2026"	"2008"	"2025"	21078
 "                Temporary employment agency workers by NACE Rev. 1.1 activity (2006-2008)"	"lfsa_qoe_4a6r1"	"dataset"	"16.04.2026"	"09.01.2026"	"2006"	"2008"	2811
 "                    Temporary employment"	"sks_dimlf_te"	"folder"	" "	" "	" "	" "	
-"                        Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	712992
-"                        Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	102471
-"                        Temporary employees by country of birth - % of total employees"	"lfsa_etpgacob"	"dataset"	"30.10.2026"	"17.04.2026"	"1995"	"2025"	109687
-"                        Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	712992
-"                    Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"30.10.2026"	"17.04.2026"	"1983"	"2025"	712992
+"                        Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	715866
+"                        Temporary employees by citizenship - % of total employees"	"lfsa_etpgan"	"dataset"	"10.12.2026"	"17.04.2026"	"1995"	"2025"	103274
+"                        Temporary employees by country of birth - % of total employees"	"lfsa_etpgacob"	"dataset"	"10.12.2026"	"17.04.2026"	"1995"	"2025"	110522
+"                        Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	715866
+"                    Temporary employees by main reason"	"lfsa_etgar"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	715866
 "                    Persons at risk of poverty or social exclusion by age and sex"	"ilc_peps01n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	90372
 "                    Persons at risk of poverty or social exclusion by age, sex and group of country of birth"	"ilc_peps06n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	183759
 "                    Housing cost overburden rate by age, sex and poverty status"	"ilc_lvho07a"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	126859

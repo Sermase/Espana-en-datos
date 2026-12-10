@@ -822,7 +822,7 @@
   ]
  },
  "trenes": {
-  "hoy": 1585,
+  "hoy": 1605,
   "viajeros": 695,
   "año": "2025",
   "serie": [
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-10T17:43:42.649Z",
-  "trenes": 165,
-  "cercanias": 445,
-  "incidencias": 1147,
+  "fecha": "2026-12-10T23:01:46.056Z",
+  "trenes": 15,
+  "cercanias": 6,
+  "incidencias": 780,
   "cortes": 26,
-  "aviones": 423
+  "aviones": 126
  }
 }

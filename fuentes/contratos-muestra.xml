@@ -1,38 +1,34 @@
 
-        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828217</id>
-        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=m9BKcspQoClWhbmkna2nXQ%3D%3D"/>
-        <summary type="text">Id licitación: S-04258-2026; Órgano de Contratación: Compras de la Corporación de Radio y Televisión Española S.A.; Importe: 25000 EUR; Estado: RES</summary>
-        <title>Estudio Cualitativo Percepción RTVE en Canarias</title>
-        <updated>2026-12-07T18:54:51.324+01:00</updated>
+        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087550</id>
+        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=9y%2BAaQNd16uP%2Bo96UAV7cQ%3D%3D"/>
+        <summary type="text">Id licitación: Z25PN001/M2ECII; Órgano de Contratación: División Económica y Técnica (Cuerpo Nacional de Policía); Importe: 1969256.2 EUR; Estado: ADJ</summary>
+        <title>Adquisición de material para la lucha contra narcotráfico y crimen organizado en el campo de Gibraltar.</title>
+        <updated>2026-12-10T20:12:55.147+01:00</updated>
         <cac-place-ext:ContractFolderStatus>
-            <cbc:ContractFolderID>S-04258-2026</cbc:ContractFolderID>
-            <cbc-place-ext:ContractFolderStatusCode languageID="es" listURI="https://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc">RES</cbc-place-ext:ContractFolderStatusCode>
+            <cbc:ContractFolderID>Z25PN001/M2ECII</cbc:ContractFolderID>
+            <cbc-place-ext:ContractFolderStatusCode languageID="es" listURI="https://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc">ADJ</cbc-place-ext:ContractFolderStatusCode>
             <cac-place-ext:LocatedContractingParty>
-                <cbc:ContractingPartyTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc">6</cbc:ContractingPartyTypeCode>
-                <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">4</cbc:ActivityCode>
-                <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">1</cbc:ActivityCode>
-                <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">9</cbc:ActivityCode>
-                <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">8</cbc:ActivityCode>
-                <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=EPANNYb%2BoGQQK2TEfXGy%2BA%3D%3D</cbc:BuyerProfileURIID>
+                <cbc:ContractingPartyTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc">1</cbc:ContractingPartyTypeCode>
+                <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">3</cbc:ActivityCode>
+                <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=mSFINLsI%2B90%3D</cbc:BuyerProfileURIID>
                 <cac:Party>
-                    <cbc:WebsiteURI>https://licitaciones.rtve.es</cbc:WebsiteURI>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="DIR3">EA0008275</cbc:ID>
+                        <cbc:ID schemeName="DIR3">E03116604</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="NIF">A84818558</cbc:ID>
+                        <cbc:ID schemeName="NIF">S2816015H</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="ID_PLATAFORMA">50485810086581</cbc:ID>
+                        <cbc:ID schemeName="ID_PLATAFORMA">10000160000786</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyName>
-                        <cbc:Name>Compras de la Corporación de Radio y Televisión Española S.A.</cbc:Name>
+                        <cbc:Name>División Económica y Técnica (Cuerpo Nacional de Policía)</cbc:Name>
                     </cac:PartyName>
                     <cac:PostalAddress>
-                        <cbc:CityName>Pozuelo de Alarcón</cbc:CityName>
-                        <cbc:PostalZone>28223</cbc:PostalZone>
+                        <cbc:CityName>Madrid</cbc:CityName>
+                        <cbc:PostalZone>28043</cbc:PostalZone>
                         <cac:AddressLine>
-                            <cbc:Line>Avda. Radiotelevisión, 4</cbc:Line>
+                            <cbc:Line>Julián González Segador, 2</cbc:Line>
                         </cac:AddressLine>
                         <cac:Country>
                             <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
@@ -40,37 +36,43 @@
                         </cac:Country>
                     </cac:PostalAddress>
                     <cac:Contact>
-                        <cbc:Name>Compras de la Corporación de Radio y Televisión Española S.A.</cbc:Name>
-                        <cbc:Telephone>913464168</cbc:Telephone>
-                        <cbc:Telefax>913464168</cbc:Telefax>
-                        <cbc:ElectronicMail>licitaciones@rtve.es</cbc:ElectronicMail>
+                        <cbc:Name>División Económica y Técnica (Cuerpo Nacional de Policía)</cbc:Name>
+                        <cbc:Telephone>915821618</cbc:Telephone>
+                        <cbc:Telefax>915821805</cbc:Telefax>
+                        <cbc:ElectronicMail>dcet.licitaciones@policia.es</cbc:ElectronicMail>
                     </cac:Contact>
                 </cac:Party>
                 <cac-place-ext:ParentLocatedParty>
                     <cac:PartyName>
-                        <cbc:Name>RTVE</cbc:Name>
+                        <cbc:Name>División Económica y Técnica</cbc:Name>
                     </cac:PartyName>
                     <cac-place-ext:ParentLocatedParty>
                         <cac:PartyIdentification>
-                            <cbc:ID schemeName="DIR3">EA0000141</cbc:ID>
+                            <cbc:ID schemeName="DIR3">E04931201</cbc:ID>
                         </cac:PartyIdentification>
                         <cac:PartyName>
-                            <cbc:Name>SEPI</cbc:Name>
+                            <cbc:Name>D.G. de la Policía</cbc:Name>
                         </cac:PartyName>
                         <cac-place-ext:ParentLocatedParty>
                             <cac:PartyIdentification>
-<cbc:ID schemeName="DIR3">E05188501</cbc:ID>
+<cbc:ID schemeName="DIR3">E00129101</cbc:ID>
                             </cac:PartyIdentification>
                             <cac:PartyName>
-<cbc:Name>Ministerio de Hacienda</cbc:Name>
+<cbc:Name>Secretaría de Estado de Seguridad</cbc:Name>
                             </cac:PartyName>
                             <cac-place-ext:ParentLocatedParty>
+<cac:PartyIdentification>
+    <cbc:ID schemeName="DIR3">E00003801</cbc:ID>
+</cac:PartyIdentification>
 <cac:PartyName>
-    <cbc:Name>SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES</cbc:Name>
+    <cbc:Name>Ministerio del Interior</cbc:Name>
 </cac:PartyName>
 <cac-place-ext:ParentLocatedParty>
+    <cac:PartyIdentification>
+        <cbc:ID schemeName="DIR3">EA9999999</cbc:ID>
+    </cac:PartyIdentification>
     <cac:PartyName>
-        <cbc:Name>OTRAS ENTIDADES DEL SECTOR PÚBLICO</cbc:Name>
+        <cbc:Name>ADMINISTRACIÓN GENERAL DEL ESTADO</cbc:Name>
     </cac:PartyName>
     <cac-place-ext:ParentLocatedParty>
         <cac:PartyName>
@@ -84,24 +86,22 @@
                 </cac-place-ext:ParentLocatedParty>
             </cac-place-ext:LocatedContractingParty>
             <cac:ProcurementProject>
-                <cbc:Name>Estudio Cualitativo Percepción RTVE en Canarias</cbc:Name>
-                <cbc:TypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractCode-2.08.gc">2</cbc:TypeCode>
-                <cbc:SubTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/ServiceContractCode-1.04.gc">10</cbc:SubTypeCode>
+                <cbc:Name>Adquisición de material para la lucha contra narcotráfico y crimen organizado en el campo de Gibraltar.</cbc:Name>
+                <cbc:TypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractCode-2.08.gc">1</cbc:TypeCode>
+                <cbc:SubTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/GoodsContractCode-1.04.gc">2</cbc:SubTypeCode>
                 <cbc:MixContractIndicator>false</cbc:MixContractIndicator>
                 <cac:BudgetAmount>
-                    <cbc:EstimatedOverallContractAmount currencyID="EUR">25000</cbc:EstimatedOverallContractAmount>
-                    <cbc:TotalAmount currencyID="EUR">30250</cbc:TotalAmount>
-                    <cbc:TaxExclusiveAmount currencyID="EUR">25000</cbc:TaxExclusiveAmount>
+                    <cbc:EstimatedOverallContractAmount currencyID="EUR">1969256.2</cbc:EstimatedOverallContractAmount>
+                    <cbc:TotalAmount currencyID="EUR">2382800</cbc:TotalAmount>
+                    <cbc:TaxExclusiveAmount currencyID="EUR">1969256.2</cbc:TaxExclusiveAmount>
                 </cac:BudgetAmount>
                 <cac:RequiredCommodityClassification>
-                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">79310000</cbc:ItemClassificationCode>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35200000</cbc:ItemClassificationCode>
                 </cac:RequiredCommodityClassification>
                 <cac:RealizedLocation>
                     <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
                     <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
                     <cac:Address>
-                        <cbc:CityName>Pozuelo de Alarcón</cbc:CityName>
-                        <cbc:PostalZone>28223</cbc:PostalZone>
                         <cac:Country>
                             <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
                             <cbc:Name>España</cbc:Name>
@@ -109,167 +109,200 @@
                     </cac:Address>
                 </cac:RealizedLocation>
                 <cac:PlannedPeriod>
-                    <cbc:DurationMeasure unitCode="DAY">60</cbc:DurationMeasure>
+                    <cbc:DurationMeasure unitCode="MON">2</cbc:DurationMeasure>
                 </cac:PlannedPeriod>
             </cac:ProcurementProject>
-            <cac:TenderResult>
-                <cbc:ResultCode listURI="http://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc">9</cbc:ResultCode>
-                <cbc:Description>Mejor oferta Técnico-económica.</cbc:Description>
-                <cbc:AwardDate>2026-12-02</cbc:AwardDate>
-                <cbc:ReceivedTenderQuantity>2</cbc:ReceivedTenderQuantity>
-                <cbc:LowerTenderAmount currencyID="EUR">19100</cbc:LowerTenderAmount>
-                <cbc:HigherTenderAmount currencyID="EUR">23200</cbc:HigherTenderAmount>
-                <cbc:StartDate>2026-12-09</cbc:StartDate>
-                <cbc:SMEsReceivedTenderQuantity>2</cbc:SMEsReceivedTenderQuantity>
-                <cbc:EUNationalsReceivedTenderQuantity>0</cbc:EUNationalsReceivedTenderQuantity>
-                <cbc:NonEUNationalsReceivedTenderQuantity>0</cbc:NonEUNationalsReceivedTenderQuantity>
-                <cbc:SMEAwardedIndicator>true</cbc:SMEAwardedIndicator>
-                <cac:Contract>
-                    <cbc:ID>S-04258-2026-1</cbc:ID>
-                    <cbc:IssueDate>2026-12-04</cbc:IssueDate>
-                </cac:Contract>
-                <cac:WinningParty>
-                    <cac:PartyIdentification>
-                        <cbc:ID schemeName="NIF">A78043965</cbc:ID>
-                    </cac:PartyIdentification>
-                    <cac:PartyName>
-                        <cbc:Name>IMOP INSIGHTS, S.A.</cbc:Name>
-                    </cac:PartyName>
-                    <cac:PhysicalLocation>
-                        <cbc:CountrySubentityCode name="España" listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+            <cac:ProcurementProjectLot>
+                <cbc:ID schemeName="ID_LOTE">1</cbc:ID>
+                <cac:ProcurementProject>
+                    <cbc:Name>1246 placas balísticas</cbc:Name>
+                    <cac:BudgetAmount>
+                        <cbc:TotalAmount currencyID="EUR">293993.7</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">242970</cbc:TaxExclusiveAmount>
+                    </cac:BudgetAmount>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35200000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RealizedLocation>
+                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
+                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
                         <cac:Address>
-                            <cbc:CityName>Madrid</cbc:CityName>
-                            <cbc:PostalZone>28045</cbc:PostalZone>
                             <cac:Country>
-<cbc:IdentificationCode name="España" listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+<cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+<cbc:Name>España</cbc:Name>
                             </cac:Country>
                         </cac:Address>
-                    </cac:PhysicalLocation>
-                </cac:WinningParty>
-                <cac:AwardedTenderedProject>
-                    <cac:LegalMonetaryTotal>
-                        <cbc:TaxExclusiveAmount currencyID="EUR">23200</cbc:TaxExclusiveAmount>
-                        <cbc:PayableAmount currencyID="EUR">28072</cbc:PayableAmount>
-                    </cac:LegalMonetaryTotal>
-                </cac:AwardedTenderedProject>
-            </cac:TenderResult>
-            <cac:TenderingTerms>
-                <cbc:RequiredCurriculaIndicator>false</cbc:RequiredCurriculaIndicator>
-                <cbc:VariantConstraintIndicator>false</cbc:VariantConstraintIndicator>
-                <cbc:FundingProgramCode name="No hay financiación con fondos de la UE" listURI="http://contrataciondelestado.es/codice/cl/2.08/FundingProgramCode-2.08.gc">NO-EU</cbc:FundingProgramCode>
-                <cbc:ProcurementNationalLegislationCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ProcurementNationalLegislationCode-2.08.gc">0</cbc:ProcurementNationalLegislationCode>
-                <cbc:ReceivedAppealQuantity>0</cbc:ReceivedAppealQuantity>
-                <cac:RequiredFinancialGuarantee>
-                    <cbc:GuaranteeTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/GuaranteeTypeCode-1.04.gc">2</cbc:GuaranteeTypeCode>
-                    <cbc:AmountRate>5</cbc:AmountRate>
-                </cac:RequiredFinancialGuarantee>
-                <cac:ProcurementLegislationDocumentReference>
-                    <cbc:ID>N/A</cbc:ID>
-                </cac:ProcurementLegislationDocumentReference>
-                <cac:TendererQualificationRequest>
-                    <cac:TechnicalEvaluationCriteria>
-                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/TechnicalCapabilityTypeCode-2.0.gc">ZZZ</cbc:EvaluationCriteriaTypeCode>
-                        <cbc:Description>Desarrollada en el punto 8) del PCG</cbc:Description>
-                    </cac:TechnicalEvaluationCriteria>
-                    <cac:FinancialEvaluationCriteria>
-                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/FinancialCapabilityTypeCode-2.0.gc">ZZZ</cbc:EvaluationCriteriaTypeCode>
-                        <cbc:Description>Desarrollada en el punto 8) del PCG</cbc:Description>
-                    </cac:FinancialEvaluationCriteria>
-                </cac:TendererQualificationRequest>
-                <cac:AwardingTerms>
-                    <cac:AwardingCriteria>
-                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">SUBJ</cbc:AwardingCriteriaTypeCode>
-                        <cbc:Description>Criterio técnico subjetivo con múltiples documentos</cbc:Description>
-                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaNotAutomaticallyEvaluatedSubTypeCode-2.09.gc">99</cbc:AwardingCriteriaSubTypeCode>
-                        <cbc:WeightNumeric>40</cbc:WeightNumeric>
-                    </cac:AwardingCriteria>
-                    <cac:AwardingCriteria>
-                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
-                        <cbc:Description>Precio</cbc:Description>
-                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">1</cbc:AwardingCriteriaSubTypeCode>
-                        <cbc:WeightNumeric>60</cbc:WeightNumeric>
-                    </cac:AwardingCriteria>
-                </cac:AwardingTerms>
-                <cac:Language>
-                    <cbc:ID>es</cbc:ID>
-                </cac:Language>
-            </cac:TenderingTerms>
-            <cac:TenderingProcess>
-                <cbc:ProcedureCode listURI="https://contrataciondelestado.es/codice/cl/2.13/SyndicationTenderingProcessCode-2.13.gc">1</cbc:ProcedureCode>
-                <cbc:UrgencyCode listURI="http://contrataciondelestado.es/codice/cl/1.04/DiligenceTypeCode-1.04.gc">1</cbc:UrgencyCode>
-                <cbc:ContractingSystemCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractingSystemTypeCode-2.08.gc">0</cbc:ContractingSystemCode>
-                <cbc:SubmissionMethodCode listURI="http://contrataciondelestado.es/codice/cl/1.04/TenderDeliveryCode-1.04.gc">1</cbc:SubmissionMethodCode>
-                <cbc:OverThresholdIndicator>false</cbc:OverThresholdIndicator>
-                <cac:TenderSubmissionDeadlinePeriod>
-                    <cbc:EndDate>2026-11-19</cbc:EndDate>
-                    <cbc:EndTime>14:00:00</cbc:EndTime>
-                </cac:TenderSubmissionDeadlinePeriod>
-                <cac:AuctionTerms>
-                    <cbc:AuctionConstraintIndicator>false</cbc:AuctionConstraintIndicator>
-                </cac:AuctionTerms>
-            </cac:TenderingProcess>
-            <cac:LegalDocumentReference>
-                <cbc:ID>PLIEGOCONDGENERALES.pdf</cbc:ID>
-                <cac:Attachment>
-                    <cac:ExternalReference>
-                        <cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&amp;DocumentIdParam=lz69W0Y1BhlXO6j4FVeQ1sX/C4qxo1x7RX0kMGjfTvglTCtWTnMS8aTtzfctHfFinD8u3DB1XlTIcm1LNwPjYBVg9uTQWC%2BavHKUVNsjvFTDdQD9RyhUmzT4jZ2In4zL</cbc:URI>
-                        <cbc:DocumentHash>4VZ7pYV/aLkNguBiv4TylJYEpnA=</cbc:DocumentHash>
-                    </cac:ExternalReference>
-                </cac:Attachment>
-            </cac:LegalDocumentReference>
-            <cac:TechnicalDocumentReference>
-                <cbc:ID>Acuerdo de confidencialidad S042582026.pdf</cbc:ID>
-                <cac:Attachment>
-                    <cac:ExternalReference>
-                        <cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&amp;DocumentIdParam=grmvRueoS7yx32A2GusrlYNtXlLs03FtCOXeqFCb%2BLZ9Jop93Uet0AKZfARacHaBcX%2Bo4x8lu9YXbLiCAZAbKVFGFswXBAfEVMFuXRUhOhFJOVDbGCDM%2BMigrvuVS7Rv</cbc:URI>
-                        <cbc:DocumentHash>kwslFxHYLktOuCMkVOqSAaIaiqg=</cbc:DocumentHash>
-                    </cac:ExternalReference>
-                </cac:Attachment>
-            </cac:TechnicalDocumentReference>
-            <cac-place-ext:ValidNoticeInfo>
-                <cbc-place-ext:NoticeTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.11/TenderingNoticeTypeCode-2.11.gc">DOC_CAN_ADJ</cbc-place-ext:NoticeTypeCode>
-                <cac-place-ext:AdditionalPublicationStatus>
-                    <cbc-place-ext:PublicationMediaName>Perfil del contratante</cbc-place-ext:PublicationMediaName>
-                    <cac-place-ext:AdditionalPublicationDocumentReference>
-                        <cbc:IssueDate>2026-12-02</cbc:IssueDate>
-                    </cac-place-ext:AdditionalPublicationDocumentReference>
-                </cac-place-ext:AdditionalPublicationStatus>
-            </cac-place-ext:ValidNoticeInfo>
-            <cac-place-ext:ValidNoticeInfo>
-                <cbc-place-ext:NoticeTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.11/TenderingNoticeTypeCode-2.11.gc">DOC_CD</cbc-place-ext:NoticeTypeCode>
-                <cac-place-ext:AdditionalPublicationStatus>
-                    <cbc-place-ext:PublicationMediaName>Perfil del contratante</cbc-place-ext:PublicationMediaName>
-                    <cac-place-ext:AdditionalPublicationDocumentReference>
-                        <cbc:IssueDate>2026-11-03</cbc:IssueDate>
-                    </cac-place-ext:AdditionalPublicationDocumentReference>
-                </cac-place-ext:AdditionalPublicationStatus>
-            </cac-place-ext:ValidNoticeInfo>
-            <cac-place-ext:ValidNoticeInfo>
-                <cbc-place-ext:NoticeTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.11/TenderingNoticeTypeCode-2.11.gc">DOC_CN</cbc-place-ext:NoticeTypeCode>
-                <cac-place-ext:AdditionalPublicationStatus>
-                    <cbc-place-ext:PublicationMediaName>Perfil del contratante</cbc-place-ext:PublicationMediaName>
-                    <cac-place-ext:AdditionalPublicationDocumentReference>
-                        <cbc:IssueDate>2026-11-03</cbc:IssueDate>
-                    </cac-place-ext:AdditionalPublicationDocumentReference>
-                </cac-place-ext:AdditionalPublicationStatus>
-            </cac-place-ext:ValidNoticeInfo>
-            <cac-place-ext:ValidNoticeInfo>
-                <cbc-place-ext:NoticeTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.11/TenderingNoticeTypeCode-2.11.gc">DOC_FORM</cbc-place-ext:NoticeTypeCode>
-                <cac-place-ext:AdditionalPublicationStatus>
-                    <cbc-place-ext:PublicationMediaName>Perfil del contratante</cbc-place-ext:PublicationMediaName>
-                    <cac-place-ext:AdditionalPublicationDocumentReference>
-                        <cbc:IssueDate>2026-12-07</cbc:IssueDate>
-                    </cac-place-ext:AdditionalPublicationDocumentReference>
-                </cac-place-ext:AdditionalPublicationStatus>
-            </cac-place-ext:ValidNoticeInfo>
-            <cac-place-ext:GeneralDocument>
-                <cac-place-ext:GeneralDocumentDocumentReference>
-                    <cbc:ID>2026-4a6bef01-90ef-41ef-8409-c0222e5f1ed5</cbc:ID>
-                    <cbc:DocumentTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/GeneralContractDocuments-2.08.gc">ZZZ</cbc:DocumentTypeCode>
-                    <cac:Attachment>
-                        <cac:ExternalReference>
-                            <cbc:URI>https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&amp;cmpntname=GetDocumentsById&amp;source=library&amp;DocumentIdParam=2026-4a6bef01-90ef-41ef-8409-c0222e5f1ed5</cbc:URI>
-                            <cbc:FileName>Resumen técnico-económico</cbc:FileName>
-                        </cac:ExternalReference>
-                    </cac:Attachment>
-                </cac-place-ext:GeneralDocumentDocumentRefe
+                    </cac:RealizedLocation>
+                </cac:ProcurementProject>
+            </cac:ProcurementProjectLot>
+            <cac:ProcurementProjectLot>
+                <cbc:ID schemeName="ID_LOTE">2</cbc:ID>
+                <cac:ProcurementProject>
+                    <cbc:Name>100 porta placas</cbc:Name>
+                    <cac:BudgetAmount>
+                        <cbc:TotalAmount currencyID="EUR">24992.55</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">20655</cbc:TaxExclusiveAmount>
+                    </cac:BudgetAmount>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35200000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RealizedLocation>
+                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
+                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                        <cac:Address>
+                            <cac:Country>
+<cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+<cbc:Name>España</cbc:Name>
+                            </cac:Country>
+                        </cac:Address>
+                    </cac:RealizedLocation>
+                </cac:ProcurementProject>
+            </cac:ProcurementProjectLot>
+            <cac:ProcurementProjectLot>
+                <cbc:ID schemeName="ID_LOTE">3</cbc:ID>
+                <cac:ProcurementProject>
+                    <cbc:Name>200 porta placas</cbc:Name>
+                    <cac:BudgetAmount>
+                        <cbc:TotalAmount currencyID="EUR">44508.64</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">36784</cbc:TaxExclusiveAmount>
+                    </cac:BudgetAmount>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35200000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RealizedLocation>
+                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
+                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                        <cac:Address>
+                            <cac:Country>
+<cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+<cbc:Name>España</cbc:Name>
+                            </cac:Country>
+                        </cac:Address>
+                    </cac:RealizedLocation>
+                </cac:ProcurementProject>
+            </cac:ProcurementProjectLot>
+            <cac:ProcurementProjectLot>
+                <cbc:ID schemeName="ID_LOTE">4</cbc:ID>
+                <cac:ProcurementProject>
+                    <cbc:Name>200 porta placas</cbc:Name>
+                    <cac:BudgetAmount>
+                        <cbc:TotalAmount currencyID="EUR">49997.2</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">41320</cbc:TaxExclusiveAmount>
+                    </cac:BudgetAmount>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35200000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RealizedLocation>
+                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
+                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                        <cac:Address>
+                            <cac:Country>
+<cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+<cbc:Name>España</cbc:Name>
+                            </cac:Country>
+                        </cac:Address>
+                    </cac:RealizedLocation>
+                </cac:ProcurementProject>
+            </cac:ProcurementProjectLot>
+            <cac:ProcurementProjectLot>
+                <cbc:ID schemeName="ID_LOTE">5</cbc:ID>
+                <cac:ProcurementProject>
+                    <cbc:Name>350 chalecos internos</cbc:Name>
+                    <cac:BudgetAmount>
+                        <cbc:TotalAmount currencyID="EUR">167706</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">138600</cbc:TaxExclusiveAmount>
+                    </cac:BudgetAmount>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35200000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35815100</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RealizedLocation>
+                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
+                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                        <cac:Address>
+                            <cac:Country>
+<cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+<cbc:Name>España</cbc:Name>
+                            </cac:Country>
+                        </cac:Address>
+                    </cac:RealizedLocation>
+                </cac:ProcurementProject>
+            </cac:ProcurementProjectLot>
+            <cac:ProcurementProjectLot>
+                <cbc:ID schemeName="ID_LOTE">6</cbc:ID>
+                <cac:ProcurementProject>
+                    <cbc:Name>1000 chalecos externos</cbc:Name>
+                    <cac:BudgetAmount>
+                        <cbc:TotalAmount currencyID="EUR">586850</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">485000</cbc:TaxExclusiveAmount>
+                    </cac:BudgetAmount>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35200000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35815100</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RealizedLocation>
+                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
+                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                        <cac:Address>
+                            <cac:Country>
+<cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+<cbc:Name>España</cbc:Name>
+                            </cac:Country>
+                        </cac:Address>
+                    </cac:RealizedLocation>
+                </cac:ProcurementProject>
+            </cac:ProcurementProjectLot>
+            <cac:ProcurementProjectLot>
+                <cbc:ID schemeName="ID_LOTE">7</cbc:ID>
+                <cac:ProcurementProject>
+                    <cbc:Name>220 cascos protección</cbc:Name>
+                    <cac:BudgetAmount>
+                        <cbc:TotalAmount currencyID="EUR">240112.4</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">198440</cbc:TaxExclusiveAmount>
+                    </cac:BudgetAmount>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">18444200</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35200000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RealizedLocation>
+                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
+                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                        <cac:Address>
+                            <cac:Country>
+<cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+<cbc:Name>España</cbc:Name>
+                            </cac:Country>
+                        </cac:Address>
+                    </cac:RealizedLocation>
+                </cac:ProcurementProject>
+            </cac:ProcurementProjectLot>
+            <cac:ProcurementProjectLot>
+                <cbc:ID schemeName="ID_LOTE">8</cbc:ID>
+                <cac:ProcurementProject>
+                    <cbc:Name>100 cascos balísticos</cbc:Name>
+                    <cac:BudgetAmount>
+                        <cbc:TotalAmount currencyID="EUR">974638.06</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">805486</cbc:TaxExclusiveAmount>
+                    </cac:BudgetAmount>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">18444200</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35200000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RealizedLocation>
+                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
+                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                        <cac:Address>
+                            <cac:Country>
+<cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+<cbc:Name>España</cbc:Name>
+                            </cac:Country>
+                        </cac:Address>
+                    </ca
