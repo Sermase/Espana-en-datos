@@ -31,8 +31,8 @@
  },
  "energia": {
   "ren": 35,
-  "pvpc": 0.246,
-  "fecha": "2026-12-09"
+  "pvpc": 0.247,
+  "fecha": "2026-12-10"
  },
  "comercio": {
   "año": "2025",
@@ -720,7 +720,7 @@
   ]
  },
  "trenes": {
-  "hoy": 1579,
+  "hoy": 1585,
   "viajeros": 695,
   "año": "2025",
   "serie": [
@@ -785,29 +785,12 @@
   ]
  },
  "contratos": {
-  "n": 404,
-  "eur": 299550255,
-  "desde": "2026-12-05",
-  "hasta": "2026-12-07",
-  "unaOferta": 43,
-  "tipos": [
-   [
-    "Servicios",
-    174030759
-   ],
-   [
-    "Obras",
-    93507551
-   ],
-   [
-    "Suministros",
-    31135950
-   ],
-   [
-    "Privado",
-    839893
-   ]
-  ]
+  "n": 0,
+  "eur": 0,
+  "desde": "2026-12-08",
+  "hasta": "2026-12-09",
+  "unaOferta": null,
+  "tipos": []
  },
  "presupuestos": {
   "año": 2026,
@@ -873,11 +856,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-09T21:24:21.166Z",
-  "trenes": 89,
-  "cercanias": 281,
-  "incidencias": 814,
+  "fecha": "2026-12-10T07:13:07.063Z",
+  "trenes": 147,
+  "cercanias": 498,
+  "incidencias": 1221,
   "cortes": 26,
-  "aviones": 245
+  "aviones": 367
  }
 }

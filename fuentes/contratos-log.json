@@ -1,68 +1,65 @@
 {
- "fecha": "2026-12-09T21:24:32.883Z",
+ "fecha": "2026-12-10T07:13:19.374Z",
  "avisos": [
-  "plataforma página 6: The operation was aborted due to timeout",
-  "agregadas página 6: The operation was aborted due to timeout"
+  "plataforma página 2: The operation was aborted due to timeout"
  ],
  "paginas": {
-  "plataforma": 6,
-  "agregadas": 6
+  "plataforma": 2,
+  "agregadas": 3
  },
  "codigos": {
   "estado": {
-   "PUB": 1145,
-   "EV": 1560,
-   "RES": 1323,
-   "ADJ": 1031,
-   "PRE": 14,
-   "ANUL": 7
+   "PUB": 444,
+   "EV": 546,
+   "RES": 511,
+   "ADJ": 379,
+   "PRE": 9,
+   "ANUL": 2
   },
   "tipo": {
-   "1": 1572,
-   "2": 2419,
-   "3": 865,
-   "7": 26,
-   "8": 75,
+   "1": 615,
+   "2": 921,
+   "3": 278,
+   "7": 11,
+   "8": 21,
    "21": 1,
-   "22": 52,
+   "22": 18,
    "32": 2,
-   "50": 41,
-   "999": 27
+   "50": 8,
+   "999": 16
   },
   "proc": {
-   "1": 2666,
-   "2": 145,
-   "3": 289,
-   "4": 7,
-   "7": 12,
-   "8": 7,
-   "9": 1519,
-   "13": 11,
-   "14": 59,
-   "100": 68,
-   "999": 296,
-   "?": 1
+   "1": 1116,
+   "2": 51,
+   "3": 105,
+   "7": 5,
+   "8": 1,
+   "9": 464,
+   "13": 3,
+   "14": 17,
+   "100": 7,
+   "999": 119,
+   "?": 3
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 2402,
-   "Universidades": 430,
-   "Empresas y entes públicos": 391,
-   "Comunidades autónomas": 1267,
-   "Estado": 242,
-   "Otros": 348
+   "Ayuntamientos y entes locales": 797,
+   "Universidades": 220,
+   "Empresas y entes públicos": 69,
+   "Comunidades autónomas": 577,
+   "Estado": 65,
+   "Otros": 163
   },
   "sistema": {
-   "0": 4562,
-   "1": 118,
-   "2": 24,
-   "3": 288,
-   "4": 87,
-   "?": 1
+   "0": 1665,
+   "1": 60,
+   "2": 10,
+   "3": 128,
+   "4": 28
   },
   "sistemaAM": {
-   "0": 9,
-   "1": 75,
-   "3": 41
+   "0": 2,
+   "1": 39,
+   "3": 20
   }
  },
  "cadenas": {
@@ -127,11 +124,11 @@
   "Comunidades autónomas · Delegación Provincial de la Consejería de Sanidad en Albacete / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Delegación Provincial de la Consejería de Sanidad en Albacete",
   "Estado · Autoridad Portuaria de Ferrol-San Cibrao / Secretaría de Estado de Transportes y Movilidad Sostenible / Sector Público": "Presidencia de la Autoridad Portuaria de Ferrol San Cibrao"
  },
- "segundos": 1032,
- "expedientes": 5080,
+ "segundos": 1065,
+ "expedientes": 1891,
  "desdeFeed": {
-  "plataforma": "2026-12-04T09:57:01.957Z",
-  "agregadas": "2026-12-01T15:07:10.208Z"
+  "plataforma": "2026-12-07T08:00:00.000Z",
+  "agregadas": "2026-12-02T23:26:25.465Z"
  },
- "corte": "2026-12-05"
+ "corte": "2026-12-08"
 }
