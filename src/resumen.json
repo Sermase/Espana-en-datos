@@ -32,7 +32,7 @@
  "energia": {
   "ren": 35,
   "pvpc": 0.247,
-  "fecha": "2026-12-10"
+  "fecha": "2026-12-11"
  },
  "comercio": {
   "año": "2025",
@@ -371,13 +371,9 @@
  "empresas": {
   "total": 3310824,
   "año": 2025,
-  "creadas12": 134629,
-  "mes": "2026-09",
+  "creadas12": 133817,
+  "mes": "2026-10",
   "serie": [
-   [
-    10706,
-    2158
-   ],
    [
     9970,
     2282
@@ -469,6 +465,10 @@
    [
     9174,
     1406
+   ],
+   [
+    10855,
+    2112
    ]
   ]
  },
@@ -696,7 +696,7 @@
    "Teide",
    3715
   ],
-  "conNieve": 15,
+  "conNieve": 16,
   "estaciones": 47,
   "perfil": [
    3715,
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-10T23:01:46.056Z",
-  "trenes": 15,
-  "cercanias": 6,
-  "incidencias": 780,
+  "fecha": "2026-12-11T08:49:06.516Z",
+  "trenes": 134,
+  "cercanias": 409,
+  "incidencias": 1351,
   "cortes": 26,
-  "aviones": 126
+  "aviones": 475
  }
 }
