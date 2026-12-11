@@ -30,7 +30,7 @@
   ]
  },
  "energia": {
-  "ren": 35,
+  "ren": 47,
   "pvpc": 0.247,
   "fecha": "2026-12-11"
  },
@@ -369,8 +369,8 @@
   ]
  },
  "empresas": {
-  "total": 3310824,
-  "año": 2025,
+  "total": 3356719,
+  "año": 2026,
   "creadas12": 133817,
   "mes": "2026-10",
   "serie": [
@@ -696,7 +696,7 @@
    "Teide",
    3715
   ],
-  "conNieve": 16,
+  "conNieve": 15,
   "estaciones": 47,
   "perfil": [
    3715,
@@ -887,27 +887,27 @@
   ]
  },
  "contratos": {
-  "n": 404,
-  "eur": 299550255,
+  "n": 3046,
+  "eur": 2249830791,
   "desde": "2026-12-05",
-  "hasta": "2026-12-09",
-  "unaOferta": 43,
+  "hasta": "2026-12-10",
+  "unaOferta": 45,
   "tipos": [
    [
     "Servicios",
-    174030759
+    1310757387
    ],
    [
     "Obras",
-    93507551
+    645337815
    ],
    [
     "Suministros",
-    31135950
+    269149191
    ],
    [
     "Privado",
-    839893
+    13703533
    ]
   ]
  },
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-11T08:49:06.516Z",
-  "trenes": 134,
-  "cercanias": 409,
-  "incidencias": 1351,
-  "cortes": 26,
-  "aviones": 475
+  "fecha": "2026-12-11T19:05:46.166Z",
+  "trenes": 175,
+  "cercanias": 439,
+  "incidencias": 888,
+  "cortes": 29,
+  "aviones": 409
  }
 }

@@ -1,19 +1,19 @@
 {
  "precio_componentes": {
-  "Mercados/Mercado diario": "154 · 2014-01 → 2026-10 168.45",
-  "Mercados/Mercado intradiario (subastas MIBEL y continuo)": "154 · 2014-01 → 2026-10 -0.35",
-  "Servicios-ajuste/Restricciones técnicas PDBF": "154 · 2014-01 → 2026-10 18.23",
-  "Servicios-ajuste/Banda de regulación secundaria": "154 · 2014-01 → 2026-10 4.84",
-  "Servicios-ajuste/Restricciones técnicas en tiempo real": "154 · 2014-01 → 2026-10 3.03",
-  "Servicios-ajuste/Incumplimiento de energía de balance": "143 · 2014-06 → 2026-10 -0.89",
-  "Servicios-ajuste/Coste desvíos": "154 · 2014-01 → 2026-10 0.66",
-  "Servicios-ajuste/Saldo desvíos": "154 · 2014-01 → 2026-10 -0.69",
-  "Servicios-ajuste/Control del factor de potencia": "154 · 2014-01 → 2026-10 -0.01",
-  "Servicios-ajuste/Saldo PO 14.6": "154 · 2014-01 → 2026-10 0.12",
-  "Servicios-ajuste/Servicios de ajuste": "154 · 2014-01 → 2026-10 25.29",
-  "Servicios-pagos/Pagos por capacidad": "154 · 2014-01 → 2026-10 0.13",
-  "Precio total/Precio total (€/MWh)": "154 · 2014-01 → 2026-10 192",
-  "Energia/Energía de cierre (MWh)": "154 · 2014-01 → 2026-10 19171580.81"
+  "Mercados/Mercado diario": "155 · 2014-01 → 2026-11 170.6",
+  "Mercados/Mercado intradiario (subastas MIBEL y continuo)": "155 · 2014-01 → 2026-11 -0.38",
+  "Servicios-ajuste/Restricciones técnicas PDBF": "155 · 2014-01 → 2026-11 16.13",
+  "Servicios-ajuste/Banda de regulación secundaria": "155 · 2014-01 → 2026-11 4.5",
+  "Servicios-ajuste/Restricciones técnicas en tiempo real": "155 · 2014-01 → 2026-11 3",
+  "Servicios-ajuste/Incumplimiento de energía de balance": "144 · 2014-06 → 2026-11 -0.69",
+  "Servicios-ajuste/Coste desvíos": "155 · 2014-01 → 2026-11 0.56",
+  "Servicios-ajuste/Saldo desvíos": "155 · 2014-01 → 2026-11 -0.74",
+  "Servicios-ajuste/Control del factor de potencia": "155 · 2014-01 → 2026-11 -0.01",
+  "Servicios-ajuste/Saldo PO 14.6": "155 · 2014-01 → 2026-11 0.02",
+  "Servicios-ajuste/Servicios de ajuste": "155 · 2014-01 → 2026-11 22.77",
+  "Servicios-pagos/Pagos por capacidad": "155 · 2014-01 → 2026-11 0.17",
+  "Precio total/Precio total (€/MWh)": "155 · 2014-01 → 2026-11 191.69",
+  "Energia/Energía de cierre (MWh)": "155 · 2014-01 → 2026-11 19687136.5"
  },
  "_fallos_intercambios/todas-fronteras-programados": [
   "2010: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\",",

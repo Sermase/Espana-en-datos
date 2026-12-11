@@ -1,68 +1,65 @@
 {
- "fecha": "2026-12-11T08:49:17.754Z",
- "avisos": [
-  "plataforma página 2: The operation was aborted due to timeout",
-  "agregadas página 2: The operation was aborted due to timeout",
-  "Sin expedientes: no se sobrescribe el fichero"
- ],
+ "fecha": "2026-12-11T19:05:59.284Z",
+ "avisos": [],
  "paginas": {
-  "plataforma": 2,
-  "agregadas": 2
+  "plataforma": 14,
+  "agregadas": 16
  },
  "codigos": {
   "estado": {
-   "ADJ": 332,
-   "RES": 405,
-   "EV": 512,
-   "PUB": 375,
-   "PRE": 4,
-   "ANUL": 1
+   "ADJ": 2430,
+   "RES": 3963,
+   "EV": 3678,
+   "PUB": 2614,
+   "PRE": 37,
+   "ANUL": 19
   },
   "tipo": {
-   "1": 496,
-   "2": 765,
-   "3": 274,
-   "7": 11,
-   "8": 33,
-   "21": 1,
-   "22": 20,
-   "32": 1,
-   "50": 18,
-   "999": 10
+   "1": 3972,
+   "2": 6085,
+   "3": 2132,
+   "7": 62,
+   "8": 172,
+   "21": 4,
+   "22": 129,
+   "32": 3,
+   "50": 118,
+   "999": 64
   },
   "proc": {
-   "1": 848,
-   "2": 54,
-   "3": 91,
-   "4": 3,
-   "7": 4,
-   "8": 1,
-   "9": 502,
-   "13": 4,
-   "14": 30,
-   "100": 14,
-   "999": 75,
+   "1": 6527,
+   "2": 431,
+   "3": 802,
+   "4": 33,
+   "7": 48,
+   "8": 15,
+   "9": 3743,
+   "13": 35,
+   "14": 146,
+   "100": 190,
+   "999": 768,
    "?": 3
   },
   "nivel": {
-   "Estado": 77,
-   "Ayuntamientos y entes locales": 782,
-   "Comunidades autónomas": 413,
-   "Universidades": 116,
-   "Otros": 103,
-   "Empresas y entes públicos": 138
+   "Estado": 711,
+   "Ayuntamientos y entes locales": 5727,
+   "Comunidades autónomas": 3275,
+   "Universidades": 975,
+   "Otros": 910,
+   "Empresas y entes públicos": 1143
   },
   "sistema": {
-   "0": 1422,
-   "1": 33,
-   "2": 6,
-   "3": 131,
-   "4": 37
+   "0": 11192,
+   "1": 282,
+   "2": 54,
+   "3": 921,
+   "4": 288,
+   "?": 4
   },
   "sistemaAM": {
-   "0": 1,
-   "1": 22,
-   "3": 22
+   "0": 20,
+   "1": 171,
+   "3": 225
   }
  },
  "cadenas": {
@@ -127,11 +124,11 @@
   "Estado · Dirección Provincial de la TGSS de Castellon / Sector Público": "TGSS-Dirección provincial de Castellón",
   "Comunidades autónomas · Gerencia Sector Sanitario de Zaragoza 3 / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Gerencia Sector Sanitario de Zaragoza 3"
  },
- "segundos": 992,
- "expedientes": 1629,
+ "segundos": 1060,
+ "expedientes": 12741,
  "desdeFeed": {
-  "plataforma": "2026-12-10T12:27:48.249Z",
-  "agregadas": "2026-12-03T11:06:18.428Z"
+  "plataforma": "2026-12-04T13:40:04.443Z",
+  "agregadas": "2026-11-25T15:03:49.302Z"
  },
- "corte": "2026-12-11"
+ "corte": "2026-12-05"
 }

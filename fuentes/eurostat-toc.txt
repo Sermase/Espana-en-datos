@@ -58,13 +58,13 @@
 "                            Employees with temporary contracts - annual data"	"tps00073"	"table"	"10.12.2026"	"06.11.2026"	"2014"	"2025"	1631
 "                        Part-time employment and temporary contracts - quarterly data"	"lfsi_pt_q"	"dataset"	"10.12.2026"	"10.12.2026"	"2003-Q1"	"2026-Q3"	676792
 "                    Temporary employment"	"lfsq_emptemp"	"folder"	" "	" "	" "	" "	
-"                        Temporary employees by educational attainment level - quarterly data"	"lfsq_etgaed"	"dataset"	"10.12.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	803991
-"                        Temporary employees by economic activity (NACE Rev. 2.1) - quarterly data"	"lfsq_etgan21"	"dataset"	"11.09.2026"	"11.09.2026"	"2026-Q1"	"2026-Q2"	41418
-"                        Temporary employees by economic activity (NACE Rev. 2) (2008-2026) - quarterly data"	"lfsq_etgan2"	"dataset"	"10.12.2026"	"11.09.2026"	"2008-Q1"	"2026-Q2"	1650697
+"                        Temporary employees by educational attainment level - quarterly data"	"lfsq_etgaed"	"dataset"	"11.12.2026"	"11.12.2026"	"1998-Q1"	"2026-Q3"	813770
+"                        Temporary employees by economic activity (NACE Rev. 2.1) - quarterly data"	"lfsq_etgan21"	"dataset"	"11.12.2026"	"11.12.2026"	"2026-Q1"	"2026-Q3"	61711
+"                        Temporary employees by economic activity (NACE Rev. 2) (2008-2026) - quarterly data"	"lfsq_etgan2"	"dataset"	"11.12.2026"	"11.12.2026"	"2008-Q1"	"2026-Q3"	1667916
 "                        Temporary employees by economic activity (NACE Rev. 1.1) (1998-2008) - quarterly data"	"lfsq_etgana"	"dataset"	"16.04.2026"	"07.01.2026"	"1998-Q1"	"2008-Q4"	968479
-"                        Temporary employees by occupation - quarterly data"	"lfsq_etgais"	"dataset"	"10.12.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	1625267
-"                        Temporary employees by duration of the employment contract - quarterly data"	"lfsq_etgadc"	"dataset"	"10.12.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	1507220
-"                        Temporary employees - % of total employees - quarterly data"	"lfsq_etpga"	"dataset"	"10.12.2026"	"11.09.2026"	"1998-Q1"	"2026-Q2"	255085
+"                        Temporary employees by occupation - quarterly data"	"lfsq_etgais"	"dataset"	"11.12.2026"	"11.12.2026"	"1998-Q1"	"2026-Q3"	1640425
+"                        Temporary employees by duration of the employment contract - quarterly data"	"lfsq_etgadc"	"dataset"	"11.12.2026"	"11.12.2026"	"1998-Q1"	"2026-Q3"	1521884
+"                        Temporary employees - % of total employees - quarterly data"	"lfsq_etpga"	"dataset"	"11.12.2026"	"11.12.2026"	"1998-Q1"	"2026-Q3"	257564
 "                    Temporary employment"	"lfsa_emptemp"	"folder"	" "	" "	" "	" "	
 "                        Temporary employees by educational attainment level"	"lfsa_etgaed"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	256352
 "                        Temporary employees by economic activity (NACE Rev. 2) (2008-2026)"	"lfsa_etgan2"	"dataset"	"10.12.2026"	"17.04.2026"	"2008"	"2025"	513840
@@ -130,7 +130,7 @@
 "                        Mean and median income by group of citizenship (population aged 18 and over)"	"ilc_di15"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	634286
 "                        Mean and median income by group of country of birth (population aged 18 and over)"	"ilc_di16"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	759804
 "                        Mean and median income by degree of urbanisation"	"ilc_di17"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	281376
-"                        Income in real terms (2010 SILC=100)"	"ilc_di18"	"dataset"	"10.12.2026"	"10.12.2026"	"2011"	"2025"	553
+"                        Income in real terms (2010 SILC=100)"	"ilc_di18"	"dataset"	"11.12.2026"	"11.12.2026"	"2011"	"2025"	528
 "                        Labour transitions from temporary to permanent contracts by sex -3-year average"	"ilc_lvhl36"	"dataset"	"07.12.2026"	"30.04.2026"	"2008"	"2025"	1833
 "                            Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	120759
 "                            Overcrowding rate by household type - total population"	"ilc_lvho05b"	"dataset"	"08.12.2026"	"18.05.2026"	"2003"	"2025"	15138
