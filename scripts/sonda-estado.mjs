@@ -1,34 +1,30 @@
-// Sonda (2.ª) para Presupuestos del Estado y Mecanismo de Recuperación: hojas del libro mensual de la IGAE
-// (busca políticas de gasto y MRR) y la respuesta de Eurostat gov_rrf. Solo con [sonda]. Escribe fuentes/sonda-estado2.json.
+// Sonda: vías oficiales para los precios de carburantes cuando la API REST no conecta (diciembre de 2026).
+// Solo con [sonda]. Escribe fuentes/sonda-carburantes.json: estado, tamaño y principio de cada respuesta.
 import { writeFileSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
-import XLSX from 'xlsx'
+import dns from 'node:dns/promises'
 const here = (p) => fileURLToPath(new URL(p, import.meta.url))
-const UA = { 'User-Agent': 'espana-en-datos/1.0 (https://github.com/Sermase/Espana-en-datos)' }
-const D = 'https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/'
-const out = { fecha: new Date().toISOString(), libros: {}, eurostat: {} }
-const get = async (u, ms = 180000) => { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(ms) }); return { r, buf: Buffer.from(await r.arrayBuffer()) } }
-for (const f of ['MENSUAL OCTUBRE 2026.xlsx', 'MENSUAL OCTUBRE 2026 ANEXO I.xlsx', 'MENSUAL OCTUBRE 2026 ANEXO II.xlsx', 'MENSUAL DICIEMBRE 2025.xlsx', 'EXTRACTO DICIEMBRE 2025 (EXCEL).xlsx']) {
-  try {
-    const { r, buf } = await get(D + encodeURIComponent(f))
-    if (!r.ok) { out.libros[f] = { estado: r.status }; continue }
-    const wb = XLSX.read(buf, { type: 'buffer' })
-    const titulos = {}
-    for (const h of wb.SheetNames) { const a = XLSX.utils.sheet_to_json(wb.Sheets[h], { header: 1, raw: true, blankrows: false }); titulos[h] = String(a.slice(0, 4).flat().filter(Boolean).join(' | ')).replace(/\s+/g, ' ').slice(0, 160) + ` [${a.length} filas]` }
-    const muestra = {}
-    for (const h of wb.SheetNames.filter(h => /recup|mrr|resil|pol[ií]t|área|area|programa/i.test(titulos[h] + h)).slice(0, 10)) {
-      muestra[h] = XLSX.utils.sheet_to_json(wb.Sheets[h], { header: 1, raw: true, blankrows: false }).slice(0, 60).map(f => f.slice(0, 12))
-    }
-    out.libros[f] = { estado: r.status, bytes: buf.length, hojas: titulos, muestra }
-  } catch (e) { out.libros[f] = { error: String(e.message ?? e) } }
+const out = { fecha: new Date().toISOString(), dns: {}, pruebas: {} }
+for (const h of ['energia.serviciosmin.gob.es', 'sedeaplicaciones.minetur.gob.es', 'geoportalgasolineras.es']) {
+  try { out.dns[h] = await dns.lookup(h, { all: true }) } catch (e) { out.dns[h] = String(e.code ?? e.message) }
 }
-for (const q of ['gov_rrf?geo=ES', 'gov_rrf?geo=ES&unit=MIO_EUR', 'gov_rrf']) {
+const C = [
+  ['rest-nuevo', 'https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/'],
+  ['rest-nuevo-ipv6', 'https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/', '-6'],
+  ['rest-nuevo-listados', 'https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/Listados/Provincias/'],
+  ['geoportal-inicio', 'https://geoportalgasolineras.es/geoportal-instalaciones/Inicio'],
+  ['geoportal-xls', 'https://geoportalgasolineras.es/resources/files/preciosEESS_es.xls'],
+  ['geoportal-descargas', 'https://geoportalgasolineras.es/geoportal-instalaciones/DescargarFicheros'],
+  ['datos-gob', 'https://datos.gob.es/apidata/catalog/dataset/title/carburantes.json'],
+]
+for (const [k, u, ip] of C) {
   try {
-    const { r, buf } = await get('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/' + q), txt = buf.toString('utf8')
-    let j = null; try { j = JSON.parse(txt) } catch {}
-    out.eurostat[q] = j?.id ? { estado: r.status, label: j.label, updated: j.updated, valores: Object.keys(j.value ?? {}).length, dims: Object.fromEntries(j.id.map(d => [d, Object.entries(j.dimension[d].category.label).slice(0, 80)])) } : { estado: r.status, cuerpo: txt.slice(0, 800) }
-    if (j?.id) break
-  } catch (e) { out.eurostat[q] = { error: String(e.message ?? e) } }
+    const args = ['-sS', ...(ip ? [ip] : []), '--connect-timeout', '25', '--max-time', '120', '-o', '/tmp/sonda.bin', '-w', '%{http_code} %{size_download} %{content_type} %{remote_ip} %{time_connect}', '-A', 'espana-en-datos (GitHub Actions)', u]
+    const w = execFileSync('curl', args).toString()
+    const cuerpo = execFileSync('head', ['-c', '600', '/tmp/sonda.bin']).toString('latin1')
+    out.pruebas[k] = { u, w, cuerpo: cuerpo.replace(/\s+/g, ' ').slice(0, 600), enlaces: [...cuerpo.matchAll(/href="([^"]+\.(?:xls|xlsx|csv|json|zip)[^"]*)"/g)].map(m => m[1]).slice(0, 20) }
+  } catch (e) { out.pruebas[k] = { u, error: String(e.stderr ?? e.message).trim().slice(0, 300) } }
 }
-writeFileSync(here('../fuentes/sonda-estado2.json'), JSON.stringify(out, null, 1))
-console.log('Sonda 2:', Object.entries(out.libros).map(([k, v]) => `${k}: ${v.estado ?? v.error} ${Object.keys(v.hojas ?? {}).length} hojas`).join(' · '))
+writeFileSync(here('../fuentes/sonda-carburantes.json'), JSON.stringify(out, null, 1))
+console.log('Sonda carburantes:', Object.entries(out.pruebas).map(([k, v]) => `${k}: ${v.w ?? v.error}`).join(' · '))
