@@ -272,6 +272,11 @@ export default function App() {
       int && def && <>En {a} los intereses de la deuda ({mm(int)}) fueron {int > def ? <><b>más</b> que todo el gasto en defensa ({mm(def)})</> : <>menos que el gasto en defensa ({mm(def)})</>}.</>,
       pen && edu && <>Solo en pensiones de jubilación se gastan {nf(pen / edu, 1)} veces lo que en toda la educación: {eur((pen * 1e6) / pob)} por habitante al año.</>,
       uni && <>La universidad pública cuesta {eur((uni * 1e6) / pob)} por habitante al año ({mm(uni)}).</>,
+      // presión fiscal: impuestos y cotizaciones efectivas sobre el PIB → «el día de la liberación fiscal»
+      (() => { const y = años(d.imp.D2 ?? {}).filter(x => d.pib[x] && d.imp.D5?.[x] != null).at(-1); if (!y) return null
+        const cot = (d.imp.D611?.[y] ?? 0) + (d.imp.D613?.[y] ?? 0) || (d.imp.D61?.[y] ?? 0), tot = d.imp.D2[y] + d.imp.D5[y] + cot + (d.imp.D91?.[y] ?? 0), p = tot / d.pib[y]
+        const dia = new Date(Date.UTC(+y, 0, 1) + Math.round(p * 365) * 864e5).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', timeZone: 'UTC' })
+        return <>Impuestos y cotizaciones sumaron el <b>{pct(p * 100)}</b> del PIB en {y}: si todo lo que se produce en el año fuera primero para pagarlos, se trabajaría para ellos hasta el <b>{dia}</b>.</> })(),
       (() => { const s = años(d.eco.S13.TE).filter(y => d.pib[y]); const v = s.map(y => [y, d.eco.S13.TE[y] / d.pib[y]] as const); const n = v.reduce((x, y) => (y[1] < x[1] ? y : x)); return <>El año con menos gasto público respecto al PIB fue {n[0]} ({pct(n[1] * 100)}).</> })(),
     ]
   }, [d])
