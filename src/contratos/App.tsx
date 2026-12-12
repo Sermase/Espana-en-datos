@@ -6,6 +6,7 @@ import { Fuentes } from '../Fuentes'
 import { MapaProvincias } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Lluvia, TIPOS } from './Lluvia'
+import { Curiosidades } from '../Curiosidades'
 
 type Grupo = { id: string; nombre: string; n: number; eur: number }
 type Datos = {
@@ -111,6 +112,25 @@ function Grandes({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de los contratos de la última semana, calculado con la sindicación de la Plataforma */
+function curiosidades(d: Datos) {
+  const eur = d.puntos.map(p => p[0]).filter(v => v > 0).sort((a, b) => a - b), tot = eur.reduce((s, v) => s + v, 0)
+  const med = eur.length ? eur[Math.floor(eur.length / 2)] : null
+  const top = eur.length > 20 ? eur.slice(Math.floor(eur.length * .99)).reduce((s, v) => s + v, 0) / tot : null
+  const dias = d.desde && d.hasta ? Math.max(1, (Date.parse(d.hasta) - Date.parse(d.desde)) / 864e5 + 1) : null
+  const una = d.conOfertas ? (d.ofertas['1'] ?? 0) / d.conOfertas : null
+  const ayto = d.porNivel.find(x => /Ayuntamientos/.test(x.nombre)), nTot = d.porNivel.reduce((s, x) => s + x.n, 0), eTot = d.porNivel.reduce((s, x) => s + x.eur, 0)
+  const M = (v: number) => v >= 1e9 ? `${nf(v / 1e9, 1)} mil millones de euros` : `${nf(v / 1e6, 1)} millones de euros`
+  return [
+    dias && <>En estos {nf(dias)} días se adjudicaron contratos por <b>{M(d.adjudicados.eur / dias)} al día</b>, sin IVA.</>,
+    med != null && <>De los {nf(eur.length)} contratos adjudicados más recientes, la mitad cuesta menos de <b>{nf(med)} €</b>.</>,
+    top != null && <>Entre esos mismos contratos, el 1 % más caro se lleva el <b>{nf(top * 100, 0)} %</b> del dinero.</>,
+    una != null && <><b>{nf(una * 100, 0)} de cada 100</b> lotes se adjudicaron con una sola oferta: sin competencia.</>,
+    ayto && nTot && eTot && <>Los ayuntamientos y entes locales firman el {nf(ayto.n / nTot * 100, 0)} % de los contratos{ayto.eur / eTot < ayto.n / nTot ? ', pero solo' : ' y'} el {nf(ayto.eur / eTot * 100, 0)} % del dinero.</>,
+    d.marco && d.marco.n > 0 && <>Además se firmaron {nf(d.marco.n)} acuerdos marco con un techo de {M(d.marco.eur)}: no es gasto, es lo máximo que se podrá comprar con ellos.</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/contratos.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -140,6 +160,7 @@ export default function App() {
         {sec === 'grandes' && <Grandes d={d} />}
       </motion.div>
       <p className="nota aviso">Es lo publicado en la Plataforma de Contratación del Sector Público, con las plataformas autonómicas que se agregan a ella, en ese periodo: no son todos los contratos. Faltan los contratos menores y lo que algunas administraciones publican solo en su perfil. Importes sin IVA; un expediente puede tener varios lotes.</p>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Plataforma de Contratación del Sector Público · sindicación de licitaciones (ATOM)', u: 'https://contrataciondelestado.es/wps/portal/DatosAbiertos' },
       ]} />

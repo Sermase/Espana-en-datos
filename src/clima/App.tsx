@@ -5,6 +5,7 @@ import { Columnas, LineChart, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { MapaPuntos } from '../geo/MapaPuntos'
 import { Rayas, colorAnom } from './Rayas'
+import { Curiosidades } from '../Curiosidades'
 
 type S = (number | null)[]
 type Est = { id: string; n: string; lat: number; lon: number; alt: number; desde: number; ref: number | null; t: S; x: S; c35: S; n20: S; p: S }
@@ -92,6 +93,27 @@ function Lluvia({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» del clima, calculado con las series de los observatorios */
+function curiosidades(d: Datos) {
+  const A = d.años, an = A.map((a, i) => ({ a, v: d.anomalia[i] })).filter((x): x is { a: number; v: number } => x.v != null)
+  const top10 = [...an].sort((x, y) => y.v - x.v).slice(0, 10), ultA = an.at(-1)?.a ?? 0
+  const recientes = top10.filter(x => x.a > ultA - 15).length
+  const entre = (s: S, a0: number, a1: number) => media(A.map((a, i) => a >= a0 && a <= a1 ? s[i] : null))
+  const c35v = entre(d.c35, 1961, 1990), c35n = entre(d.c35, ultA - 9, ultA), n20v = entre(d.n20, 1961, 1990), n20n = entre(d.n20, ultA - 9, ultA)
+  const lluv = A.map((a, i) => ({ a, v: d.p[i] })).filter((x): x is { a: number; v: number } => x.v != null && x.a >= 1961).sort((x, y) => y.v - x.v)
+  const reciente = (e: Est) => media(e.t.slice(-10))
+  const est = d.estaciones.map(e => ({ e, t: reciente(e) })).filter((x): x is { e: Est; t: number } => x.t != null).sort((a, b) => b.t - a.t)
+  const vieja = [...d.estaciones].sort((a, b) => a.desde - b.desde)[0]
+  return [
+    top10.length === 10 && <><b>{recientes} de los 10 años</b> más cálidos desde {an[0]?.a} son de los últimos 15. El más cálido de todos: {top10[0].a} (+{nf(top10[0].v, 1)} °C sobre 1961-1990).</>,
+    c35v != null && c35n != null && c35v > 0 && <>Cada observatorio pasa de media <b>{nf(c35n, 0)} días al año de 35 °C o más</b> en la última década; en 1961-1990 eran {nf(c35v, 0)}.</>,
+    n20v != null && n20n != null && <>Las noches tropicales (la mínima no baja de 20 °C) han pasado de {nf(n20v, 0)} a <b>{nf(n20n, 0)} al año</b> por observatorio.</>,
+    lluv.length > 10 && <>El año más lluvioso desde 1961 fue {lluv[0].a} ({nf(lluv[0].v, 0)} l/m² de media) y el más seco, <b>{lluv.at(-1)!.a}</b> ({nf(lluv.at(-1)!.v, 0)} l/m²).</>,
+    est.length > 3 && <>El observatorio más cálido es {est[0].e.n} ({nf(est[0].t, 1)} °C de media en los últimos diez años) y el más frío, {est.at(-1)!.e.n} ({nf(est.at(-1)!.t, 1)} °C, a {nf(est.at(-1)!.e.alt)} m).</>,
+    vieja && <>La serie más larga es la de {vieja.n}: datos desde <b>{vieja.desde}</b>.</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/clima.json').then(r => r.json()).then((x: Datos) => {
@@ -128,6 +150,7 @@ export default function App() {
         {sec === 'extremos' && <Extremos d={d} />}
         {sec === 'lluvia' && <Lluvia d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'NOAA · Global Historical Climatology Network Daily (GHCN-Daily), con los datos de los observatorios de AEMET', u: 'https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily' },
       ]} />

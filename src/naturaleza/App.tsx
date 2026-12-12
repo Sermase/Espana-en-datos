@@ -6,6 +6,7 @@ import { Fuentes } from '../Fuentes'
 import { MapaPuntos } from '../geo/MapaPuntos'
 import { Gofre } from '../comun/Gofre'
 import { nombrePais } from '../mundo/MapaMundo'
+import { Curiosidades } from '../Curiosidades'
 
 type Parque = { id: string; n: string; año: number | null; ha: number; xy: [number, number] }
 type Datos = {
@@ -145,6 +146,27 @@ function Protegido({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la naturaleza, calculado con los datos de la página */
+function curiosidades(d: Datos) {
+  const pq = [...d.parques].sort((a, b) => b.ha - a.ha), haT = d.parques.reduce((s, p) => s + p.ha, 0)
+  const viejo = d.parques.filter((p): p is typeof p & { año: number } => p.año != null).sort((a, b) => a.año - b.año), nuevo = viejo.at(-1)
+  const b0 = d.bosque.bosque.findIndex(v => v != null), b1 = d.bosque.bosque.length - 1
+  const bo0 = d.bosque.bosque[b0], bo1 = d.bosque.bosque[b1]
+  const rk = (l: { id: string; v: number }[]) => { const o = [...l].sort((a, b) => b.v - a.v), k = o.findIndex(x => x.id === 'ES'); return k < 0 ? null : { k: k + 1, de: o.length, v: o[k].v } }
+  const ti = rk(d.protegida.tierra.paises), ma = rk(d.protegida.mar.paises)
+  const ci = (id: string) => d.suelo.clases.findIndex(c => c.id === id)
+  const art = ci('A00'), bos = ci('C00'), es = d.suelo.regiones.find(r => r.id === 'ES'), regs = d.suelo.regiones.filter(r => r.id !== 'ES' && r.id.length === 4)
+  const masArt = art >= 0 ? [...regs].sort((a, b) => b.v[art] - a.v[art])[0] : null, masBos = bos >= 0 ? [...regs].sort((a, b) => b.v[bos] - a.v[bos])[0] : null
+  return [
+    pq.length > 1 && <>Los {pq.length} parques nacionales suman <b>{nf(haT / 100)} km²</b>. El más grande es {pq[0].n} ({nf(pq[0].ha / 100)} km²); el más pequeño, {pq.at(-1)!.n} ({nf(pq.at(-1)!.ha / 100)} km²).</>,
+    viejo.length > 1 && nuevo && <>Los primeros, {viejo.filter(p => p.año === viejo[0].año).map(p => p.n).join(' y ')}, se declararon en <b>{viejo[0].año}</b>; el último, {nuevo.n}, en {nuevo.año}.</>,
+    bo0 != null && bo1 != null && <>El bosque ha {bo1 > bo0 ? 'crecido' : 'menguado'} un <b>{nf(Math.abs(bo1 / bo0 - 1) * 100, 0)} %</b> desde {d.bosque.años[b0]}: {nf(Math.abs(bo1 - bo0) / 1000, 1)} millones de hectáreas {bo1 > bo0 ? 'más' : 'menos'}.</>,
+    ti && <>El {nf(ti.v, 1)} % de la tierra de España está protegida: puesto {ti.k} de {ti.de} en la UE ({d.protegida.tierra.año}).{ma ? <> Del mar, el {nf(ma.v, 1)} %.</> : null}</>,
+    es && art >= 0 && bos >= 0 && <>Solo el <b>{nf(es.v[art], 1)} %</b> del suelo está construido (casas, carreteras, polígonos); el bosque cubre el {nf(es.v[bos], 0)} % ({d.suelo.año}).</>,
+    masArt && masBos && <>La comunidad más construida es {masArt.n} ({nf(masArt.v[art], 1)} % de su suelo); la más boscosa, {masBos.n} ({nf(masBos.v[bos], 0)} %).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/naturaleza.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -178,6 +200,7 @@ export default function App() {
         {sec === 'bosque' && <Bosque d={d} />}
         {sec === 'protegido' && <Protegido d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Wikipedia · Parques nacionales de España (CC BY-SA 4.0)', u: 'https://es.wikipedia.org/wiki/Parques_nacionales_de_Espa%C3%B1a' },
         { n: 'Wikidata · coordenadas de cada parque (CC0)', u: 'https://www.wikidata.org/' },

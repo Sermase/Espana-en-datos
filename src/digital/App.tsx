@@ -5,6 +5,8 @@ import { Barras, LineChart, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { Liston } from '../comun/Liston'
 import { Calor, Edades } from './Edades'
+import { Curiosidades } from '../Curiosidades'
+import { primero, ultimo } from '../comun/curios'
 
 type S = (number | null)[]
 type Pais = { g: string; n: string; v: number }
@@ -101,6 +103,28 @@ function Empresas({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la vida digital, calculado con las encuestas TIC de Eurostat */
+function curiosidades(d: Datos) {
+  const u0 = primero(d.uso?.es), u1 = ultimo(d.uso?.es), n1 = ultimo(d.nunca?.es)
+  const mayor = (p?: Personas) => { const s = p?.edad['65-74'], u = ultimo(s); return u }
+  const may = mayor(d.uso)
+  const rank = (p?: { paises: { g: string; n: string; v: number | null }[] }) => { const l = (p?.paises ?? []).filter(x => x.v != null && x.g !== 'EU27_2020').sort((a, b) => b.v! - a.v!); const k = l.findIndex(x => x.g === 'ES'); return k < 0 ? null : { k: k + 1, de: l.length, top: l[0] } }
+  const ru = rank(d.uso)
+  const act = (d.actividades ?? []).filter(a => a.es != null && a.ue != null).map(a => ({ ...a, dif: a.es! - a.ue! })).sort((a, b) => b.dif - a.dif)
+  const joven = (d.actividades ?? []).map(a => ({ n: a.n, j: a.edad['16-24'], m: a.edad['65-74'] })).filter((a): a is { n: string; j: number; m: number } => a.j != null && a.m != null).sort((a, b) => (b.j - b.m) - (a.j - a.m))
+  const ia = ultimo(d.ia?.es), iaG = d.ia?.porTam.GE250, iaP = d.ia?.porTam['10-49']
+  const co = ultimo(d.competencias?.es), coU = d.competencias && co ? d.competencias.ue[co[0]] : null
+  return [
+    u0 && u1 && d.uso && <>En {d.uso.años[u0[0]]} solo el {nf(u0[1], 0)} % de la gente de 16 a 74 años usaba internet; en {d.uso.años[u1[0]]}, el <b>{nf(u1[1], 0)} %</b>.{ru ? <> España es la {ru.k}.ª de {ru.de} países.</> : null}</>,
+    n1 && d.nunca && <>Solo el <b>{nf(n1[1], 1)} %</b> no se ha conectado nunca ({d.nunca.años[n1[0]]}).</>,
+    may && d.uso && <>Entre quienes tienen de 65 a 74 años, ya usa internet el <b>{nf(may[1], 0)} %</b>.</>,
+    act.length > 2 && <>Donde más destacamos frente a Europa: {act[0].n.toLowerCase()} ({nf(act[0].es!, 0)} % en España, {nf(act[0].ue!, 0)} % en la UE) y {act[1].n.toLowerCase()} ({nf(act[1].es!, 0)} % frente a {nf(act[1].ue!, 0)} %).</>,
+    joven.length > 2 && <>La mayor brecha de edad está en {joven[0].n.toLowerCase()}: lo hace el {nf(joven[0].j, 0)} % de los jóvenes de 16 a 24 años y el <b>{nf(joven[0].m, 0)} %</b> de quienes tienen de 65 a 74.</>,
+    ia && d.ia && iaG != null && iaP != null && <>Ya usa inteligencia artificial el <b>{nf(ia[1], 0)} %</b> de las empresas de 10 o más trabajadores ({d.ia.años[ia[0]]}): el {nf(iaG, 0)} % de las grandes y el {nf(iaP, 0)} % de las pequeñas.</>,
+    co && coU != null && <>Tiene al menos competencias digitales básicas el {nf(co[1], 0)} % de la población; la media de la UE es el <b>{nf(coU, 0)} %</b>.</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/digital.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -130,6 +154,7 @@ export default function App() {
         {sec === 'compras' && <Compras d={d} />}
         {sec === 'empresas' && <Empresas d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Eurostat · Uso de TIC en hogares y personas: isoc_ci_ifp_iu, isoc_ci_ac_i, isoc_ec_ib20, isoc_sk_dskl_i21, isoc_ci_in_h', u: 'https://ec.europa.eu/eurostat/web/digital-economy-and-society/database' },
         { n: 'Eurostat · Uso de TIC en empresas: isoc_eb_ai (inteligencia artificial), isoc_ec_esels (ventas por internet)', u: 'https://ec.europa.eu/eurostat/web/digital-economy-and-society/database' },
