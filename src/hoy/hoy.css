@@ -160,3 +160,38 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .avisos { grid-template-columns: 1fr }
   .horas-barras { height: 150px; gap: 2px }
 }
+
+/* Horas de sol: una fila por capital, de la salida a la puesta */
+.sol-mando { display: flex; align-items: center; gap: 10px; margin: 6px 0 12px }
+.sol-mando > button:first-child { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--acc); border-radius: 50%; color: var(--acc); flex: none }
+.sol-mando input { flex: 1; accent-color: #ffc94a }
+.sol-mando output { min-width: 9.5em; font: 600 15px Oxanium, sans-serif; font-variant-numeric: tabular-nums }
+.sol-hoy { padding: 5px 10px; border: 1px solid var(--line); border-radius: 3px; font-size: 13px; color: var(--muted) }
+.sol-hoy:hover { color: var(--ink); border-color: var(--acc) }
+.sol-tabla { display: grid; gap: 2px }
+.sol-fila { display: grid; grid-template-columns: 128px 1fr; align-items: center; gap: 10px; min-height: 13px }
+.sol-fila.is-sepa { margin-top: 8px }
+.sol-n { text-align: right; font-size: 11.5px; line-height: 13px; color: var(--muted); padding: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.sol-fila.is-on .sol-n, .sol-n:hover { color: var(--ink) }
+.sol-pista { position: relative; height: 11px; background: rgba(40, 60, 110, .28); border-radius: 2px; cursor: pointer }
+.sol-luz { position: absolute; top: 0; bottom: 0; border-radius: 2px; background: linear-gradient(90deg, #ff8a5c, #ffd36a 30%, #fff1b0 50%, #ffd36a 70%, #ff7a6b); opacity: .85; transition: left .12s linear, width .12s linear }
+.sol-fila.is-on .sol-luz { opacity: 1; box-shadow: 0 0 0 1.5px #fff }
+.sol-cenit { position: absolute; top: -1px; bottom: -1px; width: 1.5px; margin-left: -.75px; background: rgba(120, 70, 0, .7); transition: left .12s linear }
+.sol-ahora { position: absolute; top: -2px; bottom: -2px; width: 2px; margin-left: -1px; background: var(--acc); box-shadow: 0 0 6px var(--acc) }
+.sol-eje { min-height: 18px }
+.sol-eje .sol-pista { background: none; height: 18px; cursor: default }
+.sol-eje em { position: absolute; top: 0; transform: translateX(-50%); font: 500 11px Barlow, sans-serif; font-style: normal; color: var(--muted) }
+.sol-eje .sol-ahora { top: 14px; bottom: -4px }
+.sol-ficha { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 0; font-size: 14px; color: #c7dde4 }
+.sol-ficha svg { color: #ffc94a }
+.sol .nota { font-size: 12.5px; color: var(--muted); margin: 12px 0 0 }
+@media (max-width: 700px) { .sol-fila { grid-template-columns: 84px 1fr; gap: 6px } .sol-n { font-size: 10.5px } .sol-mando output { min-width: 7.5em; font-size: 13px } }
+@media (prefers-reduced-motion: reduce) { .sol-luz, .sol-cenit { transition: none } }
+.sol-madrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: center }
+.sol-año { width: 100%; height: auto; touch-action: pan-y; cursor: crosshair }
+.sol-año text { font: 500 11px Barlow, sans-serif; fill: var(--muted) }
+.sol-reja { stroke: rgba(160, 220, 240, .08) }
+.sol-dia { stroke: var(--acc); stroke-width: 2 }
+.sol-punto { fill: #fff; stroke: var(--acc); stroke-width: 2 }
+@media (max-width: 900px) { .sol-madrid { grid-template-columns: 1fr } }
+@media (max-width: 700px) { .sol-año text { font-size: 17px } }

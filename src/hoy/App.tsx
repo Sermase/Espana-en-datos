@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react'
 import { motion } from 'motion/react'
-import { Activity, CloudFog, CloudLightning, CloudRain, Flame, Mountain, Newspaper, Radio, Snowflake, Thermometer, ThermometerSnowflake, ThermometerSun, TriangleAlert, Waves, Wind, Zap, Map as MapIcon } from 'lucide-react'
+import { Activity, CloudFog, CloudLightning, CloudRain, Flame, Mountain, Newspaper, Radio, Snowflake, Thermometer, ThermometerSnowflake, ThermometerSun, TriangleAlert, Waves, Wind, Zap, Sun, Map as MapIcon } from 'lucide-react'
 import { Barras, CountUp, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { Curiosidades } from '../Curiosidades'
+import { Sol } from './Sol'
 import { Mapa, SISMO, CALOR, FRIO, enMapa, lugarBonito, type Ciudad, type Sismo } from './Mapa'
 
 type Aviso = { tipo: number; nombre: string; nivel: number; zonas: string[]; desde: string; hasta: string; texto: string }
@@ -24,6 +25,7 @@ const SECCIONES = [
   { id: 'avisos', nombre: 'Avisos', icon: TriangleAlert },
   { id: 'boe', nombre: 'En el BOE', icon: Newspaper },
   { id: 'luz', nombre: 'Luz y euro', icon: Zap },
+  { id: 'sol', nombre: 'Horas de sol', icon: Sun },
 ] as const
 type Sec = (typeof SECCIONES)[number]['id']
 
@@ -80,6 +82,7 @@ export default function App() {
         {sec === 'avisos' && <Avisos d={d} />}
         {sec === 'boe' && <Boe d={d} />}
         {sec === 'luz' && <Luz d={d} />}
+        {sec === 'sol' && <Sol />}
       </motion.div>
       <Curiosidades titulo="¿Sabías que…?" items={[
         mayor ? <>El mayor terremoto de los últimos diez días fue de <b>magnitud {nf(mayor.m, 1)}</b>, {hace(mayor.t, ahora)}, en {lugarBonito(mayor.lugar)}.</> : null,
