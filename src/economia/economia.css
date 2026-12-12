@@ -59,3 +59,25 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .fuente a, .fuentes a { color: var(--ink); text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--acc) 60%, transparent); text-underline-offset: 2px }
 .fuente a:hover, .fuentes a:hover { color: var(--acc) }
+
+/* El tique de la compra */
+.cesta .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 14px }
+.cesta .chips button { padding: 7px 11px; border: 1px solid var(--line); border-radius: 3px; font-size: 13.5px }
+.cesta .chips button.is-on { border-color: var(--acc, #3df5b0); background: color-mix(in oklab, var(--acc, #3df5b0) 14%, transparent) }
+.cesta-grid { display: grid; grid-template-columns: minmax(280px, 380px) minmax(0, 1fr); gap: 24px; align-items: start }
+.tique { position: relative; background: #ecebe4; color: #1d2326; padding: 14px 14px 18px; font: 500 13px/1.25 'Courier New', ui-monospace, monospace; border-radius: 2px;
+  -webkit-mask: radial-gradient(circle 5px at 50% 100%, transparent 98%, #000) 0 0 / 12px 100% repeat-x; mask: radial-gradient(circle 5px at 50% 100%, transparent 98%, #000) 0 0 / 12px 100% repeat-x; box-shadow: 0 6px 24px rgba(0, 0, 0, .35) }
+.tique-cab { display: grid; text-align: center; padding-bottom: 8px; margin-bottom: 6px; border-bottom: 1px dashed #8a8f90 }
+.tique-cab b { letter-spacing: .3em; font-size: 15px }
+.tique-cab span { font-size: 11.5px; color: #4d5558 }
+.tique-fila { display: grid; grid-template-columns: 1fr 70px; grid-template-rows: auto 4px; column-gap: 8px; width: 100%; text-align: left; padding: 3px 4px; border-radius: 2px; color: inherit; font: inherit; animation: tique-in .35s ease-out backwards }
+.tique-fila:hover, .tique-fila.is-on { background: rgba(0, 0, 0, .07) }
+.tique-fila.is-on .tique-n { font-weight: 700 }
+.tique-fila b { grid-row: 1 / 3; grid-column: 2; align-self: center; text-align: right; font-variant-numeric: tabular-nums }
+.tique-barra { grid-column: 1; grid-row: 2; height: 3px; border-radius: 1px; opacity: .8 }
+.tique-pie { display: flex; justify-content: space-between; margin-top: 8px; padding-top: 6px; border-top: 1px dashed #8a8f90; font-weight: 700 }
+@keyframes tique-in { from { opacity: 0; transform: translateY(-6px); clip-path: inset(0 0 100% 0) } }
+.cesta-serie h3 { margin: 0; font: 600 17px Oxanium, sans-serif }
+.cesta .nota { font-size: 12.5px; color: var(--muted, #86a9b5); margin: 12px 0 0 }
+@media (max-width: 800px) { .cesta-grid { grid-template-columns: 1fr } }
+@media (prefers-reduced-motion: reduce) { .tique-fila { animation: none } }

@@ -79,6 +79,12 @@ for (const [id, n, c1, c2] of ITEMS) {
   L.final = `${s.length} meses, ${s[0]?.[0]} a ${s.at(-1)?.[0]}`
   if (s.length >= 24) out.items.push({ id, n, serie: s })
 }
+// Fuera los productos que se quedaron en la tabla vieja (sin código en la nueva): con meses de retraso engañan
+const mi = (m) => +m.slice(0, 4) * 12 + +m.slice(5, 7)
+const ult = Math.max(...out.items.map(i => mi(i.serie.at(-1)[0])))
+const viejos = out.items.filter(i => mi(i.serie.at(-1)[0]) < ult - 3)
+for (const i of viejos) log[i.id].fuera = 'se quedó en ' + i.serie.at(-1)[0]
+out.items = out.items.filter(i => !viejos.includes(i))
 mkdirSync(here('../public/economia/data'), { recursive: true })
 if (out.items.length) writeFileSync(here('../public/economia/data/cesta.json'), JSON.stringify(out))
 mkdirSync(here('../fuentes'), { recursive: true })

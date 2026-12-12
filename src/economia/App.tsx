@@ -5,6 +5,7 @@ import { Banknote, ChartLine, Gauge, HandCoins, Home, Landmark, ShoppingCart, Tr
 import { Barras, Columnas, CountUp, LineChart, nf, compact, type Serie as LSerie } from '../graficos'
 import { fechaDe, periodo, toT, useDatos, type Datos, type Serie } from './datos'
 import { Curiosidades } from '../Curiosidades'
+import { Cesta } from './Cesta'
 
 const ES = '#3df5b0', UE = '#9fb6bf'
 const CAT = ['#3987e5', '#d95926', '#d55181', '#9085e9'] // huecos categóricos validados para fondo oscuro
@@ -161,6 +162,7 @@ function Seccion({ id, d, rango, go }: { id: Sec; d: Datos; rango: Rango; go: (s
       {ipc && <Card de="precios/ipc" t="Inflación" wide lead={<>Los precios suben un <b>{pct(ipc[1])}</b> en un año ({periodo(ipc[0])}){dif != null && <>, {pp(dif)} frente a la UE</>}{sub && <>. Sin energía ni alimentos frescos, la subyacente está en {pct(sub[1])}</>}.</>} fuente="Eurostat · índice de precios armonizado (IPCA), tasa anual">
         <Linea titulo="Inflación anual" series={[...cmp('precios', 'ipc', 'IPCA'), ls(s('precios', 'ipc_sub'), 'Subyacente', rango, { color: CAT[0] })]} fy={v => pct(v)} frec="M" cero />
       </Card>}
+      <Cesta />
       {gl.length > 0 && <Card de="precios/ipc_grupos" t="Qué sube más" lead={<>En {periodo(gl[0].v[0])}, lo que más se encarece es <b>{(nombre('coicop', gl[0].k)).toLowerCase()}</b> ({pct(gl[0].v[1])}) y lo que menos, {nombre('coicop', gl.at(-1)!.k).toLowerCase()} ({pct(gl.at(-1)!.v[1])}).</>}>
         <Barras titulo="Inflación por grupos" fmt={v => pct(v)} limite={12} items={gl.map(x => ({ id: x.k, nombre: nombre('coicop', x.k), valor: x.v[1], color: x.v[1] < 0 ? '#3987e5' : '#d95926' }))} />
       </Card>}
