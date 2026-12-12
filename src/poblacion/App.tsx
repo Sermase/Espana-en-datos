@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { ChartLine, ChevronDown, Map as MapIcon, Minus, Palmtree, Plus, Search, Undo2, Users, X } from 'lucide-react'
 import { Barras, CountUp, LineChart, nf, compact } from '../graficos'
-import { last, popNow, provName, useDatos, type Datos, type Muni } from './datos'
+import { last, mesLargo, popNow, provName, useDatos, type Datos, type Muni } from './datos'
 import { PROV } from './geo'
 import { METRICAS, colorDe, setYears, valorDe, type Metrica } from './metricas'
 import { Mapa, type MapaApi } from './Mapa'
@@ -60,6 +60,7 @@ function MuniCard({ d, m, onMuni, compacto, onAbrir }: { d: Datos; m: Muni; onMu
       {ratio != null && <li><b>{nf(ratio, 0)}</b> hombres por cada 100 mujeres</li>}
       {m.edad != null && <li>Edad media: <b>{nf(m.edad, 1)} años</b></li>}
       {m.nacidos != null && <li><b>{nf(m.nacidos, 1)} %</b> de sus vecinos nació en el extranjero</li>}
+      {m.paro != null && d.paro && <li>{m.paro < 0 ? <>Menos de 5 personas en paro registrado</> : <><b>{nf(m.paro)}</b> personas en paro registrado ({nf(m.paro / Math.max(1, now) * 100, 1)} por cada 100 vecinos)</>} en {mesLargo(d.paro.mes)}{m.paro >= 0 && m.paroAnt != null && m.paroAnt > 0 && d.paro.mesAnt ? <>: {m.paro === m.paroAnt ? 'las mismas que' : <>{nf(Math.abs(m.paro - m.paroAnt))} {m.paro < m.paroAnt ? 'menos' : 'más'} que</>} un año antes</> : null}</li>}
     </ul>
     <Curiosidades items={curiosidades(d, m)} />
     <h3>Su población desde {Y[0]}</h3>
@@ -135,6 +136,7 @@ export default function App() {
   if (err) return <main className="pob boot"><p>No se han podido cargar los datos. Vuelve a intentarlo en un rato.</p></main>
   if (!d) return <main className="pob boot"><Users size={28} /><p>Cargando 8.000 municipios…</p></main>
   setYears(d.years)
+  if (d.paro) METRICAS.paro.unidad = `parados por 100 vecinos en ${mesLargo(d.paro.mes)}`
   const m = sel ? d.byId.get(sel) ?? null : null
   const total = d.munis.reduce((t, x) => t + popNow(x), 0)
   const card = m ? <MuniCard d={d} m={m} onMuni={pick} /> : null
@@ -157,7 +159,7 @@ export default function App() {
         <section className="stage">
           <Mapa d={d} metrica={metrica} selId={sel} onMuni={pick} onEmpty={() => pick(null)} api={api} />
           <div className="metricas" role="radiogroup" aria-label="Qué se colorea">
-            {(Object.keys(METRICAS) as Metrica[]).map(k => <button key={k} role="radio" aria-checked={metrica === k} className={metrica === k ? 'is-on' : ''} onClick={() => setMetrica(k)}>{METRICAS[k].corto}</button>)}
+            {(Object.keys(METRICAS) as Metrica[]).filter(k => k !== 'paro' || d.paro).map(k => <button key={k} role="radio" aria-checked={metrica === k} className={metrica === k ? 'is-on' : ''} onClick={() => setMetrica(k)}>{METRICAS[k].corto}</button>)}
           </div>
           <Buscador d={d} onMuni={pick} onProv={p => { pick(null); api.current?.flyProv(p) }} className="finder-mapa" />
           <div className="tools" role="toolbar" aria-label="Moverse por el mapa">
