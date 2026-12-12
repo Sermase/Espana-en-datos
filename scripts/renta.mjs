@@ -18,24 +18,24 @@ async function tabla(code, q) {
 const out = { fecha: new Date().toISOString().slice(0, 10) }
 try {
   const f0 = await tabla('ilc_di01', 'geo=ES&geo=EU27_2020&lastTimePeriod=2')
-  // la unidad puede venir como `currency` o como `unit`: euros y punto de corte (TC)
-  const f = f0.filter(x => (x.currency ?? x.unit) === 'EUR' && x.indic_il === 'TC')
-  const años = [...new Set(f.map(x => x.time))].sort(), año = años.filter(a => f.some(x => x.time === a && x.geo === 'ES' && /^P\d+$/.test(x.quantile))).at(-1) ?? años.at(-1)
-  const corte = (g) => { const o = {}; for (const x of f) if (x.geo === g && x.time === año) o[x.quantile] = Math.round(x.v); return o }
-  const es = corte('ES'), ue = corte('EU27_2020')
-  const pct = (o) => Array.from({ length: 99 }, (_, i) => o['P' + (i + 1)] ?? null)
+  // dimensiones: quant_inc (D1…D9, Q1…Q3, QU1…QU4, P1…P5, P95…P99), statinfo (TC = punto de corte), unit (EUR)
+  const f = f0.filter(x => (x.currency ?? x.unit) === 'EUR' && (x.statinfo ?? x.indic_il) === 'TC')
+  const q = (x) => x.quant_inc ?? x.quantile
+  const pc = (c) => { let m; if ((m = c.match(/^P(\d+)$/))) return +m[1]; if ((m = c.match(/^D(\d+)$/))) return +m[1] * 10; if ((m = c.match(/^QU(\d)$/))) return +m[1] * 20; if ((m = c.match(/^Q(\d)$/))) return +m[1] * 25; return null }
+  const años = [...new Set(f.filter(x => x.geo === 'ES').map(x => x.time))].sort(), año = años.at(-1)
+  const puntos = (g) => { const o = new Map(); for (const x of f) { const p = pc(q(x)); if (x.geo === g && x.time === año && p != null && p > 0 && p < 100) o.set(p, Math.round(x.v)) } return [...o.entries()].sort((a, b) => a[0] - b[0]) }
   out.año = año
-  out.es = { p: pct(es), d: Array.from({ length: 9 }, (_, i) => es['D' + (i + 1)] ?? null) }
-  out.ue = { p: pct(ue), d: Array.from({ length: 9 }, (_, i) => ue['D' + (i + 1)] ?? null) }
-  log.cuantiles = Object.keys(es).slice(0, 200)
+  out.es = puntos('ES')
+  out.ue = puntos('EU27_2020')
+  log.puntos = out.es.length
 } catch (e) { log.error = String(e.message) }
 try {
   // la mediana de la renta equivalente por tipo de hogar, para contexto
-  const f = (await tabla('ilc_di03', 'geo=ES&lastTimePeriod=1')).filter(x => (x.currency ?? x.unit) === 'EUR' && x.indic_il === 'MED_E' && x.age === 'TOTAL' && x.sex === 'T')
+  const f = (await tabla('ilc_di03', 'geo=ES&lastTimePeriod=1')).filter(x => (x.currency ?? x.unit) === 'EUR' && (x.statinfo ?? x.indic_il) === 'MED_EI' && x.age === 'TOTAL' && x.sex === 'T')
   out.mediana = Math.round(f[0]?.v ?? 0) || null
 } catch (e) { log.mediana = String(e.message) }
 mkdirSync(here('../public/hogares/data'), { recursive: true })
-if (out.es?.p?.some(x => x != null) || out.es?.d?.some(x => x != null)) writeFileSync(here('../public/hogares/data/renta.json'), JSON.stringify(out))
+if (out.es?.length >= 9) writeFileSync(here('../public/hogares/data/renta.json'), JSON.stringify(out))
 mkdirSync(here('../fuentes'), { recursive: true })
 writeFileSync(here('../fuentes/renta-log.json'), JSON.stringify(log, null, 1))
-console.log('Renta:', out.año, 'percentiles', out.es?.p?.filter(x => x != null).length, 'deciles', out.es?.d?.filter(x => x != null).length, 'mediana', out.mediana, log.error ?? '', JSON.stringify(log.cuantiles ?? []).slice(0, 400))
+console.log('Renta:', out.año, JSON.stringify(out.es), 'mediana', out.mediana, log.error ?? '')
