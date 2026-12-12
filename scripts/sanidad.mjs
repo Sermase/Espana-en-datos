@@ -53,6 +53,23 @@ try {
   const M = porGeo(filas, f => f.sex === 'M' && f.age === 'Y_LT1'), F = porGeo(filas, f => f.sex === 'F' && f.age === 'Y_LT1')
   datos.vidaUE = { ...europa(tot, t), sexo: Object.fromEntries([...UE, 'EU27_2020'].map(g => [g, [r1(M[g]?.[t] ?? null), r1(F[g]?.[t] ?? null)]])) }
 } catch (e) { log.avisos.push('vida: ' + e.message) }
+// 1b. La tabla de vida de España del último año: años que quedan a cada edad y cuántos de cada 100.000 nacidos siguen vivos a cada edad
+try {
+  const eds = ['Y_LT1', ...Array.from({ length: 84 }, (_, i) => 'Y' + (i + 1)), 'Y_GE85']
+  const { filas } = await est('tablaVida', 'demo_mlexpec', `unit=YR&geo=ES&sex=T&sex=M&sex=F&lastTimePeriod=1&${eds.map(a => 'age=' + a).join('&')}`)
+  const edad = (a) => (a === 'Y_LT1' ? 0 : a === 'Y_GE85' ? 85 : +a.slice(1))
+  const año = filas[0]?.time, t = { año, M: [], F: [], T: [] }
+  for (const f of filas) if (t[f.sex]) t[f.sex][edad(f.age)] = r1(f.v)
+  datos.tablaVida = t
+  try {
+    const eds2 = ['Y_LT1', ...Array.from({ length: 99 }, (_, i) => 'Y' + (i + 1)), 'Y_GE100']
+    const s = await est('supervivientes', 'demo_mlifetable', `geo=ES&indic_de=SURVIVORS&sex=T&sex=M&sex=F&lastTimePeriod=1&${eds2.map(a => 'age=' + a).join('&')}`)
+    const vivos = { M: [], F: [], T: [] }
+    for (const f of s.filas) { const e = f.age === 'Y_LT1' ? 0 : f.age === 'Y_GE100' ? 100 : +f.age.slice(1); if (vivos[f.sex]) vivos[f.sex][e] = Math.round(f.v) }
+    datos.tablaVida.vivos = vivos
+    datos.tablaVida.añoVivos = s.filas[0]?.time
+  } catch (e) { log.avisos.push('supervivientes: ' + e.message) }
+} catch (e) { log.avisos.push('tablaVida: ' + e.message) }
 try {
   const { filas } = await est('vidaCcaa', 'demo_r_mlifexp', `unit=YR&age=Y_LT1&sex=T&sex=M&sex=F&sinceTimePeriod=2005&${Object.keys(CCAA).map(g => 'geo=' + g).join('&')}`)
   const años = [...new Set(filas.map(f => f.time))].sort()
