@@ -25,8 +25,18 @@ const FUELS = {
   glp: 'Precio Gases licuados del petróleo',
 }
 
+// Si fetch de Node falla (el 9-12-2026 empezó a dar «fetch failed» con la dirección nueva), se prueba con curl,
+// que negocia TLS e IPv4/IPv6 de otra manera, y se apunta la causa exacta en el registro.
+import { execFileSync } from 'node:child_process'
+const conCurl = (u) => JSON.parse(execFileSync('curl', ['-sS', '-4', '--fail', '--retry', '2', '--max-time', '180', '-H', 'Accept: application/json', '-A', 'espana-en-datos (GitHub Actions)', u], { maxBuffer: 200 * 1024 * 1024 }).toString('utf8'))
 async function get() {
-  for (let i = 0; i < 6; i++) {
+  for (const u of URLS) {
+    try { const j = await fetch(u, { headers: { Accept: 'application/json', 'User-Agent': 'espana-en-datos (GitHub Actions)' }, signal: AbortSignal.timeout(120000) }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json() }); if (j.ListaEESSPrecio?.length) return j }
+    catch (e) { console.warn('fetch fallido:', new URL(u).host, e.message, e.cause?.code ?? e.cause?.message ?? '') }
+    try { const j = conCurl(u); if (j.ListaEESSPrecio?.length) { console.log('Bajado con curl:', new URL(u).host); return j } }
+    catch (e) { console.warn('curl fallido:', new URL(u).host, String(e.stderr ?? e.message).trim().slice(0, 200)) }
+  }
+  for (let i = 0; i < 4; i++) {
     const URL_ = URLS[i % URLS.length]
     try {
       const r = await fetch(URL_, { headers: { Accept: 'application/json', 'User-Agent': 'espana-en-datos (GitHub Actions)' } })
