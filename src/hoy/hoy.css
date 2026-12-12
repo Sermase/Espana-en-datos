@@ -195,3 +195,5 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sol-punto { fill: #fff; stroke: var(--acc); stroke-width: 2 }
 @media (max-width: 900px) { .sol-madrid { grid-template-columns: 1fr } }
 @media (max-width: 700px) { .sol-año text { font-size: 17px } }
+.luz-ej { margin: 10px 0 0; padding-left: 18px; display: grid; gap: 4px; color: #c7dde4; font-size: 14.5px }
+.luz-ej b { color: #fff; font-weight: 600 }

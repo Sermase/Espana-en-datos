@@ -244,6 +244,13 @@ function Luz({ d }: { d: D }) {
         <h2>El precio de la luz, hora a hora</h2>
         <p className="lead">La tarifa regulada (PVPC) sale hoy a una media de <b>{mp != null ? nf(mp / 1000, 3) : '—'} €/kWh</b>{ms != null && <>, y el mercado mayorista (el precio al que se compra la electricidad antes de llegar a casa) a <b>{nf(ms, 1)} €/MWh</b></>}. Cambia cada hora: las más baratas son las que conviene usar para la lavadora o el coche eléctrico.</p>
         <Horas s={pvpc} unidad="€/kWh por hora del día, tarifa regulada (PVPC)" color="#6aa7bd" />
+        {(() => { const o = [...pvpc.horas].sort((a, b) => a.v - b.v), lo = o[0]?.v, hi = o.at(-1)?.v; if (lo == null || hi == null) return null
+          const e = (kwh: number, p: number) => (kwh * p / 1000).toLocaleString('es-ES', { style: 'currency', currency: 'EUR', minimumFractionDigits: 2 })
+          return <ul className="luz-ej">
+            <li><b>Una lavadora</b> (1 kWh): {e(1, lo)} en la hora más barata, {e(1, hi)} en la más cara.</li>
+            <li><b>Cargar un coche eléctrico</b> (50 kWh, a precio de una u otra hora): {e(50, lo)} frente a {e(50, hi)}.</li>
+            <li><b>El horno una hora</b> (2 kWh): {e(2, lo)} frente a {e(2, hi)}.</li>
+          </ul> })()}
       </section>}
       {pvpcManana && (() => { const mm = media(pvpcManana)!, dif = mp != null ? (mm - mp) / mp * 100 : null; return <section className="gcard is-wide">
         <h2>Y mañana</h2>
