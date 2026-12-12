@@ -64,6 +64,40 @@ if (meses.length) {
   writeFileSync(here('../public/poblacion/data/paro.json'), JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), mes: ult, mesAnt: P ? ant : null, m, serie }))
   console.log(`Paro por municipios: ${U.size} municipios, ${ult}${P ? ' frente a ' + ant : ''}; total ${serie.at(-1)[1]}`)
 } else console.log('Paro por municipios: sin datos')
+// 3. Contratos registrados por municipio (mismo catálogo): los últimos doce meses publicados, total e indefinidos
+try {
+  const cc = await pide('https://datos.gob.es/apidata/catalog/dataset/ea0041513-contratos-registrados-por-municipio.json', { texto: false })
+  const ds = [cc.result?.items?.[0]?.distribution ?? []].flat().map(d => d.accessURL ?? d.downloadURL).filter(u => /csv/i.test(u ?? '')).map(u => ({ u, año: +(u.match(/(20\d\d)/)?.[1] ?? 0) })).filter(x => x.año).sort((a, b) => b.año - a.año)
+  const porMes = new Map()
+  log.contratos = { urls: ds.slice(0, 3).map(x => x.u) }
+  for (const c of ds.slice(0, 2)) {
+    const txt = await pide(c.u), lineas = txt.split(/\r?\n/).filter(l => l.trim())
+    const ih = lineas.findIndex(l => /c[oó]digo\s*municipio/i.test(l) && /c[oó]digo\s*mes/i.test(l))
+    const cab = (lineas[ih] ?? '').split(';').map(x => x.replace(/"/g, '').trim())
+    log.contratos[c.año] = { cab, ejemplo: lineas.slice(ih + 1, ih + 3) }
+    const k = (re) => cab.findIndex(x => re.test(x))
+    const iMes = k(/c[oó]digo\s*mes/i), iMun = k(/c[oó]digo\s*municipio/i), iTot = k(/total\s*contratos/i)
+    const iInd = cab.map((x, i) => (/indefinid/i.test(x) ? i : -1)).filter(i => i >= 0)
+    log.contratos[c.año].columnas = { iMes, iMun, iTot, iInd }
+    if (iMes < 0 || iMun < 0 || iTot < 0) continue
+    for (const l of lineas.slice(ih + 1)) {
+      const f = l.split(';').map(x => x.replace(/"/g, '').trim()), mes = f[iMes]?.replace(/\D/g, '').slice(0, 6), cod = f[iMun]?.replace(/\D/g, '').padStart(5, '0')
+      if (!mes || mes.length < 6 || !cod) continue
+      const tot = num(f[iTot]), ind = iInd.reduce((a, i) => { const v = num(f[i]); return a + (v != null && v > 0 ? v : 0) }, 0)
+      if (tot == null) continue
+      if (!porMes.has(mes)) porMes.set(mes, new Map())
+      porMes.get(mes).set(cod, [tot, ind])
+    }
+  }
+  const ms = [...porMes.keys()].sort().slice(-12)
+  if (ms.length === 12) {
+    const suma = {}
+    for (const m of ms) for (const [cod, [t, i]] of porMes.get(m)) { const a = (suma[cod] ??= [0, 0]); if (t > 0) a[0] += t; a[1] += i }
+    writeFileSync(here('../public/poblacion/data/contratos.json'), JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), desde: ms[0], hasta: ms.at(-1), m: suma }))
+    console.log(`Contratos por municipios: ${Object.keys(suma).length} municipios, ${ms[0]}-${ms.at(-1)}`)
+  } else console.log('Contratos por municipios: meses', ms.length)
+} catch (e) { log.contratos = { ...(log.contratos ?? {}), error: String(e.message) } }
+console.log(JSON.stringify(log.contratos ?? {}).slice(0, 2500))
 mkdirSync(here('../fuentes'), { recursive: true })
 writeFileSync(here('../fuentes/paro-municipios-log.json'), JSON.stringify(log, null, 1))
 console.log(JSON.stringify({ csvs: csvs.slice(0, 4).map(c => c.url), csv: Object.fromEntries(Object.entries(log.csv).map(([k, v]) => [k, { ...v, ejemplo: v.ejemplo?.map(x => x.slice(0, 300)) }])) }).slice(0, 3000))
