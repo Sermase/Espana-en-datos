@@ -1,19 +1,21 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
-import { CloudRain, Flame, Thermometer } from 'lucide-react'
+import { CalendarHeart, CloudRain, Flame, Thermometer } from 'lucide-react'
 import { Columnas, LineChart, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { MapaPuntos } from '../geo/MapaPuntos'
 import { Rayas, colorAnom } from './Rayas'
 import { Curiosidades } from '../Curiosidades'
+import { Dia } from './Dia'
 
 type S = (number | null)[]
 type Est = { id: string; n: string; lat: number; lon: number; alt: number; desde: number; ref: number | null; t: S; x: S; c35: S; n20: S; p: S }
-type Datos = { fecha: string; años: number[]; anomalia: S; c35: S; n20: S; p: S; estaciones: Est[] }
+type Datos = { fecha: string; años: number[]; anomalia: S; c35: S; n20: S; p: S; estaciones: Est[]; diario?: { id: string; n: string; desde: string; hasta: string }[] }
 const SECCIONES = [
   { id: 'calor', nombre: 'Cuánto se ha calentado', icon: Thermometer },
   { id: 'extremos', nombre: 'Días de 35 °C y noches tropicales', icon: Flame },
   { id: 'lluvia', nombre: 'Lluvia', icon: CloudRain },
+  { id: 'dia', nombre: 'El día que naciste', icon: CalendarHeart },
 ] as const
 type Sec = (typeof SECCIONES)[number]['id']
 const ACC = '#ff7a59'
@@ -149,6 +151,7 @@ export default function App() {
         {sec === 'calor' && <Calor d={d} />}
         {sec === 'extremos' && <Extremos d={d} />}
         {sec === 'lluvia' && <Lluvia d={d} />}
+        {sec === 'dia' && (d.diario?.length ? <div className="graficos"><Dia estaciones={d.diario} /></div> : <p className="nota">El diario de los observatorios se está preparando.</p>)}
       </motion.div>
       <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[

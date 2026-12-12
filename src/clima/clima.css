@@ -19,3 +19,18 @@
 .dos-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px }
 @media (max-width: 700px) { .dos-col { grid-template-columns: 1fr } .ra-lista button { grid-template-columns: minmax(90px, 1fr) 40px 1.4fr; font-size: 12px } }
 @media (prefers-reduced-motion: reduce) { .ra-tira span { transition: none } }
+
+/* El día que naciste */
+.dia-mando { display: flex; flex-wrap: wrap; gap: 12px 18px; margin: 4px 0 16px }
+.dia-mando label { display: grid; gap: 4px; font-size: 12.5px; color: var(--muted) }
+.dia-mando input, .dia-mando select { font: 500 15px Barlow, sans-serif; color: var(--ink, #e6f6fb); background: var(--bg, #03090f); border: 1px solid var(--line); border-radius: 3px; padding: 8px 10px; color-scheme: dark; min-width: 200px }
+.dia-res { animation: dia-in .5s ease-out }
+@keyframes dia-in { from { opacity: 0; transform: translateY(6px) } }
+.dia-termo { display: grid; grid-template-columns: repeat(3, minmax(0, 160px)); gap: 12px; margin-bottom: 8px }
+.dia-termo div { display: grid; gap: 2px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 4px; background: rgba(160, 220, 240, .03) }
+.dia-termo span { font-size: 12.5px; color: var(--muted) }
+.dia-termo b { font: 700 28px/1.1 Oxanium, sans-serif; font-variant-numeric: tabular-nums }
+.dia-termo .calor { color: #ff8a65 } .dia-termo .frio { color: #7cc8ff } .dia-termo .agua { color: #9db8ff }
+.dia-mas { margin: 0; padding-left: 18px; color: #c7dde4; font-size: 14.5px; display: grid; gap: 4px }
+@media (max-width: 600px) { .dia-termo { grid-template-columns: repeat(3, 1fr); gap: 6px } .dia-termo b { font-size: 21px } .dia-mando input, .dia-mando select { min-width: 0; width: 100% } .dia-mando label { flex: 1 1 100% } }
+@media (prefers-reduced-motion: reduce) { .dia-res { animation: none } }
