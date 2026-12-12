@@ -6,6 +6,8 @@ import { Fuentes } from '../Fuentes'
 import { MapaProvincias } from '../geo/MapaProvincias'
 import { Gofre } from '../comun/Gofre'
 import { Latido } from './Latido'
+import { Curiosidades } from '../Curiosidades'
+import { PROV } from '../poblacion/geo'
 import { Mosaico, Tiran, COLORES, type Grupo } from './Mosaico'
 
 type Datos = {
@@ -252,6 +254,22 @@ function Grandes({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de las empresas, calculado con el DIRCE, el registro mercantil y la encuesta industrial */
+function curiosidades(d: Datos) {
+  const t = d.total.at(-1), pico = d.total.reduce((a, b) => b[1] > a[1] ? b : a, d.total[0])
+  const est = d.tamaño.estratos, tot = est.reduce((s, e) => s + e.v, 0), sin = est.find(e => /^Sin/i.test(e.n)), grandes = est.filter(e => /1000|5000/.test(e.n)).reduce((s, e) => s + e.v, 0)
+  const so = d.sociedades, n = so.creadas.length, ult12 = so.creadas.slice(n - 12).reduce<number>((s, v) => s + (v ?? 0), 0), dis12 = so.disueltas.slice(n - 12).reduce<number>((s, v) => s + (v ?? 0), 0)
+  const recIdx = so.creadas.reduce<number>((bi, v, i) => (v ?? -1) > (so.creadas[bi] ?? -1) ? i : bi, 0)
+  const cp = Object.entries(d.creadasProv).sort((a, b) => b[1] - a[1]), cpTot = cp.reduce((s, x) => s + x[1], 0)
+  return [
+    t && pico && <>Hay <b>{nf(t[1])}</b> empresas activas ({t[0]}).{pico[0] !== t[0] ? <> El máximo fue en {pico[0]}, con {nf(pico[1])}.</> : ' Es el máximo de la serie.'}</>,
+    sin && tot > 0 && <><b>{nf(sin.v / tot * 100, 0)} de cada 100</b> empresas no tienen ni un asalariado (muchas son autónomos). Con más de mil trabajadores solo hay {nf(grandes)}.</>,
+    ult12 > 0 && <>En los últimos doce meses se crearon <b>{nf(ult12 / 365, 0)} sociedades al día</b>, y se disolvieron {nf(dis12 / 365, 0)}.</>,
+    so.creadas[recIdx] != null && <>El mes con más sociedades nuevas de la serie fue {(() => { const [a, m] = so.meses[recIdx].split('-'); return `${['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'][+m - 1]} de ${a}` })()}, con {nf(so.creadas[recIdx]!)}.</>,
+    cp.length > 3 && cpTot > 0 && <>La provincia de {PROV[cp[0][0]] ?? cp[0][0]} se lleva <b>{nf(cp[0][1] / cpTot * 100, 0)} de cada 100</b> sociedades nuevas; le sigue {PROV[cp[1][0]] ?? cp[1][0]} ({nf(cp[1][1] / cpTot * 100, 0)}).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/empresas.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -283,6 +301,7 @@ export default function App() {
         {sec === 'industria' && <Industria d={d} />}
         {sec === 'grandes' && grandesOk(d) && <Grandes d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'INE · Directorio Central de Empresas (DIRCE), tablas 302 y 39374', u: 'https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736160707' },
         { n: 'INE · Sociedades mercantiles, tablas 13913, 13915, 13916 y 24463', u: 'https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177026' },

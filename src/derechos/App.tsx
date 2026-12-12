@@ -8,6 +8,8 @@ import { Gofre } from '../comun/Gofre'
 import { MapaProvincias, ESCALA_CALOR } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Escalera } from './Escalera'
+import { Curiosidades } from '../Curiosidades'
+import { puesto, ultimo } from '../comun/curios'
 
 type S = (number | null)[]
 type Datos = {
@@ -124,6 +126,26 @@ function Territorio({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la protección social, calculado con las series de Eurostat */
+function curiosidades(d: Datos) {
+  const g = d.gasto, pg = g ? puesto({ años: g.años, series: g.total, nombres: g.nombres }) : null
+  const fu = g?.funciones.map(f => { const u = ultimo(f.es); return u ? { n: f.n, v: u[1], ue: f.ue[u[0]] } : null }).filter((x): x is { n: string; v: number; ue: number | null } => !!x) ?? []
+  const tot = fu.reduce((s, f) => s + f.v, 0), jub = fu.find(f => /Jubila/.test(f.n)), viv = fu.find(f => /Vivienda/.test(f.n)), fam = fu.find(f => /Familia/.test(f.n))
+  const po = d.pobreza?.paises.ES, sin = ultimo(po?.sin), con = po && sin ? po.con[sin[0]] : null, pen = po && sin ? po.pen[sin[0]] : null
+  const sus = d.sustitucion ? puesto({ años: d.sustitucion.años, series: d.sustitucion.series, nombres: d.sustitucion.nombres }) : null
+  const pens = d.pensiones?.lista, ptot = ultimo(pens?.find(x => x.id === 'TOTAL')?.v), pviu = ultimo(pens?.find(x => x.id === 'SRV')?.v)
+  const ar = d.arope ? (() => { const i = d.arope.años.length - 1; const l = Object.entries(d.arope.v).map(([n, s]) => ({ n, v: s[i] })).filter((x): x is { n: string; v: number } => x.v != null).sort((a, b) => a.v - b.v); return l.length > 2 ? { año: d.arope.años[i], min: l[0], max: l.at(-1)! } : null })() : null
+  return [
+    pg && <>España dedica a protección social el <b>{nf(pg.v, 1)} % de su PIB</b>: es la {pg.puesto}.ª de {pg.de} ({pg.año}).{pg.ue != null ? <> La UE, el {nf(pg.ue, 1)} %.</> : null}</>,
+    jub && tot > 0 && <>De cada 100 € de protección social, <b>{nf(jub.v / tot * 100, 0)}</b> van a jubilaciones{fam ? <>, {nf(fam.v / tot * 100, 0)} a familias e hijos</> : null}{viv ? <> y {nf(viv.v / tot * 100, 1)} a vivienda</> : null}.</>,
+    fam && fam.ue != null && <>En ayudas a familias e hijos España gasta el {nf(fam.v, 1)} % del PIB; la media de la UE, el <b>{nf(fam.ue, 1)} %</b>.</>,
+    sin && con != null && <>Sin ninguna prestación, el {nf(sin[1], 0)} % de la población estaría en riesgo de pobreza; con las pensiones bajaría al {pen != null ? nf(pen, 0) : '…'} % y con todas las ayudas queda en el <b>{nf(con, 0)} %</b>.</>,
+    sus && <>La pensión mediana de los jubilados de 65 a 74 años equivale al <b>{nf(sus.v * 100, 0)} %</b> del sueldo mediano de quienes tienen de 50 a 59: puesto {sus.puesto} de {sus.de} ({sus.año}).</>,
+    ptot && <>Cobran alguna pensión <b>{nf(ptot[1] / 1e6, 2)} millones</b> de personas{pviu ? <>; de viudedad u orfandad, {nf(pviu[1] / 1e6, 2)} millones</> : null}.</>,
+    ar && <>El riesgo de pobreza o exclusión va del {nf(ar.min.v, 1)} % de {ar.min.n} al <b>{nf(ar.max.v, 1)} %</b> de {ar.max.n} ({ar.año}).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/derechos.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -152,6 +174,7 @@ export default function App() {
         {sec === 'pensiones' && <Pensiones d={d} />}
         {sec === 'territorio' && <Territorio d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Eurostat · Protección social (SEEPROS): gasto por función y beneficiarios de pensiones', u: 'https://ec.europa.eu/eurostat/web/social-protection/database' },
         { n: 'Eurostat · Condiciones de vida: ilc_li09, ilc_li10, ilc_li02, ilc_pnp3, ilc_peps11n', u: 'https://ec.europa.eu/eurostat/web/income-and-living-conditions/database' },

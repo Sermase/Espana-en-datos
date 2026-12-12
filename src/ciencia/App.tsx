@@ -7,6 +7,8 @@ import { MapaProvincias } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Gofre } from '../comun/Gofre'
 import { Liston } from '../comun/Liston'
+import { Curiosidades } from '../Curiosidades'
+import { extremo, puesto, ultimo } from '../comun/curios'
 
 type S = (number | null)[]
 type Datos = {
@@ -142,6 +144,26 @@ function Estado({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la ciencia, calculado con las series de Eurostat */
+function curiosidades(d: Datos) {
+  const p = d.pib ? puesto({ años: d.pib.años, series: d.pib.series, nombres: d.pib.nombres }) : null
+  const mx = extremo(d.pib?.series.ES), pu = ultimo(d.pib?.series.ES)
+  const st = ultimo(d.sectores?.total), emp = d.sectores?.lista.find(x => x.id === 'BES'), empV = st && emp ? emp.v[st[0]] : null
+  const inv = ultimo(d.investigadores?.total)
+  const mu = ultimo(d.mujeres?.es), muEmp = d.mujeres?.sectores.find(x => x.id === 'BES')?.v, muGov = d.mujeres?.sectores.find(x => x.id === 'GOV')?.v
+  const ob = d.objetivos ? (() => { const t = ultimo(d.objetivos.total); if (!t) return null; const l = d.objetivos.lista.map(x => ({ n: x.n, v: x.v[t[0]] })).filter((x): x is { n: string; v: number } => x.v != null && !/Conocimiento|no orientada/i.test(x.n)).sort((a, b) => b.v - a.v); return { t: t[1], año: d.objetivos.años[t[0]], l } })() : null
+  const rg = d.regiones ? (() => { const i = d.regiones.años.length - 1; const l = Object.entries(d.regiones.pib).map(([n, s]) => ({ n, v: s[i] })).filter((x): x is { n: string; v: number } => x.v != null).sort((a, b) => b.v - a.v); return l.length > 3 ? { año: d.regiones.años[i], l } : null })() : null
+  return [
+    p && <>España invierte en I+D el <b>{nf(p.v, 2)} % de su PIB</b>{p.ue != null ? <>, frente al {nf(p.ue, 2)} % de la UE</> : null}: puesto {p.puesto} de {p.de} ({p.año}). El que más, {p.primero.n} ({nf(p.primero.v, 2)} %).</>,
+    mx && pu && d.pib && mx[1] > pu[1] + 0.005 && <>El máximo español fue en <b>{d.pib.años[mx[0]]}</b>, con el {nf(mx[1], 2)} %.</>,
+    st && empV != null && <>Las empresas ponen <b>{nf(empV / st[1] * 100, 0)} de cada 100 €</b> que se gastan en I+D en España.</>,
+    inv && d.investigadores && <>Hay {nf(inv[1])} investigadores a jornada completa ({d.investigadores.años[inv[0]]}).</>,
+    mu && muEmp != null && muGov != null && <>Las mujeres son el <b>{nf(mu[1], 0)} %</b> del personal investigador: el {nf(muGov, 0)} % en la Administración, pero solo el {nf(muEmp, 0)} % en las empresas.</>,
+    ob && ob.l.length > 2 && <>De los {nf(ob.t)} millones del presupuesto público de I+D ({ob.año}), la mayor parte va a la investigación general y de las universidades; entre los fines concretos manda {ob.l[0].n.toLowerCase()} ({nf(ob.l[0].v)} M€), seguida de {ob.l[1].n.toLowerCase()} ({nf(ob.l[1].v)} M€).</>,
+    rg && <>Por comunidades, la I+D va del {nf(rg.l.at(-1)!.v, 2)} % del PIB de {rg.l.at(-1)!.n} al <b>{nf(rg.l[0].v, 2)} %</b> de {rg.l[0].n} ({rg.año}).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/ciencia.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -171,6 +193,7 @@ export default function App() {
         {sec === 'territorio' && <Territorio d={d} />}
         {sec === 'estado' && <Estado d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Eurostat · Estadísticas de I+D: rd_e_gerdtot, rd_e_gerdfund, rd_e_gerdreg, rd_p_persocc, rd_p_femres, rd_e_berdindr2', u: 'https://ec.europa.eu/eurostat/web/science-technology-innovation/database' },
         { n: 'Eurostat · Créditos presupuestarios públicos de I+D por objetivo (gba_nabsfin07)', u: 'https://ec.europa.eu/eurostat/databrowser/view/gba_nabsfin07/default/table' },
