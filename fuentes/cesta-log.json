@@ -1,0 +1,141 @@
+{
+ "total": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "alimentos": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "aceite": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "huevos": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "leche": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "queso": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "mantequilla": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "pan": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×0.9999)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "arroz": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "tasa anual, 0 meses",
+  "final": "121 meses, 2015-12 a 2025-12"
+ },
+ "ternera": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "tasa anual, 0 meses",
+  "final": "121 meses, 2015-12 a 2025-12"
+ },
+ "cerdo": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×0.9574)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "pollo": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×0.9505)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "pescado": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0152)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "fruta": {
+  "viejo": "121 meses, hasta 2025-12",
+  "final": "121 meses, 2015-12 a 2025-12"
+ },
+ "patatas": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0052)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "azucar": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "chocolate": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0203)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "cafe": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×0.9969)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "zumos": {
+  "viejo": "121 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×0.9974)",
+  "final": "131 meses, 2015-12 a 2026-10"
+ },
+ "vino": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "cerveza": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "tabaco": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "luz": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "gas": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "agua": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "alquiler": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "combustible": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ },
+ "restaurantes": {
+  "viejo": "132 meses, hasta 2025-12",
+  "empalme": "índice, reescalado en 2025-12 (×1.0000)",
+  "final": "142 meses, 2015-01 a 2026-10"
+ }
+}
