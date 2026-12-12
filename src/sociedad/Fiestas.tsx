@@ -15,8 +15,8 @@ const corto = (r: string) => (/Valencian/.test(r) ? 'C. Valenciana' : r.replace(
 
 /** Para una comunidad: fiestas con su día de la semana y los puentes y fines de semana largos que salen. */
 function analiza(a: Año, r: number, y: number) {
-  // «En toda España»: la que tienen todas las comunidades y Ceuta y Melilla el mismo día
-  const fiestas = a.dias.filter(d => d.m[r] > 0).map(d => { const [, mm, dd] = d.f.split('-').map(Number); return { ...d, mes: mm - 1, dia: dd, w: dow(y, mm - 1, dd), nacional: d.m.every(x => x > 0) } })
+  // Marcas del BOE: * nacional no sustituible, ** nacional que la comunidad mantiene, *** propia de la comunidad
+  const fiestas = a.dias.filter(d => d.m[r] > 0).map(d => { const [, mm, dd] = d.f.split('-').map(Number); return { ...d, mes: mm - 1, dia: dd, w: dow(y, mm - 1, dd), nacional: d.m[r] <= 2 } })
   const laborables = fiestas.filter(f => f.w < 5)
   const puentes = fiestas.filter(f => f.w === 1 || f.w === 3) // martes o jueves: un día suelto entre la fiesta y el fin de semana
   const largos = fiestas.filter(f => f.w === 0 || f.w === 4) // lunes o viernes: tres días seguidos
@@ -72,8 +72,8 @@ export function Fiestas({ acc }: { acc: string }) {
             </div>
           })}
         </div>
-        {s && <p className="fi-ficha" role="status"><b>{s.dia} de {MES[s.mes].toLowerCase()}</b>, {['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'][s.w]}: {s.n || 'fiesta'} · {s.nacional ? 'fiesta en toda España' : (() => { const k = a.dias.find(d => d.f === s.f)!.m.filter(x => x > 0).length; return k === 1 ? `solo en ${corto(nombre)}` : `en ${k} de las ${a.regiones.length} comunidades y ciudades autónomas` })()}</p>}
-        <div className="fi-ley" aria-hidden><span><i style={{ background: NAC }} />En toda España</span><span><i style={{ background: AUT }} />Solo en algunas comunidades</span><span><i className="fi-rayas" />Día suelto de un puente</span><span><i className="fi-gris" />Sábado y domingo</span></div>
+        {s && <p className="fi-ficha" role="status"><b>{s.dia} de {MES[s.mes].toLowerCase()}</b>, {['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'][s.w]}: {s.n || 'fiesta'} · {(() => { const k = a.dias.find(d => d.f === s.f && d.n === s.n)!.m.filter(x => x > 0).length, t = a.regiones.length; return `${s.nacional ? 'fiesta nacional' : 'fiesta de la comunidad'}${k === t ? ', en toda España' : k === 1 ? `, solo en ${corto(nombre)}` : `, en ${k} de las ${t} comunidades y ciudades autónomas`}` })()}</p>}
+        <div className="fi-ley" aria-hidden><span><i style={{ background: NAC }} />Fiesta nacional</span><span><i style={{ background: AUT }} />Fiesta de la comunidad</span><span><i className="fi-rayas" />Día suelto de un puente</span><span><i className="fi-gris" />Sábado y domingo</span></div>
         <p className="nota">Faltan las dos fiestas locales de cada municipio: van en los boletines de cada provincia. Cuando una fiesta nacional cae en domingo, la comunidad puede pasarla al lunes; aquí sale donde la pone la resolución. Toca una fiesta para ver cuál es.</p>
       </section>
       <section className="gcard">
