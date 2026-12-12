@@ -86,4 +86,5 @@ if (Object.keys(out.años).length) {
   mkdirSync(here('../public/sociedad/data'), { recursive: true })
   writeFileSync(here('../public/sociedad/data/festivos.json'), JSON.stringify(out))
 }
+console.log(JSON.stringify(log.tablas).slice(0, 3000))
 console.log('Festivos:', Object.entries(out.años).map(([y, v]) => `${y}: ${v.dias.length} días, ${v.regiones.length} regiones (${v.id})`).join(' · ') || 'nada', '·', JSON.stringify(log.buscados))
