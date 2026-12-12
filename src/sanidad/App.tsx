@@ -8,6 +8,7 @@ import { nombrePais } from '../mundo/MapaMundo'
 import { Fuentes } from '../Fuentes'
 import { Curiosidades } from '../Curiosidades'
 import { LineaVida } from './LineaVida'
+import { Calculadora, type Tabla } from './Calculadora'
 import { Monitor, semanaLarga, type Latido } from './Monitor'
 
 const ACC = '#ff7b7b', MUJ = '#d55181', HOM = '#3987e5', GRIS = '#5b6b74'
@@ -17,6 +18,7 @@ type Recurso = { año: string; ccaa: Record<string, number>; años: string[]; ES
 type D = {
   fecha: string
   vida: { años: string[]; T: S; M: S; F: S; T65: S; M65: S; F65: S; ue: S }
+  tablaVida?: Tabla
   vidaUE: Europa & { sexo: Record<string, [number | null, number | null]> }
   vidaCcaa: { años: string[]; ccaa: Record<string, { T: S; M: S; F: S }> }
   causas: { años: string[]; capitulos: { id: string; nombre: string; T: S; M: S; F: S }[] }
@@ -98,6 +100,7 @@ function Vida({ d }: { d: D }) {
         {caida != null && caida > 0 && <span>En 2020, con la covid, se perdieron {nf(caida, 1)} años de golpe.</span>}
       </div>
     </section>
+    {d.tablaVida && <Calculadora t={d.tablaVida} color={ACC} />}
     <Card wide t={`Años de vida desde ${V.años[j0]}`} lead={<>Esperanza de vida al nacer cada año. La línea gris es la media de la Unión Europea.</>} fuente={L_VIDA}>
       <LineChart unidad="Años de vida al nacer" titulo="Esperanza de vida al nacer en España" alto={240} fx={v => String(v)} fy={v => `${nf(v, 0)}`} series={[
         { id: 'F', nombre: 'Mujeres', color: MUJ, datos: pts(V.años, V.F) },

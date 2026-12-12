@@ -266,3 +266,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .mon-pie { margin: 0; font-size: 12.5px; color: var(--muted) }
 @media (prefers-reduced-motion: reduce) { .mon-traza.is-on path { animation: none } .mon-punto { animation: none } }
 @media (max-width: 900px) { .mon-lectura b { font-size: 32px } }
+
+/* ¿Cuántos años quedan? */
+.calc-mando { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin-bottom: 10px }
+.calc .chips { margin: 0 }
+.calc-edad { display: flex; align-items: center; gap: 10px; font-size: 14.5px; color: #c7dde4; flex: 1 1 280px }
+.calc-edad b { color: #fff; min-width: 3.2em; font-variant-numeric: tabular-nums }
+.calc-edad input { flex: 1; accent-color: var(--acc) }
+.calc-vida { margin: 14px 0 18px }
+.calc-pista { position: relative; height: 18px; border-radius: 9px; background: rgba(160, 220, 240, .07) }
+.calc-vivido { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 9px 0 0 9px; background: rgba(160, 220, 240, .22); transition: width .35s ease-out }
+.calc-queda { position: absolute; top: 0; bottom: 0; border-radius: 0 9px 9px 0; opacity: .85; transition: left .35s ease-out, width .35s ease-out }
+.calc-punto { position: absolute; top: 50%; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px rgba(3, 9, 15, .9), 0 0 14px rgba(255, 255, 255, .5); transition: left .35s ease-out }
+.calc-eje { position: relative; height: 16px; margin-top: 4px }
+.calc-eje span { position: absolute; transform: translateX(-50%); font-size: 11px; color: var(--muted) }
+.calc-metas { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0 0 10px; padding: 0; list-style: none; color: #c7dde4; font-size: 14.5px }
+.calc-metas b { font: 700 22px Oxanium, sans-serif; color: #fff; margin-right: 4px }
+@media (prefers-reduced-motion: reduce) { .calc-vivido, .calc-queda, .calc-punto { transition: none } }
