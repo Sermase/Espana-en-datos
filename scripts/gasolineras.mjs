@@ -29,6 +29,44 @@ const FUELS = {
 // que negocia TLS e IPv4/IPv6 de otra manera, y se apunta la causa exacta en el registro.
 import { execFileSync } from 'node:child_process'
 const conCurl = (u) => JSON.parse(execFileSync('curl', ['-sS', '-4', '--fail', '--retry', '1', '--connect-timeout', '25', '--max-time', '180', '-H', 'Accept: application/json', '-A', 'espana-en-datos (GitHub Actions)', u], { maxBuffer: 200 * 1024 * 1024 }).toString('utf8'))
+// Convierte el Excel del Geoportal (una fila por estación, cabecera en alguna de las primeras filas) a la forma de la API.
+// No trae los códigos de provincia ni de estación: se sacan de los datos anteriores (por nombre y por coordenadas).
+const GEO_XLS = 'https://geoportalgasolineras.es/resources/files/preciosEESS_es.xls'
+const sinTilde = (s) => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, ' ').trim()
+async function deGeoportal() {
+  const r = await fetch(GEO_XLS, { headers: { 'User-Agent': 'espana-en-datos (GitHub Actions)' }, signal: AbortSignal.timeout(180000) })
+  if (!r.ok) throw new Error('HTTP ' + r.status)
+  const XLSX = (await import('xlsx')).default
+  const wb = XLSX.read(Buffer.from(await r.arrayBuffer()), { type: 'buffer' })
+  const a = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], { header: 1, raw: true, blankrows: false })
+  const hi = a.findIndex(f => f.some(c => sinTilde(c) === 'provincia') && f.some(c => sinTilde(c) === 'latitud'))
+  if (hi < 0) throw new Error('sin cabecera: ' + JSON.stringify(a.slice(0, 4)).slice(0, 300))
+  const cab = a[hi].map(sinTilde)
+  console.log('Geoportal, columnas:', cab.join(' | '))
+  const MAPA = { provincia: 'Provincia', municipio: 'Municipio', direccion: 'Dirección', longitud: 'Longitud (WGS84)', latitud: 'Latitud', rotulo: 'Rótulo', 'tipo venta': 'Tipo Venta', horario: 'Horario',
+    'precio gasolina 95 e5': FUELS.g95, 'precio gasoleo a': FUELS.dsl, 'precio gasolina 98 e5': FUELS.g98, 'precio gasoleo premium': FUELS.dslp, 'precio gases licuados del petroleo': FUELS.glp }
+  // fecha: la busca en las filas de encima de la cabecera; si no, la hora de ahora en Madrid
+  const fTxt = a.slice(0, hi).flat().map(String).join(' ').match(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s+(\d{1,2}):(\d{2})/)
+  const ahora = new Date().toLocaleString('es-ES', { timeZone: 'Europe/Madrid', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }).replace(',', '')
+  const Fecha = fTxt ? `${fTxt[1].padStart(2, '0')}/${fTxt[2].padStart(2, '0')}/${fTxt[3]} ${fTxt[4]}:${fTxt[5]}` : ahora
+  // códigos de provincia y comunidad, y de estación, de la última descarga buena
+  let prev = null; try { prev = JSON.parse(readFileSync(DIR + 'hoy.json', 'utf8')) } catch {}
+  const provPorNombre = new Map(Object.entries(prev?.provincias ?? {}).map(([id, v]) => [sinTilde(v.n), [id, v.c]]))
+  const idPorSitio = new Map((prev?.rows ?? []).map(r => [`${r[1].toFixed(3)},${r[2].toFixed(3)}`, r[0]]))
+  const ListaEESSPrecio = [], sinProv = new Set()
+  for (const f of a.slice(hi + 1)) {
+    const e = {}; cab.forEach((c, i) => { if (MAPA[c]) e[MAPA[c]] = f[i] })
+    const pc = provPorNombre.get(sinTilde(title(e.Provincia)))
+    if (!pc) { if (e.Provincia) sinProv.add(e.Provincia); continue }
+    ;[e.IDProvincia, e.IDCCAA] = pc
+    const la = coord(e.Latitud), lo = coord(e['Longitud (WGS84)'])
+    e.IDEESS = (la != null && lo != null && idPorSitio.get(`${la.toFixed(3)},${lo.toFixed(3)}`)) || 900000 + ListaEESSPrecio.length
+    ListaEESSPrecio.push(e)
+  }
+  if (sinProv.size) console.warn('Geoportal: provincias sin código:', [...sinProv].slice(0, 10).join(', '))
+  return { Fecha, ListaEESSPrecio }
+}
+
 async function get() {
   for (const u of URLS) {
     try { const j = await fetch(u, { headers: { Accept: 'application/json', 'User-Agent': 'espana-en-datos (GitHub Actions)' }, signal: AbortSignal.timeout(90000) }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json() }); if (j.ListaEESSPrecio?.length) return j }
@@ -36,6 +74,9 @@ async function get() {
     try { const j = conCurl(u); if (j.ListaEESSPrecio?.length) { console.log('Bajado con curl:', new URL(u).host); return j } }
     catch (e) { console.warn('curl fallido:', new URL(u).host, String(e.stderr ?? e.message).trim().slice(0, 200)) }
   }
+  // Reserva oficial: el Excel completo que da el Geoportal de Gasolineras del mismo Ministerio
+  try { const j = await deGeoportal(); if (j.ListaEESSPrecio.length > 5000) { console.log('Bajado del Geoportal (Excel):', j.ListaEESSPrecio.length, 'estaciones'); return j } else console.warn('Geoportal: solo', j.ListaEESSPrecio.length, 'filas') }
+  catch (e) { console.warn('Geoportal fallido:', e.message) }
   for (let i = 0; i < 2; i++) {
     const URL_ = URLS[i % URLS.length]
     try {
