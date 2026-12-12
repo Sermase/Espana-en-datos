@@ -29,13 +29,14 @@ const csvs = log.distribuciones.filter(d => /csv/i.test(d.url ?? '') || /csv/i.t
 
 // 2. Los dos últimos años: el último mes publicado y el mismo mes de un año antes
 const sep = (l) => (l.split(';').length > l.split(',').length ? ';' : ',')
-const num = (s) => { const v = Number(String(s ?? '').replace(/\./g, '').replace(',', '.').trim()); return Number.isFinite(v) ? v : null }
+// «<5»: el SEPE no da cifras de menos de cinco; se guarda como -5
+const num = (s) => { if (/^\s*<\s*5\s*$/.test(String(s ?? ''))) return -5; const v = Number(String(s ?? '').replace(/\./g, '').replace(',', '.').trim()); return Number.isFinite(v) ? v : null }
 const filasPorMes = new Map() // 'AAAAMM' → Map(cod INE → total)
 for (const c of csvs.slice(0, 2)) {
   try {
     const txt = await pide(c.url)
     const lineas = txt.split(/\r?\n/).filter(l => l.trim())
-    const ih = lineas.findIndex(l => /municipio/i.test(l) && /paro/i.test(l))
+    const ih = lineas.findIndex(l => /c[oó]digo\s*municipio/i.test(l) && /c[oó]digo\s*mes/i.test(l))
     const s = sep(lineas[ih] ?? lineas[0]), cab = (lineas[ih] ?? '').split(s).map(x => x.replace(/"/g, '').trim())
     log.csv[c.año] = { url: c.url, lineas: lineas.length, cab, ejemplo: lineas.slice(ih + 1, ih + 3) }
     const k = (re) => cab.findIndex(x => re.test(x))
@@ -58,7 +59,7 @@ if (meses.length) {
   const U = filasPorMes.get(ult), P = filasPorMes.get(ant)
   const m = {}
   for (const [cod, v] of U) m[cod] = P?.has(cod) ? [v, P.get(cod)] : [v]
-  const serie = meses.map(x => [x, [...filasPorMes.get(x).values()].reduce((a, b) => a + b, 0)])
+  const serie = meses.map(x => [x, [...filasPorMes.get(x).values()].reduce((a, b) => a + (b > 0 ? b : 0), 0)])
   mkdirSync(here('../public/poblacion/data'), { recursive: true })
   writeFileSync(here('../public/poblacion/data/paro.json'), JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), mes: ult, mesAnt: P ? ant : null, m, serie }))
   console.log(`Paro por municipios: ${U.size} municipios, ${ult}${P ? ' frente a ' + ant : ''}; total ${serie.at(-1)[1]}`)
