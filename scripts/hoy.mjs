@@ -123,6 +123,13 @@ try {
   const serie = (x) => { const por = new Map(); for (const v of A(x?.attributes?.values)) { const h = v.datetime.slice(0, 13), a = por.get(h) ?? { h: h + ':00', s: 0, n: 0 }; a.s += v.value; a.n++; por.set(h, a) } return [...por.values()].map(a => ({ h: a.h, v: Math.round((a.s / a.n) * 100) / 100 })) }
   if (sp) out.mercado.spot = { titulo: sp.attributes?.title ?? sp.type, horas: serie(sp) }
   if (pv) out.mercado.pvpc = { titulo: pv.attributes?.title ?? pv.type, horas: serie(pv) }
+  // Mañana: REE publica el PVPC del día siguiente hacia las 20:30; antes no hay nada y no pasa nada
+  try {
+    const m = new Date(Date.parse(dia + 'T12:00Z') + 864e5).toISOString().slice(0, 10)
+    const k = await pide(`https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?start_date=${m}T00:00&end_date=${m}T23:59&time_trunc=hour`, { intentos: 1 })
+    const pm = A(k.included).find(x => /pvpc/i.test(x.type)), hm = pm ? serie(pm).filter(x => x.h.startsWith(m)) : []
+    if (hm.length >= 20) out.mercado.pvpcManana = { titulo: pm.attributes?.title ?? pm.type, horas: hm }
+  } catch { /* todavía no publicado */ }
 } catch (e) { log.ree = String(e.message) }
 
 // 6. La cinta de la portada: lo llamativo del día
@@ -132,6 +139,7 @@ if (out.avisos) cinta.push({ n: 'Zonas con aviso naranja o rojo', v: String(out.
 if (out.tiempo?.anomMedia != null) cinta.push({ n: 'Temperatura frente a lo normal', v: `${out.tiempo.anomMedia > 0 ? '+' : ''}${es(out.tiempo.anomMedia, 1)} °C`, cambio: out.tiempo.anomMedia })
 if (out.mercado.eurusd) cinta.push({ n: 'Euro', v: `${es(out.mercado.eurusd.v, 4)} $`, cambio: out.mercado.eurusd.antes != null ? out.mercado.eurusd.v - out.mercado.eurusd.antes : undefined })
 if (out.boe) cinta.push({ n: 'BOE de hoy', v: `${out.boe.total} textos` })
+if (out.mercado.pvpcManana) { const b = [...out.mercado.pvpcManana.horas].sort((a, c) => a.v - c.v)[0]; cinta.push({ n: 'Luz mañana, la hora más barata', v: `${b.h.slice(11, 13)}:00` }) }
 // El sol en Madrid hoy (cálculo astronómico) y la próxima fiesta nacional (de la resolución del BOE que baja festivos.mjs)
 try {
   const hoyM = new Date(ahora).toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }), [ya, ym, yd] = hoyM.split('-').map(Number)

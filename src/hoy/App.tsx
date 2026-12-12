@@ -16,7 +16,7 @@ type D = {
   avisos?: { vigentes: number; grupos: Aviso[]; naranjaOMas: number; zonas: number }
   tiempo?: { fecha: string; ref: string | null; ciudades: Ciudad[]; anomMedia: number | null }
   boe?: { fecha: string; url: string | null; total: number; secciones: { c: string; n: string; total: number }[]; disposiciones: Item[]; empleo: Item[]; ayudas: Item[]; contratos: number }
-  mercado: { eurusd?: { v: number; f: string; antes: number | null }; spot?: Serie; pvpc?: Serie }
+  mercado: { eurusd?: { v: number; f: string; antes: number | null }; spot?: Serie; pvpc?: Serie; pvpcManana?: Serie }
 }
 
 const ACC = '#ff5fd2'
@@ -219,10 +219,10 @@ function Boe({ d }: { d: D }) {
 }
 
 /* ———— Luz y euro ———— */
-function Horas({ s, unidad, color }: { s: Serie; unidad: string; color: string }) {
+function Horas({ s, unidad, color, manana }: { s: Serie; unidad: string; color: string; manana?: boolean }) {
   const hs = s.horas.map(x => ({ h: Number(x.h.slice(11, 13)), v: x.v })), max = Math.max(...hs.map(x => x.v)), min = Math.min(...hs.map(x => x.v))
   const orden = [...hs].sort((a, b) => a.v - b.v), barato = new Set(orden.slice(0, Math.ceil(hs.length / 4)).map(x => x.h)), caro = new Set(orden.slice(-Math.ceil(hs.length / 4)).map(x => x.h))
-  const horaAhora = Number(new Date().toLocaleString('es-ES', { hour: '2-digit', hour12: false, timeZone: 'Europe/Madrid' }))
+  const horaAhora = manana ? -1 : Number(new Date().toLocaleString('es-ES', { hour: '2-digit', hour12: false, timeZone: 'Europe/Madrid' }))
   const f = (v: number) => nf(v / 1000, 3)
   return <figure className="horas">
     <p className="g-unidad">{unidad}</p>
@@ -235,7 +235,7 @@ function Horas({ s, unidad, color }: { s: Serie; unidad: string; color: string }
   </figure>
 }
 function Luz({ d }: { d: D }) {
-  const { pvpc, spot, eurusd } = d.mercado
+  const { pvpc, spot, eurusd, pvpcManana } = d.mercado
   const media = (s?: Serie) => s && s.horas.length ? s.horas.reduce((t, x) => t + x.v, 0) / s.horas.length : null
   const mp = media(pvpc), ms = media(spot)
   return (
@@ -245,6 +245,11 @@ function Luz({ d }: { d: D }) {
         <p className="lead">La tarifa regulada (PVPC) sale hoy a una media de <b>{mp != null ? nf(mp / 1000, 3) : '—'} €/kWh</b>{ms != null && <>, y el mercado mayorista (el precio al que se compra la electricidad antes de llegar a casa) a <b>{nf(ms, 1)} €/MWh</b></>}. Cambia cada hora: las más baratas son las que conviene usar para la lavadora o el coche eléctrico.</p>
         <Horas s={pvpc} unidad="€/kWh por hora del día, tarifa regulada (PVPC)" color="#6aa7bd" />
       </section>}
+      {pvpcManana && (() => { const mm = media(pvpcManana)!, dif = mp != null ? (mm - mp) / mp * 100 : null; return <section className="gcard is-wide">
+        <h2>Y mañana</h2>
+        <p className="lead">Red Eléctrica ya ha publicado los precios de mañana: media de <b>{nf(mm / 1000, 3)} €/kWh</b>{dif != null && Math.abs(dif) >= 1 ? <>, un {nf(Math.abs(dif), 0)} % {dif > 0 ? 'más caro' : 'más barato'} que hoy</> : <>, casi lo mismo que hoy</>}. Para planificar la lavadora.</p>
+        <Horas s={pvpcManana} unidad="€/kWh por hora de mañana, tarifa regulada (PVPC)" color="#6aa7bd" manana />
+      </section> })()}
       {spot && <section className="gcard is-wide"><h2>El mercado mayorista, hora a hora</h2><Horas s={spot} unidad="€/kWh por hora del día, mercado mayorista" color="#7b86ff" /></section>}
       {eurusd && <section className="gcard">
         <h2>Euro y dólar</h2>
