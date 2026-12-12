@@ -5,6 +5,7 @@
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { CAPITALES } from './capitales.mjs'
+import { sol } from './sol.mjs'
 const here = (p) => fileURLToPath(new URL(p, import.meta.url))
 const OUT = here('../public/hoy/data'); mkdirSync(OUT, { recursive: true })
 const log = { avisos: [] }
@@ -131,6 +132,19 @@ if (out.avisos) cinta.push({ n: 'Zonas con aviso naranja o rojo', v: String(out.
 if (out.tiempo?.anomMedia != null) cinta.push({ n: 'Temperatura frente a lo normal', v: `${out.tiempo.anomMedia > 0 ? '+' : ''}${es(out.tiempo.anomMedia, 1)} °C`, cambio: out.tiempo.anomMedia })
 if (out.mercado.eurusd) cinta.push({ n: 'Euro', v: `${es(out.mercado.eurusd.v, 4)} $`, cambio: out.mercado.eurusd.antes != null ? out.mercado.eurusd.v - out.mercado.eurusd.antes : undefined })
 if (out.boe) cinta.push({ n: 'BOE de hoy', v: `${out.boe.total} textos` })
+// El sol en Madrid hoy (cálculo astronómico) y la próxima fiesta nacional (de la resolución del BOE que baja festivos.mjs)
+try {
+  const hoyM = new Date(ahora).toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }), [ya, ym, yd] = hoyM.split('-').map(Number)
+  const s = sol(new Date(Date.UTC(ya, ym - 1, yd)), 40.42, -3.70)
+  const hm = (m) => new Date(Date.UTC(ya, ym - 1, yd) + m * 6e4).toLocaleTimeString('es-ES', { timeZone: 'Europe/Madrid', hour: 'numeric', minute: '2-digit' })
+  cinta.push({ n: 'Sol en Madrid', v: `${hm(s.sale)} a ${hm(s.pone)}` })
+  const F = here('../public/sociedad/data/festivos.json')
+  if (existsSync(F)) {
+    const fe = JSON.parse(readFileSync(F, 'utf8')), dias = Object.values(fe.años).flatMap(a => a.dias.filter(d => d.m.every(x => x > 0)))
+    const prox = dias.map(d => d.f).filter(f => f > hoyM).sort()[0]
+    if (prox) { const n = Math.round((Date.parse(prox) - Date.UTC(ya, ym - 1, yd)) / 864e5), d = dias.find(x => x.f === prox); cinta.push({ n: d.n, v: n === 1 ? 'mañana' : `en ${n} días` }) }
+  }
+} catch (e) { log.cinta = String(e.message) }
 writeFileSync(OUT + '/hoy.json', JSON.stringify(out))
 writeFileSync(OUT + '/cinta.json', JSON.stringify({ actualizado: out.actualizado, items: cinta, num: { sismos24h: out.sismos?.n24h, magMax24h: out.sismos?.magMax24h, naranja: out.avisos?.naranjaOMas, anom: out.tiempo?.anomMedia } }))
 mkdirSync(here('../fuentes'), { recursive: true }); writeFileSync(here('../fuentes/hoy-muestra.json'), JSON.stringify(out)); writeFileSync(here('../fuentes/hoy-log.json'), JSON.stringify({ ...log, fecha: out.actualizado, claves: Object.keys(out) }, null, 1))

@@ -2,26 +2,16 @@ import { useEffect, useMemo, useState } from 'react'
 import { Pause, Play, Sunrise, Sunset } from 'lucide-react'
 import { nf } from '../graficos'
 import { CAPITALES } from '../../scripts/capitales.mjs'
+import { sol } from '../../scripts/sol.mjs'
 
 /**
  * Las horas de sol de cada capital, calculadas (algoritmo de la NOAA) con sus coordenadas: no es un dato descargado,
  * es astronomía. Cada fila va de la salida a la puesta del sol en hora oficial; el deslizador recorre el año.
  */
-const RAD = Math.PI / 180
 type Cap = { cod: string; n: string; lat: number; lon: number; tz: string }
 const CAPS: Cap[] = Object.entries(CAPITALES as Record<string, [string, number, number]>)
   .map(([cod, [n, lat, lon]]) => ({ cod, n, lat, lon, tz: cod === '35' || cod === '38' ? 'Atlantic/Canary' : 'Europe/Madrid' }))
 
-/** Minutos UTC de salida, mediodía y puesta del sol para el día (UTC) dado. */
-function sol(dia: Date, lat: number, lon: number) {
-  const ini = Date.UTC(dia.getUTCFullYear(), 0, 1), N = Math.floor((dia.getTime() - ini) / 864e5) + 1
-  const g = 2 * Math.PI / 365 * (N - 1)
-  const eq = 229.18 * (0.000075 + 0.001868 * Math.cos(g) - 0.032077 * Math.sin(g) - 0.014615 * Math.cos(2 * g) - 0.040849 * Math.sin(2 * g))
-  const de = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g) - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g) - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g)
-  const c = Math.cos(90.833 * RAD) / (Math.cos(lat * RAD) * Math.cos(de)) - Math.tan(lat * RAD) * Math.tan(de)
-  const ha = Math.acos(Math.max(-1, Math.min(1, c))) / RAD
-  return { sale: 720 - 4 * (lon + ha) - eq, mediodia: 720 - 4 * lon - eq, pone: 720 - 4 * (lon - ha) - eq }
-}
 /** Diferencia en minutos entre la hora oficial de `tz` y UTC en ese instante (cambia con el horario de verano). */
 const fmtCache = new Map<string, Intl.DateTimeFormat>()
 function desfase(t: number, tz: string) {
