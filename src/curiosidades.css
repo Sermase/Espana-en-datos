@@ -6,3 +6,5 @@
 .curios li b { color: #fff }
 .curios-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 10px 0 0; font-size: 13px }
 .curios-links a { color: var(--acc, #3fe6ff); text-decoration: none; border-bottom: 1px solid color-mix(in oklab, var(--acc, #3fe6ff) 40%, transparent) }
+/* con muchas frases, en dos columnas en pantallas anchas */
+@media (min-width: 1000px) { .curios ul:has(> li:nth-child(5)) { grid-template-columns: 1fr 1fr; column-gap: 28px } }

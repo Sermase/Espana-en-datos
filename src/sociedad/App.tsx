@@ -8,6 +8,8 @@ import { Gofre } from '../comun/Gofre'
 import { MapaProvincias } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Hitos } from './Hitos'
+import { Curiosidades } from '../Curiosidades'
+import { extremo, primero, puesto } from '../comun/curios'
 
 type S = (number | null)[]
 type Paises = { años: string[]; series: Record<string, S>; nombres: Record<string, string> }
@@ -114,6 +116,26 @@ function Felicidad({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la sociedad, calculado con las series de Eurostat */
+function curiosidades(d: Datos) {
+  const em = puesto(d.emancipacion), sat = puesto(d.satisfaccion), hij = puesto(d.hijos, 'ES', false)
+  const ph = ult(d.primerHijo?.series.ES), e = ult(d.emancipacion?.series.ES)
+  const minH = extremo(d.hijos?.series.ES, false), maxH = primero(d.hijos?.series.ES)
+  const b = ult(d.bodas?.series.ES), dv = ult(d.divorcios?.series.ES)
+  const f = ult(d.fueraMatrimonio?.series.ES), f80 = d.fueraMatrimonio ? d.fueraMatrimonio.series.ES?.[d.fueraMatrimonio.años.indexOf('1980')] : null
+  const bm = ult(d.bodaEdadM?.series.ES), bh = ult(d.bodaEdadH?.series.ES)
+  return [
+    em && <>{em.puesto <= em.de / 3 ? 'Los jóvenes españoles están entre los que más tarde se van de casa' : 'Por la edad a la que se van de casa los jóvenes, España está'}: puesto <b>{em.puesto}</b> de {em.de} países ({em.año}). Los que más tarde, en {em.primero.n} ({nf(em.primero.v, 1)} años); los que antes, en {em.ultimo.n} ({nf(em.ultimo.v, 1)}).</>,
+    ph && e && ph[1] > e[1] && <>Entre irse de casa y tener el primer hijo pasan de media <b>{nf(ph[1] - e[1], 1)} años</b>.</>,
+    hij && <>Con {nf(hij.v, 2)} hijos por mujer, España es el <b>{hij.puesto === 1 ? 'país' : `${hij.puesto}.º país`} con menos hijos</b> de {hij.de} ({hij.año}). El que más tiene, {hij.ultimo.n}, con {nf(hij.ultimo.v, 2)}.</>,
+    minH && maxH && d.hijos && minH[0] !== maxH[0] && <>En {d.hijos.años[maxH[0]]} había {nf(maxH[1], 2)} hijos por mujer; el mínimo llegó en <b>{d.hijos.años[minH[0]]}</b>, con {nf(minH[1], 2)}.</>,
+    b && dv && dv[1] > 0 && <>Hay <b>{nf(b[1] / dv[1], 1)} bodas por cada divorcio</b> ({d.bodas!.años[b[0]]}).</>,
+    bm && bh && <>La primera boda llega a los <b>{nf(bm[1], 1)}</b> años para ellas y a los <b>{nf(bh[1], 1)}</b> para ellos ({d.bodaEdadM!.años[bm[0]]}).</>,
+    f && f80 != null && f80 > 0 && <>El {nf(f[1], 0)} % de los bebés nace de madres no casadas: <b>{nf(f[1] / f80, 0)} veces más</b> que en 1980.</>,
+    sat && <>Satisfacción con la vida: {nf(sat.v, 1)} sobre 10, puesto <b>{sat.puesto}</b> de {sat.de} ({sat.año}). La más alta, en {sat.primero.n} ({nf(sat.primero.v, 1)}).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/sociedad.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -143,6 +165,7 @@ export default function App() {
         {sec === 'hogares' && <Hogares d={d} />}
         {sec === 'felicidad' && <Felicidad d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Eurostat · Demografía: demo_find, demo_nind, demo_ndivind, demo_r_find2', u: 'https://ec.europa.eu/eurostat/web/population-demography/database' },
         { n: 'Eurostat · Juventud (yth_demo_030) y condiciones de vida (ilc_lvph01, ilc_lvph02, ilc_pw01)', u: 'https://ec.europa.eu/eurostat/data/database' },

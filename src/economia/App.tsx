@@ -4,6 +4,7 @@ import { motion } from 'motion/react'
 import { Banknote, ChartLine, Gauge, HandCoins, Home, Landmark, ShoppingCart, TrendingUp, Users } from 'lucide-react'
 import { Barras, Columnas, CountUp, LineChart, nf, compact, type Serie as LSerie } from '../graficos'
 import { fechaDe, periodo, toT, useDatos, type Datos, type Serie } from './datos'
+import { Curiosidades } from '../Curiosidades'
 
 const ES = '#3df5b0', UE = '#9fb6bf'
 const CAT = ['#3987e5', '#d95926', '#d55181', '#9085e9'] // huecos categóricos validados para fondo oscuro
@@ -270,6 +271,35 @@ function Seccion({ id, d, rango, go }: { id: Sec; d: Datos; rango: Rango; go: (s
   </div>
 }
 
+/** «¿Sabías que…?» de la economía: todo sale de las series descargadas */
+function curiosidades(d: Datos) {
+  const ser = (t: string, k: string) => d.temas[t]?.[k]?.d ?? []
+  const fin = (t: string, k: string) => ser(t, k).at(-1)
+  const max = (t: string, k: string) => ser(t, k).reduce<[string, number] | null>((a, b) => !a || b[1] > a[1] ? b : a, null)
+  const nom = (g: string) => d.nombres.geo?.[g] ?? g
+  // grupo de países: [geo, valor] del último periodo
+  const grupo = (t: string, pre: string) => Object.entries(d.temas[t] ?? {}).filter(([k]) => k.startsWith(pre + ':') && !k.endsWith('EU27_2020') && !k.endsWith(':EA')).map(([k, s]) => [k.split(':')[1], s.d.at(-1)?.[1]] as [string, number | undefined]).filter((x): x is [string, number] => x[1] != null)
+  const paro = fin('empleo', 'paro:ES'), paroMax = max('empleo', 'paro:ES'), paroUE = fin('empleo', 'paro:EU27_2020')
+  const paros = grupo('empleo', 'paro_paises').sort((a, b) => b[1] - a[1])
+  const pib = fin('pib', 'pib_nivel')
+  const reg = grupo('pib', 'pib_pc_ccaa').filter(([g]) => g !== 'ES').sort((a, b) => b[1] - a[1])
+  const ipc = max('precios', 'ipc:ES'), grupos = grupo('precios', 'ipc_grupos').sort((a, b) => b[1] - a[1])
+  const smi = grupo('salarios', 'smi').sort((a, b) => b[1] - a[1]), smiEs = smi.findIndex(x => x[0] === 'ES')
+  const viv = fin('vivienda', 'vivienda_ind:TOTAL'), eur = max('vivienda', 'euribor')
+  const ppa = fin('pib', 'pib_pc_ppa:ES'), ppa0 = ser('pib', 'pib_pc_ppa:ES')[0]
+  return [
+    paro && paroMax && <>El paro está en el <b>{nf(paro[1], 1)} %</b> ({periodo(paro[0])}); el récord fue del {nf(paroMax[1], 1)} % en {periodo(paroMax[0])}.{paroUE ? <> La media de la UE: {nf(paroUE[1], 1)} %.</> : null}{paros[0]?.[0] === 'ES' ? ' Sigue siendo el más alto de los países de la tabla.' : null}</>,
+    pib && <>España produce de media <b>{nf(pib[1] / 365 / 1000, 1)} mil millones de euros al día</b> ({pib[0]}).</>,
+    reg.length > 2 && <>Por comunidades, el PIB por habitante va de {nf(reg.at(-1)![1])} € en {nom(reg.at(-1)![0])} a <b>{nf(reg[0][1])} €</b> en {nom(reg[0][0])}: {nf(reg[0][1] / reg.at(-1)![1], 1)} veces más.</>,
+    ppa && ppa0 && <>En poder de compra, el PIB por habitante de España es el <b>{nf(ppa[1], 0)} %</b> de la media de la UE ({ppa[0]}){Math.abs(ppa[1] - ppa0[1]) < 1 ? <>, prácticamente igual que en {ppa0[0]}</> : <>; en {ppa0[0]} era el {nf(ppa0[1], 0)} %</>}.</>,
+    ipc && <>La inflación más alta de la serie fue del <b>{nf(ipc[1], 1)} %</b>, en {periodo(ipc[0])}.</>,
+    grupos.length > 2 && <>Lo que más sube ahora: {d.nombres.coicop?.[grupos[0][0]]?.toLowerCase() ?? grupos[0][0]} (<b>{nf(grupos[0][1], 1)} %</b>); lo que menos, {d.nombres.coicop?.[grupos.at(-1)![0]]?.toLowerCase() ?? grupos.at(-1)![0]} ({nf(grupos.at(-1)![1], 1)} %).</>,
+    smiEs >= 0 && smi.length > 3 && <>El salario mínimo español ({nf(smi[smiEs][1])} € al mes, con las pagas extra repartidas en 12 meses) es el {smiEs + 1}.º de {smi.length} países de la tabla; el más alto, {nom(smi[0][0])} ({nf(smi[0][1])} €).</>,
+    viv && <>La vivienda cuesta <b>{nf(viv[1] / 100, 1)} veces</b> lo que costaba en 2015 ({periodo(viv[0])}).</>,
+    eur && <>El euríbor más alto de la serie fue del {nf(eur[1], 2)} %, en {periodo(eur[0])}.</>,
+  ]
+}
+
 export default function App() {
   const { d, err } = useDatos()
   const init = (location.hash.slice(1) as Sec) || 'resumen'
@@ -300,6 +330,7 @@ export default function App() {
         {sec === 'resumen' && <p className="intro">Los grandes números de la economía española, del último dato publicado. Toca uno para ver su evolución y cómo queda España frente a Europa.</p>}
         <DatosCtx.Provider value={d}><Seccion id={sec} d={d} rango={rango} go={go} /></DatosCtx.Provider>
       </motion.div>
+      {sec === 'resumen' && <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />}
       <Fuentes ids={['eurostat']} pre="Fuente" />
       <p className="src">Eurostat recoge los datos del INE, el Banco de España, el BCE y el resto de institutos europeos. Se descarga cada día; cada serie llega cuando su organismo la publica. Cada gráfico enlaza a su tabla.</p>
     </main>

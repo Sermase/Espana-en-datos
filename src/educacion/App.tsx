@@ -7,6 +7,8 @@ import { Liston } from '../comun/Liston'
 import { MapaProvincias, ESCALA_CALOR } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Reloj } from './Reloj'
+import { Curiosidades } from '../Curiosidades'
+import { extremo, primero, puesto, ultimo } from '../comun/curios'
 
 type S = (number | null)[]
 type Tres = { bajo: S; medio: S; alto: S }
@@ -131,6 +133,32 @@ function Carreras({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la educación, calculado con las series de Eurostat */
+function curiosidades(d: Datos) {
+  const ab = d.abandono, a1 = ultimo(ab?.series.ES), a0 = primero(ab?.series.ES), pa = ab ? puesto(ab as never) : null
+  const h = ultimo(ab?.h), m = ultimo(ab?.m)
+  const reg = d.abandonoReg ? (() => { const i = d.abandonoReg.años.length - 1; const l = Object.entries(d.abandonoReg.v).map(([n, s]) => ({ n, v: s[i] })).filter((x): x is { n: string; v: number } => x.v != null).sort((a, b) => a.v - b.v); return l.length > 2 ? { año: d.abandonoReg.años[i], mejor: l[0], peor: l.at(-1)! } : null })() : null
+  const jov = d.nivel?.edades.find(e => e.id === 'Y25-34'), may = d.nivel?.edades.find(e => e.id === 'Y55-64')
+  const aj = ultimo(jov?.es.alto), am = may ? may.es.alto[aj?.[0] ?? -1] : null
+  const camp = d.campos ? d.campos.lista.map(c => { const u = ultimo(c.v); return u && c.m[u[0]] != null && u[1] > 0 ? { n: c.n, f: c.m[u[0]]! / u[1] * 100 } : null }).filter((x): x is { n: string; f: number } => !!x).sort((a, b) => b.f - a.f) : []
+  const fp = d.alumnos?.lista.find(x => x.id === 'ED5'), gr = d.alumnos?.lista.find(x => x.id === 'ED6')
+  const fpC = fp && primero(fp.v) && ultimo(fp.v) ? ultimo(fp.v)![1] / primero(fp.v)![1] - 1 : null, grC = gr && primero(gr.v) && ultimo(gr.v) ? ultimo(gr.v)![1] / primero(gr.v)![1] - 1 : null
+  const rp = d.ratio?.lista[0], rpe = ultimo(rp?.es), rpu = rp && rpe ? rp.ue[rpe[0]] : null
+  const ga = d.gasto ? puesto({ años: d.gasto.años, series: d.gasto.series }) : null
+  const ni = ultimo(d.nini?.es), niMax = extremo(d.nini?.es)
+  return [
+    a1 && a0 && ab && <>El abandono escolar temprano ha pasado del {nf(a0[1], 1)} % en {ab.años[a0[0]]} al <b>{nf(a1[1], 1)} %</b> en {ab.años[a1[0]]}{a1[1] < a0[1] / 2 ? ': menos de la mitad' : ''}.{pa ? <> Aun así, España es la {pa.puesto}.ª de {pa.de} países con más abandono.</> : null}</>,
+    h && m && <>Dejan los estudios antes de tiempo el <b>{nf(h[1], 1)} %</b> de los chicos y el {nf(m[1], 1)} % de las chicas.</>,
+    reg && <>Por comunidades, el abandono va del {nf(reg.mejor.v, 1)} % de {reg.mejor.n} al <b>{nf(reg.peor.v, 1)} %</b> de {reg.peor.n} ({reg.año}).</>,
+    aj && am != null && <>Tienen estudios superiores el <b>{nf(aj[1], 0)} %</b> de quienes tienen de 25 a 34 años, frente al {nf(am, 0)} % de los de 55 a 64.</>,
+    camp.length > 2 && <>Entre los titulados, las mujeres son el <b>{nf(camp[0].f, 0)} %</b> en {camp[0].n.toLowerCase()}, pero solo el {nf(camp.at(-1)!.f, 0)} % en {camp.at(-1)!.n.toLowerCase()}.</>,
+    fpC != null && grC != null && d.alumnos && <>Desde {d.alumnos.años[0]}, los alumnos de FP superior han {fpC >= 0 ? 'crecido' : 'bajado'} un <b>{nf(Math.abs(fpC) * 100, 0)} %</b>; los de grado universitario, un {nf(Math.abs(grC) * 100, 0)} % {grC >= 0 ? 'más' : 'menos'}.</>,
+    rpe && rpu != null && rp && d.ratio && <>En {rp.n.toLowerCase()} hay {nf(rpe[1], 1)} alumnos por profesor en España y {nf(rpu, 1)} en la UE ({d.ratio.años[rpe[0]]}).</>,
+    ga && <>España dedica a la educación el <b>{nf(ga.v, 1)} % de su PIB</b>{ga.ue != null ? <> (la UE, el {nf(ga.ue, 1)} %)</> : null}: es el {ga.puesto}.º de {ga.de} países por lo que gasta ({ga.año}).</>,
+    ni && niMax && d.nini && niMax[0] !== ni[0] && <>Los jóvenes que ni estudian ni trabajan son el {nf(ni[1], 1)} %; el máximo fue en <b>{d.nini.años[niMax[0]]}</b>, con el {nf(niMax[1], 1)} %.</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/educacion.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -160,6 +188,7 @@ export default function App() {
         {sec === 'aulas' && <Aulas d={d} />}
         {sec === 'carreras' && <Carreras d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Eurostat · Encuesta de población activa: edat_lfse_14, edat_lfse_16, edat_lfse_03, edat_lfse_20', u: 'https://ec.europa.eu/eurostat/web/education-and-training/database' },
         { n: 'Eurostat · Estadísticas UOE de educación: educ_uoe_enrt01, educ_uoe_perp04, educ_uoe_fine06, educ_uoe_grad02', u: 'https://ec.europa.eu/eurostat/web/education-and-training/database' },
