@@ -42,12 +42,14 @@
  "arroz": {
   "viejo": "121 meses, hasta 2025-12",
   "empalme": "tasa anual, 0 meses",
-  "final": "121 meses, 2015-12 a 2025-12"
+  "final": "121 meses, 2015-12 a 2025-12",
+  "fuera": "se quedó en 2025-12"
  },
  "ternera": {
   "viejo": "121 meses, hasta 2025-12",
   "empalme": "tasa anual, 0 meses",
-  "final": "121 meses, 2015-12 a 2025-12"
+  "final": "121 meses, 2015-12 a 2025-12",
+  "fuera": "se quedó en 2025-12"
  },
  "cerdo": {
   "viejo": "121 meses, hasta 2025-12",
@@ -66,7 +68,8 @@
  },
  "fruta": {
   "viejo": "121 meses, hasta 2025-12",
-  "final": "121 meses, 2015-12 a 2025-12"
+  "final": "121 meses, 2015-12 a 2025-12",
+  "fuera": "se quedó en 2025-12"
  },
  "patatas": {
   "viejo": "121 meses, hasta 2025-12",
