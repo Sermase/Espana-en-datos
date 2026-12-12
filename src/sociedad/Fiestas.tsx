@@ -37,6 +37,8 @@ export function Fiestas({ acc }: { acc: string }) {
   if (err) return <p className="nota">El calendario de fiestas no está disponible ahora mismo.</p>
   if (!f || !a || !res) return <p className="nota">Cargando el calendario…</p>
   const nombre = a.regiones[R]
+  // días de lunes a viernes del año menos las fiestas que caen en ellos (sin las dos locales)
+  const diasLab = (() => { let n = 0; for (let t = Date.UTC(+Y!, 0, 1); t < Date.UTC(+Y! + 1, 0, 1); t += 864e5) if ((new Date(t).getUTCDay() + 6) % 7 < 5) n++; return n - res.laborables.length })()
   const nac = a.dias.filter(d => d.m.every(x => x > 0))
   const masL = [...todas].sort((p, q) => q.laborables.length - p.laborables.length), masP = [...todas].sort((p, q) => q.puentes.length + q.largos.length - (p.puentes.length + p.largos.length))
   const s = sel ? res.fiestas.find(x => x.f === sel) : null
@@ -48,6 +50,7 @@ export function Fiestas({ acc }: { acc: string }) {
           En {Y} hay <b>{nac.length} fiestas el mismo día en toda España</b>. Con las suyas, {corto(nombre)} tiene <b>{res.fiestas.length}</b>: {res.laborables.length} caen de lunes a viernes{res.finde.length ? <> y {res.finde.length} en {res.finde.every(x => x.w === 5) ? 'sábado' : 'fin de semana'}</> : null}.
           {' '}{res.largos.length ? <>Salen <b>{res.largos.length} fines de semana de tres días</b> (fiesta en lunes o viernes)</> : <>No sale ningún fin de semana de tres días</>}
           {res.puentes.length ? <> y <b>{res.puentes.length} puente{res.puentes.length > 1 ? 's' : ''} posible{res.puentes.length > 1 ? 's' : ''}</b> si se coge el día suelto (fiesta en martes o jueves).</> : <>, y ningún puente de martes o jueves.</>}
+          {' '}Quedan <b>{diasLab} días laborables</b> de lunes a viernes, antes de restar las dos fiestas locales.
         </p>
         {años.length > 1 && <div className="chips">{años.map(x => <button key={x} className={x === Y ? 'is-on' : ''} aria-pressed={x === Y} onClick={() => { setY(x); setSel(null) }}>{x}</button>)}</div>}
         <div className="chips fi-regiones">{a.regiones.map((x, i) => <button key={x} className={i === R ? 'is-on' : ''} aria-pressed={i === R} onClick={() => { setR(i); setSel(null) }}>{corto(x)}</button>)}</div>
