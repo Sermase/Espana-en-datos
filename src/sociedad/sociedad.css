@@ -18,3 +18,27 @@
 .dos-gofres h3 { margin: 0 0 6px; font-size: 15px }
 @media (max-width: 700px) { .dos-gofres { gap: 10px } }
 @media (prefers-reduced-motion: reduce) { .hi-marca { transition: none } }
+
+/* Fiestas y puentes: el año en doce meses */
+.fi-regiones button { font-size: 13px }
+.fi-año { display: grid; grid-template-columns: repeat(auto-fill, minmax(176px, 1fr)); gap: 14px 18px; margin-top: 14px }
+.fi-mes h3 { margin: 0 0 4px; font-size: 13px; font-weight: 600; color: #c7dde4 }
+.fi-rejilla { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px }
+.fi-cab { font-size: 10px; text-align: center; color: var(--muted) }
+.fi-d { display: grid; place-items: center; aspect-ratio: 1; font-size: 11px; font-variant-numeric: tabular-nums; color: #9fb7c0; border-radius: 3px; padding: 0 }
+.fi-d.is-finde { background: rgba(160, 220, 240, .07); color: #6f8d98 }
+.fi-d.is-nac, .fi-d.is-aut { color: #1a0f12; font-weight: 700; cursor: pointer; animation: fi-in .45s cubic-bezier(.3, 1.5, .5, 1) backwards }
+.fi-d.is-nac { background: #ffd166 }
+.fi-d.is-aut { background: #ff9ecf }
+.fi-d.is-sel { box-shadow: 0 0 0 2px #fff }
+.fi-d.is-puente { background: repeating-linear-gradient(135deg, rgba(255, 209, 102, .35) 0 3px, transparent 3px 6px); color: #ffe7ad }
+@keyframes fi-in { from { transform: scale(.2); opacity: 0 } }
+.fi-ficha { margin: 12px 0 0; font-size: 14.5px; color: #c7dde4 }
+.fi-ley { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 12px; font-size: 12.5px; color: var(--muted) }
+.fi-ley span { display: inline-flex; align-items: center; gap: 6px }
+.fi-ley i { width: 12px; height: 12px; border-radius: 3px }
+.fi-ley .fi-rayas { background: repeating-linear-gradient(135deg, rgba(255, 209, 102, .55) 0 3px, transparent 3px 6px) }
+.fi-ley .fi-gris { background: rgba(160, 220, 240, .14) }
+@media (max-width: 700px) { .fi-año { grid-template-columns: repeat(2, 1fr); gap: 12px } .fi-d { font-size: 10px } }
+@media (prefers-reduced-motion: reduce) { .fi-d.is-nac, .fi-d.is-aut { animation: none } }
+@media (max-width: 700px) { .chips.fi-regiones { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -16px; padding-right: 16px } .chips.fi-regiones button { flex: none } }

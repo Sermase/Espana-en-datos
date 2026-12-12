@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
-import { Baby, Building2, Home, Smile } from 'lucide-react'
+import { Baby, Building2, CalendarDays, Home, Smile } from 'lucide-react'
 import { LineChart, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { Liston } from '../comun/Liston'
@@ -8,6 +8,7 @@ import { Gofre } from '../comun/Gofre'
 import { MapaProvincias } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Hitos } from './Hitos'
+import { Fiestas } from './Fiestas'
 import { Curiosidades } from '../Curiosidades'
 import { extremo, primero, puesto } from '../comun/curios'
 
@@ -24,6 +25,7 @@ const SECCIONES = [
   { id: 'familias', nombre: 'Hijos, bodas y divorcios', icon: Baby },
   { id: 'hogares', nombre: 'Cómo son los hogares', icon: Home },
   { id: 'felicidad', nombre: 'Satisfacción con la vida', icon: Smile },
+  { id: 'fiestas', nombre: 'Fiestas y puentes', icon: CalendarDays },
 ] as const
 type Sec = (typeof SECCIONES)[number]['id']
 const ACC = '#ff9ecf'
@@ -150,7 +152,7 @@ export default function App() {
       <header className="top"><div className="brand">
         <a className="home-link" href="../index.html">España en datos</a>
         <h1>Sociedad</h1>
-        <p>Cuándo nos vamos de casa, nos casamos y tenemos hijos, cómo son los hogares y cómo de satisfechos estamos, frente a Europa</p>
+        <p>Cuándo nos vamos de casa, nos casamos y tenemos hijos, cómo son los hogares, cómo de satisfechos estamos y qué días son fiesta</p>
       </div></header>
       <div className="kpis">
         {em && <div className="kpi"><span className="kpi-l">Nos vamos de casa a los</span><span className="kpi-v">{nf(em[1], 1)}</span><span className="kpi-d">años, {d.emancipacion!.años[em[0]]}</span></div>}
@@ -164,11 +166,13 @@ export default function App() {
         {sec === 'familias' && <Familias d={d} />}
         {sec === 'hogares' && <Hogares d={d} />}
         {sec === 'felicidad' && <Felicidad d={d} />}
+        {sec === 'fiestas' && <Fiestas acc={ACC} />}
       </motion.div>
       <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Eurostat · Demografía: demo_find, demo_nind, demo_ndivind, demo_r_find2', u: 'https://ec.europa.eu/eurostat/web/population-demography/database' },
         { n: 'Eurostat · Juventud (yth_demo_030) y condiciones de vida (ilc_lvph01, ilc_lvph02, ilc_pw01)', u: 'https://ec.europa.eu/eurostat/data/database' },
+        { n: 'BOE · Relación anual de fiestas laborales (Dirección General de Trabajo)', u: 'https://www.boe.es/' },
       ]} />
       <p className="src">Datos revisados cada semana.</p>
     </main>

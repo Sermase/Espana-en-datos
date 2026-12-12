@@ -39,6 +39,8 @@ async function busca(y) {
 
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 const limpia = (h) => h.replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim()
+const REG = [[/Andaluc/, 'Andalucía'], [/Arag/, 'Aragón'], [/Asturias/, 'Asturias'], [/Balears|Baleares/, 'Illes Balears'], [/Canarias/, 'Canarias'], [/Cantabria/, 'Cantabria'], [/Mancha/, 'Castilla-La Mancha'], [/Le[oó]n/, 'Castilla y León'], [/Catalu/, 'Cataluña'], [/Extremadura/, 'Extremadura'], [/Galicia/, 'Galicia'], [/Madrid/, 'Madrid'], [/Murcia/, 'Región de Murcia'], [/Navarra/, 'Navarra'], [/Vasco|Euskadi/, 'País Vasco'], [/Rioja/, 'La Rioja'], [/Valencia/, 'Comunitat Valenciana'], [/Ceuta/, 'Ceuta'], [/Melilla/, 'Melilla']]
+const nombreRegion = (c) => REG.find(([re]) => re.test(c))?.[1] ?? c.replace(/\s*\(\d+\)$/, '')
 const marca = (c) => { const m = c.match(/\*+/); return m ? m[0].length : 0 }
 
 /** La tabla del anexo: primera fila con nombres de comunidades; cada fila siguiente, una fecha y una marca por comunidad. */
@@ -49,17 +51,21 @@ function tabla(xml, y) {
     const cab = filas.find(f => f.some(c => /Andaluc/i.test(c)))
     if (!cab) continue
     const i0 = cab.findIndex(c => /Andaluc/i.test(c))
-    const regiones = cab.slice(i0)
+    const regiones = cab.slice(i0).map(nombreRegion)
     const dias = []
+    let mes = -1
     for (const f of filas) {
-      if (f === cab || f.length < regiones.length) continue
+      if (f === cab) continue
+      const k = MESES.indexOf((f[0] ?? '').toLowerCase().trim())
+      if (k >= 0 && f.slice(1).every(c => !c)) { mes = k; continue }
+      if (f.length < regiones.length + 1) continue
+      // «1 Año Nuevo.» bajo la fila del mes; por si acaso, también «1 de enero. Año Nuevo.»
       const txt = f.slice(0, f.length - regiones.length).join(' ')
-      const m = txt.match(/(\d{1,2})\s+(?:de\s+)?([a-záéíóú]+)/i)
-      const mes = m ? MESES.indexOf(m[2].toLowerCase()) : -1
-      if (!m || mes < 0) continue
-      const fecha = `${y}-${String(mes + 1).padStart(2, '0')}-${String(+m[1]).padStart(2, '0')}`
-      const nombre = txt.replace(m[0], '').replace(/^[\s.,:–-]+|[\s.]+$/g, '').replace(/^\(|\)$/g, '')
-      dias.push({ f: fecha, n: nombre, m: f.slice(f.length - regiones.length).map(marca) })
+      let m = txt.match(/^(\d{1,2})\s+(?:de\s+([a-záéíóú]+)\.?\s*)?(.*)$/i), mm = mes
+      if (m?.[2] && MESES.includes(m[2].toLowerCase())) mm = MESES.indexOf(m[2].toLowerCase())
+      if (!m || mm < 0) continue
+      const fecha = `${y}-${String(mm + 1).padStart(2, '0')}-${String(+m[1]).padStart(2, '0')}`
+      dias.push({ f: fecha, n: m[3].replace(/^[\s.,:–-]+|[\s.]+$/g, '').replace(/\s*\(\d+\)$/, ''), m: f.slice(f.length - regiones.length).map(marca) })
     }
     log.tablas[y] = { filas: filas.length, cab, ejemplo: filas.slice(0, 4) }
     if (dias.length) return { regiones, dias }
@@ -86,5 +92,4 @@ if (Object.keys(out.años).length) {
   mkdirSync(here('../public/sociedad/data'), { recursive: true })
   writeFileSync(here('../public/sociedad/data/festivos.json'), JSON.stringify(out))
 }
-console.log(JSON.stringify(log.tablas).slice(0, 3000))
 console.log('Festivos:', Object.entries(out.años).map(([y, v]) => `${y}: ${v.dias.length} días, ${v.regiones.length} regiones (${v.id})`).join(' · ') || 'nada', '·', JSON.stringify(log.buscados))
