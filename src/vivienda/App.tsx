@@ -131,6 +131,30 @@ function Compraventas({ d }: { d: Datos }) {
   </div>
 }
 
+/** Cuota mensual de un préstamo francés: importe, interés anual en % y años. */
+const cuotaDe = (c: number, tae: number, años: number) => { const i = tae / 1200, n = años * 12; return i <= 0 ? c / n : (c * i) / (1 - (1 + i) ** -n) }
+/** Calculadora: cuánto se paga al mes con el euríbor de ahora y con el de hace un año, y qué parte se va en intereses. */
+function Cuota({ media, euribor }: { media: number | null; euribor: Ser }) {
+  const [imp, setImp] = useState(() => Math.round((media ?? 150000) / 5000) * 5000), [años, setAños] = useState(25), [dif, setDif] = useState(0.6)
+  const u = euribor.at(-1)!, a = euribor.length > 12 ? euribor.at(-13)! : null
+  const hoy = cuotaDe(imp, u[1] + dif, años), antes = a ? cuotaDe(imp, a[1] + dif, años) : null
+  const total = hoy * años * 12, intereses = total - imp
+  const pi = (intereses / total) * 100
+  return <Card t="¿Cuánto pagarías al mes?" lead={<>Una hipoteca variable con el euríbor de {per(u[0])} ({nf(u[1], 2)} %) más tu diferencial. Mueve el importe, los años y el diferencial.</>}>
+    <div className="cuota-mando">
+      <label>Importe <b>{eur(imp)}</b><input type="range" min={30000} max={600000} step={5000} value={imp} onChange={e => setImp(+e.target.value)} /></label>
+      <label>Plazo <b>{años} años</b><input type="range" min={5} max={40} value={años} onChange={e => setAños(+e.target.value)} /></label>
+      <label>Diferencial <b>{nf(dif, 2)} %</b><input type="range" min={0} max={2} step={0.05} value={dif} onChange={e => setDif(+e.target.value)} /></label>
+    </div>
+    <p className="cuota-big"><b>{eur(Math.round(hoy))}</b> al mes</p>
+    {antes != null && a && <p className="lead">Con el euríbor de hace un año ({per(a[0])}, {nf(a[1], 2)} %) serían {eur(Math.round(antes))}: <b>{Math.abs(hoy - antes) < 1 ? 'lo mismo' : `${eur(Math.round(Math.abs(hoy - antes)))} ${hoy > antes ? 'más' : 'menos'} al mes`}</b>{Math.abs(hoy - antes) >= 1 ? `, ${eur(Math.round(Math.abs(hoy - antes) * 12))} al año` : ''}.</p>}
+    <div className="cuota-barra" role="img" aria-label={`De lo que pagarías en total, ${nf(pi, 0)} % son intereses`}>
+      <i style={{ width: `${100 - pi}%` }} className="c-cap" /><i style={{ width: `${pi}%` }} className="c-int" />
+    </div>
+    <p className="note">Si el euríbor no cambiara en {años} años, pagarías {eur(Math.round(total))}: {eur(imp)} de lo prestado y <b>{eur(Math.round(intereses))}</b> de intereses ({nf(pi, 0)} %). Cálculo con cuota constante (sistema francés), sin comisiones, seguros ni vinculaciones. El euríbor cambia: no es una oferta.</p>
+  </Card>
+}
+
 function Hipotecas({ d, euribor }: { d: Datos; euribor: Ser | null }) {
   const [sel, setSel] = useState<string | null>(null)
   const prov = useMemo(() => porProvincia(d.hipotecas), [d])
@@ -148,6 +172,7 @@ function Hipotecas({ d, euribor }: { d: Datos; euribor: Ser | null }) {
     {euribor && <Card t="Euríbor" lead="El tipo al que se revisan la mayoría de hipotecas variables.">
       <LineChart titulo="Euríbor a 12 meses" series={[{ id: 'e', nombre: 'Euríbor', datos: pts(euribor), color: ACC, area: true }]} fx={t => per(new Date(t).toISOString().slice(0, 7))} fxEje={anio} fy={v => `${nf(v, 1)} %`} alto={180} />
     </Card>}
+    {euribor && euribor.length > 0 && <Cuota media={mediaEs} euribor={euribor} />}
     <Card t="Hipoteca media por provincia" wide lead={rk[0] && <>Últimos 12 meses. La más alta, <b>{nombre(rk[0].c)}</b> ({eur(rk[0].v!)}); la más baja, {nombre(rk.at(-1)!.c)} ({eur(rk.at(-1)!.v!)}).</>}>
       <MapaProvincias valor={media} fmt={eur} titulo="Importe medio de la hipoteca por provincia" color={ACC} escala={ESCALA_CALOR} sel={sel} onSel={setSel} nota="Cuanto más alta la hipoteca, más oscuro y rojo." />
       <Barras titulo="Ranking de hipoteca media" fmt={eur} limite={10} items={rk.map(x => ({ id: x.c, nombre: nombre(x.c), valor: x.v!, color: ACC, destacado: x.c === sel, onClick: () => setSel(x.c) }))} />

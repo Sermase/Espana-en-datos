@@ -156,3 +156,17 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .resultados { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px }
 .resultados li { display: flex; justify-content: space-between; gap: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 3px; font-size: 14px }
 .resultados li span { color: var(--muted); text-align: right }
+
+/* ¿Cuánto pagarías al mes? */
+.cuota-mando { display: grid; gap: 10px; margin: 4px 0 12px }
+.cuota-mando label { display: grid; grid-template-columns: 7em 8em 1fr; align-items: center; gap: 10px; font-size: 13.5px; color: var(--muted) }
+.cuota-mando b { color: var(--ink, #e6f6fb); font-variant-numeric: tabular-nums }
+.cuota-mando input { accent-color: var(--acc) }
+.cuota-big { margin: 6px 0; font-size: 15px; color: #c7dde4 }
+.cuota-big b { font: 700 40px/1 Oxanium, sans-serif; color: #fff; margin-right: 6px }
+.cuota-barra { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin: 10px 0 4px; background: rgba(160, 220, 240, .08) }
+.cuota-barra i { display: block; height: 100%; transition: width .35s ease-out }
+.cuota-barra .c-cap { background: var(--acc) }
+.cuota-barra .c-int { background: #d95926 }
+@media (max-width: 600px) { .cuota-mando label { grid-template-columns: 1fr auto; } .cuota-mando input { grid-column: 1 / -1 } }
+@media (prefers-reduced-motion: reduce) { .cuota-barra i { transition: none } }
