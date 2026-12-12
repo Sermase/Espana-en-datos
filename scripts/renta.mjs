@@ -17,7 +17,9 @@ async function tabla(code, q) {
 }
 const out = { fecha: new Date().toISOString().slice(0, 10) }
 try {
-  const f = await tabla('ilc_di01', 'geo=ES&geo=EU27_2020&currency=EUR&indic_il=TC&lastTimePeriod=2')
+  const f0 = await tabla('ilc_di01', 'geo=ES&geo=EU27_2020&lastTimePeriod=2')
+  // la unidad puede venir como `currency` o como `unit`: euros y punto de corte (TC)
+  const f = f0.filter(x => (x.currency ?? x.unit) === 'EUR' && x.indic_il === 'TC')
   const años = [...new Set(f.map(x => x.time))].sort(), año = años.filter(a => f.some(x => x.time === a && x.geo === 'ES' && /^P\d+$/.test(x.quantile))).at(-1) ?? años.at(-1)
   const corte = (g) => { const o = {}; for (const x of f) if (x.geo === g && x.time === año) o[x.quantile] = Math.round(x.v); return o }
   const es = corte('ES'), ue = corte('EU27_2020')
@@ -29,7 +31,7 @@ try {
 } catch (e) { log.error = String(e.message) }
 try {
   // la mediana de la renta equivalente por tipo de hogar, para contexto
-  const f = await tabla('ilc_di03', 'geo=ES&currency=EUR&indic_il=MED_E&lastTimePeriod=1&age=TOTAL&sex=T')
+  const f = (await tabla('ilc_di03', 'geo=ES&lastTimePeriod=1')).filter(x => (x.currency ?? x.unit) === 'EUR' && x.indic_il === 'MED_E' && x.age === 'TOTAL' && x.sex === 'T')
   out.mediana = Math.round(f[0]?.v ?? 0) || null
 } catch (e) { log.mediana = String(e.message) }
 mkdirSync(here('../public/hogares/data'), { recursive: true })
