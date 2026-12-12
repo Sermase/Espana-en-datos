@@ -177,3 +177,5 @@ a { color: inherit }
   .peek .big { font-size: 30px }
 }
 .tools { align-items: flex-end }
+.aviso-ubicar { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 800; margin: 0; padding: 8px 14px; border-radius: 4px; background: rgba(3, 12, 18, .94); border: 1px solid rgba(160, 220, 240, .2); color: #e6f6fb; font-size: 13.5px; max-width: min(90%, 420px); text-align: center }
+@media (max-width: 760px) { .aviso-ubicar { bottom: auto; top: 104px } }

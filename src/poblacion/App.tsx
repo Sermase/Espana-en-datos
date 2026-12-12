@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { ChartLine, ChevronDown, Map as MapIcon, Minus, Palmtree, Plus, Search, Undo2, Users, X } from 'lucide-react'
+import { ChartLine, ChevronDown, LocateFixed, Map as MapIcon, Minus, Palmtree, Plus, Search, Undo2, Users, X } from 'lucide-react'
+import { geoContains } from 'd3-geo'
 import { Barras, CountUp, LineChart, nf, compact } from '../graficos'
 import { last, mesLargo, popNow, provName, useDatos, type Datos, type Muni } from './datos'
 import { PROV } from './geo'
@@ -132,6 +133,20 @@ export default function App() {
   const setHash = (v: Vista, id: string | null) => history.replaceState(null, '', `#${v}${id ? `-${id}` : ''}`)
   const pick = useCallback((m: Muni | null) => { setSel(m?.id ?? null); setAbierta(false); setHash('mapa', m?.id ?? null); if (m) { setVista('mapa'); setTimeout(() => api.current?.flyMuni(m), 60) } }, [])
   useEffect(() => { if (d && sel) { const m = d.byId.get(sel); if (m) setTimeout(() => api.current?.flyMuni(m), 300) } /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [d])
+  // «Dónde estoy»: la posición solo se usa en el navegador para buscar el municipio; no se guarda ni se envía
+  const [aviso, setAviso] = useState<string | null>(null)
+  const ubicar = () => {
+    if (!d || !('geolocation' in navigator)) return
+    setAviso('Buscando dónde estás…')
+    navigator.geolocation.getCurrentPosition(p => {
+      const pt: [number, number] = [p.coords.longitude, p.coords.latitude]
+      const f = d.geo.features.find(g => geoContains(g as never, pt))
+      let m = f ? d.byId.get(f.properties.id) ?? null : null
+      if (!m) { let best = Infinity; for (const x of d.munis) { const dd = (x.cx - pt[0]) ** 2 + (x.cy - pt[1]) ** 2; if (dd < best) { best = dd; m = x } } if (best > 0.09) m = null }
+      if (m) { setAviso(null); pick(m) } else setAviso('Parece que no estás en España: no hay municipio que enseñar.')
+    }, () => setAviso('No se ha podido saber dónde estás (permiso denegado o sin señal).'), { enableHighAccuracy: false, timeout: 12000, maximumAge: 600000 })
+  }
+  useEffect(() => { if (!aviso || aviso.startsWith('Buscando')) return; const t = setTimeout(() => setAviso(null), 5000); return () => clearTimeout(t) }, [aviso])
   useEffect(() => { const k = (e: KeyboardEvent) => { if (e.key === 'Escape') pick(null) }; addEventListener('keydown', k); return () => removeEventListener('keydown', k) }, [pick])
 
   if (err) return <main className="pob boot"><p>No se han podido cargar los datos. Vuelve a intentarlo en un rato.</p></main>
@@ -168,7 +183,9 @@ export default function App() {
             <button onClick={() => api.current?.zoom(-1)} aria-label="Alejar"><Minus size={18} /></button>
             <button onClick={() => { pick(null); api.current?.reset() }} aria-label="Volver a ver España entera"><Undo2 size={18} /><span>España</span></button>
             <button onClick={() => api.current?.canarias()} aria-label="Ir a Canarias"><Palmtree size={18} /><span>Canarias</span></button>
+            {'geolocation' in navigator && <button onClick={ubicar} aria-label="Ir a mi municipio"><LocateFixed size={18} /><span>Dónde estoy</span></button>}
           </div>
+          {aviso && <p className="aviso-ubicar" role="status">{aviso}</p>}
           {!card && <div className="leyenda-mapa"><Leyenda metrica={metrica} /></div>}
           <AnimatePresence>
             {card && <motion.aside key={m!.id} className={`peek ${abierta ? 'is-abierta' : ''}`} initial={{ y: 24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 24, opacity: 0 }} transition={{ duration: .28 }}>
