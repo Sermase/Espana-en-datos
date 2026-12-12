@@ -1,0 +1,392 @@
+{
+ "distribuciones": [
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2008_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2008\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2012_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2012\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2017_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2017. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2016_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2016. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2025_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2025\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2022_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2022. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2010_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2010. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2008_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2008. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2015_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2015. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2007_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2007\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2026_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2026. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2009_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2009\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2011_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2011\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2019_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2019\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2023_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2023. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2018_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2018. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2024_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2024. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2020_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2020\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2017_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2017\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2011_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2011. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2014_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2014\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2023_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2023. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2026_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2026. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2009_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2009. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2025_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2025. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2024_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2024. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2025_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2025. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2016_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2016\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2011_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2011. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2006_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2006\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2006_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2006. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2019_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2019. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2021_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2021. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2019_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2019. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2012_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2012. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2020_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2020. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2018_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2018. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2022_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2022\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2010_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2010. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2013_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2013. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2021_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2021. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2016_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2016. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2006_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2006. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2012_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2012. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2008_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2008. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2024_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2024\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2015_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2015\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2013_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2013. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2018_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2018\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2014_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2014. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2013_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2013\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2007_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2007. Segundo semetre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2026_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2026\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2021_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2021\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2017_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2017. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2014_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2014. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2015_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2015. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2020_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2020. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2010_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2010\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2023_csv.csv",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/CSV\"",
+   "tit": "[{\"_value\":\"2023\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_segundo_semestre_2009_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2009. Segundo semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2007_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2007. Primer semestre\",\"_lang\":\"es\"}]"
+  },
+  {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_primer_semestre_2022_xls.xls",
+   "fmt": "\"http://publications.europa.eu/resource/authority/file-type/XLS\"",
+   "tit": "[{\"_value\":\"2022. Primer semestre\",\"_lang\":\"es\"}]"
+  }
+ ],
+ "csv": {
+  "2025": {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2025_csv.csv",
+   "lineas": 97622,
+   "cab": [
+    "",
+    "",
+    "",
+    "",
+    "PARO REGISTRADO POR MUNICIPIOS DESGLOSADO POR SEXO, TRAMOS DE EDAD Y SECTOR DE LA ACTIVIDAD ECONÓMICA",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ejemplo": [
+    "Código mes ;mes;Código de CA;Comunidad Autónoma;Codigo Provincia;Provincia;Codigo Municipio; Municipio;total Paro Registrado;Paro hombre edad < 25;Paro hombre edad 25 -45 ;Paro hombre edad >=45;Paro mujer edad < 25;Paro mujer edad 25 -45 ;Paro mujer edad >=45;Paro Agricultura;Paro Industria;Paro Construcción;Paro Servicios;Paro Sin empleo Anterior",
+    "202501;Enero de 2025;1;Andalucía;4;Almería;04001;Abla;74;5;7;28;<5;14;19;10;<5;6;49;6"
+   ],
+   "columnas": {
+    "iMes": -1,
+    "iMun": -1,
+    "iTot": -1
+   }
+  },
+  "2026": {
+   "url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2026_csv.csv",
+   "lineas": 89487,
+   "cab": [
+    "",
+    "",
+    "",
+    "",
+    "PARO REGISTRADO POR MUNICIPIOS DESGLOSADO POR SEXO, TRAMOS DE EDAD Y SECTOR DE LA ACTIVIDAD ECONÓMICA",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ejemplo": [
+    "Código mes ;mes;Código de CA;Comunidad Autónoma;Codigo Provincia;Provincia;Codigo Municipio; Municipio;total Paro Registrado;Paro hombre edad < 25;Paro hombre edad 25 -45 ;Paro hombre edad >=45;Paro mujer edad < 25;Paro mujer edad 25 -45 ;Paro mujer edad >=45;Paro Agricultura;Paro Industria;Paro Construcción;Paro Servicios;Paro Sin empleo Anterior",
+    "202601;Enero de 2026;1;Andalucía;4;Almería;04001;Abla;65;0;10;24;0;10;21;10;<5;5;45;<5"
+   ],
+   "columnas": {
+    "iMes": -1,
+    "iMun": -1,
+    "iTot": -1
+   }
+  }
+ },
+ "meses": []
+}
