@@ -5,6 +5,8 @@ import { Barras, Columnas, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { Liston } from '../comun/Liston'
 import { Puerto } from './Puerto'
+import { Curiosidades } from '../Curiosidades'
+import { primero, puesto, ultimo } from '../comun/curios'
 
 type S = (number | null)[]
 type Paises = { años: string[]; series: Record<string, S>; nombres: Record<string, string> }
@@ -84,6 +86,23 @@ function Flota({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la pesca, calculado con las tablas de Eurostat */
+function curiosidades(d: Datos) {
+  const es = (n: string) => ES.find(([r]) => r.test(n))?.[1] ?? n.split('(')[0].trim()
+  const cap = d.capturas ? puesto(d.capturas) : null
+  const sp = d.especies?.lista.filter(x => x.v != null).sort((a, b) => b.v! - a.v!) ?? [], spT = sp.reduce((s, x) => s + x.v!, 0)
+  const aq = d.acuiEspecies?.lista.filter(x => x.v != null).sort((a, b) => b.v! - a.v!) ?? [], aqT = aq.reduce((s, x) => s + x.v!, 0)
+  const b0 = primero(d.flota?.barcos.ES), b1 = ultimo(d.flota?.barcos.ES)
+  const de = ultimo(d.desembarques?.euros.ES), dt = d.desembarques?.toneladas && de ? d.desembarques.toneladas.ES?.[de[0]] : null
+  return [
+    cap && <>La flota española es la <b>{cap.puesto === 1 ? 'que más pesca' : `${cap.puesto}.ª que más pesca`}</b> de la UE: {nf(cap.v / 1000)} mil toneladas en {cap.año}.</>,
+    sp.length > 2 && spT > 0 && <>Lo que más pescan los barcos españoles es {es(sp[0].n).toLowerCase()} ({nf(sp[0].v! / spT * 100, 0)} % del total), seguido de {es(sp[1].n).toLowerCase()} y {es(sp[2].n).toLowerCase()}.</>,
+    aq.length > 1 && aqT > 0 && <>De cada 100 kilos que salen de la acuicultura española, <b>{nf(aq[0].v! / aqT * 100, 0)}</b> son de {es(aq[0].n).toLowerCase()}.</>,
+    b0 && b1 && d.flota && <>En {d.flota.años[b0[0]]} había {nf(b0[1])} pesqueros; hoy, <b>{nf(b1[1])}</b>: {nf((1 - b1[1] / b0[1]) * 100, 0)} % menos.</>,
+    de && dt != null && dt > 0 && <>El pescado desembarcado en puertos españoles se paga de media a <b>{nf(de[1] / (dt * 1000), 2)} € el kilo</b> en primera venta ({d.desembarques!.años[de[0]]}).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/pesca.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -111,6 +130,7 @@ export default function App() {
         {sec === 'acuicultura' && <Acuicultura d={d} />}
         {sec === 'flota' && <Flota d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[{ n: 'Eurostat · pesca (fish_ca_main, fish_aq2a, fish_ld_main, fish_fleet_alt)', u: 'https://ec.europa.eu/eurostat/web/fisheries/database' }]} />
       <p className="src">Datos revisados cada semana.</p>
     </main>

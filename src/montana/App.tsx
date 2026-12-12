@@ -5,6 +5,7 @@ import { Barras, Columnas, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { MapaPuntos } from '../geo/MapaPuntos'
 import { Silueta, type Pico } from './Silueta'
+import { Curiosidades } from '../Curiosidades'
 
 type Esq = { id: string; n: string; lon: number; lat: number; alt: number | null; nieve: number | null; temp: number | null; semana: number | null; dias: (number | null)[] | null }
 type Inv = { id: string; n: string; alt: number; desde: number; dias: number[]; max: number[] }
@@ -77,6 +78,19 @@ function Inviernos({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la montaña, calculado con Wikidata, Open-Meteo y los observatorios */
+function curiosidades(d: Datos) {
+  const cu = d.cumbres ?? [], pen = cu.filter(c => c.lat > 35.5).sort((a, b) => b.alt - a.alt)[0]
+  const tres = cu.filter(c => c.alt >= 3000), pir = tres.filter(c => /Pirineo/i.test(c.sierra ?? '')).length
+  const inv = d.inviernos?.find(i => i.dias.length > 20)
+  const media = (a: number[]) => a.reduce((s, v) => s + v, 0) / a.length
+  return [
+    pen && <>Sin contar Canarias, el techo de España es el {pen.n} (<b>{nf(pen.alt)} m</b>).</>,
+    tres.length > 0 && <>Hay <b>{nf(tres.length)} cumbres de 3.000 m o más</b> en Wikidata{pir ? <>; {nf(pir)} de ellas en los Pirineos</> : null}.</>,
+    inv && <>En {inv.n} ({nf(inv.alt)} m) los primeros diez inviernos con datos tuvieron de media {nf(media(inv.dias.slice(0, 10)), 0)} días con nieve en el suelo; los últimos diez, <b>{nf(media(inv.dias.slice(-10)), 0)}</b>.</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/montana.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -104,6 +118,7 @@ export default function App() {
         {sec === 'nieve' && <Nieve d={d} />}
         {sec === 'inviernos' && <Inviernos d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Wikidata · cumbres y estaciones de esquí (CC0)', u: 'https://www.wikidata.org/' },
         { n: 'Open-Meteo · nieve en el suelo y prevista (CC BY 4.0)', u: 'https://open-meteo.com/' },

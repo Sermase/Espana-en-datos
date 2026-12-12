@@ -8,6 +8,8 @@ import { MapaProvincias } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Mosaico, type Grupo } from '../empresas/Mosaico'
 import { Granja } from './Granja'
+import { Curiosidades } from '../Curiosidades'
+import { extremo, puesto, ultimo } from '../comun/curios'
 
 type S = (number | null)[]
 type G = { id: string; n: string; v: S; ue: S; hojas: { id: string; n: string; v: S; ue: S }[] }
@@ -109,6 +111,23 @@ function Eco({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» del campo, calculado con las cuentas agrarias y los censos de Eurostat */
+function curiosidades(d: Datos) {
+  const pr = d.produccion, t = ultimo(pr?.total), tu = pr && t ? pr.totalUE[t[0]] : null
+  const ac = pr?.grupos.find(g => /Aceite/i.test(g.n)), acMax = extremo(ac?.v), acMin = extremo(ac?.v, false)
+  const fr = pr?.grupos.filter(g => g.v[t?.[0] ?? -1] != null).sort((a, b) => b.v[t![0]]! - a.v[t![0]]!)
+  const ce = ultimo(d.cabaña?.cerdos?.es), pe = ultimo(d.personas?.v)
+  const cerdos = d.cabaña?.cerdos, ceUE = cerdos && ce ? cerdos.ue[ce[0]] : null
+  const eco = d.ecologica ? puesto(d.ecologica) : null
+  return [
+    t && tu != null && tu > 0 && <>El campo español produce <b>{nf(t[1] / 1000, 1)} mil millones de euros</b> al año: el {nf(t[1] / tu * 100, 1)} % de toda la UE ({pr!.años[t[0]]}).</>,
+    fr && fr.length > 2 && <>Lo que más dinero da: {/^Animales$/i.test(fr[0].n) ? 'la venta de animales' : fr[0].n.toLowerCase()} ({nf(fr[0].v[t![0]]! / 1000, 1)} mil M€), {fr[1].n.toLowerCase()} y {fr[2].n.toLowerCase()}.</>,
+    ac && acMax && acMin && pr && <>El aceite de oliva es lo más cambiante: de {nf(acMin[1])} M€ en {pr.años[acMin[0]]} a <b>{nf(acMax[1])} M€</b> en {pr.años[acMax[0]]}, según la cosecha y el precio.</>,
+    ce && pe && <>Hay <b>{nf(ce[1] / pe[1] * 10, 1)} cerdos por cada 10 personas</b> en España{ceUE != null && ceUE > 0 ? <>, el {nf(ce[1] / ceUE * 100, 0)} % de todos los de la UE</> : null}.</>,
+    eco && <>El {nf(eco.v, 1)} % de la superficie agraria es ecológica: puesto {eco.puesto} de {eco.de} ({eco.año}).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/agricultura.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -137,6 +156,7 @@ export default function App() {
         {sec === 'territorio' && <Territorio d={d} />}
         {sec === 'eco' && <Eco d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Eurostat · Cuentas económicas de la agricultura (aact_eaa01, agr_r_accts)', u: 'https://ec.europa.eu/eurostat/web/agriculture/database' },
         { n: 'Eurostat · Censos ganaderos (apro_mt_ls*), agricultura ecológica (org_cropar) y población (tps00001)', u: 'https://ec.europa.eu/eurostat/web/agriculture/database' },
