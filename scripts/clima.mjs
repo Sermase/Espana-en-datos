@@ -43,6 +43,10 @@ function csv(t) {
 }
 const NOMBRE = (n) => n.toLowerCase().replace(/\b\w/g, m => m.toUpperCase()).replace(/ Aeropuerto| Airport| Aero\b/i, ' (aeropuerto)').replace(/\s+/g, ' ').trim()
 const estaciones = []
+// Diario de las grandes ciudades (para «El día que naciste»): máxima, mínima y lluvia de cada día en décimas, desde el primer día
+const DIARIO = /Madrid - Retiro|Barcelona|^Valencia|Sevilla|Malaga|Zaragoza|Bilbao|A Coruna|Murcia|Alicante|Valladolid|Sta\. Cruz De Tenerife|Pamplona|San Sebastian|Badajoz|Cordoba|Salamanca|Burgos|Leon|Santander|Cadiz|Huelva|Albacete/i
+mkdirSync(here('../public/clima/data/diario'), { recursive: true })
+const diario = []
 for (const id of ids) {
   try {
     const { cab, filas } = csv(await texto(`https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/${id}.csv`))
@@ -69,6 +73,17 @@ for (const id of ids) {
       c35: serie(o => Math.round(o.c35 * 365 / o.nx)), n20: serie(o => Math.round(o.n20 * 365 / o.nn)),
       p: Array.from({ length: a1 - a0 + 1 }, (_, k) => { const o = año[a0 + k]; return o && o.np >= 330 ? Math.round(o.p * 365 / o.np) : null }) })
     log.estaciones.push([id, ficha[id]?.n, a0, a1, ys.length, escala])
+    if (DIARIO.test(ficha[id]?.n ?? '')) {
+      const dia = new Map()
+      for (const f of filas) {
+        const x = f[iX] === '' || malo(f, aX) ? null : Math.round((+f[iX] / escala) * 10), m = f[iN] === '' || malo(f, aN) ? null : Math.round((+f[iN] / escala) * 10), p = iP < 0 || f[iP] === '' || malo(f, aP) ? null : Math.round((+f[iP] / escala) * 10)
+        dia.set(f[iD].slice(0, 10), [x, m, p])
+      }
+      const fs = [...dia.keys()].sort(), d0 = Date.parse(fs[0] + 'T00:00Z'), n = Math.round((Date.parse(fs.at(-1) + 'T00:00Z') - d0) / 864e5) + 1
+      const col = (k) => Array.from({ length: n }, (_, j) => { const v = dia.get(new Date(d0 + j * 864e5).toISOString().slice(0, 10)); return v?.[k] ?? null })
+      writeFileSync(here(`../public/clima/data/diario/${id}.json`), JSON.stringify({ id, n: NOMBRE(ficha[id].n), desde: fs[0], x: col(0), m: col(1), p: col(2) }))
+      diario.push({ id, n: NOMBRE(ficha[id].n), desde: fs[0], hasta: fs.at(-1) })
+    }
   } catch (e) { log.avisos.push(id + ': ' + e.message) }
   await espera(400)
 }
@@ -80,7 +95,7 @@ const años = Array.from({ length: a1 - a0 + 1 }, (_, k) => a0 + k)
 for (const e of estaciones) e.ref = ref(e) == null ? null : Math.round(ref(e) * 100) / 100
 const anomalia = años.map(a => { const vs = estaciones.filter(e => e.ref != null && e.t[a - e.desde] != null).map(e => e.t[a - e.desde] - e.ref); return vs.length >= Math.max(5, estaciones.length * 0.6) ? Math.round(vs.reduce((x, y) => x + y, 0) / vs.length * 100) / 100 : null })
 const media = (k) => años.map(a => { const vs = estaciones.map(e => e[k][a - e.desde]).filter(v => v != null); return vs.length >= Math.max(5, estaciones.length * 0.6) ? Math.round(vs.reduce((x, y) => x + y, 0) / vs.length * 10) / 10 : null })
-const datos = { fecha: new Date().toISOString().slice(0, 10), años, anomalia, c35: media('c35'), n20: media('n20'), p: media('p'), estaciones }
+const datos = { fecha: new Date().toISOString().slice(0, 10), años, anomalia, c35: media('c35'), n20: media('n20'), p: media('p'), estaciones, diario }
 writeFileSync(here('../public/clima/data/clima.json'), JSON.stringify(datos))
 const ult = (s) => { for (let i = s.length - 1; i >= 0; i--) if (s[i] != null) return [i, s[i]]; return [null, null] }
 try {
