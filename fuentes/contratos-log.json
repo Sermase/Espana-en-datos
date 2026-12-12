@@ -1,65 +1,65 @@
 {
- "fecha": "2026-12-11T23:51:19.418Z",
+ "fecha": "2026-12-12T09:03:33.240Z",
  "avisos": [],
  "paginas": {
-  "plataforma": 24,
-  "agregadas": 17
+  "plataforma": 14,
+  "agregadas": 15
  },
  "codigos": {
   "estado": {
-   "RES": 5640,
-   "EV": 4866,
-   "PUB": 3511,
-   "ADJ": 3161,
-   "ANUL": 23,
-   "PRE": 46
+   "RES": 4000,
+   "EV": 3554,
+   "PUB": 2488,
+   "ADJ": 2317,
+   "ANUL": 16,
+   "PRE": 36
   },
   "tipo": {
-   "1": 5388,
-   "2": 8095,
-   "3": 3012,
-   "7": 72,
-   "8": 252,
-   "21": 4,
-   "22": 168,
-   "32": 3,
-   "50": 185,
-   "999": 68
+   "1": 3817,
+   "2": 5967,
+   "3": 2085,
+   "7": 59,
+   "8": 179,
+   "21": 3,
+   "22": 115,
+   "32": 2,
+   "50": 124,
+   "999": 60
   },
   "proc": {
-   "1": 8520,
-   "2": 578,
-   "3": 1229,
-   "4": 51,
-   "7": 80,
-   "8": 18,
-   "9": 5308,
-   "13": 42,
-   "14": 232,
-   "100": 363,
-   "999": 822,
-   "?": 4
+   "1": 6258,
+   "2": 412,
+   "3": 938,
+   "4": 31,
+   "7": 50,
+   "8": 10,
+   "9": 3613,
+   "13": 34,
+   "14": 143,
+   "100": 183,
+   "999": 736,
+   "?": 3
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 7954,
-   "Comunidades autónomas": 4028,
-   "Estado": 1110,
-   "Empresas y entes públicos": 1922,
-   "Universidades": 1205,
-   "Otros": 1028
+   "Ayuntamientos y entes locales": 5473,
+   "Comunidades autónomas": 3262,
+   "Estado": 681,
+   "Empresas y entes públicos": 1147,
+   "Universidades": 959,
+   "Otros": 889
   },
   "sistema": {
-   "0": 15163,
-   "1": 362,
-   "2": 77,
-   "3": 1267,
-   "4": 374,
+   "0": 10873,
+   "1": 293,
+   "2": 50,
+   "3": 921,
+   "4": 270,
    "?": 4
   },
   "sistemaAM": {
-   "0": 29,
-   "1": 226,
-   "3": 320
+   "0": 21,
+   "1": 176,
+   "3": 226
   }
  },
  "cadenas": {
@@ -124,11 +124,11 @@
   "Estado · Autoridad Portuaria de Las Palmas / Secretaría de Estado de Transportes y Movilidad Sostenible / Sector Público": "Presidencia de la Autoridad Portuaria de Las Palmas",
   "Estado · SAECO del Parque y Centro de Mantenimiento de Material de Helicópteros / Sector Público": "Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Helicópteros"
  },
- "segundos": 1045,
- "expedientes": 17247,
+ "segundos": 1054,
+ "expedientes": 12411,
  "desdeFeed": {
-  "plataforma": "2026-12-04T08:47:36.739Z",
-  "agregadas": "2026-11-25T11:07:57.503Z"
+  "plataforma": "2026-12-09T12:23:55.626Z",
+  "agregadas": "2026-11-26T09:05:57.717Z"
  },
- "corte": "2026-12-05"
+ "corte": "2026-12-10"
 }
