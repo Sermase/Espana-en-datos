@@ -148,3 +148,32 @@ a { color: inherit }
 }
 .src a, .pie a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--acc, #3fe6ff) 60%, transparent); text-underline-offset: 2px }
 .src a:hover, .pie a:hover { color: var(--acc, #3fe6ff) }
+
+/* navegación del mapa: buscador, botones, leyenda en el mapa, ficha plegable y aviso al pasar el ratón */
+.finder-mapa { display: none }
+.finder-x { color: var(--muted); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50% }
+.finder li button.is-on, .finder li button:focus-visible { background: rgba(255, 255, 255, .07); outline: none }
+.tools button { justify-content: center; min-width: 44px; min-height: 42px }
+.leyenda-mapa { display: none }
+.ver-ficha { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; margin-top: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 4px; color: var(--ink); font-weight: 600; font-size: 14px; text-align: left; background: rgba(255, 255, 255, .03) }
+.ver-ficha svg { color: var(--acc); flex: none }
+.leaflet-tooltip.aviso-mapa { background: rgba(5, 15, 22, .94); border: 1px solid var(--line); border-radius: 4px; color: var(--ink); font: 500 13px Barlow, sans-serif; padding: 6px 9px; box-shadow: 0 6px 20px rgba(0, 0, 0, .5); display: grid; gap: 1px }
+.leaflet-tooltip.aviso-mapa b { font: 600 14px Oxanium, sans-serif }
+.leaflet-tooltip.aviso-mapa span { color: var(--acc) }
+.leaflet-tooltip.aviso-mapa::before { display: none }
+@media (max-width: 900px) {
+  .finder-panel { display: none }
+  .finder-mapa { display: flex; position: absolute; z-index: 700; left: 8px; right: 58px; top: 52px; background: rgba(6, 17, 25, .94); backdrop-filter: blur(6px) }
+  .finder-mapa input { padding: 10px 0; font-size: 16px } /* 16 px para que el móvil no haga zoom al escribir */
+  .tools { right: 8px; top: 8px; bottom: auto; gap: 6px }
+  .tools button { min-width: 42px; min-height: 40px; padding: 8px }
+  .metricas { right: 58px }
+  .leyenda-mapa { display: block; position: absolute; z-index: 600; left: 8px; right: 8px; bottom: 20px; padding: 8px 10px 0; background: rgba(6, 17, 25, .88); border: 1px solid var(--line); border-radius: 4px; pointer-events: none }
+  .leyenda-mapa .leyenda { margin: 0 0 6px } .leyenda-mapa .leyenda-bar span { margin-bottom: 15px }
+  .leyenda-mapa figcaption, .leyenda-mapa .leyenda-nota { display: none }
+  .peek { max-height: none; padding: 12px 14px }
+  .peek .facts, .peek h3 { display: block }
+  .peek.is-abierta { max-height: 76%; overflow-y: auto }
+  .peek .big { font-size: 30px }
+}
+.tools { align-items: flex-end }

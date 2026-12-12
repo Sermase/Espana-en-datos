@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { ChartLine, Map as MapIcon, MapPin, Palmtree, Search, Users, X } from 'lucide-react'
+import { ChartLine, ChevronDown, Map as MapIcon, Minus, Palmtree, Plus, Search, Undo2, Users, X } from 'lucide-react'
 import { Barras, CountUp, LineChart, nf, compact } from '../graficos'
 import { last, popNow, provName, useDatos, type Datos, type Muni } from './datos'
+import { PROV } from './geo'
 import { METRICAS, colorDe, setYears, valorDe, type Metrica } from './metricas'
 import { Mapa, type MapaApi } from './Mapa'
 import { Graficos } from './Graficos'
@@ -31,7 +32,7 @@ function curiosidades(d: Datos, m: Muni) {
   ]
 }
 
-function MuniCard({ d, m, onMuni }: { d: Datos; m: Muni; onMuni: (m: Muni) => void }) {
+function MuniCard({ d, m, onMuni, compacto, onAbrir }: { d: Datos; m: Muni; onMuni: (m: Muni) => void; compacto?: boolean; onAbrir?: () => void }) {
   const now = popNow(m), Y = d.years
   const i2000 = Y.indexOf(2000)
   const cambio = valorDe('cambio', m)
@@ -51,6 +52,7 @@ function MuniCard({ d, m, onMuni }: { d: Datos; m: Muni; onMuni: (m: Muni) => vo
       <div><span className="big"><CountUp value={now} fmt={v => nf(v)} duration={.9} /></span><p className="hero-l">vecinos en {last(Y)}</p></div>
       {cambio != null && <p className="hero-diff" style={{ color: colorDe('cambio', m) === '#4a5560' ? undefined : colorDe('cambio', m) }}>{METRICAS.cambio.fmt(cambio)}<small>desde 2000</small></p>}
     </div>
+    {compacto ? <button className="ver-ficha" onClick={onAbrir}>Ver la ficha: puesto, densidad, curiosidades e historia <ChevronDown size={16} /></button> : <>
     <ul className="facts">
       <li><b>{nf(rankEs)}º</b> de España y <b>{rankProv}º</b> de {provName(m.prov)} por población</li>
       {dens != null && <li><b>{METRICAS.dens.fmt(dens)}</b> habitantes por km² en {nf(m.km2, 0)} km²</li>}
@@ -65,6 +67,7 @@ function MuniCard({ d, m, onMuni }: { d: Datos; m: Muni; onMuni: (m: Muni) => vo
       marcas={i2000 >= 0 && m.pop[i2000] != null ? [{ x: 2000, y: m.pop[i2000]!, texto: '2000' }] : []} />
     <h3>Sus vecinos de tamaño en {provName(m.prov)}</h3>
     <Barras unidad="Habitantes" titulo="Municipios de tamaño parecido en la provincia" fmt={v => nf(v)} items={neighbors.map(x => ({ id: x.id, nombre: x.n, valor: popNow(x), destacado: x.id === m.id, onClick: x.id === m.id ? undefined : () => onMuni(x) }))} />
+    </>}
   </>)
 }
 
@@ -81,12 +84,35 @@ function Ranking({ d, metrica, onMuni }: { d: Datos; metrica: Metrica; onMuni: (
   </>
 }
 
+type Hallazgo = { tipo: 'muni'; m: Muni } | { tipo: 'prov'; id: string; n: string; pop: number; munis: number }
+const norm = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+function Buscador({ d, onMuni, onProv, className }: { d: Datos; onMuni: (m: Muni) => void; onProv: (p: string) => void; className?: string }) {
+  const [q, setQ] = useState(''), [i, setI] = useState(0)
+  const hits: Hallazgo[] = useMemo(() => {
+    if (q.trim().length < 2) return []
+    const t = norm(q.trim())
+    const provs = Object.entries(PROV).filter(([, n]) => norm(n).includes(t)).map(([id, n]) => { const ms = d.munis.filter(x => x.prov === id); return { tipo: 'prov' as const, id, n, pop: ms.reduce((s, x) => s + popNow(x), 0), munis: ms.length } })
+    const ms = d.munis.filter(m => norm(m.n).includes(t)).sort((a, b) => (norm(b.n).startsWith(t) ? 1 : 0) - (norm(a.n).startsWith(t) ? 1 : 0) || popNow(b) - popNow(a)).slice(0, 7).map(m => ({ tipo: 'muni' as const, m }))
+    return [...provs.slice(0, 2), ...ms]
+  }, [d, q])
+  const elegir = (h: Hallazgo) => { if (h.tipo === 'muni') onMuni(h.m); else onProv(h.id); setQ(''); setI(0); (document.activeElement as HTMLElement | null)?.blur() }
+  return <div className={`finder ${className ?? ''}`}>
+    <Search size={16} aria-hidden />
+    <input value={q} onChange={e => { setQ(e.target.value); setI(0) }} placeholder="Busca un pueblo, ciudad o provincia" aria-label="Buscar municipio o provincia" enterKeyHint="search"
+      onKeyDown={e => { if (e.key === 'ArrowDown') { e.preventDefault(); setI(x => Math.min(hits.length - 1, x + 1)) } else if (e.key === 'ArrowUp') { e.preventDefault(); setI(x => Math.max(0, x - 1)) } else if (e.key === 'Enter' && hits[i]) elegir(hits[i]); else if (e.key === 'Escape') setQ('') }} />
+    {q && <button className="finder-x" onClick={() => setQ('')} aria-label="Borrar"><X size={15} /></button>}
+    {hits.length > 0 && <ul role="listbox">{hits.map((h, k) => <li key={h.tipo === 'muni' ? h.m.id : 'p' + h.id}><button role="option" aria-selected={k === i} className={k === i ? 'is-on' : ''} onClick={() => elegir(h)}>
+      {h.tipo === 'muni' ? <>{h.m.n}<small>{provName(h.m.prov)} · {nf(popNow(h.m))} vecinos</small></> : <>Provincia de {h.n}<small>{nf(h.munis)} municipios · {nf(h.pop)} vecinos</small></>}
+    </button></li>)}</ul>}
+  </div>
+}
+
 function Leyenda({ metrica }: { metrica: Metrica }) {
   const def = METRICAS[metrica]
   if (!def.colores.length) return <p className="leyenda-nota">{def.nota}</p>
-  const labels = def.colores.map((_, i) => i === 0 ? `< ${def.fmt(def.cortes[0])}` : i === def.colores.length - 1 ? `≥ ${def.fmt(def.cortes[i - 1])}` : `${def.fmt(def.cortes[i - 1])}`)
+  const labels = def.colores.map((_, i) => i === 0 ? '' : def.fmt(def.cortes[i - 1])) // cada etiqueta marca dónde empieza su tramo
   return <figure className="leyenda">
-    <div className="leyenda-bar">{def.colores.map((c, i) => <span key={i} style={{ background: c }}><small>{labels[i]}</small></span>)}</div>
+    <div className="leyenda-bar">{def.colores.map((c, i) => <span key={i} style={{ background: c }}>{labels[i] && <small>{labels[i]}</small>}</span>)}</div>
     <figcaption>{def.unidad && <b>{def.unidad}. </b>}{def.nota}</figcaption>
   </figure>
 }
@@ -97,21 +123,14 @@ export default function App() {
   const [vista, setVista] = useState<Vista>(init.vista)
   const [metrica, setMetrica] = useState<Metrica>('cambio')
   const [sel, setSel] = useState<string | null>(init.id)
-  const [q, setQ] = useState('')
+  const [abierta, setAbierta] = useState(false)
   const api = useRef<MapaApi>(null)
   useEffect(() => { if (d) setYears(d.years) }, [d])
 
   const setHash = (v: Vista, id: string | null) => history.replaceState(null, '', `#${v}${id ? `-${id}` : ''}`)
-  const pick = useCallback((m: Muni | null) => { setSel(m?.id ?? null); setHash('mapa', m?.id ?? null); if (m) { setVista('mapa'); setTimeout(() => api.current?.flyMuni(m), 60) } }, [])
+  const pick = useCallback((m: Muni | null) => { setSel(m?.id ?? null); setAbierta(false); setHash('mapa', m?.id ?? null); if (m) { setVista('mapa'); setTimeout(() => api.current?.flyMuni(m), 60) } }, [])
   useEffect(() => { if (d && sel) { const m = d.byId.get(sel); if (m) setTimeout(() => api.current?.flyMuni(m), 300) } /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [d])
   useEffect(() => { const k = (e: KeyboardEvent) => { if (e.key === 'Escape') pick(null) }; addEventListener('keydown', k); return () => removeEventListener('keydown', k) }, [pick])
-
-  const hits = useMemo(() => {
-    if (!d || q.trim().length < 2) return []
-    const n = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
-    const s = n(q.trim())
-    return d.munis.filter(m => n(m.n).includes(s)).sort((a, b) => popNow(b) - popNow(a)).slice(0, 7)
-  }, [d, q])
 
   if (err) return <main className="pob boot"><p>No se han podido cargar los datos. Vuelve a intentarlo en un rato.</p></main>
   if (!d) return <main className="pob boot"><Users size={28} /><p>Cargando 8.000 municipios…</p></main>
@@ -140,22 +159,23 @@ export default function App() {
           <div className="metricas" role="radiogroup" aria-label="Qué se colorea">
             {(Object.keys(METRICAS) as Metrica[]).map(k => <button key={k} role="radio" aria-checked={metrica === k} className={metrica === k ? 'is-on' : ''} onClick={() => setMetrica(k)}>{METRICAS[k].corto}</button>)}
           </div>
-          <div className="tools">
+          <Buscador d={d} onMuni={pick} onProv={p => { pick(null); api.current?.flyProv(p) }} className="finder-mapa" />
+          <div className="tools" role="toolbar" aria-label="Moverse por el mapa">
+            <button onClick={() => api.current?.zoom(1)} aria-label="Acercar"><Plus size={18} /></button>
+            <button onClick={() => api.current?.zoom(-1)} aria-label="Alejar"><Minus size={18} /></button>
+            <button onClick={() => { pick(null); api.current?.reset() }} aria-label="Volver a ver España entera"><Undo2 size={18} /><span>España</span></button>
             <button onClick={() => api.current?.canarias()} aria-label="Ir a Canarias"><Palmtree size={18} /><span>Canarias</span></button>
-            {m && <button onClick={() => { pick(null); api.current?.reset() }} aria-label="Volver a España"><MapPin size={18} /><span>España</span></button>}
           </div>
+          {!card && <div className="leyenda-mapa"><Leyenda metrica={metrica} /></div>}
           <AnimatePresence>
-            {card && <motion.aside key={m!.id} className="peek" initial={{ y: 24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 24, opacity: 0 }} transition={{ duration: .28 }}>
-              <button className="close" onClick={() => pick(null)} aria-label="Cerrar"><X size={18} /></button>{card}
+            {card && <motion.aside key={m!.id} className={`peek ${abierta ? 'is-abierta' : ''}`} initial={{ y: 24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 24, opacity: 0 }} transition={{ duration: .28 }}>
+              <button className="close" onClick={() => pick(null)} aria-label="Cerrar"><X size={18} /></button>
+              <MuniCard d={d} m={m!} onMuni={pick} compacto={!abierta} onAbrir={() => setAbierta(true)} />
             </motion.aside>}
           </AnimatePresence>
         </section>
         <aside className="panel">
-          <div className="finder">
-            <Search size={16} aria-hidden />
-            <input value={q} onChange={e => setQ(e.target.value)} placeholder="Busca tu pueblo o ciudad" aria-label="Buscar municipio" />
-            {hits.length > 0 && <ul>{hits.map(h => <li key={h.id}><button onClick={() => { pick(h); setQ('') }}>{h.n}<small>{provName(h.prov)} · {nf(popNow(h))} vecinos</small></button></li>)}</ul>}
-          </div>
+          <Buscador d={d} onMuni={pick} onProv={p => { pick(null); api.current?.flyProv(p) }} className="finder-panel" />
           {card && <section className="card is-sel"><button className="close" onClick={() => pick(null)} aria-label="Cerrar"><X size={18} /></button>{card}</section>}
           <section className="card">
             <h3 className="first">{METRICAS[metrica].nombre}</h3>

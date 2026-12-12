@@ -3,13 +3,14 @@ import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { cuandoVisible, fondo, silueta } from '../mapa-base'
 import { type Datos, type Muni } from './datos'
-import { METRICAS, colorDe, type Metrica } from './metricas'
+import { METRICAS, colorDe, valorDe, type Metrica } from './metricas'
 
 const PENINSULA: L.LatLngBoundsExpression = [[35.9, -9.4], [43.85, 4.4]]
 const CANARIAS: L.LatLngBoundsExpression = [[27.6, -18.2], [29.5, -13.3]]
 const isPhone = () => window.innerWidth < 900
 
-export type MapaApi = { flyMuni: (m: Muni) => void; reset: () => void; canarias: () => void }
+export type MapaApi = { flyMuni: (m: Muni) => void; flyProv: (prov: string) => void; reset: () => void; canarias: () => void; zoom: (d: number) => void }
+const hayRaton = () => matchMedia('(hover: hover) and (pointer: fine)').matches
 
 /**
  * Municipios coloreados por la métrica elegida. Para los habitantes, que son un recuento,
@@ -33,7 +34,10 @@ export function Mapa({ d, metrica, selId, onMuni, onEmpty, api }: { d: Datos; me
   }
 
   useEffect(() => {
-    const m = L.map(el.current!, { zoomControl: false, preferCanvas: true, minZoom: 5, maxZoom: 16, zoomSnap: 0.25 })
+    const m = L.map(el.current!, {
+      zoomControl: false, preferCanvas: true, minZoom: 4.5, maxZoom: 16, zoomSnap: 0.25, zoomDelta: 0.75, wheelPxPerZoomLevel: 110, wheelDebounceTime: 25,
+      maxBounds: [[24, -24], [47, 9]], maxBoundsViscosity: 0.85, // que no se pierda España de vista
+    })
     map.current = m
     m.setView([40.2, -3.7], 6)
     cuandoVisible(m, () => m.fitBounds(PENINSULA, { padding: [10, 10] }))
@@ -41,10 +45,24 @@ export function Mapa({ d, metrica, selId, onMuni, onEmpty, api }: { d: Datos; me
     silueta(m)
     m.attributionControl.addAttribution('IGN · INE')
     const renderer = L.canvas({ tolerance: isPhone() ? 6 : 2 })
+    const aviso = L.tooltip({ className: 'aviso-mapa', direction: 'top', offset: [0, -8], opacity: 1 })
     polys.current = L.geoJSON(d.geo, {
       renderer,
       style: f => polyStyle(f!.properties.id),
-      onEachFeature: (f, layer) => layer.on('click', e => { L.DomEvent.stopPropagation(e); const x = d.byId.get(f.properties.id); if (x) cb.current.onMuni(x) }),
+      onEachFeature: (f, layer) => {
+        layer.on('click', e => { L.DomEvent.stopPropagation(e); const x = d.byId.get(f.properties.id); if (x) cb.current.onMuni(x) })
+        // con ratón: nombre y valor al pasar por encima, y el borde se marca
+        if (hayRaton()) {
+          layer.on('mouseover', (e: L.LeafletMouseEvent) => {
+            const x = d.byId.get(f.properties.id); if (!x) return
+            const k = st.current.metrica, v = valorDe(k, x)
+            aviso.setLatLng(e.latlng).setContent(`<b>${x.n}</b><span>${v == null ? 'sin dato' : METRICAS[k].fmt(v) + (METRICAS[k].unidad && k !== 'pico' ? ' ' + METRICAS[k].unidad : '')}</span>`).addTo(m)
+            ;(layer as L.Path).setStyle({ weight: 2, color: '#fff', opacity: 1 })
+          })
+          layer.on('mousemove', (e: L.LeafletMouseEvent) => aviso.setLatLng(e.latlng))
+          layer.on('mouseout', () => { aviso.remove(); (layer as L.Path).setStyle(polyStyle(f.properties.id)) })
+        }
+      },
     } as L.GeoJSONOptions).addTo(m)
     dotLayer.current = L.layerGroup()
     const dotRenderer = L.canvas({ tolerance: isPhone() ? 8 : 3 })
@@ -75,7 +93,7 @@ export function Mapa({ d, metrica, selId, onMuni, onEmpty, api }: { d: Datos; me
   }, [metrica, selId, d])
 
   const flyTo = (lat: number, lon: number, z: number) => {
-    const m = map.current!, dy = isPhone() ? m.getSize().y * 0.22 : 0
+    const m = map.current!, dy = isPhone() ? m.getSize().y * 0.12 : 0
     m.flyTo(m.unproject(m.project([lat, lon], z).add([0, dy]), z), z, { duration: 0.9 })
   }
   useImperativeHandle(api, () => ({
@@ -86,6 +104,12 @@ export function Mapa({ d, metrica, selId, onMuni, onEmpty, api }: { d: Datos; me
         flyTo(b.getCenter().lat, b.getCenter().lng, z)
       } else if (Number.isFinite(x.cy)) flyTo(x.cy, x.cx, 11)
     }),
+    flyProv: prov => cuandoVisible(map.current!, () => {
+      let b: L.LatLngBounds | null = null
+      polys.current?.eachLayer(l => { const id = ((l as L.Polygon).feature as GeoJSON.Feature | undefined)?.properties?.id as string | undefined; if (id && d.byId.get(id)?.prov === prov) b = b ? b.extend((l as L.Polygon).getBounds()) : L.latLngBounds((l as L.Polygon).getBounds().getSouthWest(), (l as L.Polygon).getBounds().getNorthEast()) })
+      if (b) map.current!.flyToBounds(b, { duration: 0.9, paddingTopLeft: [20, isPhone() ? 60 : 20], paddingBottomRight: [20, 20] })
+    }),
+    zoom: dz => map.current!.setZoom(map.current!.getZoom() + dz, { animate: true }),
     reset: () => map.current!.flyToBounds(PENINSULA, { duration: 0.8 }),
     canarias: () => map.current!.flyToBounds(CANARIAS, { duration: 0.9 }),
   }))
