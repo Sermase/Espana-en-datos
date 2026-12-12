@@ -8,6 +8,7 @@ import { MapaProvincias } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Fuentes } from '../Fuentes'
 import { Curiosidades } from '../Curiosidades'
+import { Renta } from './Renta'
 
 const ACC = '#ff9b85'
 type S = (number | null)[]
@@ -138,6 +139,7 @@ function Quien({ d }: { d: D }) {
   const tam = Object.entries(d.tamano).filter(([k]) => k !== 'Total')
   const A = d.edad['Todas las edades']?.año
   return <div className="graficos">
+    <Renta acc={ACC} />
     <Card wide t="Por edad de quien sostiene la casa" lead={joven && mayor ? <>Los hogares de mayores de 65 dedican el <b>{nf(share(mayor, 'vivienda'), 0)} %</b> de su gasto a la vivienda y el {nf(share(mayor, 'comida'), 0)} % a la comida; los de menores de 30, el {nf(share(joven, 'vivienda'), 0)} % y el {nf(share(joven, 'comida'), 0)} %. {share(joven, 'restaurantes') > share(mayor, 'restaurantes') ? `Los jóvenes gastan más en bares y restaurantes (${nf(share(joven, 'restaurantes'), 0)} % frente a ${nf(share(mayor, 'restaurantes'), 0)} %).` : ''}</> : null} fuente={EPF}>
       <Reparto titulo={`Reparto del gasto por edad del sustentador principal, ${A}`} capas={MACRO} filas={edades.map(e => fila(e, `${eur(e[1].gmh?.total ?? 0)} por hogar`))} />
       <p className="note">El sustentador principal es quien más aporta al presupuesto del hogar. Porcentaje del gasto de cada grupo de hogares.</p>

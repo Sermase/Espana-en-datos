@@ -195,3 +195,17 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .rp-fila { grid-template-columns: 1fr; gap: 4px }
   .rp-n { grid-auto-flow: column; justify-content: space-between; align-items: baseline }
 }
+
+/* ¿Dónde está tu hogar? */
+.renta-mando { display: flex; flex-wrap: wrap; gap: 12px 22px; margin: 4px 0 14px }
+.renta-mando label { display: grid; gap: 5px; font-size: 12.5px; color: var(--muted) }
+.renta-eur { display: inline-flex; align-items: center; gap: 6px; font-size: 16px; color: var(--ink, #e6f6fb) }
+.renta-eur input { width: 130px; font: 600 18px Oxanium, sans-serif; color: var(--ink, #e6f6fb); background: var(--bg, #03090f); border: 1px solid var(--line); border-radius: 3px; padding: 7px 10px; color-scheme: dark }
+.renta-num { display: inline-flex; align-items: center; gap: 4px }
+.renta-num button { width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 3px; font-size: 18px; color: var(--ink, #e6f6fb) }
+.renta-num b { min-width: 2em; text-align: center; font: 600 18px Oxanium, sans-serif; color: var(--ink, #e6f6fb) }
+.renta-gente { display: grid; grid-template-columns: repeat(25, 1fr); gap: 4px; max-width: 560px; margin: 6px 0 12px }
+.renta-gente i { aspect-ratio: 1; border-radius: 50%; background: rgba(160, 220, 240, .12); transition: background .25s, transform .25s }
+.renta-gente i.is-debajo { background: var(--c) }
+.renta-gente i.is-tu { background: #fff; transform: scale(1.35); box-shadow: 0 0 0 2px var(--c) }
+@media (prefers-reduced-motion: reduce) { .renta-gente i { transition: none } }
