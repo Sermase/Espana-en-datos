@@ -8,6 +8,7 @@ import { PROV } from '../poblacion/geo'
 import { Tique, type Linea } from './Tique'
 import { Vasos } from './Vasos'
 import { Estado, Fondos, useEstado } from './Estado'
+import { Curiosidades } from '../Curiosidades'
 
 // [nombre, provincia, población, gasto, ingreso, IBI, gasto por capítulo ×9, ingreso por capítulo ×9, por política, por área] (miles de €)
 type Muni = [string, string, number, number, number, number, number[], number[], number[], number[], ((number | null)[] | null)?]
@@ -150,6 +151,26 @@ function Reparto({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de los presupuestos municipales, calculado con CONPREL */
+function curiosidades(d: Datos) {
+  const M = d.munis.filter(m => m[2] > 0 && m[3] > 0), pob = M.reduce((s, m) => s + m[2], 0), gas = M.reduce((s, m) => s + m[3], 0)
+  const sum = (k: 6 | 7 | 8 | 9, i: number) => M.reduce((s, m) => s + (m[k][i] ?? 0), 0)
+  const ingT = d.capI.reduce((s, _, i) => s + sum(7, i), 0)
+  const pol = (cod: string) => { const i = d.politicas.findIndex(p => p[0] === cod); return i < 0 ? 0 : sum(8, i) }
+  const med = (l: number[]) => { const o = [...l].sort((a, b) => a - b); return o.length ? o[Math.floor(o.length / 2)] : null }
+  const chico = med(M.filter(m => m[2] < 1000).map(m => ph(m[3], m[2]))), grande = med(M.filter(m => m[2] >= 500000).map(m => ph(m[3], m[2])))
+  const top = M.filter(m => m[2] >= 1000).map(m => ({ m, v: ph(m[3], m[2]) })).sort((a, b) => b.v - a.v)[0]
+  const pocos = M.filter(m => m[2] < 100).length
+  return [
+    <>Los {nf(M.length)} ayuntamientos con presupuesto en Hacienda prevén gastar <b>{nf(ph(gas, pob))} € por vecino</b> en {d.año}.</>,
+    ingT > 0 && <>De cada 100 € que ingresan, <b>{nf(sum(7, 0) / ingT * 100, 0)}</b> salen de impuestos directos como el IBI, y {nf(sum(7, 3) / ingT * 100, 0)} son transferencias del Estado y de la comunidad.</>,
+    gas > 0 && <>Agua, basuras, limpieza y alumbrado se llevan el {nf(pol('16') / gas * 100, 0)} % del gasto; cultura, el {nf(pol('33') / gas * 100, 1)} % y deporte, el {nf(pol('34') / gas * 100, 1)} %.</>,
+    chico != null && grande != null && <>Un pueblo de menos de mil vecinos presupuesta de media <b>{nf(chico)} €</b> por habitante; una ciudad de más de medio millón, {nf(grande)} €. Los servicios mínimos cuestan lo mismo aunque haya pocos vecinos.</>,
+    top && <>Entre los de mil vecinos o más, el que más presupuesta por habitante es {bonito(top.m[0])} ({PROV[top.m[1]] ?? ''}): {nf(top.v)} €.</>,
+    pocos > 0 && <>{nf(pocos)} ayuntamientos gestionan un presupuesto para menos de 100 vecinos.</>,
+  ]
+}
+
 function DelEstado({ sec }: { sec: 'estado' | 'fondos' }) {
   const { d, err } = useEstado()
   if (err) return <p className="nota">No se han podido cargar los datos del Estado. Vuelve a intentarlo en un rato.</p>
@@ -192,6 +213,7 @@ export default function App() {
         {(sec === 'estado' || sec === 'fondos') && <DelEstado sec={sec} />}
         {sec === 'gastado' && (d.añoLiq ? <Gastado d={d} /> : <p className="nota">Las cuentas cerradas llegan en la próxima actualización.</p>)}
       </motion.div>
+      {!delEstado && <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />}
       {!delEstado && <p className="nota aviso">Son presupuestos iniciales: lo que cada ayuntamiento prevé gastar e ingresar a principio de año, consolidado con sus organismos y empresas, no lo que gasta al final. Faltan los ayuntamientos que no lo enviaron a Hacienda. Por habitante, con la población que da el propio inventario de Hacienda.{d.añoLiq ? ` Lo gastado de verdad sale de la liquidación de ${d.añoLiq}, con las cuentas ya cerradas.` : ''}</p>}
       <Fuentes ids={[]} pre="Fuentes" extra={[{ n: `Ministerio de Hacienda · CONPREL, presupuestos de las entidades locales ${d.año}${d.añoLiq ? ` y liquidaciones ${d.añoLiq}` : ''}`, u: 'https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL' }, { n: 'IGAE (Ministerio de Hacienda) · ejecución mensual del presupuesto del Estado y del Mecanismo de Recuperación', u: 'https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Paginas/imejecucionpresupuesto.aspx' }, { n: 'Eurostat · gov_rrf_fa y gov_rrf_use, fondos del Mecanismo de Recuperación recibidos y usados', u: 'https://ec.europa.eu/eurostat/databrowser/view/gov_rrf_use/default/table' }]} />
       <p className="src">Datos revisados cada semana.</p>

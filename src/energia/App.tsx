@@ -8,6 +8,7 @@ import { Holo3D } from '../holo3d/Holo3D'
 import { eolica, hidraulica, nuclear, red, solar, termica } from '../holo3d/modelos'
 import { A, Fuentes } from '../Fuentes'
 import { Precios as PreciosV2 } from './Precios'
+import { Curiosidades } from '../Curiosidades'
 import { TEC, agrupar, agruparTR, dia as diaEs, tiempoReal, type FilaTR, fDia, fHora, fMes, tLocal, useEnergia, useVivo, type Grupo, type Hoy, type Historia, type Tec } from './datos'
 
 const ACC = '#ffb02e'
@@ -228,6 +229,33 @@ function Emisiones({ hist, desde }: { hist: Historia; desde: number }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la electricidad, calculado con el histórico de Red Eléctrica */
+function curiosidades(h: Historia) {
+  const serie = (g: Grupo | null | undefined, k: string) => (g?.[k]?.v ?? []) as [string, number, number | null][]
+  const año = (g: Grupo | null | undefined, k: string, a: string) => serie(g, k).filter(x => x[0].startsWith(a)).reduce((s, x) => s + x[1], 0)
+  const ult12 = (g: Grupo | null | undefined, k: string) => serie(g, k).slice(-12).reduce((s, x) => s + x[1], 0)
+  const MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
+  const mesTxt = (iso: string) => `${MES[+iso.slice(5, 7) - 1]} de ${iso.slice(0, 4)}`
+  const ren = serie(h.renovable_mes, 'Renovable').filter(x => x[2] != null), recR = ren.reduce<[string, number, number | null] | null>((a, b) => !a || b[2]! > a[2]! ? b : a, null)
+  const a0 = serie(h.mix_mes, 'Generación total')[0]?.[0].slice(0, 4) ?? '2007'
+  const tot0 = año(h.mix_mes, 'Generación total', a0), totN = ult12(h.mix_mes, 'Generación total')
+  const sh = (k: string) => tot0 && totN ? [año(h.mix_mes, k, a0) / tot0 * 100, ult12(h.mix_mes, k) / totN * 100] : null
+  const car = sh('Carbón'), sol = sh('Solar fotovoltaica'), eol = sh('Eólica')
+  const pr = serie(h.precio_dia, 'Precio mercado spot'), pMax = pr.reduce<[string, number, number | null] | null>((a, b) => !a || b[1] > a[1] ? b : a, null)
+  const baratos = pr.filter(x => x[0] >= String(new Date().getFullYear()) && x[1] < 10).length
+  const co = serie(h.co2_mes, 'tCO2 eq./MWh'), co0 = co.slice(0, 12), coN = co.slice(-12)
+  const media = (a: [string, number, number | null][]) => a.length ? a.reduce((s, x) => s + x[1], 0) / a.length : null
+  const c0 = media(co0), cN = media(coN)
+  return [
+    recR && <>El mes más renovable de la historia fue {mesTxt(recR[0])}: el <b>{nf(recR[2]! * 100, 0)} %</b> de la electricidad salió del viento, el sol y el agua.</>,
+    car && <>En {a0} el carbón daba el {nf(car[0], 0)} % de la electricidad; en los últimos doce meses, el <b>{nf(car[1], 1)} %</b>.</>,
+    sol && <>La solar fotovoltaica ha pasado del {nf(sol[0], 1)} % en {a0} al <b>{nf(sol[1], 0)} %</b> de toda la electricidad.{eol ? <> La eólica, del {nf(eol[0], 0)} % al {nf(eol[1], 0)} %.</> : null}</>,
+    c0 != null && cN != null && <>Cada MWh producido emite hoy {nf(cN, 2)} toneladas de CO₂; en {a0}, {nf(c0, 2)}: <b>{nf((1 - cN / c0) * 100, 0)} % menos</b>.</>,
+    pMax && <>El día más caro del mercado eléctrico fue el {new Date(pMax[0]).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })}: <b>{nf(pMax[1], 0)} €/MWh</b> de media.</>,
+    baratos > 0 && <>Este año ha habido {baratos} días con el precio medio del mercado por debajo de 10 €/MWh, casi siempre por sol y viento de sobra.</>,
+  ]
+}
+
 export default function App() {
   const { hoy, hist, err, setHoy } = useEnergia()
   const extra = useExtra()
@@ -266,6 +294,7 @@ export default function App() {
         {sec === 'emisiones' && hist && <Emisiones hist={hist} desde={desde} />}
         {sec === 'europa' && <Europa />}
       </motion.div>
+      {hist && <Curiosidades titulo="¿Sabías que…?" items={curiosidades(hist)} />}
       <Fuentes ids={['ree', 'ree_generacion', 'ree_demanda', 'ree_mercados', 'ree_balance']} />
       <p className="src">Lo de hoy se pide en directo a Red Eléctrica cada 5 minutos; el histórico (desde 2007) lo descarga un robot cada día. Datos nacionales salvo el consumo en tiempo real, que es peninsular.</p>
     </main>
