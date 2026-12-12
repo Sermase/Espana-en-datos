@@ -24,6 +24,8 @@ const ORG = [
   [/(^|\.)ecb\.europa\.eu$/, 'BCE', 'Banco Central Europeo', 'Reutilización libre citando al BCE'],
   [/meteoalarm\.org$/, 'AEMET', 'AEMET, vía MeteoAlarm', 'Uso libre citando la fuente (condiciones de MeteoAlarm)'],
   [/(^|\.)boe\.es$/, 'BOE', 'Boletín Oficial del Estado', AGE],
+  [/(^|\.)sepe\.gob\.es$|(^|\.)sepe\.es$/, 'SEPE', 'Servicio Público de Empleo Estatal', AGE],
+  [/^datos\.gob\.es$/, 'datos.gob.es', 'Catálogo de datos abiertos del Gobierno', AGE],
   [/(^|\.)ign\.es$/, 'IGN', 'Instituto Geográfico Nacional', 'CC BY 4.0'],
   [/igualdad\.gob\.es$/, 'Igualdad', 'Delegación del Gobierno contra la Violencia de Género', AGE],
   [/agenciatributaria\.gob\.es$/, 'AEAT', 'Agencia Tributaria', AGE],

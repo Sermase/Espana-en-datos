@@ -1,0 +1,68 @@
+// Paro registrado por municipio (SEPE, datos abiertos): un CSV por año con una fila por municipio y mes.
+// Las direcciones se descubren en el catálogo de datos.gob.es (conjunto ea0041513-paro-registrado-por-municipio).
+// → public/poblacion/data/paro.json: por código INE del municipio, el paro del último mes y del mismo mes del año anterior,
+// y la serie nacional mes a mes. Es paro REGISTRADO en las oficinas de empleo, no la tasa de paro de la EPA.
+import { writeFileSync, mkdirSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+const here = (p) => fileURLToPath(new URL(p, import.meta.url))
+const UA = { 'user-agent': 'espana-en-datos (GitHub Actions; datos abiertos)' }
+const log = { distribuciones: [], csv: {} }
+async function pide(url, { texto = true, t = 180000 } = {}) {
+  const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(t) })
+  if (!r.ok) throw new Error(`HTTP ${r.status} ${url}`)
+  if (!texto) return r.json()
+  const b = Buffer.from(await r.arrayBuffer())
+  // el SEPE suele servir en Latin-1: si el UTF-8 trae caracteres de sustitución, se relee
+  const u = b.toString('utf8')
+  return u.includes('�') ? b.toString('latin1') : u
+}
+
+// 1. Catálogo: las distribuciones CSV con su año
+const cat = await pide('https://datos.gob.es/apidata/catalog/dataset/ea0041513-paro-registrado-por-municipio.json', { texto: false })
+const item = cat.result?.items?.[0] ?? {}
+const dist = [item.distribution ?? []].flat()
+for (const d of dist) {
+  const url = d.accessURL ?? d.downloadURL, fmt = JSON.stringify(d.format ?? ''), tit = JSON.stringify(d.title ?? '')
+  log.distribuciones.push({ url, fmt: fmt.slice(0, 80), tit: tit.slice(0, 120) })
+}
+const csvs = log.distribuciones.filter(d => /csv/i.test(d.url ?? '') || /csv/i.test(d.fmt)).map(d => ({ ...d, año: +((d.url ?? '').match(/(20\d\d)/)?.[1] ?? (d.tit.match(/(20\d\d)/)?.[1] ?? 0)) })).filter(d => d.año).sort((a, b) => b.año - a.año)
+
+// 2. Los dos últimos años: el último mes publicado y el mismo mes de un año antes
+const sep = (l) => (l.split(';').length > l.split(',').length ? ';' : ',')
+const num = (s) => { const v = Number(String(s ?? '').replace(/\./g, '').replace(',', '.').trim()); return Number.isFinite(v) ? v : null }
+const filasPorMes = new Map() // 'AAAAMM' → Map(cod INE → total)
+for (const c of csvs.slice(0, 2)) {
+  try {
+    const txt = await pide(c.url)
+    const lineas = txt.split(/\r?\n/).filter(l => l.trim())
+    const ih = lineas.findIndex(l => /municipio/i.test(l) && /paro/i.test(l))
+    const s = sep(lineas[ih] ?? lineas[0]), cab = (lineas[ih] ?? '').split(s).map(x => x.replace(/"/g, '').trim())
+    log.csv[c.año] = { url: c.url, lineas: lineas.length, cab, ejemplo: lineas.slice(ih + 1, ih + 3) }
+    const k = (re) => cab.findIndex(x => re.test(x))
+    const iMes = k(/^c[oó]digo\s*mes|^mes$/i), iMun = k(/c[oó]digo\s*municipio/i), iTot = k(/total\s*paro/i)
+    log.csv[c.año].columnas = { iMes, iMun, iTot }
+    if (iMes < 0 || iMun < 0 || iTot < 0) continue
+    for (const l of lineas.slice(ih + 1)) {
+      const f = l.split(s).map(x => x.replace(/"/g, '').trim())
+      const mes = f[iMes]?.replace(/\D/g, '').slice(0, 6), cod = f[iMun]?.replace(/\D/g, '').padStart(5, '0'), v = num(f[iTot])
+      if (!mes || mes.length < 6 || !cod || v == null) continue
+      if (!filasPorMes.has(mes)) filasPorMes.set(mes, new Map())
+      filasPorMes.get(mes).set(cod, v)
+    }
+  } catch (e) { log.csv[c.año] = { url: c.url, error: String(e.message) } }
+}
+const meses = [...filasPorMes.keys()].sort()
+log.meses = meses
+if (meses.length) {
+  const ult = meses.at(-1), ant = String(+ult.slice(0, 4) - 1) + ult.slice(4)
+  const U = filasPorMes.get(ult), P = filasPorMes.get(ant)
+  const m = {}
+  for (const [cod, v] of U) m[cod] = P?.has(cod) ? [v, P.get(cod)] : [v]
+  const serie = meses.map(x => [x, [...filasPorMes.get(x).values()].reduce((a, b) => a + b, 0)])
+  mkdirSync(here('../public/poblacion/data'), { recursive: true })
+  writeFileSync(here('../public/poblacion/data/paro.json'), JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), mes: ult, mesAnt: P ? ant : null, m, serie }))
+  console.log(`Paro por municipios: ${U.size} municipios, ${ult}${P ? ' frente a ' + ant : ''}; total ${serie.at(-1)[1]}`)
+} else console.log('Paro por municipios: sin datos')
+mkdirSync(here('../fuentes'), { recursive: true })
+writeFileSync(here('../fuentes/paro-municipios-log.json'), JSON.stringify(log, null, 1))
+console.log(JSON.stringify({ csvs: csvs.slice(0, 4).map(c => c.url), csv: Object.fromEntries(Object.entries(log.csv).map(([k, v]) => [k, { ...v, ejemplo: v.ejemplo?.map(x => x.slice(0, 300)) }])) }).slice(0, 3000))
