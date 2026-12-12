@@ -21,7 +21,7 @@ export function MapaPuntos({ puntos, hasta, titulo, sel, onSel, alto = 0.78, ciu
   const [ref, w] = useWidth<HTMLDivElement>()
   const [vref, visto] = useInView<HTMLDivElement>()
   const [fondo, setFondo] = useState<Ref | null>(null)
-  const [selLocal, setSelLocal] = useState<string | null>(null)
+  const [selLocal, setSelLocal] = useState<string | null>(null), [hover, setHover] = useState<string | null>(null)
   const elegido = sel !== undefined ? sel : selLocal
   const elegir = (id: string | null) => (onSel ? onSel(id) : setSelLocal(id))
   useEffect(() => { cargarRef().then(setFondo) }, [])
@@ -35,7 +35,8 @@ export function MapaPuntos({ puntos, hasta, titulo, sel, onSel, alto = 0.78, ciu
   const k = Math.sqrt(W / 720)
   const vis = puntos.filter(p => hasta == null || p.año == null || p.año <= hasta)
   const pos = (p: Punto) => proj([p.lon, p.lat]) as [number, number] | null
-  const s = elegido ? puntos.find(p => p.id === elegido) : null
+  const visto2 = elegido ?? hover
+  const s = visto2 ? puntos.find(p => p.id === visto2) : null
   const sp = s ? pos(s) : null
   return (
     <div className="mpu" ref={ref}>
@@ -48,6 +49,7 @@ export function MapaPuntos({ puntos, hasta, titulo, sel, onSel, alto = 0.78, ciu
           {[...vis].sort((a, b) => b.r - a.r).map((p, i) => { const q = pos(p); if (!q) return null; const r = Math.max(2.2, p.r * k); const on = elegido === p.id; return (
             <g key={p.id} className={`mpu-p ${on ? 'is-on' : ''} ${elegido && !on ? 'is-off' : ''}`} transform={`translate(${q[0]},${q[1]})`}
               onClick={e => { e.stopPropagation(); elegir(on ? null : p.id) }} role="button" tabIndex={0} aria-label={p.n}
+              onPointerEnter={e => e.pointerType === 'mouse' && setHover(p.id)} onPointerLeave={() => setHover(null)} onFocus={() => setHover(p.id)} onBlur={() => setHover(null)}
               onKeyDown={e => { if (e.key === 'Enter') elegir(on ? null : p.id) }}>
               <g className={visto ? 'mpu-in' : 'mpu-pre'} style={{ animationDelay: `${Math.min(i, 60) * 18}ms` }}>
                 <circle r={r + 9} className="mpu-hit" />
