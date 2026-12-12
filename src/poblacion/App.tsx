@@ -61,6 +61,7 @@ function MuniCard({ d, m, onMuni, compacto, onAbrir }: { d: Datos; m: Muni; onMu
       {m.edad != null && <li>Edad media: <b>{nf(m.edad, 1)} años</b></li>}
       {m.nacidos != null && <li><b>{nf(m.nacidos, 1)} %</b> de sus vecinos nació en el extranjero</li>}
       {m.paro != null && d.paro && <li>{m.paro < 0 ? <>Menos de 5 personas en paro registrado</> : <><b>{nf(m.paro)}</b> personas en paro registrado ({nf(m.paro / Math.max(1, now) * 100, 1)} por cada 100 vecinos)</>} en {mesLargo(d.paro.mes)}{m.paro >= 0 && m.paroAnt != null && m.paroAnt > 0 && d.paro.mesAnt ? <>: {m.paro === m.paroAnt ? 'las mismas que' : <>{nf(Math.abs(m.paro - m.paroAnt))} {m.paro < m.paroAnt ? 'menos' : 'más'} que</>} un año antes</> : null}</li>}
+      {m.contratos != null && m.contratos > 0 && d.contratos && <li><b>{nf(m.contratos)}</b> contratos registrados en empresas del municipio de {mesLargo(d.contratos.desde)} a {mesLargo(d.contratos.hasta)}{m.indef != null && m.contratos >= 50 ? <>: el <b>{nf((m.indef / m.contratos) * 100, 0)} %</b> indefinidos</> : null}</li>}
     </ul>
     <Curiosidades items={curiosidades(d, m)} />
     <h3>Su población desde {Y[0]}</h3>
@@ -159,7 +160,7 @@ export default function App() {
         <section className="stage">
           <Mapa d={d} metrica={metrica} selId={sel} onMuni={pick} onEmpty={() => pick(null)} api={api} />
           <div className="metricas" role="radiogroup" aria-label="Qué se colorea">
-            {(Object.keys(METRICAS) as Metrica[]).filter(k => k !== 'paro' || d.paro).map(k => <button key={k} role="radio" aria-checked={metrica === k} className={metrica === k ? 'is-on' : ''} onClick={() => setMetrica(k)}>{METRICAS[k].corto}</button>)}
+            {(Object.keys(METRICAS) as Metrica[]).filter(k => (k !== 'paro' || d.paro) && (k !== 'indef' || d.contratos)).map(k => <button key={k} role="radio" aria-checked={metrica === k} className={metrica === k ? 'is-on' : ''} onClick={() => setMetrica(k)}>{METRICAS[k].corto}</button>)}
           </div>
           <Buscador d={d} onMuni={pick} onProv={p => { pick(null); api.current?.flyProv(p) }} className="finder-mapa" />
           <div className="tools" role="toolbar" aria-label="Moverse por el mapa">
