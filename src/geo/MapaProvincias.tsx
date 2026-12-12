@@ -56,34 +56,46 @@ export function MapaProvincias({ valor, fmt, titulo, color, divergente, sel, onS
   }
   const orden = useMemo(() => new Map(feats.map(f => [f.properties.id, path.centroid(f as never)[0]] as const)), [path, feats])
   const nombre = (cod: string) => feats.find(f => f.properties.id === cod)?.properties.n ?? cod
+  // Puesto de cada una (de más a menos) para el aviso: «3.ª de 52»
+  const puesto = useMemo(() => { const o = feats.map(f => ({ id: f.properties.id, v: valor(f.properties.id) })).filter(x => x.v != null).sort((a, b) => b.v! - a.v!); return new Map(o.map((x, i) => [x.id, i + 1] as const)) }, [feats, valor])
+  const enfoca = (e: { currentTarget: Element }, cod: string) => { const svg = (e.currentTarget as SVGElement).ownerSVGElement ?? (e.currentTarget as SVGSVGElement); const r = svg.getBoundingClientRect(), b = (e.currentTarget as SVGGraphicsElement).getBoundingClientRect(); setTip({ x: b.left - r.left + b.width / 2, y: b.top - r.top + b.height / 2, cod }) }
+  const mueve = (e: React.PointerEvent<SVGElement>, cod: string) => { const r = (e.currentTarget.ownerSVGElement as SVGSVGElement).getBoundingClientRect(); setTip({ x: e.clientX - r.left, y: e.clientY - r.top, cod }) }
+  const toca = (e: React.PointerEvent<SVGElement> | React.MouseEvent<SVGElement>, cod: string) => { if ('clientX' in e && e.clientX) { const r = (e.currentTarget.ownerSVGElement as SVGSVGElement).getBoundingClientRect(); setTip({ x: e.clientX - r.left, y: e.clientY - r.top, cod }) } onSel?.(sel === cod ? null : cod) }
+  const tecla = (e: React.KeyboardEvent<SVGElement>, cod: string) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSel?.(sel === cod ? null : cod) } if (e.key === 'Escape') { setTip(null); onSel?.(null) } }
+  const marca = tip?.cod ?? sel ?? null, vm = marca != null ? valor(marca) : null
+  const fx = vm == null ? null : divergente ? (vm + amp) / (2 * amp) : (vm - lo) / (hi - lo || 1)
   return (
     <figure className={`mp ${seen ? 'is-seen' : ''}`} ref={view}>
       <div className="mp-plot" ref={wrap} style={{ height: H }} onPointerLeave={e => e.pointerType !== 'touch' && setTip(null)}>
-        {W > 0 && <svg width={W} height={H} role="img" aria-label={titulo}>
+        {W > 0 && <svg width={W} height={H} role="group" aria-label={titulo} onClick={e => e.target === e.currentTarget && setTip(null)}>
           {feats.map(f => {
             const cod = f.properties.id, v = valor(cod)
             return <path key={cod} d={path(f as never) ?? ''} className={`mp-prov mp-area ${sel === cod ? 'is-sel' : ''} ${v != null ? 'has-v' : ''}`}
               style={{ ...relleno(v), animationDelay: `${(((orden.get(cod) ?? 0) / Math.max(1, W)) * 0.8).toFixed(2)}s` }}
-              onPointerMove={e => { const r = (e.currentTarget.ownerSVGElement as SVGSVGElement).getBoundingClientRect(); setTip({ x: e.clientX - r.left, y: e.clientY - r.top, cod }) }}
-              onClick={() => onSel?.(sel === cod ? null : cod)} />
+              tabIndex={v != null ? 0 : -1} role="button" aria-label={`${f.properties.n}: ${v != null ? fmt(v) : 'sin dato'}`} aria-pressed={sel === cod}
+              onFocus={e => enfoca(e, cod)} onBlur={() => setTip(null)} onKeyDown={e => tecla(e, cod)}
+              onPointerMove={e => e.pointerType !== 'touch' && mueve(e, cod)}
+              onClick={e => toca(e, cod)} />
           })}
           {/* Ceuta y Melilla son tan pequeñas que no se ven: se marcan con un círculo que también se puede tocar */}
           {feats.filter(f => /^(51|52)$/.test(f.properties.id) || ['Ceuta', 'Melilla'].includes(f.properties.id)).map(f => {
             const cod = f.properties.id, v = valor(cod), [cx, cy] = path.centroid(f as never)
             if (!isFinite(cx)) return null
-            return <g key={'ciudad' + cod} className={`mp-ciudad ${sel === cod ? 'is-sel' : ''}`} onClick={() => onSel?.(sel === cod ? null : cod)}
-              onPointerMove={e => { const r = (e.currentTarget.ownerSVGElement as SVGSVGElement).getBoundingClientRect(); setTip({ x: e.clientX - r.left, y: e.clientY - r.top, cod }) }}>
+            return <g key={'ciudad' + cod} className={`mp-ciudad ${sel === cod ? 'is-sel' : ''}`} onClick={e => toca(e, cod)}
+              tabIndex={0} role="button" aria-label={`${f.properties.n}: ${v != null ? fmt(v) : 'sin dato'}`} onFocus={e => enfoca(e, cod)} onBlur={() => setTip(null)} onKeyDown={e => tecla(e, cod)}
+              onPointerMove={e => e.pointerType !== 'touch' && mueve(e, cod)}>
               <circle cx={cx} cy={cy} r={Math.max(5, W / 110)} className="mp-prov has-v" style={relleno(v)} />
               <text x={cx + Math.max(8, W / 80)} y={cy + 4} className="mp-ciudad-n">{f.properties.n}</text>
             </g>
           })}
         </svg>}
-        {tip && <div className="mp-tip" style={{ left: Math.min(W - 170, tip.x + 12), top: tip.y + 12 }} role="status"><strong>{nombre(tip.cod)}</strong><span>{valor(tip.cod) != null ? fmt(valor(tip.cod)!) : 'Sin dato'}</span></div>}
+        {tip && <div className="mp-tip" style={{ left: Math.max(0, Math.min(W - 170, tip.x + 12)), top: tip.y > H - 70 ? tip.y - 64 : tip.y + 12 }} role="status"><strong>{nombre(tip.cod)}</strong><span>{valor(tip.cod) != null ? fmt(valor(tip.cod)!) : 'Sin dato'}</span>{puesto.has(tip.cod) && puesto.size > 3 && <em>{puesto.get(tip.cod) === 1 ? 'La más alta' : puesto.get(tip.cod) === puesto.size ? 'La más baja' : `${puesto.get(tip.cod)}.ª de ${puesto.size}, de más a menos`}</em>}</div>}
       </div>
       {vals.length > 0 && <figcaption className="mp-ley">
         <span>{fmt(divergente ? -amp : lo)}</span>
-        <i style={{ background: divergente ? `linear-gradient(90deg, ${divergente[0]}, rgba(160,220,240,.15), ${divergente[1]})` : escala ? `linear-gradient(90deg, ${escala.join(', ')})` : `linear-gradient(90deg, color-mix(in oklab, ${color} 15%, transparent), ${color})` }} />
+        <span className="mp-pista"><i className="mp-barra" style={{ background: divergente ? `linear-gradient(90deg, ${divergente[0]}, rgba(160,220,240,.15), ${divergente[1]})` : escala ? `linear-gradient(90deg, ${escala.join(', ')})` : `linear-gradient(90deg, color-mix(in oklab, ${color} 15%, transparent), ${color})` }} />{fx != null && <b className="mp-tick" style={{ left: `${Math.max(0, Math.min(1, fx)) * 100}%` }} />}</span>
         <span>{fmt(divergente ? amp : hi)}</span>
+        {fx != null && marca && <span className="mp-marca-ley" aria-hidden>{nombre(marca)}: <b>{fmt(vm!)}</b></span>}
         {nota && <small>{nota}</small>}
       </figcaption>}
     </figure>

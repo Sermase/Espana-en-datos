@@ -9,7 +9,14 @@
 .mp-tip strong { color: #fff }
 .mp-tip span { color: #c7dde4; font-variant-numeric: tabular-nums }
 .mp-ley { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; font-size: 12px; color: var(--muted, #86a9b5) }
-.mp-ley i { width: 160px; height: 8px; border-radius: 2px }
+.mp-pista { position: relative; display: inline-block; width: 160px; height: 8px }
+.mp-ley i.mp-barra { position: absolute; inset: 0; border-radius: 2px }
+.mp-tick { position: absolute; top: -4px; width: 3px; height: 16px; margin-left: -1.5px; border-radius: 2px; background: #fff; box-shadow: 0 0 0 1.5px #03090f; transition: left .25s ease-out }
+.mp-marca-ley { color: #cfe3ea }
+.mp-marca-ley b { color: #fff; font-variant-numeric: tabular-nums }
+.mp-tip em { font-style: normal; color: var(--muted, #86a9b5); font-size: 11.5px }
+.mp-prov:focus-visible, .mp-ciudad:focus-visible circle { outline: none; stroke: #fff; stroke-width: 2.4 }
+.mp-prov:focus { outline: none }
 .mp-ley small { flex-basis: 100% }
 .mp-ciudad { cursor: pointer }
 .mp-ciudad circle { stroke: #e6f6fb; stroke-width: 1.2 }
@@ -21,3 +28,4 @@
 .mp.is-seen .mp-area { animation: mp-in .5s ease-out backwards }
 @keyframes mp-in { from { opacity: 0 } }
 @media (prefers-reduced-motion: reduce) { .mp .mp-area { opacity: 1; animation: none } }
+@media (prefers-reduced-motion: reduce) { .mp-tick { transition: none } }
