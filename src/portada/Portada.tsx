@@ -1,5 +1,5 @@
 import { AnimatePresence, LayoutGroup, motion, useReducedMotion } from 'motion/react'
-import { Radar, Fish, ArrowDown, ArrowUpRight, Building2, Car, ChevronDown, Cpu, Droplets, Factory, FlaskConical, Fuel, GraduationCap, HandCoins, HandHeart, HeartPulse, Hourglass, House, TreePine, Vote, Landmark, Luggage, Mountain, Plane, PiggyBank, Radio, Receipt, Route, Scale, ScrollText, ShieldCheck, Ship, ShoppingBasket, Thermometer, TrainFront, TrendingUp, Trophy, Users, Wheat, Wind, Zap, type LucideIcon } from 'lucide-react'
+import { CalendarDays, CalendarHeart, Calculator, LocateFixed, Sun, Radar, Fish, ArrowDown, ArrowUpRight, Building2, Car, ChevronDown, Cpu, Droplets, Factory, FlaskConical, Fuel, GraduationCap, HandCoins, HandHeart, HeartPulse, Hourglass, House, TreePine, Vote, Landmark, Luggage, Mountain, Plane, PiggyBank, Radio, Receipt, Route, Scale, ScrollText, ShieldCheck, Ship, ShoppingBasket, Thermometer, TrainFront, TrendingUp, Trophy, Users, Wheat, Wind, Zap, type LucideIcon } from 'lucide-react'
 import resumen from '../resumen.json'
 import { useEffect, useState, type CSSProperties } from 'react'
 import { CountUp } from '../graficos/CountUp'
@@ -185,6 +185,28 @@ function Fichas({ area, setArea, vivo }: { area: AreaId | null; setArea: (a: Are
   </section>
 }
 
+/** «Pruébalo tú»: las herramientas que responden con tu dato (tu edad, tu casa, tu día), cada una con el color de su tema. */
+const HERRAMIENTAS: { tema: string; hash: string; n: string; d: string; icon: LucideIcon }[] = [
+  { tema: 'hogares', hash: 'quien', n: '¿Dónde está tu hogar?', d: 'Tu renta frente a la de toda España', icon: Calculator },
+  { tema: 'clima', hash: 'dia', n: 'El día que naciste', d: 'Qué tiempo hizo cualquier día desde 1920', icon: CalendarHeart },
+  { tema: 'sanidad', hash: 'vida', n: '¿Cuántos años quedan?', d: 'La tabla de vida a tu edad', icon: Hourglass },
+  { tema: 'economia', hash: 'precios', n: 'El tique de la compra', d: 'Cuánto ha subido cada producto', icon: ShoppingBasket },
+  { tema: 'vivienda', hash: 'hipotecas', n: 'Tu cuota de hipoteca', d: 'Con el euríbor de hoy y el de hace un año', icon: House },
+  { tema: 'sociedad', hash: 'fiestas', n: 'Fiestas y puentes', d: 'El calendario de tu comunidad', icon: CalendarDays },
+  { tema: 'hoy', hash: 'sol', n: 'Horas de sol', d: 'Amanecer y anochecer en cada capital', icon: Sun },
+  { tema: 'poblacion', hash: '', n: 'Tu municipio', d: 'Población, paro y contratos en el mapa', icon: LocateFixed },
+]
+function Herramientas() {
+  const items = HERRAMIENTAS.map(h => ({ ...h, t: TEMAS.find(t => t.id === h.tema) })).filter(h => h.t?.ruta)
+  if (!items.length) return null
+  return <section className="herramientas" aria-labelledby="herr-t">
+    <h2 id="herr-t">Pruébalo con tus datos</h2>
+    <ul>{items.map((h, i) => <motion.li key={h.n} initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-40px' }} transition={{ duration: .4, delay: i * .05 }}>
+      <a href={h.t!.ruta + (h.hash ? '#' + h.hash : '')} style={{ '--c': h.t!.color } as CSSProperties}><h.icon size={20} /><b>{h.n}</b><span>{h.d}</span></a>
+    </motion.li>)}</ul>
+  </section>
+}
+
 function Pronto() {
   const [abierto, setAbierto] = useState(false)
   return <section className="pronto-caja">
@@ -222,6 +244,7 @@ export default function Portada() {
           </div>
           <Hero color={color} />
         </header>
+        <Herramientas />
         <Fichas area={area} setArea={setArea} vivo={vivo} />
         <Pronto />
         <footer className="pie">

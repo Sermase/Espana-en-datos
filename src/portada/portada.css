@@ -416,3 +416,15 @@ html, body { overflow-x: hidden }
   .cinta-ver { overflow-x: auto }
 }
 @media (max-width: 860px) { .cabecera { gap: 0 } .bf-largo { display: none } .areas-sel { margin-top: 10px } }
+
+/* Pruébalo con tus datos */
+.herramientas { margin: 28px 0 8px }
+.herramientas h2 { margin: 0 0 12px; font: 600 20px Oxanium, sans-serif; letter-spacing: .02em }
+.herramientas ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none }
+.herramientas a { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 12px; align-items: center; height: 100%; padding: 12px 14px; border: 1px solid color-mix(in oklab, var(--c) 30%, transparent); border-radius: 6px; background: color-mix(in oklab, var(--c) 7%, rgba(7, 20, 29, .8)); color: inherit; text-decoration: none; transition: border-color .2s, transform .2s, background .2s }
+.herramientas a:hover, .herramientas a:focus-visible { border-color: var(--c); transform: translateY(-2px); background: color-mix(in oklab, var(--c) 14%, rgba(7, 20, 29, .8)) }
+.herramientas a svg { grid-row: 1 / 3; color: var(--c) }
+.herramientas b { font-size: 15px }
+.herramientas span { font-size: 12.5px; color: #9fb7c0 }
+@media (prefers-reduced-motion: reduce) { .herramientas a { transition: none } .herramientas a:hover { transform: none } }
+@media (max-width: 700px) { .herramientas ul { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-right: -16px; padding-right: 16px } .herramientas li { flex: 0 0 72%; scroll-snap-align: start } }
