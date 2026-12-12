@@ -6,6 +6,7 @@ import { Barras, LineChart, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { MapaPuntos } from '../geo/MapaPuntos'
 import { Tablero } from './Tablero'
+import { Curiosidades } from '../Curiosidades'
 
 type S = (number | null)[]
 type Aer = { c: string; oaci: string; n: string; nombre: string; lon: number | null; lat: number | null; v: S; m: S | null }
@@ -105,6 +106,24 @@ function Meses({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de los aeropuertos, calculado con Eurostat */
+function curiosidades(d: Datos) {
+  const años = d.anual?.años ?? [], k = años.length - 1
+  const ae = d.aeropuertos.map(a => ({ a, v: a.v[k] ?? 0 })).filter(x => x.v > 0).sort((x, y) => y.v - x.v), tot = ae.reduce((s, x) => s + x.v, 0)
+  const vmin = (() => { let bi = -1, bv = Infinity; años.forEach((_, i) => { const t = d.aeropuertos.reduce((s, a) => s + (a.v[i] ?? 0), 0); if (t > 0 && t < bv) { bv = t; bi = i } }); return bi >= 0 ? { año: años[bi], v: bv } : null })()
+  const eu = d.europa?.lista ?? [], mad = eu.findIndex(x => x.c === 'ES_LEMD')
+  const nom = (c: string) => d.aeropuertos.find(a => a.c === c)?.n ?? c
+  const r = d.rutas?.lista[0]
+  const isla = ae.filter(x => /Palma|Ibiza|Menorca|Tenerife|Gran Canaria|Lanzarote|Fuerteventura|La Palma/i.test(x.a.n)).reduce((s, x) => s + x.v, 0)
+  return [
+    ae.length > 2 && tot > 0 && <>Madrid y Barcelona mueven el <b>{nf((ae[0].v + ae[1].v) / tot * 100, 0)} %</b> de los pasajeros de los {ae.length} aeropuertos ({años[k]}).</>,
+    isla > 0 && tot > 0 && <>Los aeropuertos de las islas (Baleares y Canarias) suman el {nf(isla / tot * 100, 0)} % de todos los pasajeros.</>,
+    mad >= 0 && d.europa && <>Barajas es el <b>{mad + 1}.º aeropuerto de Europa</b> por pasajeros ({d.europa.año}); el primero, {(eu[0].n.replace(/ airport$/i, '').split('/').pop() ?? '').toLowerCase().replace(/(^|\s)\p{L}/gu, c => c.toUpperCase())}.</>,
+    r && d.rutas && <>La ruta con más pasajeros es {nom(r.a)}–{nom(r.b)}: <b>{nf(r.v / 1e6, 1)} millones</b> en {d.rutas.año}.</>,
+    vmin && tot > 0 && <>En {vmin.año} pasaron {nf(vmin.v / 1e6, 0)} millones de pasajeros; en {años[k]}, <b>{nf(tot / 1e6, 0)} millones</b>.</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/aeropuertos.json').then(r => r.json()).then((x: Datos) => (x.aeropuertos?.length ? setD(x) : setErr(true)), () => setErr(true)) }, [])
@@ -134,6 +153,7 @@ export default function App() {
         {sec === 'salidas' && <Salidas d={d} />}
         {sec === 'meses' && <Meses d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Eurostat · Transporte aéreo de pasajeros por aeropuerto (avia_paoa) y por ruta (avia_par_es), con datos de AENA', u: 'https://ec.europa.eu/eurostat/web/transport/database' },
         { n: 'Wikidata · nombres y coordenadas de los aeropuertos (CC0)', u: 'https://www.wikidata.org/' },

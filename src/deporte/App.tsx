@@ -6,6 +6,8 @@ import { Fuentes } from '../Fuentes'
 import { Liston } from '../comun/Liston'
 import { MapaPuntos } from '../geo/MapaPuntos'
 import { Podio, type Juegos } from './Podio'
+import { Curiosidades } from '../Curiosidades'
+import { puesto } from '../comun/curios'
 
 type Datos = {
   fecha: string
@@ -76,6 +78,26 @@ function Empleo({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» del deporte, calculado con Wikipedia, Wikidata y Eurostat */
+function curiosidades(d: Datos) {
+  const ver = d.medallas?.verano ?? [], inv = d.medallas?.invierno ?? []
+  const tot = (j: Juegos) => j.oro + j.plata + j.bronce
+  const mejor = [...ver].sort((a, b) => tot(b) - tot(a) || b.oro - a.oro)[0]
+  const sinOro = ver.filter(j => j.oro === 0).length
+  const dep = (d.deportes ?? []).map(x => ({ ...x, t: x.oro + x.plata + x.bronce })).sort((a, b) => b.oro - a.oro || b.t - a.t)
+  const es = [...(d.estadios ?? [])].sort((a, b) => b.cap - a.cap), capT = es.reduce((s, x) => s + x.cap, 0)
+  const em = d.empleo ? puesto({ años: d.empleo.años, series: d.empleo.series, nombres: d.empleo.nombres }) : null
+  const ivT = inv.reduce((s, j) => s + tot(j), 0)
+  return [
+    mejor && <>Los mejores Juegos de España fueron los de {mejor.sede} {mejor.año}: <b>{tot(mejor)} medallas</b>, {mejor.oro} de oro.</>,
+    sinOro > 0 && <>España ha vuelto sin ningún oro de {sinOro} de los {ver.length} Juegos de verano a los que ha ido.</>,
+    dep.length > 2 && <>El deporte con más oros es {dep[0].n.toLowerCase()} ({dep[0].oro}); el que más medallas suma, {[...dep].sort((a, b) => b.t - a.t)[0].n.toLowerCase()} ({[...dep].sort((a, b) => b.t - a.t)[0].t}).</>,
+    inv.length > 0 && <>En los Juegos de invierno, España suma {ivT} medallas en {inv.length} participaciones.</>,
+    es.length > 3 && <>El estadio más grande es el {es[0].n} ({nf(es[0].cap)} plazas). Entre todos los de 5.000 o más caben <b>{nf(capT / 1e6, 1)} millones</b> de personas.</>,
+    em && <>El deporte da trabajo al {nf(em.v, 1)} % de los ocupados: puesto {em.puesto} de {em.de} ({em.año}).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/deporte.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -103,6 +125,7 @@ export default function App() {
         {sec === 'estadios' && <Estadios d={d} />}
         {sec === 'empleo' && <Empleo d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Wikipedia · Spain at the Olympics (CC BY-SA 4.0)', u: 'https://en.wikipedia.org/wiki/Spain_at_the_Olympics' },
         { n: 'Wikidata · estadios y aforos (CC0)', u: 'https://www.wikidata.org/' },

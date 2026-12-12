@@ -8,6 +8,8 @@ import { Liston } from '../comun/Liston'
 import { MapaProvincias, ESCALA_CALOR } from '../geo/MapaProvincias'
 import { CCAA_DE_PROV } from '../poblacion/geo'
 import { Velas } from './Velas'
+import { Curiosidades } from '../Curiosidades'
+import { primero, puesto, ultimo } from '../comun/curios'
 
 type S = (number | null)[]
 type Paises = { años: string[]; series: Record<string, S>; nombres: Record<string, string> }
@@ -86,6 +88,24 @@ function Red({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de las carreteras, calculado con Eurostat */
+function curiosidades(d: Datos) {
+  const m1 = ultimo(d.muertos?.es), m0 = primero(d.muertos?.es)
+  const pm = d.porMillon ? puesto(d.porMillon, 'ES', false) : null
+  const us = d.usuarios, k = us ? us.años.length - 1 : -1, ped = us?.lista.find(x => x.id === 'PED')?.v[k], totU = us?.lista.reduce((s, x) => s + (x.v[k] ?? 0), 0) ?? 0
+  const may = us?.edades?.find(e => /65/.test(e.n))?.v[k], totE = us?.edades?.reduce((s, e) => s + (e.v[k] ?? 0), 0) ?? 0
+  const au = d.autopistas ? puesto(d.autopistas) : null
+  const co = d.coches ? puesto(d.coches) : null
+  return [
+    m1 && m0 && d.muertos && <>En {d.muertos.años[m0[0]]} murieron {nf(m0[1])} personas en carretera; en {d.muertos.años[m1[0]]}, {nf(m1[1])}: <b>{nf((1 - m1[1] / m0[1]) * 100, 0)} % menos</b>, aunque hay muchos más coches. Aun así, son {nf(m1[1] / 365, 1)} al día.</>,
+    pm && <>Por habitante, España es el {pm.puesto}.º país de {pm.de} con menos muertos en carretera ({pm.año}).</>,
+    ped != null && totU > 0 && us && <>Uno de cada {nf(totU / ped, 0)} muertos en carretera iba andando ({us.años[k]}).</>,
+    may != null && totE > 0 && <>El {nf(may / totE * 100, 0)} % de los fallecidos tenía 65 años o más.</>,
+    au && <>España tiene <b>{nf(au.v)} km de autopistas y autovías</b>: {au.puesto === 1 ? 'la red más larga' : `la ${au.puesto}.ª red más larga`} de Europa ({au.año}).</>,
+    co && <>Hay {nf(co.v)} turismos por cada mil habitantes: puesto {co.puesto} de {co.de} ({co.año}).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/carreteras.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -114,6 +134,7 @@ export default function App() {
         {sec === 'territorio' && <Territorio d={d} />}
         {sec === 'red' && <Red d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Eurostat · seguridad vial (tran_r_acci, tran_sf_roadus), con datos de la DGT', u: 'https://ec.europa.eu/eurostat/web/transport/database' },
         { n: 'Eurostat · autopistas (road_if_motorwa) y turismos por habitante (road_eqs_carhab)', u: 'https://ec.europa.eu/eurostat/web/transport/database' },

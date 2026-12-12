@@ -4,6 +4,7 @@ import { Building2, Clapperboard, Landmark, Pause, Play, Users } from 'lucide-re
 import { Barras, Columnas, LineChart, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { MapaPuntos, type Punto } from '../geo/MapaPuntos'
+import { Curiosidades } from '../Curiosidades'
 
 type Bien = { id: string; n: string; año: number | null; xy: [number, number] }
 type Datos = {
@@ -126,6 +127,24 @@ function Empleo({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de la cultura, calculado con Wikidata y Eurostat */
+function curiosidades(d: Datos) {
+  const un = d.unesco.filter(b => b.año != null).sort((a, b) => a.año! - b.año!)
+  const pv = d.participa, es = pv.v.ES, ue = pv.v.EU27_2020
+  const cine = es?.AC521, cineUE = ue?.AC521
+  const mu = es?.AC523H
+  const em = d.empleo, k = em.años.length - 1
+  const vi = [...(d.ciudades.find(c => /museo/i.test(c.n))?.filas ?? [])].sort((a, b) => b.v - a.v)[0]
+  return [
+    un.length > 1 && <>España tiene <b>{d.unesco.length} bienes Patrimonio de la Humanidad</b>. Los primeros, de {un[0].año} ({un.filter(b => b.año === un[0].año).map(b => b.n).slice(0, 3).join(', ')}); el último, {un.at(-1)!.n} ({un.at(-1)!.año}).</>,
+    d.museos.length > 0 && <>Wikidata tiene <b>{nf(d.museos.length)} museos</b> en España con su sitio en el mapa.</>,
+    cine && cine.Y_GE16 != null && cine['Y16-24'] != null && cine.Y_GE75 != null && <>En {pv.año} fue al cine el {nf(cine.Y_GE16, 0)} % de los mayores de 16{cineUE?.Y_GE16 != null ? <> (en la UE, el {nf(cineUE.Y_GE16, 0)} %)</> : null}: el <b>{nf(cine['Y16-24'], 0)} %</b> de los jóvenes y el {nf(cine.Y_GE75, 0)} % de los mayores de 75.</>,
+    mu && mu.Y_GE16 != null && <>Visitó algún monumento o museo el {nf(mu.Y_GE16, 0)} % de la población.</>,
+    em.miles[k] != null && em.pct[k] != null && <>La cultura da trabajo a <b>{nf(em.miles[k]!)} mil personas</b>, el {nf(em.pct[k]!, 1)} % del empleo{em.pctUE[k] != null ? <> (en la UE, el {nf(em.pctUE[k]!, 1)} %)</> : null}.</>,
+    vi && <>La ciudad con más visitantes de museos en los datos urbanos de Eurostat es {vi.n}: {nf(vi.v / 1e6, 1)} millones ({vi.año}).</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/cultura.json').then(r => r.json()).then(setD, () => setErr(true)) }, [])
@@ -155,6 +174,7 @@ export default function App() {
         {sec === 'ciudades' && <Ciudades d={d} />}
         {sec === 'empleo' && <Empleo d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Wikidata · Patrimonio de la Humanidad y museos de España (CC0)', u: 'https://www.wikidata.org/' },
         { n: 'Eurostat · ilc_scp03, cult_emp_sex, urb_ctour (Auditoría Urbana)', u: 'https://ec.europa.eu/eurostat/web/culture/database' },

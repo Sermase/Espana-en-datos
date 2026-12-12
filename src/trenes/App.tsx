@@ -6,6 +6,8 @@ import { Barras, LineChart, nf } from '../graficos'
 import { Fuentes } from '../Fuentes'
 import { Liston } from '../comun/Liston'
 import { Vias, COLOR_TIPO, type Tren } from './Vias'
+import { Curiosidades } from '../Curiosidades'
+import { primero, puesto, ultimo, extremo } from '../comun/curios'
 
 type S = (number | null)[]
 type Datos = {
@@ -60,6 +62,25 @@ function Viajeros({ d }: { d: Datos }) {
   </div>
 }
 
+/** «¿Sabías que…?» de los trenes: horarios de hoy (GTFS de Renfe) y series de Eurostat */
+function curiosidades(d: Datos) {
+  const g = d.gtfs, nom = (i: number) => g?.paradas[i]?.[0] ?? ''
+  const hm = (s: number) => `${Math.floor(s / 3600) % 24}:${String(Math.floor(s / 60) % 60).padStart(2, '0')}`
+  const dur = (t: Tren) => t.p.at(-1)![1] - t.p[0][2]
+  const largo = g?.trenes.filter(t => t.p.length > 1).sort((a, b) => dur(b) - dur(a))[0]
+  const paradas = g?.trenes.filter(t => t.p.length > 1).sort((a, b) => b.p.length - a.p.length)[0]
+  const prim = g?.trenes.filter(t => t.p.length > 1).sort((a, b) => a.p[0][2] - b.p[0][2])[0]
+  const km = d.km ? puesto({ años: d.km.años, series: d.km.series, nombres: d.km.nombres }) : null
+  const v1 = ultimo(d.viajeros?.es), v0 = primero(d.viajeros?.es), vmin = extremo(d.viajeros?.es, false)
+  return [
+    largo && <>El viaje más largo de hoy es el {largo.t} {largo.n}, de {nom(largo.p[0][0])} a {nom(largo.p.at(-1)![0])}: <b>{Math.floor(dur(largo) / 3600)} h {Math.round(dur(largo) % 3600 / 60)} min</b>.</>,
+    paradas && <>El que más para: el {paradas.t} {paradas.n}, con <b>{paradas.p.length} paradas</b> entre {nom(paradas.p[0][0])} y {nom(paradas.p.at(-1)![0])}.</>,
+    prim && <>El primero en salir es el {prim.t} {prim.n}, a las <b>{hm(prim.p[0][2])}</b> desde {nom(prim.p[0][0])}.</>,
+    km && <>Cada español viaja en tren {nf(km.v)} km al año: puesto {km.puesto} de {km.de} países ({km.año}). Los que más, en {km.primero.n} ({nf(km.primero.v)} km).</>,
+    v1 && vmin && d.viajeros && vmin[0] !== v1[0] && <>En {d.viajeros.años[vmin[0]]} el tren tocó fondo con {nf(vmin[1])} millones de viajeros; en {d.viajeros.años[v1[0]]}, <b>{nf(v1[1])} millones</b>{v0 && v1[1] > v0[1] ? `, récord desde ${d.viajeros.años[v0[0]]}` : ''}.</>,
+  ]
+}
+
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
   useEffect(() => { fetch('./data/trenes.json').then(r => r.json()).then((x: Datos) => {
@@ -90,6 +111,7 @@ export default function App() {
         {sec === 'ahora' && <Ahora d={d} />}
         {sec === 'viajeros' && <Viajeros d={d} />}
       </motion.div>
+      <Curiosidades titulo="¿Sabías que…?" items={curiosidades(d)} />
       <Fuentes ids={[]} pre="Fuentes" extra={[
         { n: 'Renfe · horarios GTFS de alta velocidad y larga distancia (data.renfe.com, CC BY 4.0)', u: 'https://data.renfe.com/' },
         { n: 'Eurostat · viajeros de ferrocarril (rail_pa_total) y población (tps00001)', u: 'https://ec.europa.eu/eurostat/web/transport/database' },
