@@ -1,67 +1,67 @@
 {
- "fecha": "2026-12-13T07:19:37.840Z",
+ "fecha": "2026-12-13T17:00:04.526Z",
  "avisos": [
-  "plataforma página 15: The operation was aborted due to timeout"
+  "plataforma página 22: The operation was aborted due to timeout"
  ],
  "paginas": {
-  "plataforma": 15,
-  "agregadas": 15
+  "plataforma": 22,
+  "agregadas": 37
  },
  "codigos": {
   "estado": {
-   "PUB": 2426,
-   "RES": 3901,
-   "EV": 3463,
-   "ADJ": 2265,
-   "ANUL": 16,
-   "PRE": 36
+   "PUB": 4333,
+   "RES": 7310,
+   "EV": 5691,
+   "ADJ": 4117,
+   "ANUL": 34,
+   "PRE": 61
   },
   "tipo": {
-   "1": 3733,
-   "2": 5801,
-   "3": 2042,
-   "7": 57,
-   "8": 179,
-   "21": 3,
-   "22": 109,
-   "32": 2,
-   "50": 125,
-   "999": 56
+   "1": 6707,
+   "2": 10281,
+   "3": 3650,
+   "7": 107,
+   "8": 273,
+   "21": 10,
+   "22": 205,
+   "32": 5,
+   "50": 180,
+   "999": 128
   },
   "proc": {
-   "1": 6095,
-   "2": 412,
-   "3": 917,
-   "4": 31,
-   "7": 50,
-   "8": 9,
-   "9": 3551,
-   "13": 34,
-   "14": 144,
-   "100": 182,
-   "999": 679,
-   "?": 3
+   "1": 11027,
+   "2": 722,
+   "3": 1508,
+   "4": 42,
+   "7": 75,
+   "8": 28,
+   "9": 6040,
+   "13": 74,
+   "14": 207,
+   "100": 274,
+   "999": 1544,
+   "?": 5
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 5373,
-   "Empresas y entes públicos": 1163,
-   "Estado": 692,
-   "Universidades": 928,
-   "Otros": 834,
-   "Comunidades autónomas": 3117
+   "Ayuntamientos y entes locales": 9421,
+   "Empresas y entes públicos": 1667,
+   "Estado": 1020,
+   "Universidades": 1621,
+   "Otros": 1811,
+   "Comunidades autónomas": 6006
   },
   "sistema": {
-   "0": 10583,
-   "1": 286,
-   "2": 50,
-   "3": 911,
-   "4": 273,
-   "?": 4
+   "0": 18737,
+   "1": 538,
+   "2": 87,
+   "3": 1736,
+   "4": 441,
+   "?": 7
   },
   "sistemaAM": {
-   "0": 20,
-   "1": 172,
-   "3": 221
+   "0": 42,
+   "1": 306,
+   "3": 445
   }
  },
  "cadenas": {
@@ -126,11 +126,11 @@
   "Comunidades autónomas · Conselleria de Servicios Sociales y Justicia / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Subsecretaría de la Conselleria de Servicios Sociales y Justicia",
   "Comunidades autónomas · Ministerio de Cultura / Sector Público": "Junta de Contratación del Ministerio de Cultura "
  },
- "segundos": 1053,
- "expedientes": 12107,
+ "segundos": 1055,
+ "expedientes": 21546,
  "desdeFeed": {
-  "plataforma": "2026-12-09T12:23:55.626Z",
-  "agregadas": "2026-11-26T13:04:37.959Z"
+  "plataforma": "2026-12-04T12:33:47.397Z",
+  "agregadas": "2026-11-14T18:11:16.722Z"
  },
- "corte": "2026-12-10"
+ "corte": "2026-12-05"
 }
