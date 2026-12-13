@@ -5,10 +5,10 @@
   "c": 56049
  },
  "gasolineras": {
-  "fecha": "2026-12-12T23:00",
-  "g95": 1.474,
-  "dsl": 1.679,
-  "n": 11351
+  "fecha": "2026-12-13T07:00",
+  "g95": 1.469,
+  "dsl": 1.678,
+  "n": 11349
  },
  "poblacion": {
   "año": 2025,
@@ -31,8 +31,8 @@
  },
  "energia": {
   "ren": 53.7,
-  "pvpc": 0.208,
-  "fecha": "2026-12-12"
+  "pvpc": 0.207,
+  "fecha": "2026-12-13"
  },
  "comercio": {
   "año": "2025",
@@ -887,27 +887,27 @@
   ]
  },
  "contratos": {
-  "n": 10762,
-  "eur": 8936365269,
-  "desde": "2026-12-01",
+  "n": 2846,
+  "eur": 1987491366,
+  "desde": "2026-12-10",
   "hasta": "2026-12-12",
-  "unaOferta": 45,
+  "unaOferta": 47,
   "tipos": [
    [
     "Servicios",
-    4570177461
+    1065664210
    ],
    [
     "Obras",
-    2203164809
+    627182316
    ],
    [
     "Suministros",
-    1505642332
+    269834776
    ],
    [
-    "Gestión de servicios públicos",
-    435724365
+    "Privado",
+    14982748
    ]
   ]
  },
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-12T22:30:57.418Z",
-  "trenes": 16,
-  "cercanias": 131,
-  "incidencias": 674,
-  "cortes": 29,
-  "aviones": 203
+  "fecha": "2026-12-13T07:19:26.078Z",
+  "trenes": 71,
+  "cercanias": 319,
+  "incidencias": 615,
+  "cortes": 30,
+  "aviones": 362
  }
 }
