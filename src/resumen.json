@@ -11,8 +11,8 @@
   "n": 11350
  },
  "poblacion": {
-  "año": 2025,
-  "total": 49114494,
+  "año": 2026,
+  "total": 49571175,
   "municipios": 8136
  },
  "economia": {
@@ -30,7 +30,7 @@
   ]
  },
  "energia": {
-  "ren": 53.7,
+  "ren": 39.8,
   "pvpc": 0.252,
   "fecha": "2026-12-14"
  },
@@ -887,27 +887,27 @@
   ]
  },
  "contratos": {
-  "n": 112,
-  "eur": 486358930,
-  "desde": "2026-12-12",
+  "n": 1603,
+  "eur": 1158365695,
+  "desde": "2026-12-11",
   "hasta": "2026-12-13",
-  "unaOferta": 34,
+  "unaOferta": 47,
   "tipos": [
    [
     "Servicios",
-    358003176
+    687171163
    ],
    [
     "Obras",
-    68795897
+    278454018
    ],
    [
     "Suministros",
-    59551619
+    188090132
    ],
    [
-    "Patrimonial",
-    8238
+    "Privado",
+    2384256
    ]
   ]
  },
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-14T07:31:55.483Z",
-  "trenes": 145,
-  "cercanias": 498,
-  "incidencias": 1202,
-  "cortes": 28,
-  "aviones": 393
+  "fecha": "2026-12-14T18:25:54.514Z",
+  "trenes": 146,
+  "cercanias": 453,
+  "incidencias": 1154,
+  "cortes": 29,
+  "aviones": 428
  }
 }

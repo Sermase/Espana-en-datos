@@ -1,67 +1,67 @@
 {
- "fecha": "2026-12-14T07:32:07.586Z",
+ "fecha": "2026-12-14T18:26:06.639Z",
  "avisos": [
-  "plataforma página 3: The operation was aborted due to timeout"
+  "plataforma página 11: The operation was aborted due to timeout"
  ],
  "paginas": {
-  "plataforma": 3,
-  "agregadas": 5
+  "plataforma": 11,
+  "agregadas": 16
  },
  "codigos": {
   "estado": {
-   "PUB": 635,
-   "ADJ": 534,
-   "RES": 770,
-   "EV": 826,
-   "PRE": 10,
-   "ANUL": 2
+   "PUB": 2218,
+   "ADJ": 2031,
+   "RES": 3380,
+   "EV": 3083,
+   "PRE": 28,
+   "ANUL": 14
   },
   "tipo": {
-   "1": 838,
-   "2": 1357,
-   "3": 460,
-   "7": 17,
-   "8": 36,
-   "21": 1,
-   "22": 20,
-   "32": 1,
-   "50": 26,
-   "999": 21
+   "1": 3341,
+   "2": 5183,
+   "3": 1779,
+   "7": 53,
+   "8": 147,
+   "21": 3,
+   "22": 93,
+   "32": 2,
+   "50": 93,
+   "999": 60
   },
   "proc": {
-   "1": 1500,
-   "2": 70,
-   "3": 212,
-   "4": 5,
-   "7": 4,
-   "8": 1,
-   "9": 761,
-   "13": 6,
-   "14": 22,
-   "100": 10,
-   "999": 183,
+   "1": 5522,
+   "2": 342,
+   "3": 795,
+   "4": 21,
+   "7": 38,
+   "8": 8,
+   "9": 3009,
+   "13": 32,
+   "14": 114,
+   "100": 136,
+   "999": 734,
    "?": 3
   },
   "nivel": {
-   "Empresas y entes públicos": 190,
-   "Ayuntamientos y entes locales": 1187,
-   "Estado": 124,
-   "Comunidades autónomas": 814,
-   "Universidades": 237,
-   "Otros": 225
+   "Empresas y entes públicos": 846,
+   "Ayuntamientos y entes locales": 4620,
+   "Estado": 528,
+   "Comunidades autónomas": 3003,
+   "Universidades": 880,
+   "Otros": 877
   },
   "sistema": {
-   "0": 2442,
-   "1": 89,
-   "2": 13,
-   "3": 188,
-   "4": 44,
-   "?": 1
+   "0": 9419,
+   "1": 279,
+   "2": 41,
+   "3": 791,
+   "4": 220,
+   "?": 4
   },
   "sistemaAM": {
-   "0": 3,
-   "1": 51,
-   "3": 30
+   "0": 19,
+   "1": 160,
+   "3": 176
   }
  },
  "cadenas": {
@@ -126,11 +126,11 @@
   "Estado · Ministerio de Agricultura, Pesca y Alimentación / Sector Público": "Dirección General de Servicios e Inspección del Ministerio de Agricultura, Pesca y Alimentación",
   "Ayuntamientos y entes locales · SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES / OTRAS ENTIDADES DEL SECTOR PÚBLICO / Sector Público": "Consorcio IFMIF-DONES España"
  },
- "segundos": 1058,
- "expedientes": 2777,
+ "segundos": 1061,
+ "expedientes": 10754,
  "desdeFeed": {
-  "plataforma": "2026-12-11T11:57:06.200Z",
-  "agregadas": "2026-12-02T13:06:40.897Z"
+  "plataforma": "2026-12-10T09:48:16.612Z",
+  "agregadas": "2026-11-26T09:05:57.717Z"
  },
- "corte": "2026-12-12"
+ "corte": "2026-12-11"
 }
