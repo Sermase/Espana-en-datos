@@ -1,8 +1,8 @@
 {
  "meses": {
-  "2026-12": "36345 de 36345 concesiones (100.0 %), 658 M€, 69 s",
-  "2026-11": "242141 de 242141 concesiones (100.0 %), 3932 M€, 82 s",
-  "2026-10": "626258 de 626258 concesiones (100.0 %), 3261 M€, 123 s"
+  "2026-12": "40879 de 40879 concesiones (100.0 %), 733 M€, 83 s",
+  "2026-11": "247343 de 247343 concesiones (100.0 %), 3950 M€, 92 s",
+  "2026-10": "626520 de 626520 concesiones (100.0 %), 3274 M€, 153 s"
  },
  "orden": "order=fechaConcesion&direccion=asc"
 }
