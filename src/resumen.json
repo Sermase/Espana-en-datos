@@ -1,14 +1,14 @@
 {
  "agua": {
-  "fecha": "2026-12-08",
-  "a": 31984,
+  "fecha": "2026-12-15",
+  "a": 31814,
   "c": 56049
  },
  "gasolineras": {
-  "fecha": "2026-12-15T02:00",
-  "g95": 1.464,
+  "fecha": "2026-12-15T14:00",
+  "g95": 1.459,
   "dsl": 1.659,
-  "n": 11381
+  "n": 11382
  },
  "poblacion": {
   "año": 2026,
@@ -696,7 +696,7 @@
    "Teide",
    3715
   ],
-  "conNieve": 15,
+  "conNieve": 14,
   "estaciones": 47,
   "perfil": [
    3715,
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-15T02:01:17.896Z",
-  "trenes": 0,
-  "cercanias": 0,
-  "incidencias": 787,
+  "fecha": "2026-12-15T13:52:38.338Z",
+  "trenes": 126,
+  "cercanias": 465,
+  "incidencias": 1470,
   "cortes": 29,
-  "aviones": 41
+  "aviones": 472
  }
 }
