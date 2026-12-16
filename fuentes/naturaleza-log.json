@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-09T02:04:14.830Z",
+ "fecha": "2026-12-16T08:16:37.021Z",
  "avisos": [],
  "parquesWiki": [
   "Picos de Europa 1918 67455",
@@ -46,7 +46,7 @@
   "Sierra de las Nieves 2021 22980 -4.98,36.73"
  ],
  "protegida": {
-  "filas": 502
+  "filas": 541
  },
  "bosque": {
   "filas": 12
@@ -61,7 +61,7 @@
  "resumen": {
   "parques": 16,
   "protegidaPct": 28.1,
-  "protegidaAño": "2023",
+  "protegidaAño": "2024",
   "bosque": [
    [
     "1990",

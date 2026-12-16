@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-09T02:07:03.644Z",
+ "fecha": "2026-12-16T08:18:59.624Z",
  "avisos": [],
  "emancipacion": {
   "filas": 777,
@@ -17,7 +17,7 @@
   }
  },
  "hijos": {
-  "filas": 2121,
+  "filas": 2123,
   "fijo": {},
   "dims": {
    "freq": [
@@ -29,7 +29,7 @@
   }
  },
  "edadMadre": {
-  "filas": 2130,
+  "filas": 2132,
   "fijo": {},
   "dims": {
    "freq": [
@@ -41,7 +41,7 @@
   }
  },
  "primerHijo": {
-  "filas": 1107,
+  "filas": 1108,
   "fijo": {},
   "dims": {
    "freq": [
@@ -179,7 +179,7 @@
   }
  },
  "fecReg": {
-  "filas": 13575,
+  "filas": 13596,
   "fijo": {
    "unit": "NR"
   },

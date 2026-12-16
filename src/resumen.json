@@ -5,7 +5,7 @@
   "c": 56049
  },
  "gasolineras": {
-  "fecha": "2026-12-16T03:00",
+  "fecha": "2026-12-16T08:00",
   "g95": 1.459,
   "dsl": 1.649,
   "n": 11396
@@ -30,7 +30,7 @@
   ]
  },
  "energia": {
-  "ren": 35.3,
+  "ren": 34.2,
   "pvpc": 0.242,
   "fecha": "2026-12-16"
  },
@@ -44,8 +44,8 @@
    "2026-T3",
    11.9
   ],
-  "compraventas": 692179,
-  "hasta": "2026-09"
+  "compraventas": 677129,
+  "hasta": "2026-10"
  },
  "cuentas": {
   "año": "2025",
@@ -83,9 +83,9 @@
   "añoAhorro": 2025
  },
  "coches": {
-  "hasta": "2026-10",
-  "nuevos": 1248698,
-  "enchufables": 23.73904659092911
+  "hasta": "2026-11",
+  "nuevos": 1259059,
+  "enchufables": 24.506953208705866
  },
  "igualdad": {
   "año": "2024",
@@ -135,7 +135,7 @@
   ]
  },
  "historia": {
-  "total": 3714,
+  "total": 3715,
   "periodos": 8,
   "cuenta": [
    42,
@@ -145,7 +145,7 @@
    2215,
    127,
    1056,
-   1210
+   1211
   ],
   "pm": 9
  },
@@ -265,7 +265,7 @@
  "naturaleza": {
   "parques": 16,
   "protegidaPct": 28.1,
-  "protegidaAño": "2023",
+  "protegidaAño": "2024",
   "bosque": [
    [
     "1990",
@@ -313,7 +313,7 @@
  },
  "cultura": {
   "unesco": 49,
-  "museos": 2489,
+  "museos": 2488,
   "cinePct": 36.8,
   "cineAño": "2022",
   "unescoAños": [
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-16T02:55:27.123Z",
-  "trenes": 0,
-  "cercanias": 3,
-  "incidencias": 776,
+  "fecha": "2026-12-16T08:25:05.914Z",
+  "trenes": 145,
+  "cercanias": 452,
+  "incidencias": 1453,
   "cortes": 30,
-  "aviones": 53
+  "aviones": 393
  }
 }

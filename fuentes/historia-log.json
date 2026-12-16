@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-09T02:38:50.346Z",
+ "fecha": "2026-12-16T08:53:21.831Z",
  "casillas": 37,
  "fallos": 0,
- "filas": 11333,
- "sitios": 9109,
- "prehistoricos": 3714,
+ "filas": 11342,
+ "sitios": 9111,
+ "prehistoricos": 3715,
  "cuenta": {
   "pinf": 42,
   "pmed": 75,
@@ -13,7 +13,7 @@
   "neo": 2215,
   "cobre": 127,
   "bronce": 1056,
-  "hierro": 1210
+  "hierro": 1211
  },
  "clavesSinEncontrar": [
   "Yacimientos de la sierra de Atapuerca",
@@ -43,7 +43,7 @@
   "Tossal de Manises"
  ],
  "muestraDescartados": [
-  "Itinerario Antonino A-18 | calzada romana,patrimonio cultural,miliario,estructura arquitectónica romana,sitio arqueológico romano | Imperio romano | ",
+  "Itinerario Antonino A-18 | miliario,estructura arquitectónica romana,sitio arqueológico romano,calzada romana,patrimonio cultural | Imperio romano | ",
   "Villa romana de Cambre | museo,yacimiento arqueológico,villa romana |  | Ancient Rome,Antigua Roma",
   "Macizo Galaico-Leonés | cordillera | Cenozoico | ",
   "Castillo de la Rocha Forte | castillo,yacimiento arqueológico |  | ",
@@ -51,12 +51,6 @@
   "Adro Vello | necrópolis,yacimiento arqueológico |  | ",
   "Aquis Originis | yacimiento arqueológico,mansio |  | ",
   "Campamento romano de Ciadella | castrum |  | ",
-  "Centro Arqueológico de Salinae | museo,yacimiento arqueológico |  | ",
-  "Mámoas de Montemuíño | necrópolis |  | ",
-  "Pena Furada, Coirós | santuario,petroglifo,yacimiento arqueológico |  | ",
-  "Villa Romana de Toralla | museo,yacimiento arqueológico,villa romana |  | ",
-  "Torre de la Barreira | torre,fortaleza | Edad Media | ",
-  "Chan de Castiñeiras | necrópolis,yacimiento arqueológico |  | ",
   "Monte da Lagoa | recinto de fosos |  | ",
   "Tude | ciudad antigua |  | ",
   "Turoqua | ciudad romana,ciudad antigua |  | ",
@@ -65,39 +59,45 @@
   "Mámoa de Xirazga | Mámoa |  | ",
   "Chan de Armada | Mámoa |  | ",
   "Mamoa do Alto da Portela do Pau 5 | yacimiento arqueológico |  | ",
+  "Mámoas de Montemuíño | necrópolis |  | ",
+  "Pena Furada, Coirós | petroglifo,santuario,yacimiento arqueológico |  | ",
+  "Villa Romana de Toralla | museo,yacimiento arqueológico,villa romana |  | ",
+  "Torre de la Barreira | torre,fortaleza | Edad Media | ",
+  "Chan de Castiñeiras | necrópolis,yacimiento arqueológico |  | ",
+  "Centro Arqueológico de Salinae | museo,yacimiento arqueológico |  | ",
   "Área arqueológica de A Caeira | petroglifo,yacimiento arqueológico |  | ",
   "Área arqueológica de Tourón | petroglifo,yacimiento arqueológico |  | ",
   "Yacimiento romano de Caldoval | museo,yacimiento arqueológico |  | ",
   "Chan do Cereixo | yacimiento arqueológico |  | ",
   "Parque Arqueolóxico da Cultura Castrexa | museo,parque arqueológico |  | ",
-  "Teatro romano de Cádiz | ciudad,teatro romano,castillo,teatro,yacimiento arqueológico,estructura arquitectónica romana |  | ",
-  "Castillo de Sancti Petri | torre,prisión,castillo,yacimiento arqueológico |  | ",
+  "Tarteso | civilización,cultura arqueológica,reino,asentamiento portuario,ciudad antigua |  | ",
+  "Anfiteatro de Itálica | anfiteatro romano |  | Ancient Rome,Antigua Roma",
+  "Teatro romano de Cádiz | ciudad,castillo,teatro romano,teatro,yacimiento arqueológico,estructura arquitectónica romana |  | ",
+  "Castillo de Sancti Petri | castillo,torre,prisión,yacimiento arqueológico |  | ",
   "Arco de la Rosa | puerta de la ciudad,yacimiento arqueológico |  | ",
-  "Tarteso | civilización,cultura arqueológica,asentamiento portuario,ciudad antigua,reino |  | ",
-  "Anfiteatro de Itálica | anfiteatro romano |  | Antigua Roma,Ancient Rome",
-  "Ermita de San Ambrosio | sepultura,villa romana,edificio agrícola,ermita |  | ",
-  "plaza de San Antonio | fábrica de conservas,sepultura,plaza | Edad Moderna,Alto Imperio romano,República romana | ",
+  "Ermita de San Ambrosio | sepultura,villa romana,ermita,edificio agrícola |  | ",
+  "plaza de San Antonio | fábrica de conservas,sepultura,plaza | República romana,Edad Moderna,Alto Imperio romano | ",
   "Plaza del Mentidero | plaza | Edad Moderna | ",
   "Puerta de Tierra | fortificación,monumento | Edad Moderna | ",
-  "Tejada La Nueva | ciudad,muralla,yacimiento arqueológico,asentamiento |  | ",
+  "Tejada La Nueva | ciudad,muralla,asentamiento,yacimiento arqueológico |  | ",
   "Gádeira | ciudad antigua | antigüedad clásica | ",
   "Mausoleo romano de Punta del Moral | mausoleo romano |  | ",
   "Parque Moret | parque,yacimiento arqueológico |  | ",
   "Tejada la Vieja | ciudad,fortificación,yacimiento arqueológico |  | ",
   "Templo de Trajano de Itálica | templo,yacimiento arqueológico |  | ",
-  "Termas romanas de Itálica | yacimiento arqueológico,estructura arquitectónica romana,termas romanas | antigüedad clásica | Antigua Roma,Ancient Rome",
+  "Termas romanas de Itálica | yacimiento arqueológico,termas romanas,estructura arquitectónica romana | antigüedad clásica | Ancient Rome,Antigua Roma",
   "Santuario prerromano de Monte Algaida | santuario,yacimiento arqueológico |  | ",
-  "Yacimiento arqueológico de Doña Blanca | ciudad,yacimiento arqueológico,asentamiento,alquería |  | ",
-  "Ébora | yacimiento arqueológico,asentamiento,ciudad antigua |  | ",
-  "Orippo | ciudad,muralla,sepultura,yacimiento arqueológico,asentamiento |  | ",
+  "Yacimiento arqueológico de Doña Blanca | ciudad,asentamiento,yacimiento arqueológico,alquería |  | ",
+  "Ébora | asentamiento,yacimiento arqueológico,ciudad antigua |  | ",
+  "Orippo | ciudad,muralla,sepultura,asentamiento,yacimiento arqueológico |  | ",
   "Teatro romano de Itálica | teatro romano |  | ",
   "Parque Genovés | parque | Edad Contemporánea | ",
   "Factoría de La Algaída | sepultura,yacimiento arqueológico,fábrica de conservas |  | ",
   "Ceca de Cerit | casa de moneda | Hispania romana | ",
-  "Castillo de Santa Catalina del Puerto | castillo,sepultura,fortificación,monumento,villa romana,alfar |  | ",
+  "Castillo de Santa Catalina del Puerto | castillo,sepultura,fortificación,villa romana,monumento,alfar |  | ",
   "Baluarte de San Pedro | fortaleza,bastión,batería de artillería | Edad Contemporánea | ",
   "Arco del Obispo | yacimiento arqueológico,monumento |  | ",
-  "Yacimiento arqueológico Casa del Obispo | ciudad,casa,fuente,sepultura,asentamiento,cisterna,yacimiento arqueológico |  | ",
+  "Yacimiento arqueológico Casa del Obispo | ciudad,casa,sepultura,asentamiento,fuente,yacimiento arqueológico,cisterna |  | ",
   "Poblado de Las Cumbres | pueblo,yacimiento arqueológico |  | ",
   "Temple of Isis, Italica | templo,yacimiento arqueológico,templo romano |  | ",
   "Calle Muro | muralla,asentamiento,yacimiento arqueológico |  | ",
@@ -127,7 +127,7 @@
  "tiposFrecuentes": [
   [
    "yacimiento arqueológico",
-   3639
+   3640
   ],
   [
    "dolmen",
@@ -206,11 +206,11 @@
    76
   ],
   [
-   "sepultura",
-   74
+   "poblado ibérico",
+   75
   ],
   [
-   "poblado ibérico",
+   "sepultura",
    74
   ],
   [

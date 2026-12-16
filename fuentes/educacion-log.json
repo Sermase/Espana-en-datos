@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-09T02:06:45.869Z",
+ "fecha": "2026-12-16T08:18:43.149Z",
  "avisos": [],
  "abandono": {
-  "filas": 3001,
+  "filas": 3007,
   "fijo": {},
   "dims": {
    "freq": [
@@ -25,7 +25,7 @@
   }
  },
  "abandonoReg": {
-  "filas": 10797,
+  "filas": 10809,
   "fijo": {},
   "dims": {
    "freq": [
@@ -70,7 +70,7 @@
   }
  },
  "nini": {
-  "filas": 903,
+  "filas": 908,
   "fijo": {
    "wstatus": "NEMP"
   },

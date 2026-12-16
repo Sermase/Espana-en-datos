@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-09T02:09:21.466Z",
+ "fecha": "2026-12-16T08:22:47.823Z",
  "avisos": [],
  "regiones": {
   "filas": 28589,
@@ -59,7 +59,7 @@
   }
  },
  "autopistas": {
-  "filas": 2118,
+  "filas": 2152,
   "fijo": {},
   "dims": {
    "freq": [
@@ -74,7 +74,7 @@
   }
  },
  "coches": {
-  "filas": 1294,
+  "filas": 1295,
   "fijo": {},
   "dims": {
    "freq": [
