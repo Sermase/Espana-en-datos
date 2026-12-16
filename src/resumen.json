@@ -5,10 +5,10 @@
   "c": 56049
  },
  "gasolineras": {
-  "fecha": "2026-12-15T14:00",
+  "fecha": "2026-12-16T03:00",
   "g95": 1.459,
-  "dsl": 1.659,
-  "n": 11382
+  "dsl": 1.649,
+  "n": 11396
  },
  "poblacion": {
   "año": 2026,
@@ -30,9 +30,9 @@
   ]
  },
  "energia": {
-  "ren": 38.8,
-  "pvpc": 0.247,
-  "fecha": "2026-12-15"
+  "ren": 35.3,
+  "pvpc": 0.242,
+  "fecha": "2026-12-16"
  },
  "comercio": {
   "año": "2025",
@@ -822,7 +822,7 @@
   ]
  },
  "trenes": {
-  "hoy": 1568,
+  "hoy": 1574,
   "viajeros": 695,
   "año": "2025",
   "serie": [
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-15T13:52:38.338Z",
-  "trenes": 126,
-  "cercanias": 465,
-  "incidencias": 1470,
-  "cortes": 29,
-  "aviones": 472
+  "fecha": "2026-12-16T02:55:27.123Z",
+  "trenes": 0,
+  "cercanias": 3,
+  "incidencias": 776,
+  "cortes": 30,
+  "aviones": 53
  }
 }
