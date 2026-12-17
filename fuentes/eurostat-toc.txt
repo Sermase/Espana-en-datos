@@ -2,11 +2,11 @@
 "                Housing cost overburden rate by NUTS 2 region"	"ilc_lvho07_r"	"dataset"	"20.10.2026"	"19.10.2026"	"2021"	"2025"	1600
 "                Income quintile share ratio S80/S20 by NUTS 2 region"	"ilc_di11_r"	"dataset"	"04.11.2026"	"14.10.2026"	"2003"	"2025"	4494
 "                Average number of rooms per person by NUTS 2 region"	"ilc_lvho04n"	"dataset"	"20.10.2026"	"08.07.2026"	"2003"	"2025"	4645
-"                Persons at risk of poverty or social exclusion by degree of urbanisation - EU 2020 strategy"	"ilc_peps13"	"dataset"	"06.10.2026"	"30.04.2026"	"2003"	"2025"	4634
-"                Persons at risk of poverty or social exclusion by degree of urbanisation"	"ilc_peps13n"	"dataset"	"06.10.2026"	"30.04.2026"	"2015"	"2025"	2335
+"                Persons at risk of poverty or social exclusion by degree of urbanisation - EU 2020 strategy"	"ilc_peps13"	"dataset"	"16.12.2026"	"30.04.2026"	"2003"	"2025"	4700
+"                Persons at risk of poverty or social exclusion by degree of urbanisation"	"ilc_peps13n"	"dataset"	"16.12.2026"	"16.12.2026"	"2014"	"2025"	2401
 "                Mean and median income by degree of urbanisation"	"ilc_di17"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	281376
-"                Distribution of population by degree of urbanisation, dwelling type and income group"	"ilc_lvho01"	"dataset"	"06.07.2026"	"21.05.2026"	"2003"	"2025"	74984
-"                Average number of rooms per person by degree of urbanization"	"ilc_lvho04d"	"dataset"	"06.07.2026"	"30.04.2026"	"2003"	"2025"	3104
+"                Distribution of population by degree of urbanisation, dwelling type and income group"	"ilc_lvho01"	"dataset"	"16.12.2026"	"21.05.2026"	"2003"	"2025"	76040
+"                Average number of rooms per person by degree of urbanization"	"ilc_lvho04d"	"dataset"	"16.12.2026"	"30.04.2026"	"2003"	"2025"	3148
 "                Overcrowding rate by degree of urbanisation - total population"	"ilc_lvho05d"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	2370
 "                Housing cost overburden rate by degree of urbanisation"	"ilc_lvho07d"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	3086
 "                Median of the housing cost burden distribution by degree of urbanisation"	"ilc_lvho08b"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	2325
@@ -45,12 +45,12 @@
 "                        Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - quarterly data"	"migr_asyumtpfq"	"dataset"	"10.11.2026"	"10.11.2026"	"2022-Q1"	"2026-Q3"	2211744
 "                        Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - monthly data"	"migr_asyumtpfm"	"dataset"	"16.12.2026"	"13.11.2026"	"2022-03"	"2026-10"	6425552
 "                        Unaccompanied minors benefiting from temporary protection at the end of the month by citizenship, age and sex - monthly data"	"migr_asyumtpsm"	"dataset"	"16.12.2026"	"13.11.2026"	"2022-03"	"2026-10"	6113286
-"                        Decisions withdrawing temporary protection to unaccompanied minors by citizenship and reason - quarterly data"	"migr_asyumtpwq"	"dataset"	"24.11.2026"	"09.10.2026"	"2022-Q1"	"2026-Q3"	593280
+"                        Decisions withdrawing temporary protection to unaccompanied minors by citizenship and reason - quarterly data"	"migr_asyumtpwq"	"dataset"	"16.12.2026"	"09.10.2026"	"2022-Q1"	"2026-Q3"	598430
 "                    Decisions granting temporary protection by citizenship, age and sex - annual aggregated data"	"migr_asytpfa"	"dataset"	"26.10.2026"	"12.01.2026"	"2022"	"2025"	807342
 "                    Decisions granting temporary protection by citizenship, age and sex - quarterly data"	"migr_asytpfq"	"dataset"	"10.11.2026"	"04.11.2026"	"2022-Q1"	"2026-Q3"	3874270
 "                    Decisions granting temporary protection by citizenship, age and sex - monthly data"	"migr_asytpfm"	"dataset"	"16.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11313724
 "                    Beneficiaries of temporary protection at the end of the month by citizenship, age and sex - monthly data"	"migr_asytpsm"	"dataset"	"16.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11288636
-"                    Decisions withdrawing temporary protection by citizenship and reason - quarterly data"	"migr_asytpwq"	"dataset"	"24.11.2026"	"09.10.2026"	"2022-Q1"	"2026-Q3"	609760
+"                    Decisions withdrawing temporary protection by citizenship and reason - quarterly data"	"migr_asytpwq"	"dataset"	"16.12.2026"	"09.10.2026"	"2022-Q1"	"2026-Q3"	614910
 "                        Temporary employees by educational attainment level"	"lfsa_etgaed"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	256352
 "                            Part-time employment and temporary contracts - annual data (1993–2020)"	"lfsi_pt_a_h"	"dataset"	"10.12.2026"	"08.01.2026"	"1993"	"2020"	71105
 "                            Part-time employment and temporary contracts - quarterly data (1992–2020)"	"lfsi_pt_q_h"	"dataset"	"10.12.2026"	"08.01.2026"	"1992-Q2"	"2020-Q4"	779967
@@ -94,7 +94,7 @@
 "                        Persons at risk of poverty or social exclusion by age, sex and group of country of birth"	"ilc_peps06n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	183759
 "                        Persons at risk of poverty or social exclusion by tenure status"	"ilc_peps07n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	4298
 "                        Persons at risk of poverty or social exclusion by NUTS 2 region"	"ilc_peps11n"	"dataset"	"20.10.2026"	"13.10.2026"	"2015"	"2025"	3407
-"                        Persons at risk of poverty or social exclusion by degree of urbanisation"	"ilc_peps13n"	"dataset"	"06.10.2026"	"30.04.2026"	"2015"	"2025"	2335
+"                        Persons at risk of poverty or social exclusion by degree of urbanisation"	"ilc_peps13n"	"dataset"	"16.12.2026"	"16.12.2026"	"2014"	"2025"	2401
 "                        Children at risk of poverty or social exclusion by age and educational attainment level of their parents"	"ilc_peps60n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	5154
 "                        Children at risk of poverty or social exclusion by country of birth of their parents"	"ilc_peps61n"	"dataset"	"15.10.2026"	"15.10.2026"	"2015"	"2025"	1876
 "                    Persons at risk of poverty or social exclusion by age and sex - EU 2020 strategy"	"ilc_peps01"	"dataset"	"08.12.2026"	"08.12.2026"	"2003"	"2020"	134847
@@ -105,7 +105,7 @@
 "                    Persons at risk of poverty or social exclusion by group of country of birth (population aged 18 and over) - EU 2020 strategy"	"ilc_peps06"	"dataset"	"08.12.2026"	"08.12.2026"	"2003"	"2020"	144638
 "                    Persons at risk of poverty or social exclusion by tenure status - EU 2020 strategy"	"ilc_peps07"	"dataset"	"08.12.2026"	"08.12.2026"	"2004"	"2020"	3083
 "                    Persons at risk of poverty or social exclusion by NUTS 2 region - EU 2020 strategy"	"ilc_peps11"	"dataset"	"14.10.2026"	"14.10.2026"	"2003"	"2020"	3606
-"                    Persons at risk of poverty or social exclusion by degree of urbanisation - EU 2020 strategy"	"ilc_peps13"	"dataset"	"06.10.2026"	"30.04.2026"	"2003"	"2025"	4634
+"                    Persons at risk of poverty or social exclusion by degree of urbanisation - EU 2020 strategy"	"ilc_peps13"	"dataset"	"16.12.2026"	"30.04.2026"	"2003"	"2025"	4700
 "                    Children at risk of poverty or social exclusion by educational attainment level of their parents (population aged 0 to 17 years) - EU 2020 strategy"	"ilc_peps60"	"dataset"	"08.12.2026"	"08.12.2026"	"2004"	"2020"	7789
 "                        Income quintile share ratio S80/S20 for disposable income by sex and age group"	"ilc_di11"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	7623
 "                        Income quintile share ratio S80/S20 for gross market income by sex and age group"	"ilc_di11a"	"dataset"	"08.12.2026"	"30.04.2026"	"2007"	"2025"	6210
@@ -147,15 +147,15 @@
 "                            Housing cost overburden rate by NUTS 2 region"	"ilc_lvho07_r"	"dataset"	"20.10.2026"	"19.10.2026"	"2021"	"2025"	1600
 "                            Median of the housing cost burden distribution by age, sex and poverty status"	"ilc_lvho08a"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	29720
 "                            Median of the housing cost burden distribution by degree of urbanisation"	"ilc_lvho08b"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	2325
-"                        Distribution of population by degree of urbanisation, dwelling type and income group"	"ilc_lvho01"	"dataset"	"06.07.2026"	"21.05.2026"	"2003"	"2025"	74984
-"                        Distribution of population by tenure status, type of household and income group"	"ilc_lvho02"	"dataset"	"20.10.2026"	"11.06.2026"	"2003"	"2025"	286671
-"                        Average number of rooms per person by tenure status and dwelling type from 2003 onwards"	"ilc_lvho03"	"dataset"	"20.10.2026"	"30.04.2026"	"2003"	"2025"	8917
+"                        Distribution of population by degree of urbanisation, dwelling type and income group"	"ilc_lvho01"	"dataset"	"16.12.2026"	"21.05.2026"	"2003"	"2025"	76040
+"                        Distribution of population by tenure status, type of household and income group"	"ilc_lvho02"	"dataset"	"16.12.2026"	"11.06.2026"	"2003"	"2025"	286671
+"                        Average number of rooms per person by tenure status and dwelling type from 2003 onwards"	"ilc_lvho03"	"dataset"	"16.12.2026"	"30.04.2026"	"2003"	"2025"	9032
 "                        Average number of rooms per person by tenure status and dwelling type until 2001"	"ilc_lvho03h"	"dataset"	"04.11.2009"	"21.12.2023"	"1994"	"2001"	1691
-"                        Average number of rooms per person by type of household and income group from 2003"	"ilc_lvho04"	"dataset"	"20.10.2026"	"21.05.2026"	"2003"	"2025"	42043
-"                        Average number of rooms per person by degree of urbanization"	"ilc_lvho04d"	"dataset"	"06.07.2026"	"30.04.2026"	"2003"	"2025"	3104
+"                        Average number of rooms per person by type of household and income group from 2003"	"ilc_lvho04"	"dataset"	"16.12.2026"	"21.05.2026"	"2003"	"2025"	42604
+"                        Average number of rooms per person by degree of urbanization"	"ilc_lvho04d"	"dataset"	"16.12.2026"	"30.04.2026"	"2003"	"2025"	3148
 "                        Average number of rooms per person by type of household and income group until 2001"	"ilc_lvho04h"	"dataset"	"04.11.2009"	"13.08.2026"	"1994"	"2001"	6667
 "                        Average number of rooms per person by NUTS 2 region"	"ilc_lvho04n"	"dataset"	"20.10.2026"	"08.07.2026"	"2003"	"2025"	4645
-"                        Persons having experienced housing difficulties in their lifetime by sex and type of temporary solution (effect)"	"ilc_lvhd02"	"dataset"	"24.04.2026"	"24.04.2026"	"2023"	"2023"	420
+"                        Persons having experienced housing difficulties in their lifetime by sex and type of temporary solution (effect)"	"ilc_lvhd02"	"dataset"	"16.12.2026"	"16.12.2026"	"2023"	"2023"	432
 "                    HICP - monthly data (index) (1996-2025)"	"prc_hicp_midx"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-01"	"2025-12"	7722735
 "                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"01.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22578262
 "                    HICP - monthly data (index) (1996-2025)"	"prc_hicp_midx"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-01"	"2025-12"	7722735
@@ -163,7 +163,7 @@
 "                Housing cost overburden rate by degree of urbanisation"	"ilc_lvho07d"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	3086
 "                Persons at risk of poverty or social exclusion by NUTS 2 region"	"ilc_peps11n"	"dataset"	"20.10.2026"	"13.10.2026"	"2015"	"2025"	3407
 "                Housing cost overburden rate by NUTS 2 region"	"ilc_lvho07_r"	"dataset"	"20.10.2026"	"19.10.2026"	"2021"	"2025"	1600
-"                Persons at risk of poverty or social exclusion by degree of urbanisation"	"ilc_peps13n"	"dataset"	"06.10.2026"	"30.04.2026"	"2015"	"2025"	2335
+"                Persons at risk of poverty or social exclusion by degree of urbanisation"	"ilc_peps13n"	"dataset"	"16.12.2026"	"16.12.2026"	"2014"	"2025"	2401
 "                Housing cost overburden rate by degree of urbanisation"	"ilc_lvho07d"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	3086
 "                Temporary employees as percentage of the total number of employees"	"tesem110"	"table"	"10.12.2026"	"06.11.2026"	"2005"	"2025"	620
 "                Involuntary temporary employment"	"tesem190"	"table"	"10.12.2026"	"17.04.2026"	"2005"	"2025"	926
@@ -232,11 +232,11 @@
 "                        Housing cost overburden rate by NUTS 2 region"	"ilc_lvho07_r"	"dataset"	"20.10.2026"	"19.10.2026"	"2021"	"2025"	1600
 "                        Median of the housing cost burden distribution by age, sex and poverty status"	"ilc_lvho08a"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	29720
 "                        Median of the housing cost burden distribution by degree of urbanisation"	"ilc_lvho08b"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	2325
-"                        Distribution of population by degree of urbanisation, dwelling type and income group"	"ilc_lvho01"	"dataset"	"06.07.2026"	"21.05.2026"	"2003"	"2025"	74984
-"                        Distribution of population by tenure status, type of household and income group"	"ilc_lvho02"	"dataset"	"20.10.2026"	"11.06.2026"	"2003"	"2025"	286671
-"                        Average number of rooms per person by tenure status and dwelling type from 2003 onwards"	"ilc_lvho03"	"dataset"	"20.10.2026"	"30.04.2026"	"2003"	"2025"	8917
-"                        Average number of rooms per person by type of household and income group from 2003"	"ilc_lvho04"	"dataset"	"20.10.2026"	"21.05.2026"	"2003"	"2025"	42043
-"                        Average number of rooms per person by degree of urbanization"	"ilc_lvho04d"	"dataset"	"06.07.2026"	"30.04.2026"	"2003"	"2025"	3104
+"                        Distribution of population by degree of urbanisation, dwelling type and income group"	"ilc_lvho01"	"dataset"	"16.12.2026"	"21.05.2026"	"2003"	"2025"	76040
+"                        Distribution of population by tenure status, type of household and income group"	"ilc_lvho02"	"dataset"	"16.12.2026"	"11.06.2026"	"2003"	"2025"	286671
+"                        Average number of rooms per person by tenure status and dwelling type from 2003 onwards"	"ilc_lvho03"	"dataset"	"16.12.2026"	"30.04.2026"	"2003"	"2025"	9032
+"                        Average number of rooms per person by type of household and income group from 2003"	"ilc_lvho04"	"dataset"	"16.12.2026"	"21.05.2026"	"2003"	"2025"	42604
+"                        Average number of rooms per person by degree of urbanization"	"ilc_lvho04d"	"dataset"	"16.12.2026"	"30.04.2026"	"2003"	"2025"	3148
 "                        Average number of rooms per person by NUTS 2 region"	"ilc_lvho04n"	"dataset"	"20.10.2026"	"08.07.2026"	"2003"	"2025"	4645
 "                        Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	120759
 "                        Overcrowding rate by household type - total population"	"ilc_lvho05b"	"dataset"	"08.12.2026"	"18.05.2026"	"2003"	"2025"	15138
@@ -245,4 +245,4 @@
 "                        Overcrowding rate by income quintile - total population"	"ilc_lvho05q"	"dataset"	"08.12.2026"	"17.07.2026"	"2003"	"2025"	5052
 "                        Overcrowding rate by age, sex and poverty status - population without single-person households"	"ilc_lvho06"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	96301
 "                        Overcrowding rate by income quintile - population without single-person households"	"ilc_lvho06q"	"dataset"	"08.12.2026"	"17.07.2026"	"2003"	"2025"	5052
-"                        Persons having experienced housing difficulties in their lifetime by sex and type of temporary solution (effect)"	"ilc_lvhd02"	"dataset"	"24.04.2026"	"24.04.2026"	"2023"	"2023"	420
+"                        Persons having experienced housing difficulties in their lifetime by sex and type of temporary solution (effect)"	"ilc_lvhd02"	"dataset"	"16.12.2026"	"16.12.2026"	"2023"	"2023"	432
