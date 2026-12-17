@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-17T13:29:23.699Z",
+ "fecha": "2026-12-17T21:28:24.075Z",
  "avisos": [],
  "t302": 530,
  "nombres302": [
@@ -244,6 +244,20 @@
  },
  "sondaGrandes": [
   [
+   "Q174747",
+   "Repsol",
+   "61810000000",
+   "dólar estadounidense",
+   "2024"
+  ],
+  [
+   "Q762330",
+   "Banco Sabadell",
+   "6284000000",
+   "Euro",
+   "2025"
+  ],
+  [
    "Q339142",
    "Acciona",
    null,
@@ -347,20 +361,6 @@
    null,
    null,
    null
-  ],
-  [
-   "Q174747",
-   "Repsol",
-   "61810000000",
-   "dólar estadounidense",
-   "2024"
-  ],
-  [
-   "Q762330",
-   "Banco Sabadell",
-   "6284000000",
-   "Euro",
-   "2025"
   ]
  ],
  "sondaWiki": {
@@ -368,8 +368,8 @@
    "Moeve",
    "Fiat S.p.A.",
    "Lerma (España)",
-   "Historieta en España",
    "La Flor Burgalesa",
+   "Historieta en España",
    "Río Grande del Sur",
    "Mercado de trabajo en España",
    "Moratoria nuclear"
