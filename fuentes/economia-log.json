@@ -22,7 +22,7 @@
   "IT": "31 datos, último 2025 = 95.9",
   "HU": "31 datos, último 2025 = 76.2",
   "NL": "31 datos, último 2025 = 132",
-  "AT": "31 datos, último 2025 = 118.3",
+  "AT": "31 datos, último 2025 = 118.2",
   "PL": "31 datos, último 2025 = 81.1",
   "PT": "31 datos, último 2025 = 81.4",
   "RO": "31 datos, último 2025 = 78",
@@ -52,44 +52,44 @@
   "ES70": "25 datos, último 2024 = 25900"
  },
  "ipc": {
-  "EU27_2020": "311 datos, último 2026-10 = 4",
+  "EU27_2020": "312 datos, último 2026-11 = 3.7",
   "ES": "359 datos, último 2026-11 = 4.1"
  },
  "ipc_sub": {
   "ES": "299 datos, último 2026-11 = 3"
  },
  "ipc_grupos": {
-  "CP01": "142 datos, último 2026-10 = 2.4",
-  "CP02": "142 datos, último 2026-10 = 2.9",
-  "CP03": "142 datos, último 2026-10 = 1",
-  "CP04": "142 datos, último 2026-10 = 7.6",
-  "CP045": "142 datos, último 2026-10 = 14.1",
-  "CP06": "142 datos, último 2026-10 = 2",
-  "CP07": "142 datos, último 2026-10 = 10.8",
-  "CP0722": "142 datos, último 2026-10 = 28.7",
-  "CP09": "142 datos, último 2026-10 = 5",
-  "CP11": "142 datos, último 2026-10 = 5",
-  "NRG": "143 datos, último 2026-11 = 17.3",
+  "CP01": "143 datos, último 2026-11 = 2.1",
+  "CP02": "143 datos, último 2026-11 = 3.4",
+  "CP03": "143 datos, último 2026-11 = -1.4",
+  "CP04": "143 datos, último 2026-11 = 8.2",
+  "CP045": "143 datos, último 2026-11 = 15.6",
+  "CP06": "143 datos, último 2026-11 = 1.9",
+  "CP07": "143 datos, último 2026-11 = 6.9",
+  "CP0722": "143 datos, último 2026-11 = 17.6",
+  "CP09": "143 datos, último 2026-11 = 4.4",
+  "CP11": "143 datos, último 2026-11 = 4.5",
+  "NRG": "143 datos, último 2026-11 = 16.6",
   "SERV": "143 datos, último 2026-11 = 3.7"
  },
  "ipc_paises": {
-  "EU27_2020": "46 datos, último 2026-10 = 4",
+  "EU27_2020": "47 datos, último 2026-11 = 3.7",
   "BE": "47 datos, último 2026-11 = 5.1",
-  "CZ": "46 datos, último 2026-10 = 2.1",
-  "DK": "46 datos, último 2026-10 = 2.1",
+  "CZ": "47 datos, último 2026-11 = 2",
+  "DK": "47 datos, último 2026-11 = 2.3",
   "DE": "47 datos, último 2026-11 = 2.7",
-  "IE": "47 datos, último 2026-11 = 4",
+  "IE": "47 datos, último 2026-11 = 4.1",
   "ES": "47 datos, último 2026-11 = 4.1",
-  "FR": "47 datos, último 2026-11 = 3.2",
+  "FR": "47 datos, último 2026-11 = 3.1",
   "IT": "47 datos, último 2026-11 = 5.6",
-  "HU": "46 datos, último 2026-10 = 2.4",
-  "NL": "47 datos, último 2026-11 = 3",
-  "AT": "47 datos, último 2026-11 = 3.1",
-  "PL": "46 datos, último 2026-10 = 3.7",
+  "HU": "47 datos, último 2026-11 = 2.6",
+  "NL": "47 datos, último 2026-11 = 2.9",
+  "AT": "47 datos, último 2026-11 = 3",
+  "PL": "47 datos, último 2026-11 = 3.7",
   "PT": "47 datos, último 2026-11 = 3.4",
-  "RO": "46 datos, último 2026-10 = 7",
+  "RO": "47 datos, último 2026-11 = 6.7",
   "FI": "47 datos, último 2026-11 = 3.1",
-  "SE": "46 datos, último 2026-10 = 0.6"
+  "SE": "47 datos, último 2026-11 = 1.6"
  },
  "paro": {
   "EU27_2020": "322 datos, último 2026-10 = 6.2",
@@ -165,8 +165,8 @@
   "RO": "54 datos, último 2026-S2 = 825"
  },
  "coste_laboral": {
-  "EU27_2020": "67 datos, último 2026-Q3 = 3.6",
-  "ES": "102 datos, último 2026-Q2 = 4.2"
+  "EU27_2020": "67 datos, último 2026-Q3 = 3.5",
+  "ES": "103 datos, último 2026-Q3 = 3.5"
  },
  "salario_medio": {
   "EU27_2020": "24 datos, último 2025 = 41464",

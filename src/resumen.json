@@ -30,7 +30,7 @@
   ]
  },
  "energia": {
-  "ren": 38.2,
+  "ren": 36.1,
   "pvpc": 0.242,
   "fecha": "2026-12-17"
  },
@@ -696,7 +696,7 @@
    "Teide",
    3715
   ],
-  "conNieve": 23,
+  "conNieve": 24,
   "estaciones": 47,
   "perfil": [
    3715,
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-17T09:34:08.444Z",
-  "trenes": 150,
-  "cercanias": 416,
-  "incidencias": 1441,
-  "cortes": 31,
-  "aviones": 431
+  "fecha": "2026-12-17T13:31:15.855Z",
+  "trenes": 123,
+  "cercanias": 489,
+  "incidencias": 1284,
+  "cortes": 30,
+  "aviones": 503
  }
 }

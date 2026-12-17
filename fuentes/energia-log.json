@@ -1,44 +1,45 @@
 {
  "tiempo_real": {
-  "filas": 155,
+  "filas": 207,
   "primera": "2026-12-16 21:00",
-  "ultima": "2026-12-17 09:50",
+  "ultima": "2026-12-17 14:10",
   "claves": "ts,dem,eol,nuc,gf,car,cc,hid,aut,inter,icb,iepc,sol,solFot,solTer,bio,cogenResto,expAnd,expMar,expPor,expFra,expTot,impFra,impPor,impMar,impAnd,impTot,conb,turb,gnhd,bat,consBat,dif,vap"
  },
  "_cors": "*",
  "mix_hora": "ERROR HTTP 400 {\"errors\":[{\"status\":\"400\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
  "demanda_tr": {
-  "Prevista": "288 datos · 2026-12-17T00:00 → 2026-12-17T23:55 31063 0.332",
-  "Programada": "288 datos · 2026-12-17T00:00 → 2026-12-17T23:55 31274 0.334",
-  "Real": "118 datos · 2026-12-17T00:00 → 2026-12-17T09:45 39525 0.251",
-  "Programada total": "288 datos · 2026-12-17T00:00 → 2026-12-17T23:55 31274 0.334"
+  "Prevista": "288 datos · 2026-12-17T00:00 → 2026-12-17T23:55 31232 0.333",
+  "Programada": "288 datos · 2026-12-17T00:00 → 2026-12-17T23:55 31320 0.334",
+  "Real": "170 datos · 2026-12-17T00:00 → 2026-12-17T14:05 40732 0.254",
+  "Programada total": "288 datos · 2026-12-17T00:00 → 2026-12-17T23:55 31320 0.334"
  },
  "precios_hora": {
   "PVPC": "48 datos · 2026-12-16T00:00 → 2026-12-17T23:00 186.21 0.51",
-  "Precio mercado spot": "192 datos · 2026-12-16T00:00 → 2026-12-17T23:45 151 1"
+  "Precio mercado spot": "288 datos · 2026-12-16T00:00 → 2026-12-18T23:45 136.4 1"
  },
  "balance_dia": {
-  "Hidráulica": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 53278 0.172",
-  "Eólica": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 135294.86 0.436",
-  "Solar fotovoltaica": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 103902.98 0.334",
-  "Solar térmica": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 2131.4 0.007",
-  "Biocombustibles": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 13629.6 0.044",
-  "Residuos renovables": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 2387.9 0.008",
-  "Generación renovable": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 310624.74 1",
-  "Nuclear": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 145977.5 0.29",
-  "Ciclo combinado": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 285023.79 0.566",
-  "Motor combustión interna": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 7437.79 0.015",
-  "Turbina de gas": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 692.32 0.001",
-  "Turbina de vapor": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 12872.29 0.026",
-  "Cogeneración": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 47795.3 0.095",
-  "Residuos no renovables": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 3607 0.007",
-  "Generación no renovable": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 503406 1",
-  "Generación total": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 814030.74 1",
-  "Turbinación bombeo": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 9024.1 0.351",
-  "Consumo bombeo": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 -16660.3 0.649",
-  "Saldo almacenamiento": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 -7636.2 1",
-  "Saldo I. internacionales": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 -11567.7 1",
-  "Demanda en b.c.": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 793525.14 1"
+  "Hidráulica": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 54069.8 0.176",
+  "Eólica": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 129382.56 0.42",
+  "Solar fotovoltaica": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 106009.78 0.344",
+  "Solar térmica": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 2121.36 0.007",
+  "Biocombustibles": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 13433.47 0.044",
+  "Residuos renovables": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 2923.1 0.009",
+  "Generación renovable": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 307940.06 1",
+  "Nuclear": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 145987.1 0.268",
+  "Ciclo combinado": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 317378.05 0.583",
+  "Carbón": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 6000 0.011",
+  "Motor combustión interna": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 7743.51 0.014",
+  "Turbina de gas": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 1545.79 0.003",
+  "Turbina de vapor": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 13019.56 0.024",
+  "Cogeneración": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 48558.43 0.089",
+  "Residuos no renovables": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 4065.7 0.007",
+  "Generación no renovable": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 544298.14 1",
+  "Generación total": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 852238.2 1",
+  "Turbinación bombeo": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 12022.6 0.407",
+  "Consumo bombeo": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 -17484.5 0.593",
+  "Saldo almacenamiento": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 -5461.9 1",
+  "Saldo I. internacionales": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 -18549.1 1",
+  "Demanda en b.c.": "1 datos · 2026-12-16T00:00 → 2026-12-16T00:00 828227.2 1"
  },
  "co2_dia": {
   "Carbón": "10 datos · 2026-11-17T00:00 → 2026-11-26T00:00 5741.69 0.059",
@@ -119,7 +120,7 @@
   "fallos": [],
   "series": {
    "PVPC": "2026 días · 2021-06-01T00:00 → 2026-12-17T00:00",
-   "Precio mercado spot": "4734 días · 2014-01-01T00:00 → 2026-12-17T00:00"
+   "Precio mercado spot": "4735 días · 2014-01-01T00:00 → 2026-12-18T00:00"
   }
  }
 }

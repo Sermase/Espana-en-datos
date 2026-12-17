@@ -30,7 +30,7 @@
 "                    Government deficit/surplus, debt and associated data"	"gov_10dd_edpt1"	"dataset"	"21.10.2026"	"22.04.2026"	"1995"	"2025"	56909
 "                    Transition from the working balance to the deficit/surplus"	"gov_10dd_edpt2"	"dataset"	"21.10.2026"	"22.04.2026"	"1995"	"2025"	46448
 "                    Transition from the deficit/surplus to the change in debt"	"gov_10dd_edpt3"	"dataset"	"21.10.2026"	"22.04.2026"	"1995"	"2025"	190803
-"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"01.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22578262
+"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"17.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22673877
 "                    HICP - monthly data (index) (1996-2025)"	"prc_hicp_midx"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-01"	"2025-12"	7722735
 "                    HICP - monthly data (annual rate of change) (1997-2025)"	"prc_hicp_manr"	"dataset"	"06.02.2026"	"07.01.2026"	"1997-01"	"2025-12"	3533048
 "                    HICP - monthly data (monthly rate of change) (1996-2025)"	"prc_hicp_mmor"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-02"	"2025-12"	3728871
@@ -43,12 +43,12 @@
 "                    Temporary protection of unaccompanied minors"	"migr_asyumtp"	"folder"	" "	" "	" "	" "	
 "                        Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - annual aggregated data"	"migr_asyumtpfa"	"dataset"	"10.11.2026"	"10.11.2026"	"2022"	"2025"	462296
 "                        Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - quarterly data"	"migr_asyumtpfq"	"dataset"	"10.11.2026"	"10.11.2026"	"2022-Q1"	"2026-Q3"	2211744
-"                        Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - monthly data"	"migr_asyumtpfm"	"dataset"	"16.12.2026"	"13.11.2026"	"2022-03"	"2026-10"	6425552
+"                        Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - monthly data"	"migr_asyumtpfm"	"dataset"	"17.12.2026"	"13.11.2026"	"2022-03"	"2026-10"	6429672
 "                        Unaccompanied minors benefiting from temporary protection at the end of the month by citizenship, age and sex - monthly data"	"migr_asyumtpsm"	"dataset"	"16.12.2026"	"13.11.2026"	"2022-03"	"2026-10"	6113286
 "                        Decisions withdrawing temporary protection to unaccompanied minors by citizenship and reason - quarterly data"	"migr_asyumtpwq"	"dataset"	"16.12.2026"	"09.10.2026"	"2022-Q1"	"2026-Q3"	598430
 "                    Decisions granting temporary protection by citizenship, age and sex - annual aggregated data"	"migr_asytpfa"	"dataset"	"26.10.2026"	"12.01.2026"	"2022"	"2025"	807342
 "                    Decisions granting temporary protection by citizenship, age and sex - quarterly data"	"migr_asytpfq"	"dataset"	"10.11.2026"	"04.11.2026"	"2022-Q1"	"2026-Q3"	3874270
-"                    Decisions granting temporary protection by citizenship, age and sex - monthly data"	"migr_asytpfm"	"dataset"	"16.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11313724
+"                    Decisions granting temporary protection by citizenship, age and sex - monthly data"	"migr_asytpfm"	"dataset"	"17.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11320316
 "                    Beneficiaries of temporary protection at the end of the month by citizenship, age and sex - monthly data"	"migr_asytpsm"	"dataset"	"16.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11288636
 "                    Decisions withdrawing temporary protection by citizenship and reason - quarterly data"	"migr_asytpwq"	"dataset"	"16.12.2026"	"09.10.2026"	"2022-Q1"	"2026-Q3"	614910
 "                        Temporary employees by educational attainment level"	"lfsa_etgaed"	"dataset"	"10.12.2026"	"17.04.2026"	"1983"	"2025"	256352
@@ -157,9 +157,9 @@
 "                        Average number of rooms per person by NUTS 2 region"	"ilc_lvho04n"	"dataset"	"20.10.2026"	"08.07.2026"	"2003"	"2025"	4645
 "                        Persons having experienced housing difficulties in their lifetime by sex and type of temporary solution (effect)"	"ilc_lvhd02"	"dataset"	"16.12.2026"	"16.12.2026"	"2023"	"2023"	432
 "                    HICP - monthly data (index) (1996-2025)"	"prc_hicp_midx"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-01"	"2025-12"	7722735
-"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"01.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22578262
+"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"17.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22673877
 "                    HICP - monthly data (index) (1996-2025)"	"prc_hicp_midx"	"dataset"	"06.02.2026"	"07.01.2026"	"1996-01"	"2025-12"	7722735
-"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"01.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22578262
+"                    Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"17.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22673877
 "                Housing cost overburden rate by degree of urbanisation"	"ilc_lvho07d"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	3086
 "                Persons at risk of poverty or social exclusion by NUTS 2 region"	"ilc_peps11n"	"dataset"	"20.10.2026"	"13.10.2026"	"2015"	"2025"	3407
 "                Housing cost overburden rate by NUTS 2 region"	"ilc_lvho07_r"	"dataset"	"20.10.2026"	"19.10.2026"	"2021"	"2025"	1600
@@ -191,12 +191,12 @@
 "                Temporary protection statistics on children"	"mci_asytp"	"folder"	" "	" "	" "	" "	
 "                    Decisions granting temporary protection by citizenship, age and sex - annual aggregated data"	"migr_asytpfa"	"dataset"	"26.10.2026"	"12.01.2026"	"2022"	"2025"	807342
 "                    Decisions granting temporary protection by citizenship, age and sex - quarterly data"	"migr_asytpfq"	"dataset"	"10.11.2026"	"04.11.2026"	"2022-Q1"	"2026-Q3"	3874270
-"                    Decisions granting temporary protection by citizenship, age and sex - monthly data"	"migr_asytpfm"	"dataset"	"16.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11313724
+"                    Decisions granting temporary protection by citizenship, age and sex - monthly data"	"migr_asytpfm"	"dataset"	"17.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11320316
 "                    Beneficiaries of temporary protection at the end of the month by citizenship, age and sex - monthly data"	"migr_asytpsm"	"dataset"	"16.12.2026"	"04.11.2026"	"2022-03"	"2026-10"	11288636
 "                Temporary protection statistics on unaccompanied minors"	"mci_asyumtp"	"folder"	" "	" "	" "	" "	
 "                    Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - annual aggregated data"	"migr_asyumtpfa"	"dataset"	"10.11.2026"	"10.11.2026"	"2022"	"2025"	462296
 "                    Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - quarterly data"	"migr_asyumtpfq"	"dataset"	"10.11.2026"	"10.11.2026"	"2022-Q1"	"2026-Q3"	2211744
-"                    Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - monthly data"	"migr_asyumtpfm"	"dataset"	"16.12.2026"	"13.11.2026"	"2022-03"	"2026-10"	6425552
+"                    Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - monthly data"	"migr_asyumtpfm"	"dataset"	"17.12.2026"	"13.11.2026"	"2022-03"	"2026-10"	6429672
 "                    Unaccompanied minors benefiting from temporary protection at the end of the month by citizenship, age and sex - monthly data"	"migr_asyumtpsm"	"dataset"	"16.12.2026"	"13.11.2026"	"2022-03"	"2026-10"	6113286
 "                    Persons at risk of poverty or social exclusion by age and sex"	"ilc_peps01n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	90372
 "                    Persons at risk of poverty or social exclusion by age, sex and group of country of birth"	"ilc_peps06n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	183759
@@ -223,7 +223,7 @@
 "                    Persons at risk of poverty or social exclusion by age, sex and group of country of birth"	"ilc_peps06n"	"dataset"	"08.12.2026"	"30.04.2026"	"2015"	"2025"	183759
 "                    Housing cost overburden rate by age, sex and poverty status"	"ilc_lvho07a"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	126859
 "                    Overcrowding rate by age, sex and poverty status - total population"	"ilc_lvho05a"	"dataset"	"08.12.2026"	"11.06.2026"	"2003"	"2025"	120759
-"                        Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"01.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22578262
+"                        Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data"	"prc_hicp_minr"	"dataset"	"17.12.2026"	"01.12.2026"	"1996-01"	"2026-11"	22673877
 "                        Housing cost overburden rate by age, sex and poverty status"	"ilc_lvho07a"	"dataset"	"08.12.2026"	"21.05.2026"	"2003"	"2025"	126859
 "                        Housing cost overburden rate by income quintile"	"ilc_lvho07b"	"dataset"	"08.12.2026"	"27.07.2026"	"2003"	"2025"	4966
 "                        Housing cost overburden rate by tenure status"	"ilc_lvho07c"	"dataset"	"08.12.2026"	"30.04.2026"	"2003"	"2025"	3986
