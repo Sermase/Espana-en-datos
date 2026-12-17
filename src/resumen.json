@@ -5,9 +5,9 @@
   "c": 56049
  },
  "gasolineras": {
-  "fecha": "2026-12-17T00:00",
+  "fecha": "2026-12-17T09:00",
   "g95": 1.459,
-  "dsl": 1.649,
+  "dsl": 1.64,
   "n": 11410
  },
  "poblacion": {
@@ -37,7 +37,7 @@
  "comercio": {
   "año": "2025",
   "exp": 394.4,
-  "imp": 461.1
+  "imp": 461.3
  },
  "vivienda": {
   "ipv_a": [
@@ -696,7 +696,7 @@
    "Teide",
    3715
   ],
-  "conNieve": 17,
+  "conNieve": 23,
   "estaciones": 47,
   "perfil": [
    3715,
@@ -822,7 +822,7 @@
   ]
  },
  "trenes": {
-  "hoy": 1567,
+  "hoy": 1545,
   "viajeros": 695,
   "año": "2025",
   "serie": [
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-16T23:48:52.835Z",
-  "trenes": 3,
-  "cercanias": 13,
-  "incidencias": 770,
-  "cortes": 29,
-  "aviones": 53
+  "fecha": "2026-12-17T09:34:08.444Z",
+  "trenes": 150,
+  "cercanias": 416,
+  "incidencias": 1441,
+  "cortes": 31,
+  "aviones": 431
  }
 }
