@@ -696,7 +696,7 @@
    "Teide",
    3715
   ],
-  "conNieve": 39,
+  "conNieve": 38,
   "estaciones": 47,
   "perfil": [
    3715,
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-18T09:18:24.703Z",
-  "trenes": 149,
-  "cercanias": 427,
-  "incidencias": 1232,
-  "cortes": 29,
-  "aviones": 496
+  "fecha": "2026-12-18T13:14:12.435Z",
+  "trenes": 117,
+  "cercanias": 493,
+  "incidencias": 949,
+  "cortes": 28,
+  "aviones": 514
  }
 }
