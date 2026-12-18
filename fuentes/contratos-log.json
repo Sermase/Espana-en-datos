@@ -1,65 +1,69 @@
 {
- "fecha": "2026-12-17T21:30:22.548Z",
- "avisos": [],
+ "fecha": "2026-12-18T09:18:35.220Z",
+ "avisos": [
+  "plataforma página 4: The operation was aborted due to timeout",
+  "agregadas página 5: The operation was aborted due to timeout",
+  "Sin expedientes: no se sobrescribe el fichero"
+ ],
  "paginas": {
-  "plataforma": 22,
-  "agregadas": 23
+  "plataforma": 4,
+  "agregadas": 5
  },
  "codigos": {
   "estado": {
-   "RES": 5917,
-   "PUB": 3533,
-   "ADJ": 3312,
-   "EV": 4955,
-   "PRE": 49,
-   "ANUL": 23
+   "RES": 898,
+   "PUB": 729,
+   "ADJ": 665,
+   "EV": 1055,
+   "PRE": 11,
+   "ANUL": 4
   },
   "tipo": {
-   "1": 5553,
-   "2": 8481,
-   "3": 2996,
-   "7": 77,
-   "8": 250,
-   "21": 7,
-   "22": 157,
-   "32": 4,
-   "50": 173,
-   "999": 91
+   "1": 1032,
+   "2": 1623,
+   "3": 558,
+   "7": 16,
+   "8": 52,
+   "21": 1,
+   "22": 26,
+   "32": 2,
+   "50": 31,
+   "999": 21
   },
   "proc": {
-   "1": 8989,
-   "2": 613,
-   "3": 1240,
-   "4": 52,
-   "7": 78,
-   "8": 17,
-   "9": 5214,
-   "13": 66,
-   "14": 207,
-   "100": 265,
-   "999": 1043,
-   "?": 5
+   "1": 1746,
+   "2": 102,
+   "3": 151,
+   "4": 13,
+   "7": 19,
+   "8": 2,
+   "9": 1053,
+   "13": 15,
+   "14": 48,
+   "100": 29,
+   "999": 181,
+   "?": 3
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 7992,
-   "Empresas y entes públicos": 1691,
-   "Estado": 1031,
-   "Universidades": 1294,
-   "Comunidades autónomas": 4514,
-   "Otros": 1267
+   "Ayuntamientos y entes locales": 1602,
+   "Empresas y entes públicos": 310,
+   "Estado": 171,
+   "Universidades": 248,
+   "Comunidades autónomas": 808,
+   "Otros": 223
   },
   "sistema": {
-   "0": 15478,
-   "1": 434,
-   "2": 77,
-   "3": 1390,
-   "4": 405,
-   "?": 5
+   "0": 2942,
+   "1": 98,
+   "2": 15,
+   "3": 236,
+   "4": 70,
+   "?": 1
   },
   "sistemaAM": {
-   "0": 31,
-   "1": 253,
-   "3": 352
+   "0": 3,
+   "1": 53,
+   "3": 48
   }
  },
  "cadenas": {
@@ -124,11 +128,11 @@
   "Otros · Instituto de Vivienda, Infraestructura y Equipamiento de la Defensa / Sector Público": "Instituto de Vivienda, Infraestructura y Equipamiento de la Defensa",
   "Estado · Agencia Española de Seguridad Alimentaria y Nutrición / Secretaría General de Consumo y Juego / Sector Público": "Dirección Ejecutiva de la Agencia Española de Seguridad Alimentaria y Nutrición"
  },
- "segundos": 1035,
- "expedientes": 17789,
+ "segundos": 1027,
+ "expedientes": 3362,
  "desdeFeed": {
-  "plataforma": "2026-12-09T10:58:14.952Z",
-  "agregadas": "2026-11-23T11:07:05.014Z"
+  "plataforma": "2026-12-14T10:05:06.428Z",
+  "agregadas": "2026-12-02T13:06:40.897Z"
  },
- "corte": "2026-12-10"
+ "corte": "2026-12-15"
 }

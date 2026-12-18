@@ -30,9 +30,9 @@
   ]
  },
  "energia": {
-  "ren": 36.1,
-  "pvpc": 0.242,
-  "fecha": "2026-12-17"
+  "ren": 38.7,
+  "pvpc": 0.229,
+  "fecha": "2026-12-18"
  },
  "comercio": {
   "año": "2025",
@@ -696,7 +696,7 @@
    "Teide",
    3715
   ],
-  "conNieve": 35,
+  "conNieve": 39,
   "estaciones": 47,
   "perfil": [
    3715,
@@ -822,7 +822,7 @@
   ]
  },
  "trenes": {
-  "hoy": 1545,
+  "hoy": 1564,
   "viajeros": 695,
   "año": "2025",
   "serie": [
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-17T21:30:09.721Z",
-  "trenes": 98,
-  "cercanias": 300,
-  "incidencias": 798,
-  "cortes": 30,
-  "aviones": 326
+  "fecha": "2026-12-18T09:18:24.703Z",
+  "trenes": 149,
+  "cercanias": 427,
+  "incidencias": 1232,
+  "cortes": 29,
+  "aviones": 496
  }
 }
