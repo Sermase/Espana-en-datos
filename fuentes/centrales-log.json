@@ -1,14 +1,20 @@
 {
  "osm": {
   "errores": [
-   "centrales overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the req",
+   "centrales overpass-api.de: fetch failed",
    "centrales overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.",
-   "centrales maps.mail.ru: fetch failed",
-   "centrales overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the req",
-   "centrales overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3."
+   "centrales maps.mail.ru: HTTP 504 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.",
+   "centrales overpass-api.de: fetch failed",
+   "centrales overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.",
+   "centrales maps.mail.ru: HTTP 504 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</h1></center> <",
+   "red overpass-api.de: fetch failed",
+   "red overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.",
+   "red maps.mail.ru: HTTP 504 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</h1></center> <",
+   "red overpass-api.de: fetch failed",
+   "red overpass.kumi.systems: fetch failed"
   ],
-  "plantas": 5569,
-  "conPotencia": 2058
+  "plantas": 0,
+  "conPotencia": 0
  },
  "wikidata": {
   "centrales": 164
@@ -25,99 +31,97 @@
   "km400": 15409,
   "km220": 15781
  },
- "corregidas": [
-  "Planta Solar Saucedilla I solar: 3475 → 3.5",
-  "Arranbideko zentrala hidraulica: 1956 → 2",
-  "Central hidroelèctrica de les Marcetes hidraulica: 1568 → 1.6",
-  "Central Hidráulica Eguilor hidraulica: 3817 → 3.8",
-  "Corella - La Sarda solar: 8022 → 8",
-  "Central de Rezola hidraulica: 1517 → 1.5",
-  "La Torre - Martiniega solar: 2185 → 2.2",
-  "Central Hidroeléctrica Embalse de Jerte hidraulica: 5595 → 5.6",
-  "null solar: 2665 → 2.7",
-  "Planta Solar Vegasolar 2 solar: 4998 → 5",
-  "Planta Solar Fotovoltaica Almansa II solar: 2966 → 3",
-  "Parque Eólico I+D+i Walqa eolica: 625 → 0.6",
-  "Parque Eólico La Estancia eolica: 7875 → 7.9"
- ],
- "duplicadas": [
-  "Planta Solar Folovolcaica Cáceres 2020",
-  "Parque Eólico Cabeza del Conde",
-  "Parque Eólico Sierro",
-  "Parque Eólico Almaren",
-  "Parque Eólico Sierra de la Virgen",
-  "Parque Eólico Cabezo de San Roque",
-  "Parque Eólico I+D Jaulín",
-  "Planta Fotovoltaica Caparacena",
-  "Planta Fotovoltaica Caparacena",
-  "Lazarillo 1MWp",
-  "Lazarillo 1MWp",
-  "Parque Solar Fotovoltaico Olivares",
-  "Planta Solar Fotovoltaica Moclín II",
-  "Arranbideko zentrala"
- ],
+ "corregidas": [],
  "unidas": {
-  "total": 1919,
-  "soloWikidata": 35,
+  "total": 151,
+  "soloWikidata": 151,
   "porTec": {
    "nuclear": {
     "n": 5,
-    "mw": 7127
+    "mw": 7117
    },
    "ciclo": {
-    "n": 33,
-    "mw": 26614
+    "n": 21,
+    "mw": 18732
    },
    "hidraulica": {
-    "n": 305,
-    "mw": 21083
+    "n": 86,
+    "mw": 14799
    },
    "carbon": {
-    "n": 7,
-    "mw": 4429
-   },
-   "solar": {
-    "n": 619,
-    "mw": 26010
+    "n": 4,
+    "mw": 2900
    },
    "termica": {
-    "n": 32,
-    "mw": 3615
+    "n": 22,
+    "mw": 6146
+   },
+   "solar": {
+    "n": 8,
+    "mw": 861
    },
    "eolica": {
-    "n": 885,
-    "mw": 25988
+    "n": 3,
+    "mw": 112
    },
    "biomasa": {
-    "n": 24,
-    "mw": 650
-   },
-   "otra": {
-    "n": 9,
-    "mw": 186
+    "n": 2,
+    "mw": 100
    }
   }
  },
+ "eurostat": {
+  "año": "2025",
+  "codigos": {
+   "TOTAL": 151274.294,
+   "CF": 37989.309,
+   "LF_G3000": 1006.027,
+   "SF_LF": 641.265,
+   "SF_LF_G3000": 0,
+   "SF_G3000": 845.184,
+   "C0000": 1249.224,
+   "P1000": 0,
+   "G3000": 29491.857,
+   "O4000": 3354.137,
+   "RA100": 20120.479,
+   "RA110": 13717.889,
+   "RA120": 3071.19,
+   "RA130": 3331.4,
+   "RA200": 0,
+   "RA300": 33342.841,
+   "RA310": 33335.841,
+   "RA320": 7,
+   "RA410": 2303.03,
+   "RA420": 50342.454,
+   "RA420AC": 50342.454,
+   "RA420DC": 0,
+   "RA500": 4.796,
+   "R5000_W6000": 1401.615,
+   "N9000": 7117.29,
+   "X9900": 54.095,
+   "HYD": 0
+  }
+ },
  "mayores": [
+  "Central nuclear de Almaraz nuclear 2017",
   "Central nuclear de Ascó nuclear 1988",
-  "Central nuclear de Almaraz nuclear 1957",
-  "Central Tèrmica de Cicle Combinat Sant Adrià de Besòs ciclo 1671",
-  "Central Térmica de Castellón ciclo 1621",
-  "Central Térmica de Arcos ciclo 1585",
-  "Central hidroelèctrica La Muela-Cortes hidraulica 1512",
+  "Central térmica de Castellón ciclo 1621",
+  "Central térmica de Arcos ciclo 1585",
+  "Central térmica de Santurce ciclo 1335",
   "Central de ciclo combinado de Cartagena ciclo 1249",
-  "Central Hidroeléctrica de Aldeadávila hidraulica 1242.9",
-  "Central térmica de Sagunto ciclo 1233",
-  "Engie Energía Cartagena ciclo 1200",
+  "Presa de Aldeadávila hidraulica 1242.9",
   "Central térmica de Soto de Ribera carbon 1200",
-  "Central Térmica de Ciclo Combinado de Palos de la Frontera ciclo 1167",
-  "Arranbideko zentrala hidraulica 1125",
+  "Central térmica de Palos de la Frontera ciclo 1167",
   "Central térmica Litoral de Almería carbon 1120",
-  "Central Nuclear de Cofrentes nuclear 1092",
-  "Central nuclear de Vandellós II nuclear 1087",
-  "Central Nuclear de Trillo nuclear 1003",
-  "Central hidroeléctrica Jose María de Oriol hidraulica 957",
-  "Central Térmica de Aboño carbon 904",
-  "Central hidroeléctrica Lerín hidraulica 869"
+  "Central nuclear de Cofrentes nuclear 1064",
+  "Central nuclear de Vandellós nuclear 1045",
+  "Central nuclear de Trillo nuclear 1003",
+  "presa de Alcántara hidraulica 957",
+  "Central térmica de Aboño ciclo 904",
+  "Central térmica del Puerto de Barcelona ciclo 866",
+  "Central hidroeléctrica de Villarino hidraulica 857",
+  "Central térmica Castejón 1 ciclo 843",
+  "Central térmica Plana del Vent ciclo 834",
+  "Central térmica Bahía de Algeciras ciclo 821"
  ]
 }
