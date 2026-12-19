@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-18T21:31:58.604Z",
+ "fecha": "2026-12-19T09:00:48.020Z",
  "avisos": [],
  "t302": 530,
  "nombres302": [
@@ -138,7 +138,7 @@
  "t60282": 112,
  "ipiRamas": 26,
  "grandes": {
-  "n": 55,
+  "n": 54,
   "top": [
    [
     "Telefónica",
@@ -163,10 +163,6 @@
    [
     "Endesa",
     25460
-   ],
-   [
-    "Siemens Gamesa Renewable Energy",
-    10200
    ],
    [
     "SEAT S.A.",
@@ -239,6 +235,10 @@
    [
     "OHLA",
     3008
+   ],
+   [
+    "Administrador de Infraestructuras Ferroviarias",
+    2949
    ]
   ]
  },
@@ -368,8 +368,8 @@
    "Moeve",
    "Fiat S.p.A.",
    "Lerma (España)",
-   "Historieta en España",
    "La Flor Burgalesa",
+   "Historieta en España",
    "Río Grande del Sur",
    "Mercado de trabajo en España",
    "Moratoria nuclear"
@@ -377,10 +377,10 @@
   "en": [
    "List of largest Spanish companies",
    "List of companies of Spain",
-   "List of largest companies in Europe by revenue",
    "List of largest retail companies",
-   "Lists of companies",
+   "List of largest companies in Europe by revenue",
    "List of largest banks",
+   "Lists of companies",
    "List of largest European manufacturing companies by revenue",
    "List of largest companies in the European Union by revenue"
   ],
