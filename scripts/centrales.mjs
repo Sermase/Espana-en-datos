@@ -120,7 +120,8 @@ for (const c of osm) {
   let tec = c.tec === 'otra' && w ? w.tec : c.tec, mw = c.mw ?? w?.mw ?? null
   if (!mw) continue
   if (tec === 'termica' && mw >= 350) tec = 'ciclo' // gas grande sin decir «ciclo combinado»: casi siempre lo es
-  if (mw > TECHO[tec]) {
+  // las hidráulicas de más de 300 MW son pocas y todas están en Wikidata: sin su confirmación, eran kW
+  if (mw > TECHO[tec] || (tec === 'hidraulica' && mw > 300)) {
     w ??= [...wd.values()].find(x => x.tec === tec && km(x, c) < 3)
     const antes = mw
     if (w && w.mw > mw * 0.6 && w.mw < mw * 1.6) usados.add(w.id) // Wikidata confirma la cifra: se queda
@@ -165,6 +166,32 @@ for (const [desde, hasta] of (() => { const h = new Date(), a = h.getUTCFullYear
   } catch (e) { (log.ree.errores ??= []).push(`${desde.slice(0, 4)}: ${e.message.slice(0, 140)}`); console.log('REE potencia instalada', desde.slice(0, 4), e.message.slice(0, 140)) }
   await espera(1500)
 }
+
+// sin Red Eléctrica: capacidad instalada de Eurostat (nrg_inf_epc, anual), la mayor cifra de cada combustible (= el total)
+if (!instalada) {
+  try {
+    const r = await fetch('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_inf_epc?geo=ES&unit=MW&lastTimePeriod=1&lang=en', { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(90000) })
+    if (!r.ok) throw new Error('HTTP ' + r.status)
+    const j = await r.json(), ids = j.id, size = j.size, dimS = ids.indexOf('siec'), dimT = ids.indexOf('time')
+    const cods = Object.entries(j.dimension.siec.category.index).sort((a, b) => a[1] - b[1]).map(([c]) => c)
+    const max = {}
+    for (const [k, v] of Object.entries(j.value)) {
+      let rest = +k, idx = []
+      for (let d = ids.length - 1; d >= 0; d--) { idx[d] = rest % size[d]; rest = Math.floor(rest / size[d]) }
+      const c = cods[idx[dimS]]; if (v != null && (max[c] == null || v > max[c])) max[c] = v
+    }
+    const año = Object.keys(j.dimension.time.category.index)[0]
+    const suma = (...cs) => cs.reduce((a, c) => a + (max[c] ?? 0), 0)
+    const tec = {
+      nuclear: suma('N9000'), hidraulica: max.RA100 ?? suma('RA110', 'RA120', 'RA130'), eolica: max.RA300 ?? suma('RA310', 'RA320'),
+      solar: max.RA400 ?? suma('RA410', 'RA420'), carbon: max['C0000X0350-0370'] ?? 0, ciclo: max.G3000 ?? 0, termica: max.O4000XBIO ?? max.O4000 ?? 0,
+      biomasa: Math.max(0, ...Object.entries(max).filter(([c]) => /^(R5|W6)/.test(c)).map(([, v]) => v)), // el agregado es el mayor
+    }
+    for (const k of Object.keys(tec)) tec[k] = Math.round(tec[k]); for (const k of Object.keys(tec)) if (!tec[k]) delete tec[k]
+    log.eurostat = { año, codigos: max }
+    if (Object.keys(tec).length >= 4) instalada = { mes: año + '-12', fuente: 'eurostat', tec }
+  } catch (e) { log.eurostat = { error: e.message }; console.log('Eurostat nrg_inf_epc:', e.message) }
+} else instalada.fuente = 'ree'
 
 const dir = here('../public/energia/data/')
 mkdirSync(dir, { recursive: true })
