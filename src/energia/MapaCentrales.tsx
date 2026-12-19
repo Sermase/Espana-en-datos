@@ -1,10 +1,11 @@
-import { memo, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { memo, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { select } from 'd3-selection'
 import 'd3-transition'
 import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } from 'd3-zoom'
 import { Box, Minus, Plus, Undo2 } from 'lucide-react'
 import { CONTENIDO, SHAPES, project } from '../agua/geo'
 import { reduced } from '../graficos/util'
+import { nf } from '../graficos'
 import './mapa-centrales.css'
 
 /**
@@ -13,12 +14,13 @@ import './mapa-centrales.css'
  * Se arrastra y se acerca como en Embalses; tocar una central la centra y la ficha sale en el panel.
  */
 export type PuntoCentral = { id: string; n: string; lon: number; lat: number; mw: number; color: string; pulso?: boolean }
+export type Red = { km: Record<string, number>; lineas: Record<'400' | '220', [number, number][][]> }
 
 const PAD = 14
 const [[X0, Y0], [X1, Y1]] = CONTENIDO
 const VB = { x: X0 - PAD, y: Y0 - PAD, w: X1 - X0 + PAD * 2, h: Y1 - Y0 + PAD * 2 }
 
-const Fondo = memo(function Fondo() {
+const Fondo = memo(function Fondo({ rios }: { rios: boolean }) {
   const contorno = SHAPES.landProv
   return <>
     <path d={contorno} className="mc-side" transform="translate(0 9)" />
@@ -26,9 +28,9 @@ const Fondo = memo(function Fondo() {
     {SHAPES.ccaa.map(r => <path key={r.name} d={r.d} className="mc-region" />)}
     <path d={contorno} className="mc-glow" />
     <path d={contorno} className="mc-rim" />
-    <g aria-hidden>
+    {rios && <g aria-hidden className="mc-rios">
       {SHAPES.rivers.filter(r => r.o >= 5).map(r => <path key={r.o} d={r.d} className={`mc-rio o${r.o}`} />)}
-    </g>
+    </g>}
     <g className="mc-can" aria-hidden>
       <rect x={SHAPES.canarias.x} y={SHAPES.canarias.y} width={SHAPES.canarias.w} height={SHAPES.canarias.h} rx={5} />
       <text x={SHAPES.canarias.x + 7} y={SHAPES.canarias.y + 15}>Canarias</text>
@@ -39,16 +41,56 @@ const Fondo = memo(function Fondo() {
   </>
 })
 
-export function MapaCentrales({ puntos, sel, onSel, etiqueta, tip, alto, on3D }: {
+/** Líneas de 400 y 220 kV proyectadas una sola vez: un trazo por tensión. */
+type PP = { orden: PuntoCentral[]; pos: Map<string, [number, number]>; esc: number; sel: string | null; radio: (mw: number) => number
+  onSel: (id: string | null) => void; setHov: (h: { id: string; x: number; y: number } | null) => void }
+/** Los puntos van aparte y con memo: el zoom solo los repinta al cambiar de escalón, no en cada fotograma. */
+const Puntos = memo(function Puntos({ orden, pos, esc, sel, radio, onSel, setHov }: PP) {
+  return <>{orden.map((p, i) => {
+    const q = pos.get(p.id)!, r = radio(p.mw) * esc, on = sel === p.id, grande = p.mw >= 100
+    return (
+      <g key={p.id} className={`mc-p ${grande ? 'is-big' : ''} ${on ? 'is-on' : ''} ${sel && !on ? 'is-off' : ''}`} transform={`translate(${q[0]} ${q[1]})`} style={{ ['--c' as string]: p.color, ['--d' as string]: `${Math.min(i, 80) * 14}ms` }}
+        role="button" tabIndex={grande || on ? 0 : -1} aria-label={`${p.n}, ${Math.round(p.mw)} MW`}
+        onClick={e => { e.stopPropagation(); onSel(on ? null : p.id) }}
+        onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSel(on ? null : p.id) } }}
+        onPointerMove={e => { if (e.pointerType !== 'mouse') return; const b = (e.currentTarget.ownerSVGElement!.parentElement as HTMLElement).getBoundingClientRect(); setHov({ id: p.id, x: e.clientX - b.left, y: e.clientY - b.top }) }}
+        onPointerLeave={() => setHov(null)}>
+        <g className={grande ? 'mc-in' : undefined}>
+          {grande && <circle r={r * 1.9} className="mc-halo" />}
+          {r < 6 && <circle r={r + 5 * esc} className="mc-hit" />}
+          {p.pulso && <circle r={r} className="mc-pulso" />}
+          <circle r={r} className="mc-disco" />
+          {p.mw >= 50 && <circle r={Math.max(1.1, r * 0.34)} className="mc-nucleo" />}
+          {on && <circle r={r + 5 * esc} className="mc-anillo" />}
+        </g>
+      </g>
+    )
+  })}</>
+})
+
+const Lineas = memo(function Lineas({ red }: { red: Red }) {
+  const d = useMemo(() => {
+    const a = (ls: [number, number][][]) => ls.map(l => l.map(([x, y], i) => { const p = project(x, y); return `${i ? 'L' : 'M'}${p[0].toFixed(1)} ${p[1].toFixed(1)}` }).join('')).join('')
+    return { 400: a(red.lineas['400'] ?? []), 220: a(red.lineas['220'] ?? []) }
+  }, [red])
+  return <g className="mc-red" aria-hidden>
+    <path d={d[220]} className="mc-220" />
+    <path d={d[400]} className="mc-400-glow" />
+    <path d={d[400]} className="mc-400" />
+    <path d={d[400]} className="mc-400-flujo" />
+  </g>
+})
+
+export function MapaCentrales({ puntos, sel, onSel, etiqueta, tip, alto, on3D, red, rios }: {
   puntos: PuntoCentral[]; sel: string | null; onSel: (id: string | null) => void; etiqueta: string
-  tip: (p: PuntoCentral) => ReactNode; alto: number; on3D?: () => void
+  tip: (p: PuntoCentral) => ReactNode; alto: number; on3D?: () => void; red?: Red | null; rios: boolean
 }) {
   const svgR = useRef<SVGSVGElement>(null), zR = useRef<ZoomBehavior<SVGSVGElement, unknown> | null>(null)
   const [t, setT] = useState<ZoomTransform>(zoomIdentity), [mueve, setMueve] = useState(false)
   const [hov, setHov] = useState<{ id: string; x: number; y: number } | null>(null)
   const max = useMemo(() => Math.max(1, ...puntos.map(p => p.mw)), [puntos])
   const pos = useMemo(() => new Map(puntos.map(p => [p.id, project(p.lon, p.lat)])), [puntos])
-  const radio = (mw: number) => 2.2 + 15 * Math.sqrt(mw / max)
+  const radio = useCallback((mw: number) => 1.6 + 15 * Math.sqrt(mw / max), [max])
 
   useEffect(() => {
     const svg = svgR.current!
@@ -73,38 +115,20 @@ export function MapaCentrales({ puntos, sel, onSel, etiqueta, tip, alto, on3D }:
   // al elegir una central (desde el mapa, la lista o las barras) el mapa vuela hasta ella
   useEffect(() => { if (sel) { const q = pos.get(sel); if (q) ir(Math.max(t.k, 3.2), q) } }, [sel]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const k = t.k, esc = 1 / Math.pow(k, 0.72)
+  const k = t.k, kq = Math.pow(2, Math.round(Math.log2(k) * 4) / 4), esc = 1 / Math.pow(kq, 0.72)
   const orden = useMemo(() => [...puntos].sort((a, b) => b.mw - a.mw), [puntos])
   // nombres: los mayores de lejos y más cuanto más cerca
-  const minEtq = k < 1.6 ? orden[5]?.mw ?? Infinity : k < 3 ? orden[14]?.mw ?? 0 : k < 6 ? 250 : 0
+  const minEtq = k < 1.6 ? orden[5]?.mw ?? Infinity : k < 3 ? orden[14]?.mw ?? 0 : k < 6 ? 250 : 20
   const h = hov ? puntos.find(p => p.id === hov.id) : null
   return (
     <div className={`mc ${mueve ? 'is-moving' : ''} ${sel ? 'has-sel' : ''}`} style={{ height: alto }}>
       <svg ref={svgR} viewBox={`${VB.x} ${VB.y} ${VB.w} ${VB.h}`} preserveAspectRatio="xMidYMid meet" role="group" aria-label={etiqueta}
         onClick={e => { if (e.target === e.currentTarget || (e.target as Element).closest('.mc-fondo')) onSel(null) }}>
-        <g transform={t.toString()}>
-          <g className="mc-fondo"><Fondo /></g>
+        <g transform={t.toString()} style={{ ['--esc' as string]: esc }}>
+          <g className="mc-fondo"><Fondo rios={rios} /></g>
+          {red && <Lineas red={red} />}
           <g className="mc-puntos">
-            {orden.map((p, i) => {
-              const q = pos.get(p.id)!, r = radio(p.mw) * esc, on = sel === p.id
-              return (
-                <g key={p.id} className={`mc-p ${on ? 'is-on' : ''} ${sel && !on ? 'is-off' : ''}`} transform={`translate(${q[0]} ${q[1]})`} style={{ ['--c' as string]: p.color, ['--d' as string]: `${Math.min(i, 80) * 14}ms` }}
-                  role="button" tabIndex={0} aria-label={`${p.n}, ${Math.round(p.mw)} MW`}
-                  onClick={e => { e.stopPropagation(); onSel(on ? null : p.id) }}
-                  onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSel(on ? null : p.id) } }}
-                  onPointerMove={e => { if (e.pointerType !== 'mouse') return; const b = (e.currentTarget.ownerSVGElement!.parentElement as HTMLElement).getBoundingClientRect(); setHov({ id: p.id, x: e.clientX - b.left, y: e.clientY - b.top }) }}
-                  onPointerLeave={() => setHov(null)}>
-                  <g className="mc-in">
-                    <circle r={r * 1.9} className="mc-halo" />
-                    <circle r={r + 6 * esc} className="mc-hit" />
-                    {p.pulso && <circle r={r} className="mc-pulso" />}
-                    <circle r={r} className="mc-disco" />
-                    <circle r={Math.max(1.1, r * 0.34)} className="mc-nucleo" />
-                    {on && <circle r={r + 5 * esc} className="mc-anillo" />}
-                  </g>
-                </g>
-              )
-            })}
+            <Puntos orden={orden} pos={pos} esc={esc} sel={sel} radio={radio} onSel={onSel} setHov={setHov} />
           </g>
           <g className="mc-etq" aria-hidden>
             {orden.filter(p => p.mw >= minEtq || p.id === sel).map(p => {
@@ -121,10 +145,20 @@ export function MapaCentrales({ puntos, sel, onSel, etiqueta, tip, alto, on3D }:
         <button onClick={() => { onSel(null); ir(null) }} aria-label="Ver España entera"><Undo2 size={18} /></button>
         {on3D && <button className="mc-3d" onClick={on3D} aria-label="Ver las centrales en 3D"><Box size={18} /><span>3D</span></button>}
       </div>
+      {red && <div className="mc-leyenda" aria-hidden><span><i />Red de 400 kV · {nf(Math.round(red.km['400'] / 100) * 100)} km</span><span><i className="v220" />Red de 220 kV · {nf(Math.round(red.km['220'] / 100) * 100)} km</span></div>}
       <p className="mc-ayuda">{matchMedia('(pointer: coarse)').matches ? 'Arrastra para moverte · pellizca para acercar · toca una central' : 'Arrastra para moverte · Ctrl + rueda para acercar · pincha una central'}</p>
     </div>
   )
 }
 
-/** «Central nuclear de Almaraz» → «Almaraz»: en el mapa sobra el tipo, que ya dice el color. */
-export const corto = (n: string) => n.replace(/^(Presa|Salto|Aprovechamiento)\s+(de(l)?\s+(la\s+|los\s+|las\s+|el\s+)?)/i, '').replace(/^(Central|Centrale|Parque|Planta|Complejo)\s+(t[eé]rmica|nuclear|hidroel[eé]ctrica|hidr[aá]ulica|de ciclo combinado|e[oó]lic[oa]|solar|termosolar|fotovoltaica|de bombeo|de biomasa|el[eé]ctrica)?\s*(de\s+(la\s+|los\s+|las\s+|el\s+)?|del\s+)?/i, '').replace(/^Embalse de /i, '') || n
+/** «Central nuclear de Almaraz» → «Almaraz», «Central Tèrmica de Cicle Combinat Sant Adrià» → «Sant Adrià»: en el mapa sobra el tipo, que ya dice el color. */
+const TIPO = /^(central|centrale|parque|planta|complejo|presa|embalse|salto|aprovechamiento|psfv|pfv|fotovoltaic[oa]|termosolar|solar|e[oóò]lic[oa]?|hidroel[eéè]ctrica|hidr[aá]ulica|t[eéè]rmica|nuclear|ciclo combinado|cicle combinat|bombeo|biomasa|fv|sfv)\s+/i
+export const corto = (n: string) => {
+  let s = n, quitado = false
+  for (let i = 0; i < 8; i++) {
+    const m = s.match(TIPO) ?? (quitado ? s.match(/^(de|del|d')\s*/i) : null)
+    if (!m) break
+    s = s.slice(m[0].length); quitado = true
+  }
+  return s.length > 2 && !/^sin nombre/i.test(s) ? s : n
+}

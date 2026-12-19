@@ -14,7 +14,7 @@
 .mc-rio.o6 { stroke-width: 1; stroke-opacity: .45 }
 .mc-rio.o7 { stroke-width: 1.8; stroke-opacity: .6 }
 .mc-can rect { fill: #02101a66; stroke: #3fe6ff; stroke-opacity: .3; vector-effect: non-scaling-stroke; stroke-dasharray: 3 5 }
-.mc-can text, .mc-am text { font: 600 11px Oxanium, Barlow, sans-serif; fill: #9feeff; paint-order: stroke; stroke: #02080d; stroke-width: 3px }
+.mc-can text, .mc-am text { font: 600 11px Oxanium, Barlow, sans-serif; font-size: calc(11px * var(--esc, 1)); fill: #9feeff; paint-order: stroke; stroke: #02080d; stroke-width: 3px }
 .mc-am circle { fill: none; stroke: #9feeff; stroke-width: 1.2; vector-effect: non-scaling-stroke }
 .mc-fondo { pointer-events: all }
 
@@ -23,7 +23,9 @@
 @keyframes mc-sale { from { transform: scale(0); opacity: 0 } }
 .mc-hit { fill: transparent }
 .mc-halo { fill: var(--c); opacity: .13 }
-.mc-disco { fill: color-mix(in oklab, var(--c) 32%, transparent); stroke: var(--c); stroke-width: 1.4; vector-effect: non-scaling-stroke; filter: drop-shadow(0 0 4px var(--c)) }
+.mc-disco { fill: color-mix(in oklab, var(--c) 32%, transparent); stroke: var(--c); stroke-width: 1.1; vector-effect: non-scaling-stroke }
+.mc-p.is-big .mc-disco { stroke-width: 1.4; filter: drop-shadow(0 0 4px var(--c)) }
+.mc-p:not(.is-big) .mc-disco { fill: color-mix(in oklab, var(--c) 70%, transparent) }
 .mc-nucleo { fill: #fff; opacity: .9 }
 .mc-pulso { fill: none; stroke: var(--c); stroke-width: 1.4; vector-effect: non-scaling-stroke; transform-box: fill-box; transform-origin: center; animation: mc-pulso 2.6s ease-out infinite }
 @keyframes mc-pulso { from { transform: scale(1); opacity: .9 } to { transform: scale(2.6); opacity: 0 } }
@@ -91,4 +93,37 @@
   .cen-ficha.is-sel .cen-equiv { grid-template-columns: repeat(4, 1fr); gap: 4px }
   .cen-ficha.is-sel .cen-equiv div { padding: 5px; font-size: 10.5px }
   .cen-ficha.is-sel .cen-equiv b { font-size: 13px }
+}
+
+/* Red de transporte: 220 kV tenue; 400 kV brillante con un pulso que corre por ella */
+.mc-red path { fill: none; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none }
+.mc-220 { stroke: #7fdcff; stroke-width: .7; stroke-opacity: .32 }
+.mc-400-glow { stroke: #bff4ff; stroke-width: 5; stroke-opacity: .07 }
+.mc-400 { stroke: #d8faff; stroke-width: 1.1; stroke-opacity: .55 }
+.mc-400-flujo { stroke: #ffffff; stroke-width: 1.6; stroke-opacity: .9; stroke-dasharray: 2 26; animation: mc-flujo 2.4s linear infinite }
+@keyframes mc-flujo { to { stroke-dashoffset: -28 } }
+.mc.is-moving .mc-400-flujo { animation-play-state: paused }
+.mc-region { fill: #0b1f2a }
+.mc-leyenda { position: absolute; left: 10px; top: 10px; z-index: 2; display: grid; gap: 3px; padding: 6px 8px; border-radius: 4px; background: #04111bcc; font-size: 11.5px; color: var(--muted); pointer-events: none }
+.mc-leyenda span { display: flex; align-items: center; gap: 6px }
+.mc-leyenda i { width: 18px; height: 0; border-top: 2px solid #d8faff }
+.mc-leyenda i.v220 { border-top: 1px solid #7fdcff88 }
+@media (prefers-reduced-motion: reduce) { .mc-400-flujo { animation: none; display: none } }
+.cen-holo { margin: -4px -6px 4px; height: 190px; display: grid; place-items: center }
+.cen-holo > * { width: 100%; max-width: 280px }
+.cen-cober { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px }
+.cen-cober li { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; font-size: 13.5px }
+.cen-cober-n { display: flex; align-items: center; gap: 7px }
+.cen-cober-n i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); box-shadow: 0 0 8px var(--c) }
+.cen-cober-v { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12.5px }
+.cen-cober-v b { color: var(--ink) }
+.cen-cober-b { grid-column: 1 / -1; height: 8px }
+.cen-cober-b > span { display: block; height: 100%; border-radius: 3px; background: color-mix(in oklab, var(--c) 16%, transparent); border: 1px solid color-mix(in oklab, var(--c) 35%, transparent); overflow: hidden }
+.cen-cober-b > span > span { display: block; height: 100%; background: var(--c); box-shadow: 0 0 10px var(--c) }
+@media (max-width: 900px) {
+  .cen-ficha.is-sel { display: grid; grid-template-columns: minmax(0, 1fr) 112px; column-gap: 8px; align-content: start }
+  .cen-ficha.is-sel > * { grid-column: 1 }
+  .cen-ficha.is-sel .cen-holo { grid-column: 2; grid-row: 1 / span 3; height: 112px; margin: 22px 0 0 }
+  .cen-ficha.is-sel .cen-equiv, .cen-ficha.is-sel p { grid-column: 1 / -1 }
+  .cen-ficha.is-sel .cen-x { grid-column: auto }
 }
