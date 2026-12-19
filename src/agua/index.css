@@ -701,3 +701,19 @@ button { font: inherit; color: inherit; cursor: pointer }
   .zoom-pad { top: 6px; right: 10px; bottom: auto; grid-auto-flow: column; gap: 6px }
   .zoom-pad button { width: 36px; height: 36px }
 }
+
+/* Embalses en holograma (Vista3D) */
+.v3d { position: fixed; inset: 0; z-index: 40; display: grid; grid-template-rows: auto auto 1fr; gap: 8px; padding: 14px 16px 16px;
+  background: radial-gradient(90% 70% at 50% 60%, #06202ccc, #010509f2); backdrop-filter: blur(6px) }
+.v3d-cab { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px }
+.v3d-cab h2 { margin: 0; font: 600 22px Oxanium, sans-serif; color: var(--ink); text-shadow: 0 0 18px #3fe6ff66 }
+.v3d-cab p { margin: 2px 0 0; color: var(--mute); font-size: 13.5px; max-width: 70ch }
+.v3d-filtros { display: flex; flex-wrap: wrap; gap: 6px }
+.v3d-filtros button { padding: 6px 11px; border-radius: 4px; font-size: 13px; color: var(--mute); background: #04121bcc; border: 1px solid var(--line) }
+.v3d-filtros button.is-on { color: var(--ink); border-color: var(--cyan); box-shadow: 0 0 12px #3fe6ff33 inset }
+.v3d-mapa { min-height: 0 }
+.v3d .m3d-sub { color: var(--mute); font-size: 12.5px; margin-bottom: 4px }
+.v3d-ir { margin-top: 8px; padding: 6px 10px; border-radius: 4px; font-size: 13px; color: var(--cyan); border: 1px solid var(--line-hi); background: #3fe6ff12 }
+.v3d-ir:hover { background: #3fe6ff26 }
+@media (max-width: 700px) { .v3d { padding: 10px 8px 8px } .v3d-cab h2 { font-size: 18px } .v3d-cab p { font-size: 12.5px } .v3d-filtros { flex-wrap: nowrap; overflow-x: auto } .v3d-filtros button { white-space: nowrap; flex: none } }
+.slot-3d { width: 60px; border-left: 1px solid var(--line) } @media (max-width: 700px) { .slot-3d { width: 44px } }

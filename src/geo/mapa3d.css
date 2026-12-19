@@ -1,0 +1,30 @@
+/* España holográfica en 3D */
+.m3d { position: relative; width: 100%; border-radius: 8px; overflow: hidden; isolation: isolate;
+  background: radial-gradient(120% 90% at 50% 62%, color-mix(in oklab, var(--m3d) 10%, #04111b) 0%, #030a11 62%, #02070c 100%);
+  border: 1px solid color-mix(in oklab, var(--m3d) 22%, transparent) }
+.m3d::after { content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+  background: repeating-linear-gradient(0deg, rgba(160, 230, 255, .035) 0 1px, transparent 1px 3px); mix-blend-mode: screen }
+.m3d canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab }
+.m3d canvas:active { cursor: grabbing }
+.m3d-mandos { position: absolute; z-index: 2; top: 10px; right: 10px; display: grid; gap: 6px }
+.m3d-mandos button { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 4px; color: #dff6ff;
+  background: rgba(3, 14, 22, .82); border: 1px solid color-mix(in oklab, var(--m3d) 35%, transparent); backdrop-filter: blur(4px) }
+.m3d-mandos button:hover, .m3d-mandos button[aria-pressed="true"] { border-color: var(--m3d); color: var(--m3d) }
+.m3d-ley { position: absolute; z-index: 2; left: 12px; bottom: 30px; display: flex; flex-wrap: wrap; gap: 4px 12px; max-width: calc(100% - 70px);
+  font-size: 12px; color: #b9d4dd; text-shadow: 0 1px 4px #000 }
+.m3d-ley i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; box-shadow: 0 0 6px currentColor }
+.m3d-tip { position: absolute; z-index: 3; pointer-events: none; padding: 4px 8px; border-radius: 3px; font-size: 12.5px; color: #fff;
+  background: rgba(3, 12, 18, .92); border: 1px solid color-mix(in oklab, var(--m3d) 40%, transparent); white-space: nowrap }
+.m3d-ficha { position: absolute; z-index: 3; left: 12px; top: 12px; width: min(300px, calc(100% - 70px)); padding: 12px 14px 12px;
+  border-radius: 6px; color: #dff3f8; font-size: 13.5px; line-height: 1.45;
+  background: linear-gradient(160deg, rgba(8, 30, 44, .92), rgba(3, 12, 18, .94)); border: 1px solid color-mix(in oklab, var(--m3d) 55%, transparent);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .4), 0 0 24px color-mix(in oklab, var(--m3d) 25%, transparent); animation: m3d-in .35s ease-out }
+.m3d-ficha b { display: block; padding-right: 18px; font: 600 16px Oxanium, sans-serif; color: #fff }
+.m3d-ficha .m3d-dato { font: 700 24px Oxanium, sans-serif; color: var(--m3d); font-variant-numeric: tabular-nums }
+.m3d-x { position: absolute; right: 6px; top: 4px; width: 26px; height: 26px; font-size: 20px; line-height: 1; color: #9fc3cf }
+.m3d-ayuda { position: absolute; z-index: 2; left: 0; right: 0; bottom: 6px; margin: 0; text-align: center; font-size: 11px; color: rgba(185, 212, 221, .55); pointer-events: none }
+@keyframes m3d-in { from { opacity: 0; transform: translateY(-6px) scale(.98) } }
+@media (max-width: 600px) { .m3d-ficha { top: auto; bottom: 26px; left: 8px; width: calc(100% - 60px) } .m3d-ley { bottom: auto; top: 10px; left: 10px } }
+@media (prefers-reduced-motion: reduce) { .m3d-ficha { animation: none } }
+.m3d-ficha span { display: block } .m3d-aviso { margin-top: 6px; font-size: 12px; color: #ffcf8a }
+@media (max-width: 600px) { .m3d-ley.is-ancha { display: none } }

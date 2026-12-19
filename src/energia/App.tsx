@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
-import { Activity, ArrowLeftRight, ChevronLeft, ChevronRight, CloudFog, Euro, Factory, Flame, Gauge, Globe, Zap } from 'lucide-react'
+import { Activity, ArrowLeftRight, ChevronLeft, ChevronRight, CloudFog, Euro, Factory, Flame, Gauge, Globe, MapPin, Zap } from 'lucide-react'
+import { Centrales } from './Centrales'
 import { Europa } from './Europa'
 import { Fronteras, GasPetroleo, Ire, Sectores, useExtra } from './Extra'
 import { Apiladas, Barras, Columnas, CountUp, LineChart, nf } from '../graficos'
@@ -15,6 +16,7 @@ const ACC = '#ffb02e'
 const SECCIONES = [
   { id: 'ahora', nombre: 'Ahora', icon: Gauge },
   { id: 'generacion', nombre: 'Generación', icon: Factory },
+  { id: 'mapa', nombre: 'Mapa de centrales', icon: MapPin },
   { id: 'demanda', nombre: 'Demanda', icon: Activity },
   { id: 'precios', nombre: 'Precios', icon: Euro },
   { id: 'fronteras', nombre: 'Fronteras', icon: ArrowLeftRight },
@@ -293,6 +295,7 @@ export default function App() {
         {sec === 'precios' && <PreciosV2 hoy={hoy} hist={hist} extra={extra} />}
         {sec === 'emisiones' && hist && <Emisiones hist={hist} desde={desde} />}
         {sec === 'europa' && <Europa />}
+        {sec === 'mapa' && <Centrales />}
       </motion.div>
       {hist && <Curiosidades titulo="¿Sabías que…?" items={curiosidades(hist)} />}
       <Fuentes ids={['ree', 'ree_generacion', 'ree_demanda', 'ree_mercados', 'ree_balance']} />

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
-import { Activity, Building2, CloudRain, Droplets, Factory, Info as InfoIcon, X, Zap, ChevronUp, Trophy } from 'lucide-react'
+import { Activity, Building2, CloudRain, Droplets, Factory, Info as InfoIcon, X, Zap, ChevronUp, Trophy, Box } from 'lucide-react'
+import { Vista3D } from './Vista3D'
 import { Board, type Layer } from './Board'
 import { Leyenda } from './Leyenda'
 import { isUrb, type Urb } from './ciudad'
@@ -92,6 +93,7 @@ export default function App() {
     try { history.replaceState(null, '', s ? `#${selKey(s)}` : location.pathname + location.search) } catch { /* el visor puede no dejar tocar la URL */ }
   }, [discover])
 
+  const [ver3d, setVer3d] = useState(false), ver3dR = useRef(false); ver3dR.current = ver3d
   const changeLayer = (l: Layer) => { setLayer(l); if (sel && layerFor(sel, l) !== l) pick(null) }
 
   const first = useRef(true)
@@ -109,8 +111,9 @@ export default function App() {
       if ((e.target as HTMLElement).tagName === 'INPUT') return
       const i = Number(e.key) - 1
       if (i >= 0 && i < GRUPOS.length) changeLayer(GRUPOS[i].id === 'ciudad' ? ultimaUrb.current : GRUPOS[i].id as Layer)
-      if (e.key === 'Escape') { setSources(false); pick(null) }
+      if (e.key === 'Escape') { if (ver3dR.current) { setVer3d(false); return } setSources(false); pick(null) }
       if (e.key === '/') { e.preventDefault(); document.getElementById('buscar')?.focus() }
+      if (e.key === 'h' || e.key === 'H') setVer3d(v => !v)
       if (e.key === 'r' || e.key === 'R') pick(randomSel(layer, seen))
       if ((e.key === 'ArrowRight' || e.key === 'ArrowLeft') && selRef.current) document.querySelector<HTMLButtonElement>(`.sel-nav button[aria-label="${e.key === 'ArrowRight' ? 'Siguiente' : 'Anterior'}"]`)?.click()
     }
@@ -178,12 +181,15 @@ export default function App() {
                     </button>
                   )
                 })}
+                <button className="slot slot-3d" onClick={() => setVer3d(true)} aria-label="Embalses en 3D"><kbd>H</kbd><Box size={19} aria-hidden /><span>3D</span></button>
                 <button className="slot slot-info" onClick={() => setSources(true)} aria-label="Fuentes"><InfoIcon size={18} aria-hidden /><span>Fuentes</span></button>
               </div>
             </nav>
           </motion.div>
         )}
       </AnimatePresence>
+
+      <AnimatePresence>{ver3d && <Vista3D onCerrar={() => setVer3d(false)} onPick={s => { changeLayer('agua'); pick(s) }} />}</AnimatePresence>
 
       <AnimatePresence>
         {sources && (

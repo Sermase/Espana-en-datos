@@ -15,6 +15,7 @@ SELECT ?item ?itemLabel ?coord ?amount ?unit (GROUP_CONCAT(DISTINCT ?typeLabel; 
   OPTIONAL { ?item wdt:P729 ?inicio }
   FILTER NOT EXISTS { ?item wdt:P576 ?fin . FILTER(?fin < NOW()) }
   FILTER NOT EXISTS { ?item wdt:P3999 ?cierre . FILTER(?cierre < NOW()) }
+  FILTER NOT EXISTS { ?item wdt:P730 ?retiro . FILTER(?retiro < NOW()) }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
 }
 GROUP BY ?item ?itemLabel ?coord ?amount ?unit`
@@ -24,7 +25,7 @@ const UNIDAD = { Q6982035: 1, Q3907838: 1e-3, Q11597: 1e-6, Q3955: 1e-6, Q151062
 const TEC = [
   ['nuclear', /nuclear/i], ['hidraulica', /hidroel|hydroel|hydro|bombeo|pumped|hidráulic/i], ['eolica', /eólic|eolic|wind/i],
   ['solar', /solar|fotovolt|photovolt|termosolar/i], ['ciclo', /ciclo combinado|combined.cycle|gas/i], ['carbon', /carbón|carbon|coal|lignit/i],
-  ['biomasa', /biomas|biogas|residu|waste|incinera/i], ['otra', /./],
+  ['biomasa', /biomas|biogas|residu|waste|incinera/i], ['termica', /térmica|termica|thermal|fuel|diésel|diesel/i], ['otra', /./],
 ]
 const r = await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(Q), {
   headers: { accept: 'application/sparql-results+json', 'user-agent': 'espana-en-datos/1.0 (https://github.com/Sermase/Espana-en-datos; datos abiertos)' },
@@ -40,7 +41,7 @@ for (const b of j.results.bindings) {
   const m = b.coord.value.match(/Point\(([-\d.]+) ([-\d.]+)\)/); if (!m || !(mw > 0)) continue
   const lon = +m[1], lat = +m[2]
   if (lat < 27 || lat > 44.5 || lon < -18.5 || lon > 4.6) continue
-  const tipos = b.tipos?.value ?? '', tec = TEC.find(([, re]) => re.test(tipos))[0]
+  const tipos = b.tipos?.value ?? '', nombre = b.itemLabel.value, tec = (TEC.find(([t, re]) => t !== 'otra' && re.test(tipos)) ?? TEC.find(([, re]) => re.test(nombre)))[0]
   const prev = porId.get(id) // varias potencias (ampliaciones): la mayor
   if (prev && prev.mw >= mw) continue
   porId.set(id, { id, n: b.itemLabel.value, lon: +lon.toFixed(4), lat: +lat.toFixed(4), mw: Math.round(mw * 10) / 10, tec, desde: b.desde?.value?.slice(0, 4) ?? null })
