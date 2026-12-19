@@ -1,67 +1,67 @@
 {
- "fecha": "2026-12-19T12:40:12.679Z",
+ "fecha": "2026-12-19T21:02:10.212Z",
  "avisos": [],
  "paginas": {
-  "plataforma": 15,
-  "agregadas": 20
+  "plataforma": 37,
+  "agregadas": 40
  },
  "codigos": {
   "estado": {
-   "RES": 4954,
-   "PUB": 2503,
-   "ADJ": 2563,
-   "EV": 3868,
-   "PRE": 32,
-   "ANUL": 19
+   "RES": 10297,
+   "PUB": 5217,
+   "ADJ": 5180,
+   "EV": 7221,
+   "PRE": 76,
+   "ANUL": 42
   },
   "tipo": {
-   "1": 4452,
-   "2": 6598,
-   "3": 2265,
-   "7": 58,
-   "8": 241,
-   "21": 3,
-   "22": 117,
+   "1": 8921,
+   "2": 13066,
+   "3": 4826,
+   "7": 116,
+   "8": 415,
+   "21": 9,
+   "22": 264,
    "31": 1,
-   "32": 3,
-   "50": 135,
-   "999": 66
+   "32": 7,
+   "50": 280,
+   "999": 128
   },
   "proc": {
-   "1": 7358,
-   "2": 485,
-   "3": 932,
-   "4": 38,
-   "7": 55,
-   "8": 9,
-   "9": 3855,
+   "1": 14283,
+   "2": 969,
+   "3": 1912,
+   "4": 81,
+   "7": 125,
+   "8": 32,
+   "9": 8134,
    "10": 1,
-   "13": 54,
-   "14": 146,
-   "100": 170,
-   "999": 833,
-   "?": 3
+   "13": 97,
+   "14": 329,
+   "100": 513,
+   "999": 1552,
+   "?": 5
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 5709,
-   "Empresas y entes públicos": 1149,
-   "Estado": 726,
-   "Universidades": 1165,
-   "Comunidades autónomas": 4157,
-   "Otros": 1033
+   "Ayuntamientos y entes locales": 12389,
+   "Empresas y entes públicos": 2855,
+   "Estado": 1686,
+   "Universidades": 1982,
+   "Comunidades autónomas": 7208,
+   "Otros": 1913
   },
   "sistema": {
-   "0": 11951,
-   "1": 375,
-   "2": 50,
-   "3": 1269,
-   "4": 291,
-   "?": 3
+   "0": 24237,
+   "1": 663,
+   "2": 120,
+   "3": 2424,
+   "4": 582,
+   "?": 7
   },
   "sistemaAM": {
-   "0": 31,
-   "1": 228,
-   "3": 300
+   "0": 53,
+   "1": 407,
+   "3": 653
   }
  },
  "cadenas": {
@@ -126,11 +126,11 @@
   "Otros · Instituto de Vivienda, Infraestructura y Equipamiento de la Defensa / Sector Público": "Instituto de Vivienda, Infraestructura y Equipamiento de la Defensa",
   "Estado · Agencia Española de Seguridad Alimentaria y Nutrición / Secretaría General de Consumo y Juego / Sector Público": "Dirección Ejecutiva de la Agencia Española de Seguridad Alimentaria y Nutrición"
  },
- "segundos": 1065,
- "expedientes": 13939,
+ "segundos": 1018,
+ "expedientes": 28033,
  "desdeFeed": {
-  "plataforma": "2026-12-10T12:27:48.249Z",
-  "agregadas": "2026-11-27T12:14:03.553Z"
+  "plataforma": "2026-12-03T08:33:17.688Z",
+  "agregadas": "2026-11-18T05:00:31.604Z"
  },
- "corte": "2026-12-11"
+ "corte": "2026-12-04"
 }
