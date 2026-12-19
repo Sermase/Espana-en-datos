@@ -1,0 +1,31 @@
+{
+ "filas": 192,
+ "sinUnidad": 12,
+ "tecnologias": {
+  "otra": 22,
+  "nuclear": 7,
+  "ciclo": 30,
+  "hidraulica": 90,
+  "carbon": 12,
+  "solar": 8,
+  "eolica": 3,
+  "biomasa": 2
+ },
+ "mayores": [
+  "Central térmica de Puentes de García Rodríguez otra 2259",
+  "Central nuclear de Almaraz nuclear 2017",
+  "Central nuclear de Ascó nuclear 1988",
+  "Central térmica de Castellón ciclo 1621",
+  "Central térmica de Arcos ciclo 1585",
+  "central hidroeléctrica La Muela-Cortes hidraulica 1512",
+  "Central térmica de Santurce ciclo 1335",
+  "Central de ciclo combinado de Cartagena ciclo 1249",
+  "Presa de Aldeadávila hidraulica 1242.9",
+  "Central térmica de Sagunto otra 1233",
+  "Central térmica de Soto de Ribera ciclo 1200",
+  "Engie Energía Cartagena ciclo 1199",
+  "Central térmica de Palos de la Frontera ciclo 1167",
+  "Central térmica Litoral de Almería carbon 1120",
+  "Central térmica de Andorra carbon 1101.4"
+ ]
+}
