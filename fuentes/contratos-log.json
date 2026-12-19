@@ -1,69 +1,67 @@
 {
- "fecha": "2026-12-19T09:02:43.576Z",
- "avisos": [
-  "plataforma página 14: The operation was aborted due to timeout"
- ],
+ "fecha": "2026-12-19T12:40:12.679Z",
+ "avisos": [],
  "paginas": {
-  "plataforma": 14,
-  "agregadas": 18
+  "plataforma": 15,
+  "agregadas": 20
  },
  "codigos": {
   "estado": {
-   "RES": 4662,
-   "PUB": 2293,
-   "ADJ": 2371,
-   "EV": 3617,
-   "PRE": 30,
-   "ANUL": 17
+   "RES": 4954,
+   "PUB": 2503,
+   "ADJ": 2563,
+   "EV": 3868,
+   "PRE": 32,
+   "ANUL": 19
   },
   "tipo": {
-   "1": 4172,
-   "2": 6163,
-   "3": 2086,
-   "7": 53,
-   "8": 224,
-   "21": 2,
-   "22": 105,
+   "1": 4452,
+   "2": 6598,
+   "3": 2265,
+   "7": 58,
+   "8": 241,
+   "21": 3,
+   "22": 117,
    "31": 1,
    "32": 3,
-   "50": 125,
-   "999": 56
+   "50": 135,
+   "999": 66
   },
   "proc": {
-   "1": 6883,
-   "2": 453,
-   "3": 874,
-   "4": 36,
-   "7": 52,
-   "8": 8,
-   "9": 3575,
+   "1": 7358,
+   "2": 485,
+   "3": 932,
+   "4": 38,
+   "7": 55,
+   "8": 9,
+   "9": 3855,
    "10": 1,
-   "13": 49,
-   "14": 132,
-   "100": 164,
-   "999": 760,
+   "13": 54,
+   "14": 146,
+   "100": 170,
+   "999": 833,
    "?": 3
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 5223,
-   "Empresas y entes públicos": 1099,
-   "Estado": 691,
-   "Universidades": 1091,
-   "Comunidades autónomas": 3925,
-   "Otros": 961
+   "Ayuntamientos y entes locales": 5709,
+   "Empresas y entes públicos": 1149,
+   "Estado": 726,
+   "Universidades": 1165,
+   "Comunidades autónomas": 4157,
+   "Otros": 1033
   },
   "sistema": {
-   "0": 11106,
-   "1": 360,
-   "2": 47,
-   "3": 1206,
-   "4": 270,
-   "?": 1
+   "0": 11951,
+   "1": 375,
+   "2": 50,
+   "3": 1269,
+   "4": 291,
+   "?": 3
   },
   "sistemaAM": {
-   "0": 28,
-   "1": 220,
-   "3": 283
+   "0": 31,
+   "1": 228,
+   "3": 300
   }
  },
  "cadenas": {
@@ -129,10 +127,10 @@
   "Estado · Agencia Española de Seguridad Alimentaria y Nutrición / Secretaría General de Consumo y Juego / Sector Público": "Dirección Ejecutiva de la Agencia Española de Seguridad Alimentaria y Nutrición"
  },
  "segundos": 1065,
- "expedientes": 12990,
+ "expedientes": 13939,
  "desdeFeed": {
-  "plataforma": "2026-12-10T13:42:12.843Z",
-  "agregadas": "2026-11-30T10:11:54.376Z"
+  "plataforma": "2026-12-10T12:27:48.249Z",
+  "agregadas": "2026-11-27T12:14:03.553Z"
  },
  "corte": "2026-12-11"
 }

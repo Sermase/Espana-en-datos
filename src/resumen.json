@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-19T09:02:31.863Z",
-  "trenes": 145,
+  "fecha": "2026-12-19T12:40:02.810Z",
+  "trenes": 110,
   "cercanias": 366,
-  "incidencias": 702,
-  "cortes": 27,
-  "aviones": 518
+  "incidencias": 906,
+  "cortes": 26,
+  "aviones": 542
  }
 }
