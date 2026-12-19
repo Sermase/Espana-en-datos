@@ -1,0 +1,94 @@
+/* Mapa de centrales con la geografía de Caudal (Agua) */
+.mc { position: relative; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; touch-action: none;
+  background: radial-gradient(80% 70% at 55% 45%, #0a2433 0%, #04111a 55%, #02080d 100%) }
+.mc::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, #ffffff05 0 1px, transparent 1px 3px) }
+.mc svg { display: block; width: 100%; height: 100%; cursor: grab }
+.mc.is-moving svg { cursor: grabbing }
+.mc-side { fill: #01060a }
+.mc-side2 { fill: #072233 }
+.mc-region { fill: #0d2430; stroke: #3fe6ff2e; stroke-width: .8; vector-effect: non-scaling-stroke; stroke-linejoin: round }
+.mc-glow { fill: none; stroke: #3fe6ff; stroke-width: 7; stroke-opacity: .12; vector-effect: non-scaling-stroke; stroke-linejoin: round }
+.mc-rim { fill: none; stroke: #5feaff; stroke-width: 1.3; stroke-opacity: .8; vector-effect: non-scaling-stroke }
+.mc-rio { fill: none; stroke: #5cb6ff; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none }
+.mc-rio.o5 { stroke-width: .6; stroke-opacity: .28 }
+.mc-rio.o6 { stroke-width: 1; stroke-opacity: .45 }
+.mc-rio.o7 { stroke-width: 1.8; stroke-opacity: .6 }
+.mc-can rect { fill: #02101a66; stroke: #3fe6ff; stroke-opacity: .3; vector-effect: non-scaling-stroke; stroke-dasharray: 3 5 }
+.mc-can text, .mc-am text { font: 600 11px Oxanium, Barlow, sans-serif; fill: #9feeff; paint-order: stroke; stroke: #02080d; stroke-width: 3px }
+.mc-am circle { fill: none; stroke: #9feeff; stroke-width: 1.2; vector-effect: non-scaling-stroke }
+.mc-fondo { pointer-events: all }
+
+.mc-p { cursor: pointer; outline: none }
+.mc-in { animation: mc-sale .6s cubic-bezier(.2, 1.4, .4, 1) both; animation-delay: var(--d) }
+@keyframes mc-sale { from { transform: scale(0); opacity: 0 } }
+.mc-hit { fill: transparent }
+.mc-halo { fill: var(--c); opacity: .13 }
+.mc-disco { fill: color-mix(in oklab, var(--c) 32%, transparent); stroke: var(--c); stroke-width: 1.4; vector-effect: non-scaling-stroke; filter: drop-shadow(0 0 4px var(--c)) }
+.mc-nucleo { fill: #fff; opacity: .9 }
+.mc-pulso { fill: none; stroke: var(--c); stroke-width: 1.4; vector-effect: non-scaling-stroke; transform-box: fill-box; transform-origin: center; animation: mc-pulso 2.6s ease-out infinite }
+@keyframes mc-pulso { from { transform: scale(1); opacity: .9 } to { transform: scale(2.6); opacity: 0 } }
+.mc-anillo { fill: none; stroke: #fff; stroke-width: 1.6; vector-effect: non-scaling-stroke; stroke-dasharray: 4 3; animation: mc-gira 6s linear infinite; transform-box: fill-box; transform-origin: center }
+@keyframes mc-gira { to { transform: rotate(360deg) } }
+.mc-p:hover .mc-disco, .mc-p:focus-visible .mc-disco { stroke: #fff; stroke-width: 2 }
+.mc-p.is-off { opacity: .35 }
+.mc.is-moving .mc-pulso, .mc.is-moving .mc-anillo { animation-play-state: paused }
+.mc-etq text { font-family: Oxanium, Barlow, sans-serif; font-weight: 600; fill: #e6f6fb; paint-order: stroke; stroke: #02080dcc; stroke-width: 3px; stroke-linejoin: round; pointer-events: none }
+.mc-etq text.is-on { fill: #fff; font-weight: 700 }
+
+.mc-tip { position: absolute; z-index: 3; pointer-events: none; transform: translate(14px, -50%); min-width: 160px; max-width: 260px; padding: 8px 10px;
+  background: #04111bee; border: 1px solid #3fe6ff44; border-radius: 4px; font-size: 13px; line-height: 1.35; color: var(--ink); box-shadow: 0 0 18px #3fe6ff22 }
+.mc-tip b { display: block; font-size: 13.5px }
+.mc-pad { position: absolute; right: 10px; top: 10px; display: grid; gap: 6px; z-index: 2 }
+.mc-pad button { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 6px; border: 1px solid #3fe6ff33; background: #04111bdd; color: #5feaff }
+.mc-pad button:hover { border-color: #3fe6ff88; box-shadow: 0 0 12px #3fe6ff33 }
+.mc-pad .mc-3d { height: 48px; gap: 0; color: var(--acc); border-color: color-mix(in oklab, var(--acc) 45%, transparent) }
+.mc-pad .mc-3d span { font-size: 10.5px; font-weight: 700; line-height: 1 }
+.mc-ayuda { position: absolute; left: 0; right: 0; bottom: 6px; margin: 0; text-align: center; font-size: 11.5px; color: #86a9b5aa; pointer-events: none }
+
+/* Mapa + panel lateral */
+.cen-mapa { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 14px; align-items: stretch }
+.cen-panel { display: flex; flex-direction: column; gap: 10px; min-width: 0 }
+.cen-ficha { position: relative; padding: 14px; border: 1px solid color-mix(in oklab, var(--c, var(--acc)) 55%, transparent); border-radius: 6px;
+  background: linear-gradient(160deg, color-mix(in oklab, var(--c, var(--acc)) 14%, var(--panel)), var(--panel) 70%); box-shadow: 0 0 24px color-mix(in oklab, var(--c, var(--acc)) 18%, transparent) }
+.cen-ficha h3 { margin: 0 26px 2px 0; font-size: 17px; line-height: 1.25 }
+.cen-ficha .cen-tec { font-size: 13px; color: var(--c) }
+.cen-ficha .cen-mw { margin: 8px 0 2px; font: 700 34px Oxanium, Barlow, sans-serif; color: var(--c); line-height: 1 }
+.cen-ficha .cen-mw small { font-size: 15px; color: var(--muted); font-weight: 600 }
+.cen-ficha p { margin: 6px 0 0; font-size: 13.5px; color: var(--muted); line-height: 1.45 }
+.cen-ficha .cen-x { position: absolute; right: 8px; top: 8px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 4px; color: var(--muted) }
+.cen-ficha .cen-x:hover { color: var(--ink); background: #ffffff10 }
+.cen-ficha .cen-aviso { color: #ffcf8a }
+.cen-equiv { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px }
+.cen-equiv div { padding: 7px 8px; border-radius: 4px; background: #ffffff08; font-size: 12px; color: var(--muted) }
+.cen-equiv b { display: block; font-size: 15px; color: var(--ink) }
+.cen-lista { border: 1px solid var(--line); border-radius: 6px; padding: 10px 6px 6px; overflow: auto; min-height: 0; flex: 1 }
+.cen-lista h3 { margin: 0 8px 6px; font-size: 13px; color: var(--muted); font-weight: 600 }
+.cen-lista ol { list-style: none; margin: 0; padding: 0 }
+.cen-lista button { width: 100%; display: grid; grid-template-columns: 18px 1fr auto; gap: 2px 8px; align-items: center; padding: 6px 8px; border-radius: 4px; text-align: left; font-size: 13px; color: var(--ink) }
+.cen-lista button:hover { background: #ffffff0a }
+.cen-lista button.is-on { background: color-mix(in oklab, var(--c) 18%, transparent) }
+.cen-lista i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); box-shadow: 0 0 8px var(--c) }
+.cen-lista em { font-style: normal; color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12.5px }
+.cen-lista .cen-barra { grid-column: 2 / 4; height: 3px; border-radius: 2px; background: #ffffff10; overflow: hidden }
+.cen-lista .cen-barra span { display: block; height: 100%; background: var(--c) }
+.cen-3d { position: fixed; inset: 0; z-index: 40; display: grid; grid-template-rows: auto 1fr; gap: 10px; padding: 14px 16px 16px; background: radial-gradient(90% 70% at 50% 60%, #1a1206cc, #030509f2); backdrop-filter: blur(6px) }
+.cen-3d header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px }
+.cen-3d h2 { margin: 0; font-size: 20px }
+.cen-3d header p { margin: 2px 0 0; color: var(--muted); font-size: 13.5px }
+.cen-3d header button { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 6px; border: 1px solid var(--line); color: var(--ink) }
+.cen-3d .m3d-sub { color: var(--muted); font-size: 12.5px }
+@media (max-width: 900px) {
+  .cen-mapa { grid-template-columns: 1fr }
+  .cen-lista { max-height: 340px }
+  .mc-pad button { width: 38px; height: 38px }
+}
+@media (prefers-reduced-motion: reduce) { .mc-in, .mc-pulso, .mc-anillo { animation: none } }
+.cen-mapa { position: relative }
+@media (max-width: 900px) {
+  /* en el móvil la ficha sale encima del mapa, abajo, para no tener que bajar a buscarla */
+  .cen-ficha.is-sel { position: absolute; z-index: 3; left: 8px; right: 8px; top: calc(var(--alto) - 8px); transform: translateY(-100%) !important; padding: 12px; background: #06121bf2 }
+  .cen-ficha.is-sel .cen-mw { font-size: 26px; margin-top: 6px }
+  .cen-ficha.is-sel .cen-equiv { grid-template-columns: repeat(4, 1fr); gap: 4px }
+  .cen-ficha.is-sel .cen-equiv div { padding: 5px; font-size: 10.5px }
+  .cen-ficha.is-sel .cen-equiv b { font-size: 13px }
+}

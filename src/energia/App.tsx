@@ -1,7 +1,6 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Activity, ArrowLeftRight, ChevronLeft, ChevronRight, CloudFog, Euro, Factory, Flame, Gauge, Globe, MapPin, Zap } from 'lucide-react'
-import { Centrales } from './Centrales'
 import { Europa } from './Europa'
 import { Fronteras, GasPetroleo, Ire, Sectores, useExtra } from './Extra'
 import { Apiladas, Barras, Columnas, CountUp, LineChart, nf } from '../graficos'
@@ -11,6 +10,7 @@ import { A, Fuentes } from '../Fuentes'
 import { Precios as PreciosV2 } from './Precios'
 import { Curiosidades } from '../Curiosidades'
 import { TEC, agrupar, agruparTR, dia as diaEs, tiempoReal, type FilaTR, fDia, fHora, fMes, tLocal, useEnergia, useVivo, type Grupo, type Hoy, type Historia, type Tec } from './datos'
+const Centrales = lazy(() => import('./Centrales').then(m => ({ default: m.Centrales })))
 
 const ACC = '#ffb02e'
 const SECCIONES = [
@@ -295,7 +295,7 @@ export default function App() {
         {sec === 'precios' && <PreciosV2 hoy={hoy} hist={hist} extra={extra} />}
         {sec === 'emisiones' && hist && <Emisiones hist={hist} desde={desde} />}
         {sec === 'europa' && <Europa />}
-        {sec === 'mapa' && <Centrales />}
+        {sec === 'mapa' && <Suspense fallback={<p className="note">Cargando el mapa…</p>}><Centrales /></Suspense>}
       </motion.div>
       {hist && <Curiosidades titulo="¿Sabías que…?" items={curiosidades(hist)} />}
       <Fuentes ids={['ree', 'ree_generacion', 'ree_demanda', 'ree_mercados', 'ree_balance']} />
