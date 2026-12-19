@@ -179,3 +179,21 @@ a { color: inherit }
 .tools { align-items: flex-end }
 .aviso-ubicar { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 800; margin: 0; padding: 8px 14px; border-radius: 4px; background: rgba(3, 12, 18, .94); border: 1px solid rgba(160, 220, 240, .2); color: #e6f6fb; font-size: 13.5px; max-width: min(90%, 420px); text-align: center }
 @media (max-width: 760px) { .aviso-ubicar { bottom: auto; top: 104px } }
+
+/* España en rascacielos (Skyline.tsx) */
+.skyline { max-width: 1240px; margin: 0 auto; padding: 8px 24px 40px }
+.sk-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 24px; margin-bottom: 12px }
+.sk-cab h2 { margin: 0 0 4px; font-size: 22px }
+.sk-cab p { margin: 0; max-width: 68ch; color: #a9c0cb; font-size: 14px; line-height: 1.5 }
+.sk-mandos { display: flex; align-items: center; gap: 10px }
+.sk-seg { display: flex; border: 1px solid rgba(86, 216, 255, .3); border-radius: 5px; overflow: hidden }
+.sk-seg button { padding: 6px 11px; font-size: 13px; color: #a9c0cb; background: transparent; border: 0 }
+.sk-seg button.is-on { color: #fff; background: rgba(86, 216, 255, .18) }
+.sk-play { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: #56d8ff; border: 1px solid rgba(86, 216, 255, .5); background: rgba(86, 216, 255, .08) }
+.sk-año { display: flex; align-items: center; gap: 8px; font-variant-numeric: tabular-nums }
+.sk-año b { font-size: 20px; min-width: 3ch; color: #fff }
+.sk-año input { width: 160px; accent-color: #56d8ff }
+.skyline .m3d-sub { color: #9fbcc8; font-size: 12.5px; margin-bottom: 4px }
+.sk-ir { margin-top: 8px; padding: 6px 10px; border-radius: 4px; font-size: 13px; color: #56d8ff; border: 1px solid rgba(86, 216, 255, .5); background: rgba(86, 216, 255, .08) }
+.skyline .nota { margin-top: 10px; font-size: 12.5px; color: #7f9aa6 }
+@media (max-width: 700px) { .skyline { padding: 8px 10px 30px } .sk-mandos { width: 100% } .sk-año { flex: 1 } .sk-año input { width: 100%; flex: 1 } .sk-cab h2 { font-size: 19px } .sk-cab p { font-size: 13px } }

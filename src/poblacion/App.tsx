@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { ChartLine, ChevronDown, LocateFixed, Map as MapIcon, Minus, Palmtree, Plus, Search, Undo2, Users, X } from 'lucide-react'
+import { Building2, ChartLine, ChevronDown, LocateFixed, Map as MapIcon, Minus, Palmtree, Plus, Search, Undo2, Users, X } from 'lucide-react'
 import { geoContains } from 'd3-geo'
 import { Barras, CountUp, LineChart, nf, compact } from '../graficos'
 import { last, mesLargo, popNow, provName, useDatos, type Datos, type Muni } from './datos'
@@ -8,11 +8,12 @@ import { PROV } from './geo'
 import { METRICAS, colorDe, setYears, valorDe, type Metrica } from './metricas'
 import { Mapa, type MapaApi } from './Mapa'
 import { Graficos } from './Graficos'
+import { Skyline } from './Skyline'
 import { Curiosidades } from '../Curiosidades'
 import { A } from '../Fuentes'
 
-type Vista = 'mapa' | 'graficos'
-const readHash = () => { const m = location.hash.match(/^#(mapa|graficos)(?:-(\d{5}))?$/); return { vista: (m?.[1] as Vista) ?? 'mapa', id: m?.[2] ?? null } }
+type Vista = 'mapa' | 'graficos' | 'rascacielos'
+const readHash = () => { const m = location.hash.match(/^#(mapa|graficos|rascacielos)(?:-(\d{5}))?$/); return { vista: (m?.[1] as Vista) ?? 'mapa', id: m?.[2] ?? null } }
 
 const ESTADIO = 83186 // aforo del Santiago Bernabéu
 const BUS = 55
@@ -158,7 +159,7 @@ export default function App() {
   const card = m ? <MuniCard d={d} m={m} onMuni={pick} /> : null
 
   return (
-    <main className={`pob is-${vista}`}>
+    <main className={`pob is-${vista === 'rascacielos' ? 'graficos' : vista}`}>
       <header className="top">
         <div className="brand">
           <a className="home-link" href="../index.html">España en datos</a>
@@ -168,10 +169,11 @@ export default function App() {
         <nav className="tabs" aria-label="Vista">
           <button className={vista === 'mapa' ? 'is-on' : ''} onClick={() => { setVista('mapa'); setHash('mapa', sel) }}><MapIcon size={16} />Mapa</button>
           <button className={vista === 'graficos' ? 'is-on' : ''} onClick={() => { setVista('graficos'); setHash('graficos', null); scrollTo({ top: 0 }) }}><ChartLine size={16} />Gráficos e históricos</button>
+          <button className={vista === 'rascacielos' ? 'is-on' : ''} onClick={() => { setVista('rascacielos'); setHash('rascacielos', null); scrollTo({ top: 0 }) }}><Building2 size={16} />En 3D</button>
         </nav>
       </header>
 
-      {vista === 'graficos' ? <Graficos d={d} onMuni={pick} /> : <>
+      {vista === 'rascacielos' ? <Skyline d={d} onMuni={pick} /> : vista === 'graficos' ? <Graficos d={d} onMuni={pick} /> : <>
         <section className="stage">
           <Mapa d={d} metrica={metrica} selId={sel} onMuni={pick} onEmpty={() => pick(null)} api={api} />
           <div className="metricas" role="radiogroup" aria-label="Qué se colorea">
