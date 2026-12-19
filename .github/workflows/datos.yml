@@ -157,9 +157,10 @@ jobs:
         if: github.event.schedule == '43 15 * * 2' || contains(github.event.head_commit.message, '[hogares]') || contains(github.event.head_commit.message, '[renta]')
         continue-on-error: true
         run: node scripts/renta.mjs
-      - name: Centrales eléctricas (Wikidata), cada semana
+      - name: Centrales eléctricas y red de alta tensión (OpenStreetMap, Wikidata, REE), cada semana
         if: github.event.schedule == '43 15 * * 2' || contains(github.event.head_commit.message, '[energia]') || contains(github.event.head_commit.message, '[centrales]')
         continue-on-error: true
+        timeout-minutes: 30
         run: node scripts/centrales.mjs
       - name: Clima (observatorios de la NOAA GHCN-Daily), cada semana
         if: github.event.schedule == '43 15 * * 2' || contains(github.event.head_commit.message, '[clima]')

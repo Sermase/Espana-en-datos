@@ -1,12 +1,71 @@
-// Centrales eléctricas de España con coordenadas y potencia, de Wikidata (CC0), para el mapa holográfico de Energía.
-// Una fila por central: nombre, tecnología (por el tipo de Wikidata), potencia en MW (P2109, pasada a MW por su unidad),
-// año de puesta en marcha (P729) si lo tiene. Sin las cerradas (P576 o P3999 en el pasado).
-// Wikidata no es un registro oficial: faltan centrales y algunas potencias están desfasadas; la página lo dice.
-// → public/energia/data/centrales.json
-import { writeFileSync, mkdirSync } from 'node:fs'
+// Centrales eléctricas de España y red de alta tensión, para el «Mapa de centrales» de Energía.
+//  1) OpenStreetMap (ODbL), vía Overpass: todas las power=plant con su potencia (plant:output:electricity) y su fuente.
+//  2) Wikidata (CC0): centrales con potencia (P2109) que OSM no tenga (ni por su etiqueta wikidata ni a menos de 2 km
+//     con la misma tecnología), y la potencia de las de OSM que no la traen pero enlazan a Wikidata.
+//  3) Red Eléctrica (apidatos): potencia instalada por tecnología del último mes, para decir cuánto falta en el mapa.
+//  4) OpenStreetMap: líneas de 400 y 220 kV (power=line), simplificadas, para el fondo del mapa.
+// Ninguna de las dos bases es un registro oficial: la página dice qué parte de lo instalado está en el mapa.
+// → public/energia/data/centrales.json y public/energia/data/red.json; registro en fuentes/centrales-log.json
+import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 const here = (p) => fileURLToPath(new URL(p, import.meta.url))
+const UA = 'espana-en-datos/1.0 (https://github.com/Sermase/Espana-en-datos; datos abiertos)'
+const espera = (ms) => new Promise(r => setTimeout(r, ms))
+const log = { osm: {}, wikidata: {}, ree: {}, red: {} }
+const enEspaña = (lon, lat) => !(lat < 27 || lat > 44.5 || lon < -18.5 || lon > 4.6)
 
+// ── Overpass ───────────────────────────────────────────────────────────────────────────────────
+const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']
+async function overpass(q, etiqueta) {
+  for (let i = 0; i < OVERPASS.length * 2; i++) {
+    const url = OVERPASS[i % OVERPASS.length]
+    try {
+      const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': UA }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(900000) })
+      const t = await r.text()
+      if (!r.ok || !t.trimStart().startsWith('{')) throw new Error(`HTTP ${r.status} ${t.slice(0, 160).replace(/\s+/g, ' ')}`)
+      const j = JSON.parse(t)
+      if (j.remark && !j.elements?.length) throw new Error('remark ' + j.remark.slice(0, 160))
+      console.log(`Overpass ${etiqueta}: ${j.elements.length} elementos de ${new URL(url).host}`)
+      return j.elements
+    } catch (e) { console.log(`Overpass ${etiqueta} (${new URL(url).host}):`, e.message); (log.osm.errores ??= []).push(`${etiqueta} ${new URL(url).host}: ${e.message.slice(0, 120)}`); await espera(20000) }
+  }
+  return null
+}
+const AREA = 'area["ISO3166-1"="ES"][admin_level=2]->.es;'
+
+/** «49,5 MW», «2.5 MWp», «200 kW», «1 GW» → MW (null si no se entiende o es «yes»). */
+function mwDe(s) {
+  if (!s) return null
+  const m = String(s).replace(/(\d)\.(\d{3})(?!\d)(?=\s*[kMG]?W)/g, '$1$2').replace(',', '.').match(/([\d.]+)\s*(GW|MW|kW|W)/i)
+  if (!m) return null
+  const v = parseFloat(m[1]) * ({ gw: 1000, mw: 1, kw: 1e-3, w: 1e-6 }[m[2].toLowerCase()])
+  return Number.isFinite(v) && v > 0 && v < 10000 ? v : null
+}
+function tecOSM(t) {
+  const f = (t['plant:source'] ?? t['generator:source'] ?? '').toLowerCase().split(/[;,]/)[0].trim(), n = t.name ?? ''
+  if (f === 'nuclear') return 'nuclear'
+  if (f === 'hydro' || /hidroel|bombeo|salto|presa/i.test(n) && !f) return 'hidraulica'
+  if (f === 'wind') return 'eolica'
+  if (f === 'solar') return 'solar'
+  if (f === 'coal' || f === 'lignite') return 'carbon'
+  if (f === 'gas') return /ciclo combinado|combined cycle|\bccgt?\b/i.test(n) ? 'ciclo' : 'termica'
+  if (['oil', 'diesel', 'gasoil', 'fuel_oil'].includes(f)) return 'termica'
+  if (['biomass', 'biogas', 'waste', 'biofuel'].includes(f)) return 'biomasa'
+  return 'otra'
+}
+
+// ── 1) OSM: centrales ─────────────────────────────────────────────────────────────────────────
+const osmEls = await overpass(`[out:json][timeout:600];${AREA}nwr["power"="plant"](area.es);out center tags;`, 'centrales')
+const osm = []
+for (const e of osmEls ?? []) {
+  const t = e.tags ?? {}, lon = e.lon ?? e.center?.lon, lat = e.lat ?? e.center?.lat
+  if (lon == null || !enEspaña(lon, lat)) continue
+  const mw = mwDe(t['plant:output:electricity'])
+  osm.push({ id: `osm-${e.type[0]}${e.id}`, n: t['name:es'] ?? t.name ?? null, lon: +lon.toFixed(4), lat: +lat.toFixed(4), mw, tec: tecOSM(t), desde: (t.start_date ?? '').match(/\d{4}/)?.[0] ?? null, wd: t.wikidata ?? null, op: t.operator ?? null })
+}
+log.osm.plantas = osm.length; log.osm.conPotencia = osm.filter(c => c.mw).length
+
+// ── 2) Wikidata ───────────────────────────────────────────────────────────────────────────────
 const Q = `
 SELECT ?item ?itemLabel ?coord ?amount ?unit (GROUP_CONCAT(DISTINCT ?typeLabel; separator="|") AS ?tipos) (MIN(?inicio) AS ?desde) WHERE {
   ?item wdt:P31/wdt:P279* wd:Q159719 ; wdt:P17 wd:Q29 ; wdt:P625 ?coord .
@@ -19,37 +78,107 @@ SELECT ?item ?itemLabel ?coord ?amount ?unit (GROUP_CONCAT(DISTINCT ?typeLabel; 
   SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
 }
 GROUP BY ?item ?itemLabel ?coord ?amount ?unit`
-
-// unidades de potencia en Wikidata → factor a MW
 const UNIDAD = { Q6982035: 1, Q3907838: 1e-3, Q11597: 1e-6, Q3955: 1e-6, Q15106259: 1e3, Q25269: 1e-6 }
 const TEC = [
   ['nuclear', /nuclear/i], ['hidraulica', /hidroel|hydroel|hydro|bombeo|pumped|hidráulic/i], ['eolica', /eólic|eolic|wind/i],
-  ['solar', /solar|fotovolt|photovolt|termosolar/i], ['ciclo', /ciclo combinado|combined.cycle|gas/i], ['carbon', /carbón|carbon|coal|lignit/i],
-  ['biomasa', /biomas|biogas|residu|waste|incinera/i], ['termica', /térmica|termica|thermal|fuel|diésel|diesel/i], ['otra', /./],
+  ['solar', /solar|fotovolt|photovolt|termosolar/i], ['ciclo', /ciclo combinado|combined.cycle/i], ['carbon', /carbón|carbon|coal|lignit/i],
+  ['biomasa', /biomas|biogas|residu|waste|incinera/i], ['termica', /térmica|termica|thermal|fuel|diésel|diesel|gas/i], ['otra', /./],
 ]
-const r = await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(Q), {
-  headers: { accept: 'application/sparql-results+json', 'user-agent': 'espana-en-datos/1.0 (https://github.com/Sermase/Espana-en-datos; datos abiertos)' },
-  signal: AbortSignal.timeout(170000),
-})
-if (!r.ok) { console.log('Centrales: Wikidata respondió', r.status); process.exit(0) }
-const j = await r.json(), log = { filas: j.results.bindings.length, sinUnidad: 0, tecnologias: {} }
-const porId = new Map()
-for (const b of j.results.bindings) {
-  const id = b.item.value.split('/').pop(), u = b.unit?.value.split('/').pop(), f = UNIDAD[u]
-  if (f == null) { log.sinUnidad++; continue }
-  const mw = +b.amount.value * f
-  const m = b.coord.value.match(/Point\(([-\d.]+) ([-\d.]+)\)/); if (!m || !(mw > 0)) continue
-  const lon = +m[1], lat = +m[2]
-  if (lat < 27 || lat > 44.5 || lon < -18.5 || lon > 4.6) continue
-  const tipos = b.tipos?.value ?? '', nombre = b.itemLabel.value, tec = (TEC.find(([t, re]) => t !== 'otra' && re.test(tipos)) ?? TEC.find(([, re]) => re.test(nombre)))[0]
-  const prev = porId.get(id) // varias potencias (ampliaciones): la mayor
-  if (prev && prev.mw >= mw) continue
-  porId.set(id, { id, n: b.itemLabel.value, lon: +lon.toFixed(4), lat: +lat.toFixed(4), mw: Math.round(mw * 10) / 10, tec, desde: b.desde?.value?.slice(0, 4) ?? null })
+const wd = new Map()
+try {
+  const r = await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(Q), { headers: { accept: 'application/sparql-results+json', 'user-agent': UA }, signal: AbortSignal.timeout(170000) })
+  if (!r.ok) throw new Error('HTTP ' + r.status)
+  const j = await r.json()
+  for (const b of j.results.bindings) {
+    const id = b.item.value.split('/').pop(), f = UNIDAD[b.unit?.value.split('/').pop()]
+    if (f == null) continue
+    const mw = +b.amount.value * f, m = b.coord.value.match(/Point\(([-\d.]+) ([-\d.]+)\)/)
+    if (!m || !(mw > 0)) continue
+    const lon = +m[1], lat = +m[2]
+    if (!enEspaña(lon, lat)) continue
+    const tipos = b.tipos?.value ?? '', nombre = b.itemLabel.value
+    const tec = (TEC.find(([t, re]) => t !== 'otra' && re.test(tipos)) ?? TEC.find(([, re]) => re.test(nombre)))[0]
+    const prev = wd.get(id)
+    if (prev && prev.mw >= mw) continue
+    wd.set(id, { id, n: /^Q\d+$/.test(nombre) ? null : nombre, lon: +lon.toFixed(4), lat: +lat.toFixed(4), mw, tec, desde: b.desde?.value?.slice(0, 4) ?? null })
+  }
+  log.wikidata.centrales = wd.size
+} catch (e) { log.wikidata.error = e.message; console.log('Wikidata:', e.message) }
+
+// ── Unir ──────────────────────────────────────────────────────────────────────────────────────
+const km = (a, b) => { const x = (b.lon - a.lon) * Math.cos(((a.lat + b.lat) / 2) * Math.PI / 180), y = b.lat - a.lat; return Math.hypot(x, y) * 111.2 }
+const usados = new Set(), centrales = []
+for (const c of osm) {
+  const w = c.wd ? wd.get(c.wd) : null
+  if (w) usados.add(w.id)
+  const mw = c.mw ?? w?.mw ?? null
+  if (!mw || mw < 1) continue
+  // en OSM, gas sin nombre de ciclo combinado pero grande es casi siempre un ciclo combinado
+  const tec = c.tec === 'termica' && mw >= 350 ? 'ciclo' : c.tec === 'otra' && w ? w.tec : c.tec
+  centrales.push({ id: c.id, n: c.n ?? w?.n ?? null, lon: c.lon, lat: c.lat, mw: Math.round(mw * 10) / 10, tec, desde: c.desde ?? w?.desde ?? null, ...(c.wd ? { wd: c.wd } : {}) })
 }
-const centrales = [...porId.values()].filter(c => !/^Q\d+$/.test(c.n) && c.mw >= 1).sort((a, b) => b.mw - a.mw)
-for (const c of centrales) log.tecnologias[c.tec] = (log.tecnologias[c.tec] ?? 0) + 1
-mkdirSync(here('../public/energia/data'), { recursive: true })
-if (centrales.length > 50) writeFileSync(here('../public/energia/data/centrales.json'), JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), centrales }))
+let deWd = 0
+for (const w of wd.values()) {
+  if (usados.has(w.id) || w.mw < 1) continue
+  if (centrales.some(c => c.tec === w.tec && km(c, w) < 2)) continue
+  centrales.push({ id: w.id, n: w.n, lon: w.lon, lat: w.lat, mw: Math.round(w.mw * 10) / 10, tec: w.tec, desde: w.desde, wd: w.id }); deWd++
+}
+centrales.sort((a, b) => b.mw - a.mw)
+log.unidas = { total: centrales.length, soloWikidata: deWd, porTec: {} }
+for (const c of centrales) { const t = (log.unidas.porTec[c.tec] ??= { n: 0, mw: 0 }); t.n++; t.mw = Math.round(t.mw + c.mw) }
+
+// ── 3) Red Eléctrica: potencia instalada ──────────────────────────────────────────────────────
+let instalada = null
+try {
+  const hoy = new Date(), a = hoy.getUTCFullYear(), desde = `${a - 1}-01-01T00:00`, hasta = hoy.toISOString().slice(0, 10) + 'T23:59'
+  const r = await fetch(`https://apidatos.ree.es/es/datos/generacion/potencia-instalada?start_date=${desde}&end_date=${hasta}&time_trunc=month`, { headers: { accept: 'application/json', 'user-agent': UA }, signal: AbortSignal.timeout(60000) })
+  const t = await r.text()
+  if (!r.ok || !t.trimStart().startsWith('{')) throw new Error('HTTP ' + r.status + ' ' + t.slice(0, 120))
+  const j = JSON.parse(t), tec = {}
+  let mes = null
+  for (const it of j.included ?? []) {
+    const at = it.attributes ?? {}, v = at.values?.at(-1)
+    if (!v || /total/i.test(at.title)) continue
+    tec[at.title] = Math.round(v.value); mes = v.datetime.slice(0, 7)
+  }
+  instalada = { mes, tec }; log.ree = instalada
+} catch (e) { log.ree.error = e.message; console.log('REE potencia instalada:', e.message) }
+
+const dir = here('../public/energia/data/')
+mkdirSync(dir, { recursive: true })
+if (centrales.length > 50) writeFileSync(dir + 'centrales.json', JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), fuentes: { osm: osm.length > 0, wikidata: wd.size > 0 }, instalada, centrales }))
+else if (instalada && existsSync(dir + 'centrales.json')) { const v = JSON.parse(readFileSync(dir + 'centrales.json', 'utf8')); writeFileSync(dir + 'centrales.json', JSON.stringify({ ...v, instalada })) }
+
+// ── 4) OSM: red de 400 y 220 kV ───────────────────────────────────────────────────────────────
+/** Douglas-Peucker en grados (tolerancia ~ 300 m) y tres decimales. */
+function simplifica(pts, tol = 0.003) {
+  if (pts.length < 3) return pts
+  const out = [], pila = [[0, pts.length - 1]], keep = new Uint8Array(pts.length); keep[0] = keep[pts.length - 1] = 1
+  while (pila.length) {
+    const [a, b] = pila.pop(); let max = 0, idx = -1
+    const [x1, y1] = pts[a], [x2, y2] = pts[b], dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1e-12
+    for (let i = a + 1; i < b; i++) { const d = Math.abs(dy * pts[i][0] - dx * pts[i][1] + x2 * y1 - y2 * x1) / L; if (d > max) { max = d; idx = i } }
+    if (max > tol) { keep[idx] = 1; pila.push([a, idx], [idx, b]) }
+  }
+  for (let i = 0; i < pts.length; i++) if (keep[i]) out.push(pts[i])
+  return out
+}
+const lineas = await overpass(`[out:json][timeout:900];${AREA}way["power"="line"]["voltage"~"(^|;)(400000|380000|220000)(;|$)"](area.es);out geom;`, 'red')
+if (lineas?.length > 200) {
+  const red = { 400: [], 220: [] }
+  let km400 = 0, km220 = 0
+  for (const e of lineas) {
+    const v = /400000|380000/.test(e.tags?.voltage ?? '') ? 400 : 220
+    const g = (e.geometry ?? []).filter(Boolean).map(p => [p.lon, p.lat])
+    if (g.length < 2) continue
+    let L = 0; for (let i = 1; i < g.length; i++) L += km({ lon: g[i - 1][0], lat: g[i - 1][1] }, { lon: g[i][0], lat: g[i][1] })
+    if (v === 400) km400 += L; else km220 += L
+    red[v].push(simplifica(g).map(([x, y]) => [+x.toFixed(3), +y.toFixed(3)]))
+  }
+  log.red = { tramos400: red[400].length, tramos220: red[220].length, km400: Math.round(km400), km220: Math.round(km220) }
+  writeFileSync(dir + 'red.json', JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), km: { 400: Math.round(km400), 220: Math.round(km220) }, lineas: red }))
+}
+
 mkdirSync(here('../fuentes'), { recursive: true })
-writeFileSync(here('../fuentes/centrales-log.json'), JSON.stringify({ ...log, mayores: centrales.slice(0, 15).map(c => `${c.n} ${c.tec} ${c.mw}`) }, null, 1))
-console.log(`Centrales: ${centrales.length} con potencia ·`, JSON.stringify(log.tecnologias), '· mayores:', centrales.slice(0, 6).map(c => `${c.n} (${c.tec}, ${c.mw} MW)`).join(', '))
+writeFileSync(here('../fuentes/centrales-log.json'), JSON.stringify({ ...log, mayores: centrales.slice(0, 20).map(c => `${c.n} ${c.tec} ${c.mw}`) }, null, 1))
+console.log('Centrales:', JSON.stringify(log.unidas), '· REE:', JSON.stringify(log.ree).slice(0, 300), '· red:', JSON.stringify(log.red))

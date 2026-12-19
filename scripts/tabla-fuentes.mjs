@@ -40,6 +40,7 @@ const ORG = [
 
   [/ncei\.noaa\.gov$/, 'NOAA', 'NOAA, GHCN-Daily (datos diarios de los observatorios de AEMET)', 'Dominio público (datos del Gobierno de EE. UU.)'],
   [/wikidata\.org$/, 'Wikidata', 'Wikidata (datos de apoyo: nombres y enlaces)', 'CC0'],
+  [/overpass|openstreetmap\.org$/, 'OpenStreetMap', 'OpenStreetMap, vía la API Overpass (centrales y red eléctrica de alta tensión)', '© colaboradores de OpenStreetMap, ODbL'],
 ]
 const SIN_ORG = /sermase\.github\.io|^github\.com$|wikipedia\.org$|w3\.org$|schema\.org$/
 
