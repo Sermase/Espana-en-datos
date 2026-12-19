@@ -17,7 +17,7 @@ const enEspaña = (lon, lat) => !(lat < 27 || lat > 44.5 || lon < -18.5 || lon >
 // ── Overpass ───────────────────────────────────────────────────────────────────────────────────
 const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']
 async function overpass(q, etiqueta) {
-  for (let i = 0; i < OVERPASS.length * 2; i++) {
+  for (let i = 0; i < OVERPASS.length * 3; i++) {
     const url = OVERPASS[i % OVERPASS.length]
     try {
       const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': UA }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(900000) })
@@ -27,7 +27,7 @@ async function overpass(q, etiqueta) {
       if (j.remark && !j.elements?.length) throw new Error('remark ' + j.remark.slice(0, 160))
       console.log(`Overpass ${etiqueta}: ${j.elements.length} elementos de ${new URL(url).host}`)
       return j.elements
-    } catch (e) { console.log(`Overpass ${etiqueta} (${new URL(url).host}):`, e.message); (log.osm.errores ??= []).push(`${etiqueta} ${new URL(url).host}: ${e.message.slice(0, 120)}`); await espera(20000) }
+    } catch (e) { console.log(`Overpass ${etiqueta} (${new URL(url).host}):`, e.message); (log.osm.errores ??= []).push(`${etiqueta} ${new URL(url).host}: ${e.message.slice(0, 120)}`); await espera(30000 + 15000 * Math.floor(i / OVERPASS.length)) }
   }
   return null
 }
@@ -184,7 +184,7 @@ if (!instalada) {
     const suma = (...cs) => cs.reduce((a, c) => a + (max[c] ?? 0), 0)
     const tec = {
       nuclear: suma('N9000'), hidraulica: max.RA100 ?? suma('RA110', 'RA120', 'RA130'), eolica: max.RA300 ?? suma('RA310', 'RA320'),
-      solar: max.RA400 ?? suma('RA410', 'RA420'), carbon: max['C0000X0350-0370'] ?? 0, ciclo: max.G3000 ?? 0, termica: max.O4000XBIO ?? max.O4000 ?? 0,
+      solar: max.RA400 ?? suma('RA410', 'RA420'), carbon: max['C0000X0350-0370'] ?? max.C0000 ?? 0, ciclo: max.G3000 ?? 0, termica: max.O4000XBIO ?? max.O4000 ?? 0,
       biomasa: Math.max(0, ...Object.entries(max).filter(([c]) => /^(R5|W6)/.test(c)).map(([, v]) => v)), // el agregado es el mayor
     }
     for (const k of Object.keys(tec)) tec[k] = Math.round(tec[k]); for (const k of Object.keys(tec)) if (!tec[k]) delete tec[k]
@@ -195,7 +195,8 @@ if (!instalada) {
 
 const dir = here('../public/energia/data/')
 mkdirSync(dir, { recursive: true })
-if (centrales.length > 50) writeFileSync(dir + 'centrales.json', JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), fuentes: { osm: osm.length > 0, wikidata: wd.size > 0 }, instalada, centrales }))
+// sin OSM, solo Wikidata: no se pisa la descarga buena anterior (solo se pone al día la potencia instalada)
+if (osmEls && centrales.length > 300) writeFileSync(dir + 'centrales.json', JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), fuentes: { osm: osm.length > 0, wikidata: wd.size > 0 }, instalada, centrales }))
 else if (instalada && existsSync(dir + 'centrales.json')) { const v = JSON.parse(readFileSync(dir + 'centrales.json', 'utf8')); writeFileSync(dir + 'centrales.json', JSON.stringify({ ...v, instalada })) }
 
 // ── 4) OSM: red de 400 y 220 kV ───────────────────────────────────────────────────────────────
