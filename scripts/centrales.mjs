@@ -107,19 +107,39 @@ try {
 
 // ── Unir ──────────────────────────────────────────────────────────────────────────────────────
 const km = (a, b) => { const x = (b.lon - a.lon) * Math.cos(((a.lat + b.lat) / 2) * Math.PI / 180), y = b.lat - a.lat; return Math.hypot(x, y) * 111.2 }
+// Techo verosímil por tecnología (la mayor de España de cada tipo, con holgura). En OSM a veces se apuntan kW como MW:
+// por encima del techo, se toma la potencia de Wikidata si la confirma; si no, se entiende que eran kW.
+const TECHO = { nuclear: 2200, hidraulica: 1300, eolica: 400, solar: 700, ciclo: 2000, carbon: 1500, termica: 1000, biomasa: 100, otra: 200 }
+const CERRADA = /\b(cerrad[ao]|clausurad[ao]|desmantelad[ao]|antigua|abandonad[ao]|en ruinas?)\b/i
+log.corregidas = []
 const usados = new Set(), centrales = []
 for (const c of osm) {
-  const w = c.wd ? wd.get(c.wd) : null
+  let w = c.wd ? wd.get(c.wd) : null
   if (w) usados.add(w.id)
-  const mw = c.mw ?? w?.mw ?? null
-  if (!mw || mw < 1) continue
-  // en OSM, gas sin nombre de ciclo combinado pero grande es casi siempre un ciclo combinado
-  const tec = c.tec === 'termica' && mw >= 350 ? 'ciclo' : c.tec === 'otra' && w ? w.tec : c.tec
+  if (CERRADA.test(c.n ?? '')) continue
+  let tec = c.tec === 'otra' && w ? w.tec : c.tec, mw = c.mw ?? w?.mw ?? null
+  if (!mw) continue
+  if (tec === 'termica' && mw >= 350) tec = 'ciclo' // gas grande sin decir «ciclo combinado»: casi siempre lo es
+  if (mw > TECHO[tec]) {
+    w ??= [...wd.values()].find(x => x.tec === tec && km(x, c) < 3)
+    const antes = mw
+    if (w && w.mw > mw * 0.6 && w.mw < mw * 1.6) usados.add(w.id) // Wikidata confirma la cifra: se queda
+    else if (w && w.mw <= TECHO[tec] * 1.1 && w.mw > mw / 50) { mw = w.mw; usados.add(w.id) } else mw = mw / 1000
+    if (mw !== antes) log.corregidas.push(`${c.n} ${tec}: ${antes} → ${Math.round(mw * 10) / 10}`)
+  }
+  if (mw < 1) continue
   centrales.push({ id: c.id, n: c.n ?? w?.n ?? null, lon: c.lon, lat: c.lat, mw: Math.round(mw * 10) / 10, tec, desde: c.desde ?? w?.desde ?? null, ...(c.wd ? { wd: c.wd } : {}) })
+}
+// el mismo sitio dibujado dos veces (un edificio y su recinto): mismo nombre y tecnología a menos de 1,5 km
+for (let i = centrales.length - 1; i >= 0; i--) {
+  const a = centrales[i]
+  if (!a.n) continue
+  const j = centrales.findIndex((b, k) => k !== i && b.n === a.n && b.tec === a.tec && km(a, b) < 1.5)
+  if (j >= 0) { if (centrales[j].mw < a.mw) centrales[j] = { ...a }; centrales.splice(i, 1); (log.duplicadas ??= []).push(a.n) }
 }
 let deWd = 0
 for (const w of wd.values()) {
-  if (usados.has(w.id) || w.mw < 1) continue
+  if (usados.has(w.id) || w.mw < 1 || CERRADA.test(w.n ?? '') || w.mw > TECHO[w.tec] * 1.1) continue
   if (centrales.some(c => c.tec === w.tec && km(c, w) < 2)) continue
   centrales.push({ id: w.id, n: w.n, lon: w.lon, lat: w.lat, mw: Math.round(w.mw * 10) / 10, tec: w.tec, desde: w.desde, wd: w.id }); deWd++
 }
@@ -129,20 +149,22 @@ for (const c of centrales) { const t = (log.unidas.porTec[c.tec] ??= { n: 0, mw:
 
 // ── 3) Red Eléctrica: potencia instalada ──────────────────────────────────────────────────────
 let instalada = null
-try {
-  const hoy = new Date(), a = hoy.getUTCFullYear(), desde = `${a - 1}-01-01T00:00`, hasta = hoy.toISOString().slice(0, 10) + 'T23:59'
-  const r = await fetch(`https://apidatos.ree.es/es/datos/generacion/potencia-instalada?start_date=${desde}&end_date=${hasta}&time_trunc=month`, { headers: { accept: 'application/json', 'user-agent': UA }, signal: AbortSignal.timeout(60000) })
-  const t = await r.text()
-  if (!r.ok || !t.trimStart().startsWith('{')) throw new Error('HTTP ' + r.status + ' ' + t.slice(0, 120))
-  const j = JSON.parse(t), tec = {}
-  let mes = null
-  for (const it of j.included ?? []) {
-    const at = it.attributes ?? {}, v = at.values?.at(-1)
-    if (!v || /total/i.test(at.title)) continue
-    tec[at.title] = Math.round(v.value); mes = v.datetime.slice(0, 7)
-  }
-  instalada = { mes, tec }; log.ree = instalada
-} catch (e) { log.ree.error = e.message; console.log('REE potencia instalada:', e.message) }
+for (const [desde, hasta] of (() => { const h = new Date(), a = h.getUTCFullYear(); return [[`${a}-01-01T00:00`, h.toISOString().slice(0, 10) + 'T23:59'], [`${a - 1}-01-01T00:00`, `${a - 1}-12-31T23:59`]] })()) {
+  try {
+    const r = await fetch(`https://apidatos.ree.es/es/datos/generacion/potencia-instalada?start_date=${desde}&end_date=${hasta}&time_trunc=month`, { headers: { accept: 'application/json', 'user-agent': UA }, signal: AbortSignal.timeout(60000) })
+    const t = await r.text()
+    if (!r.ok || !t.trimStart().startsWith('{')) throw new Error('HTTP ' + r.status + ' ' + t.slice(0, 120))
+    const j = JSON.parse(t), tec = {}
+    let mes = null
+    for (const it of j.included ?? []) {
+      const at = it.attributes ?? {}, v = at.values?.at(-1)
+      if (!v || /total/i.test(at.title)) continue
+      tec[at.title] = Math.round(v.value); if (!mes || v.datetime.slice(0, 7) > mes) mes = v.datetime.slice(0, 7)
+    }
+    if (Object.keys(tec).length) { instalada = { mes, tec }; log.ree = instalada; break }
+  } catch (e) { (log.ree.errores ??= []).push(`${desde.slice(0, 4)}: ${e.message.slice(0, 140)}`); console.log('REE potencia instalada', desde.slice(0, 4), e.message.slice(0, 140)) }
+  await espera(1500)
+}
 
 const dir = here('../public/energia/data/')
 mkdirSync(dir, { recursive: true })
