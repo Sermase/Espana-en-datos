@@ -1,31 +1,88 @@
 {
- "filas": 180,
- "sinUnidad": 12,
- "tecnologias": {
-  "termica": 22,
-  "nuclear": 5,
-  "ciclo": 30,
-  "hidraulica": 89,
-  "carbon": 3,
-  "solar": 8,
-  "eolica": 3,
-  "biomasa": 2
+ "osm": {
+  "errores": [
+   "centrales overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the req",
+   "centrales overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.",
+   "red overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the req",
+   "red overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3."
+  ],
+  "plantas": 5569,
+  "conPotencia": 2058
+ },
+ "wikidata": {
+  "centrales": 164
+ },
+ "ree": {
+  "error": "HTTP 404 {\"errors\":[{\"status\":\"404\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este mom"
+ },
+ "red": {
+  "tramos400": 1890,
+  "tramos220": 3192,
+  "km400": 15409,
+  "km220": 15781
+ },
+ "unidas": {
+  "total": 1935,
+  "soloWikidata": 35,
+  "porTec": {
+   "solar": {
+    "n": 626,
+    "mw": 50636
+   },
+   "eolica": {
+    "n": 892,
+    "mw": 34575
+   },
+   "hidraulica": {
+    "n": 306,
+    "mw": 35522
+   },
+   "nuclear": {
+    "n": 5,
+    "mw": 7127
+   },
+   "ciclo": {
+    "n": 33,
+    "mw": 26614
+   },
+   "carbon": {
+    "n": 8,
+    "mw": 4650
+   },
+   "termica": {
+    "n": 32,
+    "mw": 3615
+   },
+   "biomasa": {
+    "n": 24,
+    "mw": 650
+   },
+   "otra": {
+    "n": 9,
+    "mw": 186
+   }
+  }
  },
  "mayores": [
-  "Central térmica de Puentes de García Rodríguez termica 2259",
-  "Central nuclear de Almaraz nuclear 2017",
+  "Corella - La Sarda solar 8022",
+  "Parque Eólico La Estancia eolica 7875",
+  "Central Hidroeléctrica Embalse de Jerte hidraulica 5595",
+  "Planta Solar Vegasolar 2 solar 4998",
+  "Central Hidráulica Eguilor hidraulica 3817",
+  "Planta Solar Saucedilla I solar 3475",
+  "Planta Solar Fotovoltaica Almansa II solar 2966",
+  "null solar 2665",
+  "La Torre - Martiniega solar 2185",
   "Central nuclear de Ascó nuclear 1988",
-  "Central térmica de Castellón ciclo 1621",
-  "Central térmica de Arcos ciclo 1585",
-  "central hidroeléctrica La Muela-Cortes hidraulica 1512",
-  "Central térmica de Santurce ciclo 1335",
+  "Central nuclear de Almaraz nuclear 1957",
+  "Arranbideko zentrala hidraulica 1956",
+  "Central Tèrmica de Cicle Combinat Sant Adrià de Besòs ciclo 1671",
+  "Central Térmica de Castellón ciclo 1621",
+  "Central Térmica de Arcos ciclo 1585",
+  "Central hidroelèctrica de les Marcetes hidraulica 1568",
+  "Central de Rezola hidraulica 1517",
+  "Central hidroelèctrica La Muela-Cortes hidraulica 1512",
   "Central de ciclo combinado de Cartagena ciclo 1249",
-  "Presa de Aldeadávila hidraulica 1242.9",
-  "Central térmica de Sagunto termica 1233",
-  "Central térmica de Soto de Ribera ciclo 1200",
-  "Engie Energía Cartagena ciclo 1199",
-  "Central térmica de Palos de la Frontera ciclo 1167",
-  "Central térmica Litoral de Almería carbon 1120",
-  "Central nuclear de Cofrentes nuclear 1064"
+  "Central Hidroeléctrica de Aldeadávila hidraulica 1242.9"
  ]
 }
