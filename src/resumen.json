@@ -5,10 +5,10 @@
   "c": 56049
  },
  "gasolineras": {
-  "fecha": "2026-12-20T13:00",
-  "g95": 1.455,
+  "fecha": "2026-12-20T21:00",
+  "g95": 1.45,
   "dsl": 1.635,
-  "n": 11399
+  "n": 11398
  },
  "poblacion": {
   "año": 2026,
@@ -887,23 +887,23 @@
   ]
  },
  "contratos": {
-  "n": 4609,
-  "eur": 4903571557,
-  "desde": "2026-12-11",
+  "n": 5876,
+  "eur": 5775901232,
+  "desde": "2026-12-10",
   "hasta": "2026-12-19",
   "unaOferta": 45,
   "tipos": [
    [
     "Servicios",
-    2710246251
+    3100667569
    ],
    [
     "Obras",
-    1368811871
+    1710340332
    ],
    [
     "Suministros",
-    754345733
+    874672177
    ],
    [
     "Concesión de obras públicas",
@@ -975,11 +975,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-20T12:44:28.232Z",
-  "trenes": 116,
-  "cercanias": 362,
-  "incidencias": 983,
-  "cortes": 32,
-  "aviones": 534
+  "fecha": "2026-12-20T21:01:43.121Z",
+  "trenes": 129,
+  "cercanias": 308,
+  "incidencias": 792,
+  "cortes": 31,
+  "aviones": 396
  }
 }
