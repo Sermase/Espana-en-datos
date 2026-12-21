@@ -1,6 +1,11 @@
 {
- "fecha": "2026-12-21T10:09:40.828Z",
- "avisos": [],
+ "fecha": "2026-12-21T15:49:22.245Z",
+ "avisos": [
+  "grandes intento 0: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+  "grandes intento 1: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+  "grandes intento 2: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+  "sonda grandes: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+ ],
  "t302": 530,
  "nombres302": [
   "Nacional. Total. Total.",
@@ -137,232 +142,6 @@
  },
  "t60282": 112,
  "ipiRamas": 26,
- "grandes": {
-  "n": 91,
-  "top": [
-   [
-    "Telefónica",
-    62356
-   ],
-   [
-    "Iberdrola",
-    53949
-   ],
-   [
-    "Grupo ACS",
-    49848
-   ],
-   [
-    "Inditex",
-    39864
-   ],
-   [
-    "International Airlines Group",
-    33213
-   ],
-   [
-    "Endesa",
-    25460
-   ],
-   [
-    "Acciona",
-    20236
-   ],
-   [
-    "Naturgy",
-    19455
-   ],
-   [
-    "Logista",
-    13837
-   ],
-   [
-    "Gestamp Automoción",
-    11349
-   ],
-   [
-    "Siemens Gamesa",
-    9814
-   ],
-   [
-    "FCC",
-    9700
-   ],
-   [
-    "SEAT S.A.",
-    8784
-   ],
-   [
-    "Ferrovial",
-    7551
-   ],
-   [
-    "Grifols",
-    7524
-   ],
-   [
-    "Amadeus IT Group",
-    6517
-   ],
-   [
-    "Técnicas Reunidas",
-    6466
-   ],
-   [
-    "Banco Sabadell",
-    6284
-   ],
-   [
-    "Grupo Occident",
-    5998
-   ],
-   [
-    "Acerinox",
-    5781
-   ],
-   [
-    "Dia",
-    5740
-   ],
-   [
-    "Indra Sistemas",
-    5457
-   ],
-   [
-    "Iberostar Hotels & Resorts",
-    5100
-   ],
-   [
-    "Puig",
-    5042
-   ],
-   [
-    "Prosegur",
-    4930
-   ]
-  ]
- },
- "sondaGrandes": [
-  [
-   "Q174747",
-   "Repsol",
-   "61810000000",
-   "dólar estadounidense",
-   "2024"
-  ],
-  [
-   "Q339142",
-   "Acciona",
-   "20236000000",
-   "Euro",
-   "2025"
-  ],
-  [
-   "Q474690",
-   "Naturgy",
-   "19455000000",
-   "Euro",
-   "2025"
-  ],
-  [
-   "Q762330",
-   "Banco Sabadell",
-   "6284000000",
-   "Euro",
-   "2025"
-  ],
-  [
-   "Q1408037",
-   "Ferrovial",
-   "7551000000",
-   "Euro",
-   "2022"
-  ],
-  [
-   "Q377705",
-   "Mercadona",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q608819",
-   "Moeve",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q623133",
-   "El Corte Inglés",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q847225",
-   "CaixaBank",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q1094313",
-   "Banco Santander",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q6496310",
-   "Banco Santander",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q19826726",
-   "Aena",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q20987149",
-   "Mapfre",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q25479292",
-   "El Corte Inglés",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q25479415",
-   "El Corte Inglés",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q28059371",
-   "Ferrovial",
-   null,
-   null,
-   null
-  ],
-  [
-   "Q102007097",
-   "BBVA",
-   null,
-   null,
-   null
-  ]
- ],
  "sondaWiki": {
   "es": [
    "Moeve",
@@ -378,9 +157,9 @@
    "List of largest Spanish companies",
    "List of companies of Spain",
    "List of largest retail companies",
+   "List of largest banks",
    "List of largest companies in Europe by revenue",
    "Lists of companies",
-   "List of largest banks",
    "List of largest European manufacturing companies by revenue",
    "List of largest financial services companies by revenue"
   ],
