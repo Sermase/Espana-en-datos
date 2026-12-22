@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { CloudFog, Factory, Thermometer, Wind } from 'lucide-react'
@@ -155,7 +156,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Aire</h1>
           <p>Calidad del aire y emisiones · Agencia Europea de Medio Ambiente y Eurostat</p>
         </div>

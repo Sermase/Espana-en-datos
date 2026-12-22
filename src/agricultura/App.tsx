@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Leaf, MapPin, PiggyBank, Wheat } from 'lucide-react'
@@ -140,7 +141,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Campo</h1>
         <p>Qué produce la agricultura y la ganadería, cuánto pone España en Europa, los animales frente a las personas y el campo de cada comunidad</p>
       </div></header>

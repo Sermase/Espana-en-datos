@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Baby, Building2, Globe2, HeartCrack, Scale } from 'lucide-react'
@@ -286,7 +287,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Igualdad</h1>
           <p>Monitor de desigualdad: sexo, edad y origen · INE y Eurostat</p>
         </div>

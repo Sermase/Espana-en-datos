@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Baby, Building2, CalendarDays, Home, Smile } from 'lucide-react'
@@ -150,7 +151,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Sociedad</h1>
         <p>Cuándo nos vamos de casa, nos casamos y tenemos hijos, cómo son los hogares, cómo de satisfechos estamos y qué días son fiesta</p>
       </div></header>

@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { PiggyBank, ShoppingBasket, Users, Wallet } from 'lucide-react'
@@ -258,7 +259,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Hogares</h1>
           <p>En qué gastan y cuánto ahorran las familias · INE y Eurostat</p>
         </div>

@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Activity, CloudFog, CloudLightning, CloudRain, Flame, Mountain, Newspaper, Radio, Snowflake, Thermometer, ThermometerSnowflake, ThermometerSun, TriangleAlert, Waves, Wind, Zap, Sun, Map as MapIcon } from 'lucide-react'
@@ -62,7 +63,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>España hoy</h1>
           <p>Lo que pasa ahora mismo · IGN, AEMET, Open-Meteo, BOE, Red Eléctrica y BCE</p>
         </div>

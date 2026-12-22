@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { BadgeCheck, Globe2, HandHeart, MapPinned, Plane, Users, Waves } from 'lucide-react'
@@ -231,7 +232,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Migraciones</h1>
           <p>Quién llega a España, quién se va y de dónde es cada uno · Eurostat e INE</p>
         </div>

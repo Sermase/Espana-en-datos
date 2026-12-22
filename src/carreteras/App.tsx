@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { BotonVisor } from '../comun/BotonVisor'
@@ -118,7 +119,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Carreteras</h1>
         <p>Cuánta gente muere en la carretera y cómo ha bajado, quién, dónde, y la red de autopistas y los coches frente a Europa</p>
       </div></header>

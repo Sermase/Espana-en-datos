@@ -149,13 +149,17 @@ if (withHistory) {
   const rows = await arcgis('Embalses_Total', { outFields: 'EMBALSE_ID,fecha,agua_actual,agua_total', returnGeometry: 'false', orderByFields: 'OBJECTID_12_13_14_15_16_17' }, 'Histórico')
   console.log(`Histórico: ${rows.length} registros`)
   const byDate = new Map(), byRes = new Map()
+  let repetidas = 0
   for (const { attributes: a } of rows) {
     if (a.fecha == null || a.agua_actual == null) continue
     const d = iso(a.fecha)
+    // el servicio publica a veces una semana dos veces (8-12-2026): cada embalse cuenta una sola vez por fecha
+    if (byRes.get(a.EMBALSE_ID)?.has(d)) { repetidas++; continue }
     const t = byDate.get(d) ?? { a: 0, c: 0 }; t.a += a.agua_actual; t.c += a.agua_total ?? 0; byDate.set(d, t)
     if (!byRes.has(a.EMBALSE_ID)) byRes.set(a.EMBALSE_ID, new Map())
     byRes.get(a.EMBALSE_ID).set(d, [a.agua_actual, a.agua_total])
   }
+  if (repetidas) console.log(`Histórico: ${repetidas} registros repetidos, fuera`)
   const dates = [...byDate.keys()].filter(d => byDate.get(d).c >= 20000).sort()
   const nat = { d: dates, a: dates.map(d => Math.round(byDate.get(d).a)), c: dates.map(d => Math.round(byDate.get(d).c)) }
   const rd = dates.filter(d => d >= '2015-10-01')

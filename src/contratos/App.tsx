@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Building2, CloudRain, FileSignature, Trophy } from 'lucide-react'
@@ -143,7 +144,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Contratos públicos</h1>
         <p>Qué compran las administraciones, cómo, a quién y por cuánto, con lo publicado en los últimos días</p>
       </div></header>

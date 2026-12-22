@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Calculator, History, Landmark, Scale } from 'lucide-react'
@@ -219,7 +220,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Elecciones</h1>
           <p>Generales al Congreso desde 1977 · la última, {fechaLarga(ult.fecha)}{prov ? ' (escrutinio provisional)' : ''}</p>
         </div>

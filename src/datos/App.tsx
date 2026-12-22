@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type CSSProperties } from 'react'
 import { TEMAS } from '../temas'
 
@@ -39,7 +40,7 @@ export default function App() {
   const th = (k: typeof orden, t: string) => <th aria-sort={orden === k ? 'ascending' : undefined} onClick={() => setOrden(k)}>{t}</th>
   return (
     <main className="fu">
-      <a className="home-link" href="../index.html">España en datos</a>
+      <Migas />
       <h1 className="ac-cab" style={{ font: '700 clamp(32px,6vw,48px)/1 Oxanium, sans-serif', letterSpacing: '.06em', textTransform: 'uppercase', margin: '10px 0 0' }}>Fuentes</h1>
       <p className="ac-lema" style={{ maxWidth: '70ch' }}>Tabla interna de las bases de datos: quién publica cada una, qué programa la baja, cada cuánto, el último periodo que trae y la licencia. Se genera sola en cada despliegue a partir de los programas de <code>scripts/</code> y de los workflows.</p>
       {d && <div className="fu-res">

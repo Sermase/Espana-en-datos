@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion, useReducedMotion } from 'motion/react'
 import { Building2, Gauge, LineChart as LineIcon, Map as MapIcon, Pause, Play, Search, ShieldAlert, X } from 'lucide-react'
@@ -264,7 +265,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Seguridad</h1>
           <p>Delitos conocidos por la policía · Ministerio del Interior</p>
         </div>

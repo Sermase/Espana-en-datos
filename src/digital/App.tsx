@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Bot, Cpu, ShoppingCart, Wifi } from 'lucide-react'
@@ -137,7 +138,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Tecnología</h1>
         <p>Quién usa internet y para qué, cuánto compramos en línea y cuántas empresas usan inteligencia artificial</p>
       </div></header>

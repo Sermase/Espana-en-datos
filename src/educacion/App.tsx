@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { BookOpen, GraduationCap, Hourglass, School } from 'lucide-react'
@@ -171,7 +172,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Educación</h1>
         <p>Quién deja de estudiar, hasta dónde llegamos, cuánto se invierte y qué se estudia, frente a Europa</p>
       </div></header>

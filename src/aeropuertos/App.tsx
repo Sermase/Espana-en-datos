@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { BotonVisor } from '../comun/BotonVisor'
@@ -137,7 +138,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Aeropuertos</h1>
         <p>Pasajeros de cada aeropuerto año a año y mes a mes, y las rutas con más viajeros</p>
       </div></header>

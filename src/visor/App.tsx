@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
@@ -156,7 +157,7 @@ export default function App() {
     <main className="visor">
       <div ref={el} className="vs-mapa" role="application" aria-label="Mapa en directo de trenes, carreteras y aviones" />
       <header className="vs-barra">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Ahora mismo</h1>
         <p className={`vs-hora ${directo ? 'is-directo' : ''}`} aria-live="polite">
           {masVieja ? <>{directo ? <i className="vs-punto" aria-hidden /> : null}{directo ? 'En directo' : 'Copia guardada'} · {haceMin(masVieja)}</> : 'Cargando…'}

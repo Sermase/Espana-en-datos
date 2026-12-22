@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { Clock, Crosshair, Fuel as FuelIcon, MapPin, Navigation, Palmtree, X } from 'lucide-react'
@@ -209,7 +210,7 @@ export default function App() {
     <main className="gas">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Gasolineras</h1>
           <p>{Date.now() - Date.parse(d.hoy.fecha) > 30 * 3600e3 ? 'Últimos precios recibidos' : 'Precios de hoy'} · {fechaLarga(d.hoy.fecha)}</p>
         </div>

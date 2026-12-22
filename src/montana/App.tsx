@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Mountain, Snowflake, Thermometer } from 'lucide-react'
@@ -103,7 +104,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Montaña y nieve</h1>
         <p>Las cumbres de España, la nieve de hoy en las estaciones de esquí y cómo han cambiado los inviernos</p>
       </div></header>

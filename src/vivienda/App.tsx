@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Gauge, Home, KeyRound, Landmark, Moon, Scale, Search, TrendingUp } from 'lucide-react'
@@ -322,7 +323,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Vivienda</h1>
           <p>Comprar, alquilar e hipotecarse en España · INE</p>
         </div>

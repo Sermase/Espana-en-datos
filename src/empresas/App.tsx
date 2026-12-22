@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Activity, Building, Factory, Layers, MapPin, PieChart, Search } from 'lucide-react'
@@ -282,7 +283,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Empresas e industria</h1>
         <p>Cuántas hay, cuántas nacen y cierran, de qué tamaño son y lo que fabricamos</p>
       </div></header>

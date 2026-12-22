@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { Activity, Building2, CloudRain, Droplets, Factory, Info as InfoIcon, X, Zap, ChevronUp, Trophy, Box } from 'lucide-react'
@@ -131,7 +132,7 @@ export default function App() {
 
       <header className="hud-top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Caudal</h1>
           <p>Red hidrológica de España · {fechaLarga}</p>
         </div>

@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Fuentes, eurostatUrl } from '../Fuentes'
 import { motion } from 'motion/react'
@@ -317,7 +318,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Macroeconomía</h1>
           <p>{compact(total)} series oficiales · actualizado el {new Date(d.fecha).toLocaleDateString('es-ES', { day: 'numeric', month: 'long' })}</p>
         </div>

@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { HandHeart, MapPin, PiggyBank, Umbrella } from 'lucide-react'
@@ -158,7 +159,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Derechos sociales</h1>
         <p>Cuánto se dedica a pensiones, sanidad, paro y demás prestaciones, en qué, y cuánta pobreza quitan</p>
       </div></header>

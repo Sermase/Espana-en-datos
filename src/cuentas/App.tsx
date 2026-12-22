@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { ArrowLeftRight, Building2, Gauge, Globe2, Landmark, Receipt, Scale, Workflow } from 'lucide-react'
@@ -286,7 +287,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Cuentas públicas</h1>
           <p>Lo que ingresan y gastan todas las administraciones · Eurostat</p>
         </div>

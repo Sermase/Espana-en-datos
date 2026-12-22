@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Building2, Clapperboard, Landmark, Pause, Play, Users } from 'lucide-react'
@@ -157,7 +158,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Cultura</h1>
         <p>Patrimonio, museos, cine, ciudades y empleo cultural</p>
       </div></header>

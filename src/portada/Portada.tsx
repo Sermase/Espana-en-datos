@@ -1,18 +1,19 @@
 import { AnimatePresence, LayoutGroup, motion, useReducedMotion } from 'motion/react'
-import { CalendarDays, CalendarHeart, Calculator, LocateFixed, Sun, Radar, Fish, ArrowDown, ArrowUpRight, Building2, Car, ChevronDown, Cpu, Droplets, Factory, FlaskConical, Fuel, GraduationCap, HandCoins, HandHeart, HeartPulse, Hourglass, House, TreePine, Vote, Landmark, Luggage, Mountain, Plane, PiggyBank, Radio, Receipt, Route, Scale, ScrollText, ShieldCheck, Ship, ShoppingBasket, Thermometer, TrainFront, TrendingUp, Trophy, Users, Wheat, Wind, Zap, type LucideIcon } from 'lucide-react'
+import { CalendarDays, CalendarHeart, Calculator, House, Hourglass, LocateFixed, Search, ShoppingBasket, Sun, TrendingUp, type LucideIcon } from 'lucide-react'
 import resumen from '../resumen.json'
-import { useEffect, useState, type CSSProperties } from 'react'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { CountUp } from '../graficos/CountUp'
 import { useInView } from '../graficos/util'
 import { AREAS, TEMAS, type AreaId, type Tema } from '../temas'
 import { A } from '../Fuentes'
-import { Hero } from './Hero'
+import { ICONO } from '../iconos'
+import { abreBuscador, Buscador } from '../nav/Navegacion'
+import { Hero, type Rejilla } from './Hero'
 import { Instalar } from './Instalar'
 import { Micro } from './Micro'
 
 const fecha = new Date(resumen.agua.fecha + 'T12:00:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })
 const reserva = (resumen.agua.a / resumen.agua.c) * 100
-
 
 /** Los datos clave de cada tema, para verlos de un vistazo sin entrar. Salen de src/resumen.json, que escriben los robots. */
 export function cifras(id: string): { n: number; f: (v: number) => string; l: string }[] {
@@ -67,23 +68,12 @@ export function cifras(id: string): { n: number; f: (v: number) => string; l: st
 }
 export const FUENTE: Record<string, string> = { visor: 'Renfe, DGT y adsb.lol, cada 10 min', pesca: 'Eurostat, cada semana', presupuestos: 'Hacienda (CONPREL), cada semana', contratos: 'Plataforma de Contratación, cada día', carreteras: 'Eurostat y DGT, cada semana', trenes: 'Renfe y Eurostat, cada día', deporte: 'Wikipedia, Wikidata y Eurostat, cada semana', montana: 'Wikidata, Open-Meteo y NOAA, cada día', aeropuertos: 'Eurostat y AENA, cada semana', agricultura: 'Eurostat, cada semana', clima: 'NOAA y AEMET, cada semana', sociedad: 'Eurostat, cada semana', derechos: 'Eurostat, cada semana', educacion: 'Eurostat, cada semana', digital: 'Eurostat, cada semana', ciencia: 'Eurostat, cada semana', naturaleza: 'Wikipedia y Eurostat, cada semana', cultura: 'Wikidata y Eurostat, cada semana', empresas: 'INE y Eurostat, cada día', elecciones: 'Interior, vía Wikipedia, cada día', migraciones: 'Eurostat e INE, cada semana', historia: 'Wikidata, cada semana', hoy: 'IGN, AEMET, BOE, Red Eléctrica y BCE, cada dos horas', sanidad: 'INE y Eurostat, cada semana', turismo: 'INE y Eurostat, cada semana', igualdad: 'INE y Eurostat, cada semana', coches: 'DGT, cada mes', hogares: 'INE y Eurostat, cada semana', aire: 'Agencia Europea, cada dos horas', seguridad: 'Ministerio del Interior, cada trimestre', impuestos: 'Agencia Tributaria, cada semana', cuentas: 'Eurostat, cada semana', subvenciones: 'BDNS, cada día', vivienda: 'INE, cada semana', agua: `Datos del ${fecha}`, poblacion: 'Padrón del INE', economia: 'Eurostat, cada día', energia: 'En directo, Red Eléctrica', comercio: 'Eurostat, cada semana', gasolineras: 'Datos de hoy' }
 
-
-
 const R = resumen as unknown as Record<string, Record<string, unknown>>
 const es = (v: number, d = 1) => v.toLocaleString('es-ES', { maximumFractionDigits: d, minimumFractionDigits: d })
 
-export const ICONO: Record<string, LucideIcon> = {
-  poblacion: Users, sociedad: Building2, seguridad: ShieldCheck, igualdad: Scale, sanidad: HeartPulse, educacion: GraduationCap,
-  economia: TrendingUp, vivienda: House, comercio: Ship, hogares: ShoppingBasket, turismo: Luggage, empresas: Factory, migraciones: Plane, derechos: HandHeart, ciencia: FlaskConical, digital: Cpu,
-  cuentas: Landmark, impuestos: Receipt, presupuestos: PiggyBank, subvenciones: HandCoins, contratos: ScrollText,
-  hoy: Radio, agua: Droplets, aire: Wind, clima: Thermometer, montana: Mountain, agricultura: Wheat,
-  energia: Zap, gasolineras: Fuel, coches: Car, visor: Radar, pesca: Fish, trenes: TrainFront, aeropuertos: Plane, carreteras: Route, cultura: Landmark, deporte: Trophy, historia: Hourglass, elecciones: Vote, naturaleza: TreePine,
-}
 const ABIERTOS = AREAS.flatMap(a => TEMAS.filter(t => t.area === a.id && t.ruta))
 const AREAS_ABIERTAS = AREAS.filter(a => ABIERTOS.some(t => t.area === a.id))
-const PLAN = TEMAS.filter(t => !t.ruta)
 const MARCA = '#3fe6ff'
-
 
 /** Lo de hoy (terremotos, avisos, temperatura): el robot lo rehace cada dos horas y no se guarda en el repositorio, así que se pide al abrir. */
 export type Vivo = { actualizado: string; items: { n: string; v: string; cambio?: number }[]; num?: { sismos24h?: number; magMax24h?: number | null; naranja?: number; anom?: number | null } }
@@ -124,29 +114,6 @@ function Cinta({ vivo }: { vivo: Vivo | null }) {
   </div>
 }
 
-/** La ficha del área elegida (o de todas): qué cuenta y qué temas tiene, sin repetir las cifras de las tarjetas. */
-function Ficha({ area, setArea }: { area: AreaId | null; setArea: (a: AreaId | null) => void }) {
-  const a = AREAS.find(x => x.id === area)
-  const baja = () => document.getElementById('temas')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-  return <div className="ficha" style={{ '--c': a?.color ?? MARCA } as CSSProperties} aria-live="polite">
-    <AnimatePresence mode="wait" initial={false}>
-      <motion.div key={area ?? 'todo'} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} transition={{ duration: .25 }}>
-        {!a ? <>
-          <h2><b><CountUp value={ABIERTOS.length} fmt={v => String(Math.round(v))} /></b> temas en {AREAS_ABIERTAS.length} áreas</h2>
-          <p>Datos oficiales que se actualizan solos. Elige un área para ver qué cuenta, o baja a las fichas.</p>
-          <ul className="fi-areas">{AREAS_ABIERTAS.map(x => <li key={x.id}><button onClick={() => setArea(x.id)} style={{ '--c': x.color } as CSSProperties}><i />{x.nombre}<small>{ABIERTOS.filter(t => t.area === x.id).length}</small></button></li>)}</ul>
-        </> : <>
-          <h2>{a.nombre}</h2>
-          <p>{a.lema}</p>
-          <ul className="fi-temas">{ABIERTOS.filter(t => t.area === a.id).map(t => { const Ico = ICONO[t.id] ?? TrendingUp
-            return <li key={t.id}><a href={t.ruta} style={{ '--c': t.color } as CSSProperties}><Ico size={16} />{t.nombre}</a></li> })}</ul>
-        </>}
-        <button className="fi-bajar" onClick={baja}>Ver {a ? `las fichas de ${a.nombre}` : 'todas las fichas'}<ArrowDown size={16} /></button>
-      </motion.div>
-    </AnimatePresence>
-  </div>
-}
-
 /** Tarjeta de tema: nombre, dato principal grande en su color, el secundario, la fuente y un micrográfico vivo. */
 function Tarjeta({ t, i, vivo }: { t: Tema; i: number; vivo: Vivo | null }) {
   const [ref, vista] = useInView<HTMLAnchorElement>()
@@ -154,7 +121,7 @@ function Tarjeta({ t, i, vivo }: { t: Tema; i: number; vivo: Vivo | null }) {
   return <motion.li layout initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: .97, transition: { duration: .15 } }} transition={{ delay: (i % 3) * .05, duration: .4 }}>
     <a ref={ref} id={`tarjeta-${t.id}`} href={t.ruta} className={`tarjeta ${vista ? 'is-vista' : ''}`} style={{ '--c': t.color } as CSSProperties}>
       <div className="ta-txt">
-        <h3><Ico size={16} strokeWidth={2} />{t.nombre}<ArrowUpRight size={15} className="ta-flecha" /></h3>
+        <h3><Ico size={17} strokeWidth={2} aria-hidden />{t.nombre}</h3>
         {cs[0] && <><b className="ta-dato"><CountUp value={cs[0].n} fmt={cs[0].f} start={vista} duration={1.1} /></b><span className="ta-et">{cs[0].l}</span></>}
         {cs[1] && <span className="ta-sec"><b>{cs[1].f(cs[1].n)}</b> · {cs[1].l}</span>}
         <small className="ta-fuente">{FUENTE[t.id] ?? 'Datos oficiales'}</small>
@@ -164,12 +131,12 @@ function Tarjeta({ t, i, vivo }: { t: Tema; i: number; vivo: Vivo | null }) {
   </motion.li>
 }
 
-function Fichas({ area, setArea, vivo }: { area: AreaId | null; setArea: (a: AreaId | null) => void; vivo: Vivo | null }) {
+function Fichas({ area, setArea, vivo, fijo }: { area: AreaId | null; setArea: (a: AreaId | null) => void; vivo: Vivo | null; fijo: boolean }) {
   const chips: { id: AreaId | null; nombre: string; n: number }[] = [{ id: null, nombre: 'Todos', n: ABIERTOS.length }, ...AREAS_ABIERTAS.map(a => ({ id: a.id, nombre: a.nombre, n: ABIERTOS.filter(t => t.area === a.id).length }))]
   return <section className="fichas" id="temas" aria-labelledby="fichas-t">
     <h2 id="fichas-t" className="sr-only">Temas</h2>
     <LayoutGroup>
-      <nav className="filtro" aria-label="Filtrar por área">
+      <nav className={`filtro ${fijo ? 'is-fijo' : ''}`} aria-label="Filtrar por área" inert={!fijo}>
         {chips.map(c => <button key={c.id ?? 'todo'} onClick={() => setArea(c.id)} aria-pressed={area === c.id} className={area === c.id ? 'is-on' : ''}>
           {area === c.id && <motion.i className="filtro-pildora" layoutId="filtro-pildora" transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}
           <span>{c.nombre} <small>{c.n}</small></span>
@@ -207,51 +174,63 @@ function Herramientas() {
   </section>
 }
 
-function Pronto() {
-  const [abierto, setAbierto] = useState(false)
-  return <section className="pronto-caja">
-    <button onClick={() => setAbierto(!abierto)} aria-expanded={abierto}><span><i />Próximamente <small>{PLAN.length} temas en preparación</small></span><ChevronDown size={18} style={{ transform: abierto ? 'rotate(180deg)' : undefined }} /></button>
-    {abierto && <ul>{PLAN.map(t => { const Ico = ICONO[t.id] ?? TrendingUp; return <li key={t.id} style={{ '--c': t.color } as CSSProperties}><b><Ico size={15} />{t.nombre}</b><span>{AREAS.find(a => a.id === t.area)?.nombre}</span><p>{t.plan ?? t.lema}</p></li> })}</ul>}
-  </section>
+/** El botón grande de buscar: enseña, de una en una, cosas que se pueden preguntar. */
+const EJEMPLOS = ['el precio de la luz', 'Valladolid', 'la brecha salarial', 'cuánto cuesta alquilar', 'los embalses', 'las pensiones', 'tu ayuntamiento', 'los trenes en directo']
+function Pregunta({ quieto }: { quieto: boolean }) {
+  const [k, setK] = useState(0)
+  useEffect(() => { if (quieto) return; const id = setInterval(() => setK(x => (x + 1) % EJEMPLOS.length), 2800); return () => clearInterval(id) }, [quieto])
+  return <button className="pregunta" onClick={abreBuscador} aria-haspopup="dialog" aria-label="Buscar un tema, un dato o un municipio">
+    <Search size={20} aria-hidden /><span aria-hidden>Busca <AnimatePresence mode="wait" initial={false}><motion.b key={k} initial={{ opacity: 0, y: 7 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -7 }} transition={{ duration: .2 }}>{EJEMPLOS[k]}</motion.b></AnimatePresence></span>
+  </button>
 }
 
 export default function Portada() {
-  const reduce = useReducedMotion(), vivo = useHoy()
-  const [area, setArea] = useState<AreaId | null>(null), [ambiente, setAmbiente] = useState(0)
-  // con «todas», España va tomando el color de cada área, despacio
+  const reduce = !!useReducedMotion(), vivo = useHoy()
+  const [area, setArea] = useState<AreaId | null>(null), [rejilla, setRejilla] = useState<Rejilla | null>(null), [fijo, setFijo] = useState(false)
+  const sel = useRef<HTMLElement>(null)
+  useEffect(() => { fetch('./buscar/mapa.json').then(r => r.ok ? r.json() : null).then(setRejilla, () => {}) }, [])
   useEffect(() => {
-    if (area || reduce) return
-    const id = setTimeout(() => setAmbiente(k => (k + 1) % (AREAS_ABIERTAS.length + 1)), 4200)
-    return () => clearTimeout(id)
-  }, [area, ambiente, reduce])
-  const color = area ? AREAS.find(a => a.id === area)!.color : ambiente === 0 ? MARCA : AREAS_ABIERTAS[ambiente - 1].color
+    const ob = new IntersectionObserver(([e]) => setFijo(!e.isIntersecting && e.boundingClientRect.top < 0))
+    ob.observe(sel.current!); return () => ob.disconnect()
+  }, [])
+  const a = AREAS.find(x => x.id === area)
+  const capa = rejilla?.capas.find(c => c.id === (area ?? 'todo')) ?? rejilla?.capas[0], tema = TEMAS.find(t => t.id === capa?.tema)
+  // al filtrar desde la barra fija, la lista vuelve a su principio
+  const filtra = (x: AreaId | null) => { setArea(x); const y = document.getElementById('temas')!.getBoundingClientRect().top; if (y < 0) scrollTo({ top: scrollY + y - 38, behavior: reduce ? 'auto' : 'smooth' }) }
   return (
     <>
       <Cinta vivo={vivo} />
       <main className="portada">
         <div className="barra">
-          <span className="barra-fecha"><span className="bf-largo">Datos oficiales · se actualizan solos · </span>{new Date().toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Madrid' })}</span>
+          <span>{new Date().toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Madrid' })}</span>
           <span className="barra-der"><a href="./acerca/index.html">Acerca de</a><Instalar /></span>
         </div>
         <header className="cabecera">
           <div className="cab-txt">
-            <motion.h1 initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8, delay: .2 }}>España<span>en datos</span></motion.h1>
-            <nav className="areas-sel" aria-label="Áreas">
-              <button onClick={() => setArea(null)} aria-pressed={!area} className={!area ? 'is-on' : ''} style={{ '--c': MARCA } as CSSProperties}>Todo</button>
-              {AREAS_ABIERTAS.map(a => <button key={a.id} onClick={() => setArea(area === a.id ? null : a.id)} aria-pressed={area === a.id} className={area === a.id ? 'is-on' : ''} style={{ '--c': a.color } as CSSProperties}><i />{a.nombre}</button>)}
-            </nav>
-            <Ficha area={area} setArea={setArea} />
+            <h1>España<span>en datos</span></h1>
+            <p className="cab-lema">{ABIERTOS.length} temas con datos oficiales que se actualizan solos.</p>
+            <Pregunta quieto={reduce} />
           </div>
-          <Hero color={color} />
+          <div className="cab-mapa">
+            <Hero color={a?.color ?? MARCA} rejilla={rejilla} capa={capa?.id ?? 'todo'} />
+            <p className="cab-ley" style={{ '--c': a?.color ?? MARCA } as CSSProperties} aria-live="polite">{capa && tema && <>
+              <a href={tema.ruta}>{capa.texto}</a>
+              <span><small>{capa.menos}</small>{[0, 1, 2, 3, 4].map(i => <i key={i} style={{ '--n': i / 4 } as CSSProperties} />)}<small>{capa.mas}</small></span>
+            </>}</p>
+          </div>
+          <nav className="areas-sel" aria-label="Áreas" ref={sel}>
+            <button onClick={() => setArea(null)} aria-pressed={!area} style={{ '--c': MARCA } as CSSProperties}>Todo</button>
+            {AREAS_ABIERTAS.map(x => <button key={x.id} onClick={() => setArea(area === x.id ? null : x.id)} aria-pressed={area === x.id} style={{ '--c': x.color } as CSSProperties}>{x.nombre}</button>)}
+          </nav>
         </header>
-        <Herramientas />
-        <Fichas area={area} setArea={setArea} vivo={vivo} />
-        <Pronto />
+        {!area && <Herramientas />}
+        <Fichas area={area} setArea={filtra} vivo={vivo} fijo={fijo} />
         <footer className="pie">
           <p>Fuentes oficiales, enlazadas en cada tema: <A id="boletin">MITECO</A>, <A id="siane">IGN</A>, <A id="ine_padron">INE</A>, <A id="eurostat">Eurostat</A>, <A id="ree">REE</A>, <A id="aemet">AEMET</A>, DGT, BDNS, Agencia Tributaria y Ministerio del Interior. Sin registro, sin anuncios.</p>
-          <p><a className="pie-acerca" href="./acerca/index.html">Acerca de España en datos · hecho por Istari Core</a></p>
+          <p><a href="./acerca/index.html">Acerca de España en datos, hecho por Istari Core</a></p>
         </footer>
       </main>
+      <Buscador />
     </>
   )
 }

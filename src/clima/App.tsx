@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { CalendarHeart, CloudRain, Flame, Thermometer } from 'lucide-react'
@@ -137,7 +138,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Clima</h1>
         <p>Cuánto se ha calentado cada observatorio desde los años cincuenta, los días de calor extremo, las noches tropicales y la lluvia</p>
       </div></header>

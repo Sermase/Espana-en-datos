@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { Building2, ChartLine, ChevronDown, LocateFixed, Map as MapIcon, Minus, Palmtree, Plus, Search, Undo2, Users, X } from 'lucide-react'
@@ -162,7 +163,7 @@ export default function App() {
     <main className={`pob is-${vista === 'rascacielos' ? 'graficos' : vista}`}>
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Población</h1>
           <p><CountUp value={total} fmt={v => nf(v)} duration={1.4} /> vecinos · padrón de {last(d.years)}</p>
         </div>

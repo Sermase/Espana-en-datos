@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Briefcase, Medal, Trophy } from 'lucide-react'
@@ -110,7 +111,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Deporte</h1>
         <p>Las medallas olímpicas de España en cada Juegos, los estadios y cuánta gente trabaja en el deporte</p>
       </div></header>

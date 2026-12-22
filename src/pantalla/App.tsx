@@ -2,7 +2,8 @@ import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties }
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { ChevronLeft, ChevronRight, Expand, Pause, Play, TrendingUp } from 'lucide-react'
 import { AREAS, TEMAS, type Tema } from '../temas'
-import { cifras, cifrasHoy, FUENTE, ICONO, type Vivo } from '../portada/Portada'
+import { cifras, cifrasHoy, FUENTE, type Vivo } from '../portada/Portada'
+import { ICONO } from '../iconos'
 import { Micro } from '../portada/Micro'
 import { CountUp } from '../graficos/CountUp'
 

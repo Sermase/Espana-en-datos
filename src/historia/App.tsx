@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { ExternalLink, Hourglass, Landmark } from 'lucide-react'
@@ -60,7 +61,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Historia de España</h1>
           <p>Capítulo 1 · La prehistoria, del primer humano a la llegada de Roma</p>
         </div>

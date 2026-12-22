@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { BedDouble, Euro, Globe2, Luggage, MapPin } from 'lucide-react'
@@ -238,7 +239,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Turismo</h1>
           <p>Quién nos visita, dónde duerme y cuánto gasta · INE y Eurostat</p>
         </div>

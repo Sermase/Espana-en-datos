@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Activity, ArrowLeftRight, ChevronLeft, ChevronRight, CloudFog, Euro, Factory, Flame, Gauge, Globe, MapPin, Zap } from 'lucide-react'
@@ -274,7 +275,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Energía</h1>
           <p>{vivo ? <><i className="vivo" /> En directo desde Red Eléctrica</> : 'Datos de Red Eléctrica'}</p>
         </div>

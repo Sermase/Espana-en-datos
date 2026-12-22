@@ -1,0 +1,21 @@
+/**
+ * Palabras con las que la gente busca y que no salen en los títulos («pantano», «sueldo», «luz»…).
+ * Clave: tema o tema#sección. Sin tildes ni mayúsculas: el buscador compara así.
+ */
+export const CLAVES: Record<string, string> = {
+  poblacion: 'habitantes vecinos padron pueblos municipios ciudades espana vaciada densidad censo',
+  sociedad: 'familia pareja jovenes emancipacion felicidad', 'sociedad#familias': 'natalidad fecundidad matrimonio boda divorcio bebes nacimientos', 'sociedad#fiestas': 'festivos calendario laboral vacaciones semana santa navidad puente',
+  seguridad: 'delitos crimen robos policia hurtos okupacion criminalidad', igualdad: 'mujeres hombres genero feminismo', 'igualdad#brecha': 'sueldo salario mujeres', 'igualdad#violencia': 'violencia machista genero', 'igualdad#edad': 'paro juvenil',
+  sanidad: 'salud hospitales medicos enfermedades mortalidad', 'sanidad#vida': 'esperanza de vida longevidad', 'sanidad#causas': 'cancer infarto suicidio muertes', 'sanidad#sistema': 'listas de espera camas medicos enfermeras',
+  migraciones: 'inmigrantes extranjeros emigracion inmigracion refugiados nacionalidad', educacion: 'colegio universidad escuela profesores alumnos estudios', 'educacion#abandono': 'fracaso escolar ninis',
+  economia: 'pib crecimiento economia macro', 'economia#precios': 'inflacion ipc cesta compra supermercado aceite', 'economia#empleo': 'paro desempleo epa trabajo', 'economia#salarios': 'sueldo smi salario minimo nomina', 'economia#publico': 'deuda deficit',
+  vivienda: 'casa piso inmobiliario', 'vivienda#hipotecas': 'euribor cuota banco interes', 'vivienda#alquiler': 'alquilar renta casero', 'vivienda#precios': 'precio metro cuadrado', 'vivienda#vacias': 'pisos vacios', 'vivienda#tenencia': 'propietarios inquilinos',
+  comercio: 'exportaciones importaciones aduanas aranceles', hogares: 'familias gasto ahorro renta', 'hogares#quien': 'clase media rico pobre ingresos calculadora', turismo: 'turistas hoteles viajes', 'turismo#donde': 'pisos turisticos airbnb playas', empresas: 'autonomos pymes negocios industria fabricas sociedades',
+  cuentas: 'estado gasto publico administraciones', 'cuentas#deuda': 'deuda publica deficit', impuestos: 'hacienda aeat tributos recaudacion', 'impuestos#irpf': 'renta sociedades declaracion', 'impuestos#consumo': 'iva alcohol tabaco carburantes',
+  derechos: 'pensiones prestaciones subsidios ayudas bienestar', 'derechos#pensiones': 'jubilacion jubilados', presupuestos: 'ayuntamiento alcalde pge', 'presupuestos#fondos': 'next generation prtr mrr europa', 'presupuestos#estado': 'pge ministerios igae',
+  elecciones: 'votos congreso partidos escanos diputados pp psoe vox sumar', 'elecciones#suma': 'pactos coalicion mayoria', subvenciones: 'ayudas bdns', contratos: 'licitaciones adjudicaciones concursos obras', ciencia: 'investigacion i+d innovacion csic', digital: 'internet inteligencia artificial ia movil redes ordenador',
+  hoy: 'actualidad noticias', 'hoy#avisos': 'aemet alerta temporal lluvia viento tormenta', 'hoy#boe': 'ley leyes boletin oficial', 'hoy#luz': 'precio luz hora barata lavadora dolar', 'hoy#sol': 'amanecer atardecer anochecer', 'hoy#mapa': 'terremotos temperatura tiempo',
+  agua: 'embalses pantanos sequia rios lluvia presas depuradora grifo caudal', aire: 'contaminacion co2 calidad aire humo', naturaleza: 'parques nacionales bosques arboles animales incendios', clima: 'calentamiento global cambio climatico temperatura calor', montana: 'esqui nieve picos cumbres estaciones', agricultura: 'ganaderia cerdos trigo aceite vino campo agricultor', pesca: 'barcos pescado mar atun marisco',
+  energia: 'luz electricidad red electrica renovables', 'energia#precios': 'factura luz pvpc kwh', 'energia#mapa': 'nuclear solar eolica molinos centrales alta tension placas', 'energia#gas': 'petroleo gasoducto argelia', gasolineras: 'gasolina diesel gasoil carburante combustible repostar', coches: 'matriculaciones electricos dgt marcas vehiculos', visor: 'directo tiempo real trafico renfe vuelos', trenes: 'ave renfe alta velocidad cercanias', aeropuertos: 'aviones vuelos aena barajas prat', carreteras: 'accidentes muertos trafico autopistas dgt',
+  historia: 'prehistoria atapuerca altamira dolmen iberos celtas', cultura: 'cine museos teatro unesco patrimonio libros', deporte: 'olimpiadas medallas futbol estadios',
+}

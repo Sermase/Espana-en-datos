@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Pause, Play, Shield, Sprout, Trees, Mountain } from 'lucide-react'
@@ -183,7 +184,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Naturaleza</h1>
         <p>Parques nacionales, suelo, bosque y territorio protegido</p>
       </div></header>

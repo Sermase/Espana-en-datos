@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Anchor, Fish, Shell } from 'lucide-react'
@@ -115,7 +116,7 @@ export default function App() {
   return (
     <main className="eco">
       <header className="top"><div className="brand">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Mar y pesca</h1>
         <p>Lo que pesca la flota española y lo que se cría, frente a Europa, y un puerto que cada año tiene menos barcos</p>
       </div></header>

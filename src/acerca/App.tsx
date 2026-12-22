@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import type { CSSProperties } from 'react'
 import { AREAS, TEMAS } from '../temas'
 
@@ -24,7 +25,7 @@ export default function App() {
   return (
     <main className="acerca">
       <header className="ac-cab">
-        <a className="home-link" href="../index.html">España en datos</a>
+        <Migas />
         <h1>Acerca de</h1>
         <p className="ac-lema">España contada con sus datos oficiales: {abiertos.length} temas que se actualizan solos, cada uno con la forma que mejor cuenta su dato.</p>
       </header>

@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Boxes, Gauge, Globe2, Scale } from 'lucide-react'
@@ -179,7 +180,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Comercio</h1>
           <p>Lo que España vende y compra al mundo · {Object.keys(d.porPais).sort()[0]}–{Object.keys(d.porPais).sort().at(-1)}</p>
         </div>

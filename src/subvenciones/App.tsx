@@ -1,3 +1,4 @@
+import { Migas } from '../nav/Navegacion'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { Building2, Coins, Gauge, Search, Target, Trophy, Users } from 'lucide-react'
@@ -226,7 +227,7 @@ export default function App() {
     <main className="eco">
       <header className="top">
         <div className="brand">
-          <a className="home-link" href="../index.html">España en datos</a>
+          <Migas />
           <h1>Subvenciones</h1>
           <p>Quién da ayudas públicas, para qué y a quién · BDNS</p>
         </div>
