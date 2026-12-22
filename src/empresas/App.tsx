@@ -279,6 +279,7 @@ export default function App() {
   const go = (s: Sec) => { setSec(s); history.replaceState(null, '', `#${s}`); scrollTo({ top: 0, behavior: 'smooth' }) }
   if (err) return <main className="eco boot"><p>No se han podido cargar los datos. Vuelve a intentarlo en un rato.</p></main>
   if (!d) return <main className="eco boot"><Factory size={28} /><p>Cargando…</p></main>
+  if (sec === 'grandes' && !grandesOk(d)) setSec('latido')
   const s = d.sociedades, ip = d.ipi.series.find(x => x.n === 'Total industria'), n = d.ipi.meses.length
   return (
     <main className="eco">

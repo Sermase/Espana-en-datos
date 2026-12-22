@@ -48,11 +48,15 @@ export function MapaProvincias({ valor, fmt, titulo, color, divergente, sel, onS
   const feats = useMemo(() => grupo ? unir(grupo, claveGrupo) : PROVINCIAS.features, [grupo, claveGrupo])
   const vals = feats.map(f => valor(f.properties.id)).filter((v): v is number => v != null)
   const lo = Math.min(...vals), hi = Math.max(...vals), amp = Math.max(Math.abs(lo), Math.abs(hi)) || 1
+  // Si unas pocas se disparan (Madrid, casi siempre), una escala recta deja a las demás a oscuras: se curva hasta que la provincia del medio quede al 40 %
+  const ord = [...vals].sort((a, b) => a - b), medio = ord.length ? (ord[ord.length >> 1] - lo) / (hi - lo || 1) : .5
+  const curva = !divergente && medio > 0 && medio < .25 ? Math.log(.4) / Math.log(medio) : 1
+  const t = (v: number) => Math.pow(Math.max(0, (v - lo) / (hi - lo || 1)), curva)
   const relleno = (v: number | null) => {
     if (v == null) return { fill: 'rgba(160,220,240,.05)' }
     if (divergente) return { fill: v >= 0 ? divergente[1] : divergente[0], fillOpacity: 0.15 + (Math.abs(v) / amp) * 0.8 }
-    if (escala) return { fill: mezcla(escala, (v - lo) / (hi - lo || 1)) }
-    return { fill: color, fillOpacity: 0.12 + ((v - lo) / (hi - lo || 1)) * 0.85 }
+    if (escala) return { fill: mezcla(escala, t(v)) }
+    return { fill: color, fillOpacity: 0.2 + t(v) * 0.77 }
   }
   const orden = useMemo(() => new Map(feats.map(f => [f.properties.id, path.centroid(f as never)[0]] as const)), [path, feats])
   const nombre = (cod: string) => feats.find(f => f.properties.id === cod)?.properties.n ?? cod
@@ -63,7 +67,7 @@ export function MapaProvincias({ valor, fmt, titulo, color, divergente, sel, onS
   const toca = (e: React.PointerEvent<SVGElement> | React.MouseEvent<SVGElement>, cod: string) => { if ('clientX' in e && e.clientX) { const r = (e.currentTarget.ownerSVGElement as SVGSVGElement).getBoundingClientRect(); setTip({ x: e.clientX - r.left, y: e.clientY - r.top, cod }) } onSel?.(sel === cod ? null : cod) }
   const tecla = (e: React.KeyboardEvent<SVGElement>, cod: string) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSel?.(sel === cod ? null : cod) } if (e.key === 'Escape') { setTip(null); onSel?.(null) } }
   const marca = tip?.cod ?? sel ?? null, vm = marca != null ? valor(marca) : null
-  const fx = vm == null ? null : divergente ? (vm + amp) / (2 * amp) : (vm - lo) / (hi - lo || 1)
+  const fx = vm == null ? null : divergente ? (vm + amp) / (2 * amp) : t(vm)
   return (
     <figure className={`mp ${seen ? 'is-seen' : ''}`} ref={view}>
       <div className="mp-plot" ref={wrap} style={{ height: H }} onPointerLeave={e => e.pointerType !== 'touch' && setTip(null)}>
@@ -93,10 +97,10 @@ export function MapaProvincias({ valor, fmt, titulo, color, divergente, sel, onS
       </div>
       {vals.length > 0 && <figcaption className="mp-ley">
         <span>{fmt(divergente ? -amp : lo)}</span>
-        <span className="mp-pista"><i className="mp-barra" style={{ background: divergente ? `linear-gradient(90deg, ${divergente[0]}, rgba(160,220,240,.15), ${divergente[1]})` : escala ? `linear-gradient(90deg, ${escala.join(', ')})` : `linear-gradient(90deg, color-mix(in oklab, ${color} 15%, transparent), ${color})` }} />{fx != null && <b className="mp-tick" style={{ left: `${Math.max(0, Math.min(1, fx)) * 100}%` }} />}</span>
+        <span className="mp-pista"><i className="mp-barra" style={{ background: divergente ? `linear-gradient(90deg, ${divergente[0]}, rgba(160,220,240,.15), ${divergente[1]})` : escala ? `linear-gradient(90deg, ${escala.join(', ')})` : `linear-gradient(90deg, color-mix(in oklab, ${color} 22%, transparent), ${color})` }} />{fx != null && <b className="mp-tick" style={{ left: `${Math.max(0, Math.min(1, fx)) * 100}%` }} />}</span>
         <span>{fmt(divergente ? amp : hi)}</span>
         {fx != null && marca && <span className="mp-marca-ley" aria-hidden>{nombre(marca)}: <b>{fmt(vm!)}</b></span>}
-        {nota && <small>{nota}</small>}
+        {(nota || curva !== 1) && <small>{curva !== 1 && 'El color separa mejor las cifras bajas, porque la más alta se dispara. '}{nota}</small>}
       </figcaption>}
     </figure>
   )

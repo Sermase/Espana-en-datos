@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'motion/react'
-import { niceTicks, useInView, useWidth } from './util'
+import { margenEje, niceTicks, useInView, useWidth } from './util'
 import { sitioTip } from './tip'
 import { Leyenda, useOcultas } from './Leyenda'
 
@@ -17,10 +17,10 @@ export function ColApiladas({ xs, tramos: todos, titulo, fy, alto = 220, cadaX =
   const [hi, setHi] = useState<number | null>(null)
   const { off, setOff } = useOcultas()
   const tramos = todos.filter(t => !off.has(t.id))
-  const H = alto, L = 52, R = 8, T = 10, B = 22
   const pos = xs.map((_, i) => tramos.reduce((s, t) => s + Math.max(0, t.v[i] ?? 0), 0))
   const neg = xs.map((_, i) => tramos.reduce((s, t) => s + Math.min(0, t.v[i] ?? 0), 0))
   const ticks = niceTicks(Math.min(0, ...neg), Math.max(0, ...pos))
+  const H = alto, L = margenEje(ticks, fy), R = 8, T = 10, B = 22
   const y0 = ticks[0], y1 = ticks[ticks.length - 1]
   const py = (v: number) => T + (1 - (v - y0) / (y1 - y0 || 1)) * (H - T - B)
   const band = (W - L - R) / Math.max(1, xs.length), bw = Math.min(28, Math.max(2, band - (band > 8 ? 3 : 1)))

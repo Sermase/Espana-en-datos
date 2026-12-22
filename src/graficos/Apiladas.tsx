@@ -1,6 +1,6 @@
 import { useMemo, useState, type KeyboardEvent, type PointerEvent } from 'react'
 import { motion } from 'motion/react'
-import { niceTicks, useInView, useWidth } from './util'
+import { margenEje, marcasX, niceTicks, useInView, useWidth } from './util'
 import { sitioTip } from './tip'
 import { Leyenda, useOcultas } from './Leyenda'
 
@@ -20,11 +20,11 @@ export function Apiladas({ xs, capas: todas, titulo, fx, fxEje, ticksX, fy, alto
   const [hi, setHi] = useState<number | null>(null)
   const { off, setOff } = useOcultas()
   const capas = useMemo(() => (onSel ? todas : todas.filter(c => !off.has(c.id))), [todas, off, onSel])
-  const H = alto, L = 46, R = 10, T = 10, B = 24
   const tot = useMemo(() => xs.map((_, i) => capas.reduce((s, c) => s + Math.max(0, c.v[i] ?? 0), 0)), [xs, capas])
   const val = (c: Capa, i: number) => { const v = Math.max(0, c.v[i] ?? 0); return pct ? (tot[i] ? (v / tot[i]) * 100 : 0) : v }
   const ymax = pct ? 100 : Math.max(...tot)
   const ticks = pct ? [0, 25, 50, 75, 100] : niceTicks(0, ymax)
+  const H = alto, L = pct ? 40 : margenEje(ticks, fy), R = 10, T = 10, B = 24
   const y1 = ticks[ticks.length - 1]
   const x0 = xs[0], x1 = xs[xs.length - 1]
   const px = (t: number) => L + ((t - x0) / (x1 - x0 || 1)) * Math.max(10, W - L - R)
@@ -38,7 +38,7 @@ export function Apiladas({ xs, capas: todas, titulo, fx, fxEje, ticksX, fy, alto
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [xs, capas, pct, tot])
   const path = (lo: number[], up: number[]) => `M${xs.map((t, i) => `${px(t).toFixed(1)} ${py(up[i]).toFixed(1)}`).join('L')}L${xs.map((t, i) => [t, i] as const).reverse().map(([t, i]) => `${px(t).toFixed(1)} ${py(lo[i]).toFixed(1)}`).join('L')}Z`
-  const tx = (ticksX ?? niceTicks(x0, x1, Math.max(2, Math.floor(W / 110)))).filter(v => v >= x0 && v <= x1)
+  const tx = (t => t && t.length > 1 ? t : marcasX(x0, x1, W))(ticksX?.filter(v => v >= x0 && v <= x1))
   const onMove = (e: PointerEvent<SVGRectElement>) => {
     const r = e.currentTarget.getBoundingClientRect(), t = x0 + ((e.clientX - r.left) / r.width) * (x1 - x0)
     let b = 0; xs.forEach((x, i) => { if (Math.abs(x - t) < Math.abs(xs[b] - t)) b = i }); setHi(b)

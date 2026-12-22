@@ -160,7 +160,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .rl-gratis { fill: none; stroke: #ff6b7a; stroke-width: 16 }
 .rl-halo { stroke-width: 26 }
 .rl-tic { stroke: rgba(255, 255, 255, .25); stroke-width: 1 }
-.rl-mes { fill: var(--muted); font-size: 9px; letter-spacing: .04em }
+.rl-mes { fill: var(--muted); font-size: 10.5px; letter-spacing: .04em }
 .rl-aguja { stroke: #fff; stroke-width: 2; stroke-linecap: round }
 .rl-punta { fill: #fff; filter: drop-shadow(0 0 6px #fff) }
 .rl-eje { fill: #fff }

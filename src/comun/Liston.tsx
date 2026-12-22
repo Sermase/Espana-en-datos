@@ -51,9 +51,9 @@ export function Liston({ años, series, nombres, meta = null, metaTxt = '', acc,
       <p className="lead" aria-live="polite">{frase(años[i], es?.v ?? null, rank, total)} {m && marca !== 'ES' && <> {nombres[marca]}: {nf(m.v, dec)}{unidad}.</>}</p>
       <svg width={w} height={H} viewBox={`0 0 ${w} ${H}`} role="img" aria-label={`${titulo}, ${años[i]}`}>
         <line x1={L} x2={w - R} y1={base} y2={base} className="li-regla" />
-        {Array.from({ length: Math.floor((max - desde) / paso) + 1 }, (_, t) => desde + t * paso).map(t => <g key={t}><line x1={x(t)} x2={x(t)} y1={base} y2={base + 5} className="li-regla" /><text x={x(t)} y={base + 18} className="li-t">{t}{unidad}</text></g>)}
+        {Array.from({ length: Math.floor((max - desde) / paso) + 1 }, (_, t) => desde + t * paso).filter((_, t, a) => t % Math.max(1, Math.ceil(a.length * 38 / w)) === 0).map(t => <g key={t}><line x1={x(t)} x2={x(t)} y1={base} y2={base + 5} className="li-regla" /><text x={x(t)} y={base + 18} className="li-t">{t}{unidad}</text></g>)}
         {meta != null && <><line x1={x(meta)} x2={x(meta)} y1={8} y2={base} className="li-meta" />
-        <text x={x(meta) + 5} y={16} className="li-meta-t">{metaTxt}</text></>}
+        <text x={x(meta) + (x(meta) + metaTxt.length * 6.4 + 8 > w ? -5 : 5)} y={16} textAnchor={x(meta) + metaTxt.length * 6.4 + 8 > w ? 'end' : 'start'} className="li-meta-t">{metaTxt}</text></>}
         {puntos.map((p, k) => {
           const esp = p.g === 'ES', ue = p.g === 'EU27_2020', on = p.g === sel
           return <g key={p.g} className="li-cuenta" style={{ transform: `translate(${x(p.v)}px, ${base - 8 - filas[k] * 13}px)` }} onClick={() => setSel(on ? null : p.g)}>

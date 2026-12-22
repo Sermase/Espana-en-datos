@@ -10,12 +10,16 @@ const lee = p => JSON.parse(readFileSync(ruta(p), 'utf8'))
 mkdirSync(ruta('src/generado'), { recursive: true }); mkdirSync(ruta('public/buscar'), { recursive: true })
 
 // ── 1) Secciones ──────────────────────────────────────────────────────────────────────────────
+const OCULTAS = { empresas: () => ({ grandes: false }), agricultura: () => ({ territorio: !!lee('public/agricultura/data/agricultura.json').regiones }) }
 const indice = {}
 for (const t of readdirSync(ruta('src'))) {
   if (!existsSync(ruta(`src/${t}/App.tsx`)) || ['acerca', 'datos', 'pantalla', 'agua'].includes(t)) continue
   const s = readFileSync(ruta(`src/${t}/App.tsx`), 'utf8')
   const xs = [...s.matchAll(/\{ id: '([\w-]+)'(?: as const)?, (?:nombre|n): (?:'([^']+)'|"([^"]+)"|`([^`$]+)`), icon:/g)].map(m => [m[1], m[2] ?? m[3] ?? m[4]])
-  if (xs.length) indice[t] = xs
+  // secciones que la página esconde cuando su dato no llega: tampoco salen en el buscador
+  const hay = OCULTAS[t]?.()
+  const ver = hay ? xs.filter(x => hay[x[0]] !== false) : xs
+  if (ver.length) indice[t] = ver
 }
 writeFileSync(ruta('src/generado/indice.json'), JSON.stringify(indice))
 

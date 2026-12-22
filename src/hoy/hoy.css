@@ -105,7 +105,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (prefers-reduced-motion: reduce) { .hmapa .hm-prov { opacity: 1; animation: none } }
 .hm-ley { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; font-size: 12.5px; color: var(--muted) }
 .hm-ley > i { width: 150px; height: 8px; border-radius: 2px }
-.hm-ley small { flex-basis: 100% }
+.hm-ley small { flex-basis: 100%; font-size: 12.5px }
 .hm-escala { display: inline-flex !important; align-items: center; gap: 6px; width: auto !important; height: auto !important }
 .hm-escala b { width: 10px; height: 10px; border-radius: 50%; background: #ff5fd2 }
 
@@ -185,7 +185,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sol-ficha { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 0; font-size: 14px; color: #c7dde4 }
 .sol-ficha svg { color: #ffc94a }
 .sol .nota { font-size: 12.5px; color: var(--muted); margin: 12px 0 0 }
-@media (max-width: 700px) { .sol-fila { grid-template-columns: 84px 1fr; gap: 6px } .sol-n { font-size: 10.5px } .sol-mando output { min-width: 7.5em; font-size: 13px } }
+@media (max-width: 700px) { .sol-fila { grid-template-columns: 104px 1fr; gap: 8px } .sol-n { font-size: 11.5px } .sol-mando output { min-width: 7.5em; font-size: 13px } }
 @media (prefers-reduced-motion: reduce) { .sol-luz, .sol-cenit { transition: none } }
 .sol-madrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: center }
 .sol-año { width: 100%; height: auto; touch-action: pan-y; cursor: crosshair }
@@ -194,6 +194,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sol-dia { stroke: var(--acc); stroke-width: 2 }
 .sol-punto { fill: #fff; stroke: var(--acc); stroke-width: 2 }
 @media (max-width: 900px) { .sol-madrid { grid-template-columns: 1fr } }
-@media (max-width: 700px) { .sol-año text { font-size: 17px } }
+@media (max-width: 700px) { .sol-año text { font-size: 18px } }
 .luz-ej { margin: 10px 0 0; padding-left: 18px; display: grid; gap: 4px; color: #c7dde4; font-size: 14.5px }
 .luz-ej b { color: #fff; font-weight: 600 }

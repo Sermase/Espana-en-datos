@@ -204,14 +204,14 @@ function Mapa({ d, pobProv }: { d: Datos; pobProv: Map<string, number> | null })
   if (!d.deleg) return null
   const val = (c: string) => { if (FORALES.has(c)) return null; const v = d.deleg!.prov[c]?.[k], p = pobProv?.get(c); return v != null && p ? (v * 1e6) / p : null }
   const rk = Object.keys(PROV).map(c => ({ c, v: val(c) })).filter(x => x.v != null).sort((a, b) => b.v! - a.v!) as { c: string; v: number }[]
-  const lo = rk.at(-1)?.v ?? 0, hi = rk[0]?.v ?? 1
+  const lo = rk.at(-1)?.v ?? 0
   return <div className="graficos">
     <Card t="Lo que se ingresa en cada provincia" lead={<>{k === 'irpf' ? 'IRPF' : 'Todos los impuestos'} ingresado en cada delegación de Hacienda, en euros por habitante, de {per(d.deleg.desde)} a {per(d.deleg.hasta)}. Más: <b>{PROV[rk[0]?.c]}</b> ({nf(rk[0]?.v ?? 0)} €/hab.); menos: {PROV[rk.at(-1)?.c ?? '']} ({nf(lo)} €).</>} fuente={AEAT}>
       <div className="modo" role="radiogroup" aria-label="Impuesto">{(['irpf', 'total'] as const).map(m => <button key={m} role="radio" aria-checked={k === m} className={k === m ? 'is-on' : ''} onClick={() => setK(m)}>{m === 'irpf' ? 'IRPF' : 'Todos'}</button>)}</div>
       {pobProv ? <MapaProvincias valor={val} fmt={v => `${nf(v)} €/hab.`} titulo="Recaudación por habitante en cada provincia" color={ACC} escala={['#24343b', '#5a3b2a', '#a8653a', '#f2b880', '#fff1e0']} sel={sel} onSel={setSel} nota="Se cuenta donde tiene el domicilio fiscal quien paga: las grandes empresas con sede en Madrid ingresan allí lo de toda España. País Vasco y Navarra, en gris: tienen hacienda propia." /> : <p className="note">Cargando población…</p>}
     </Card>
     <Card t="Ranking">
-      <Barras unidad="Euros por habitante en los últimos 12 meses" titulo="Recaudación por habitante" fmt={v => `${nf(v)} €`} limite={12} items={rk.map(x => ({ id: x.c, nombre: PROV[x.c], valor: x.v, destacado: sel === x.c, onClick: () => setSel(x.c), color: colorEscala(['#5a3b2a', '#a8653a', '#f2b880', '#fff1e0'], (x.v - lo) / ((hi - lo) || 1)) }))} />
+      <Barras unidad="Euros por habitante en los últimos 12 meses" titulo="Recaudación por habitante" fmt={v => `${nf(v)} €`} limite={12} items={rk.map((x, i) => ({ id: x.c, nombre: PROV[x.c], valor: x.v, destacado: sel === x.c, onClick: () => setSel(x.c), color: colorEscala(['#5a3b2a', '#a8653a', '#f2b880', '#fff1e0'], 1 - i / Math.max(1, rk.length - 1)) }))} />
     </Card>
   </div>
 }

@@ -13,5 +13,7 @@
 .tb-l::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: rgba(0,0,0,.55) }
 .tb-v .tb-l { color: #ffd166 }
 @keyframes tb-cae { 0% { transform: rotateX(90deg); opacity: .2 } 60% { transform: rotateX(-12deg) } 100% { transform: none } }
-@media (max-width: 700px) { .tablero { padding: 8px 6px } .tb-cab, .tb-fila { min-width: 0; gap: 5px; grid-template-columns: auto auto auto } .tb-fila span[role=cell] { gap: 1px } .tb-l { font-size: 8.5px; width: 7.2px; height: 15px; border-radius: 1px } }
+@media (max-width: 700px) { .tablero { padding: 8px 6px } .tb-cab, .tb-fila { min-width: 0; gap: 8px; grid-template-columns: minmax(0, 1fr) 96px 54px } .tb-fila { padding: 5px 2px; min-height: 34px } .tb-fila span[role=cell] { gap: 0; flex-wrap: nowrap; overflow: hidden } .tb-fila .tb-v { justify-content: flex-end } .tb-cab span:last-child { text-align: right }
+  /* en el móvil no caben 34 paletas por fila sin dejar la letra en 8 px: cada columna es una sola paleta larga */
+  .tb-l { font-size: 12.5px; width: auto; min-width: .28em; height: auto; line-height: 1.5; background: none; box-shadow: none } .tb-l::after { display: none } }
 @media (prefers-reduced-motion: reduce) { .tb-l { animation: none } }

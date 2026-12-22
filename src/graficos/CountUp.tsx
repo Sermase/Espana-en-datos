@@ -2,9 +2,9 @@ import { useEffect, useRef } from 'react'
 import { animate } from 'motion'
 import { reduced } from './util'
 
-/** Número que cuenta hasta su valor cuando aparece. */
-export function CountUp({ value, fmt, start = true, delay = 0, duration = 1.1 }: { value: number; fmt: (v: number) => string; start?: boolean; delay?: number; duration?: number }) {
-  const el = useRef<HTMLSpanElement>(null)
+/** Número que cuenta hasta su valor cuando aparece. Dentro de un <text> de SVG hay que pasar `svg`: ahí un <span> no se pinta. */
+export function CountUp({ value, fmt, start = true, delay = 0, duration = 1.1, svg = false }: { value: number; fmt: (v: number) => string; start?: boolean; delay?: number; duration?: number; svg?: boolean }) {
+  const el = useRef<HTMLSpanElement & SVGTSpanElement>(null)
   const from = useRef(0)
   const f = useRef(fmt); f.current = fmt
   useEffect(() => {
@@ -16,5 +16,5 @@ export function CountUp({ value, fmt, start = true, delay = 0, duration = 1.1 }:
     from.current = value
     return () => c.stop()
   }, [value, start, delay, duration])
-  return <span ref={el}>{fmt(start ? 0 : value)}</span>
+  return svg ? <tspan ref={el}>{fmt(start ? 0 : value)}</tspan> : <span ref={el}>{fmt(start ? 0 : value)}</span>
 }

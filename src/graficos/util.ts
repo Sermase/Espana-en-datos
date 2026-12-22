@@ -47,3 +47,18 @@ export function compact(v: number) {
   if (a >= 1e4) return nf(v / 1e3, 0) + ' mil'
   return nf(v, a < 10 && a % 1 ? 1 : 0)
 }
+
+/** Sitio que piden las cifras del eje vertical (11 px): así no se cortan las largas ni sobra hueco con las cortas. */
+export const margenEje = (ticks: number[], f: (v: number) => string, min = 24) => Math.max(min, Math.ceil(Math.max(...ticks.map(t => f(t).length)) * 5.9) + 9)
+/** Pantalla de móvil: rankings más cortos y etiquetas dentro del gráfico. */
+export const esMovil = () => typeof innerWidth !== 'undefined' && innerWidth < 700
+
+/** Marcas del eje horizontal. Si los valores son instantes y caben en pocos días, caen en horas en punto (0, 6, 12…) y no en cifras redondas de milisegundos. */
+export function marcasX(x0: number, x1: number, W: number) {
+  const span = x1 - x0, H = 36e5
+  if (x0 > 1e11 && span > 0 && span <= 96 * H) {
+    const paso = H * ([1, 2, 3, 6, 12, 24].find(p => span / (p * H) <= Math.max(2, W / 58)) ?? 24)
+    if (span >= paso) { const out: number[] = []; for (let v = Math.ceil(x0 / paso) * paso; v <= x1; v += paso) out.push(v); return out }
+  }
+  return niceTicks(x0, x1, Math.max(2, Math.floor(W / 85))).filter(v => v >= x0 && v <= x1)
+}

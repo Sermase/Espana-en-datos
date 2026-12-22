@@ -1,7 +1,7 @@
 import { useId, useMemo, useState, type KeyboardEvent, type PointerEvent, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import { CountUp } from './CountUp'
-import { niceTicks, useInView, useWidth } from './util'
+import { margenEje, marcasX, niceTicks, useInView, useWidth } from './util'
 import { sitioTip } from './tip'
 import { Leyenda, useOcultas } from './Leyenda'
 
@@ -58,18 +58,21 @@ export function LineChart({ series: entrada, alto = 200, titulo, fx, fy, fxEje, 
   const { off, setOff } = useOcultas()
   const series = useMemo(() => todas.filter(s => !off.has(s.id)), [todas, off])
   const id = useId()
-  const H = alto, L = 44, R = etiquetasFinal ? 58 : 12, T = 12, B = 24
 
   const all = series.flatMap(s => s.datos)
   const xs = useMemo(() => [...new Set(series.flatMap(s => s.datos.map(p => p[0])))].sort((a, b) => a - b), [series])
   const x0 = Math.min(...all.map(p => p[0]), ...(banda?.lo.map(p => p[0]) ?? [])), x1 = Math.max(...all.map(p => p[0]), ...(banda?.hi.map(p => p[0]) ?? []))
   const ys = [...all.map(p => p[1]), ...(banda ? [...banda.lo, ...banda.hi].map(p => p[1]) : [])]
   const ticksY = niceTicks(yMin ?? Math.min(...ys), yMax ?? Math.max(...ys))
+  const main = series.filter(s => !s.fondo)
+  // En ancho, el último valor va a la derecha de la línea; en estrecho, encima del punto, para no regalar un cuarto del gráfico
+  const dentro = W < 520, finales = etiquetasFinal ? main.map(s => fy(s.datos[s.datos.length - 1]?.[1] ?? 0)) : []
+  const H = alto, L = margenEje(ticksY, fy), R = !etiquetasFinal ? 12 : dentro ? 10 : Math.max(24, Math.ceil(Math.max(0, ...finales.map(f => f.length)) * 6.9) + 16), T = 18, B = 24
   const y0 = Math.min(ticksY[0], yMin ?? Infinity), y1 = yMax ?? ticksY[ticksY.length - 1]
   const px = (v: number) => L + ((v - x0) / (x1 - x0 || 1)) * Math.max(10, W - L - R)
   const py = (v: number) => T + (1 - (v - y0) / (y1 - y0 || 1)) * (H - T - B)
   const line = (d: Punto[]) => d.map((p, i) => `${i ? 'L' : 'M'}${px(p[0]).toFixed(1)} ${py(p[1]).toFixed(1)}`).join('')
-  const tx = ticksX ?? niceTicks(x0, x1, Math.max(2, Math.floor(W / 110))).filter(v => v >= x0 && v <= x1)
+  const tx = (t => t && t.length > 1 ? t : marcasX(x0, x1, W))(ticksX?.filter(v => v >= x0 && v <= x1))
 
   const near = (d: Punto[], x: number) => { let b = d[0]; for (const p of d) if (Math.abs(p[0] - x) < Math.abs(b[0] - x)) b = p; return b }
   const onMove = (e: PointerEvent<SVGRectElement>) => {
@@ -83,7 +86,6 @@ export function LineChart({ series: entrada, alto = 200, titulo, fx, fy, fxEje, 
     const i = hx == null ? xs.length - 1 : xs.indexOf(hx)
     setHx(xs[Math.max(0, Math.min(xs.length - 1, i + (e.key === 'ArrowRight' ? 1 : -1)))])
   }
-  const main = series.filter(s => !s.fondo)
   const tip = hx != null ? series.map(s => ({ s, p: near(s.datos, hx) })).filter(r => r.p && Math.abs(r.p[0] - hx) <= (x1 - x0) / 40) : []
   const ease = [0.2, 0.8, 0.2, 1] as const
 
@@ -110,13 +112,19 @@ export function LineChart({ series: entrada, alto = 200, titulo, fx, fy, fxEje, 
             <circle className={`g-mark ${m.tono === 'bajo' ? 'is-bajo' : ''}`} cx={px(m.x)} cy={py(m.y)} r={4.5} />
             <text className="g-mlabel" x={Math.min(W - R, Math.max(L, px(m.x)))} y={py(m.y) + (m.tono === 'bajo' ? 16 : -9)} textAnchor="middle">{m.texto}</text>
           </motion.g>)}
-          {etiquetasFinal && main.map((s, i) => {
-            const p = s.datos[s.datos.length - 1]
-            return <motion.g key={s.id} initial={{ opacity: 0 }} animate={{ opacity: seen ? 1 : 0 }} transition={{ delay: 1.2 + i * .15 }}>
-              <circle className="g-end" cx={px(p[0])} cy={py(p[1])} r={4.5} style={{ fill: s.color }} />
-              <text className="g-endlabel" x={px(p[0]) + 9} y={py(p[1]) + 4}><CountUp value={p[1]} fmt={fy} start={seen} delay={.2} /></text>
-            </motion.g>
-          })}
+          {etiquetasFinal && (() => {
+            // Varias series: a la derecha se separan para que no se pisen; dentro del gráfico, la más alta va encima, la más baja debajo y las de en medio solo si caben
+            let fin = main.filter(s => s.datos.length).map((s, i) => { const p = s.datos[s.datos.length - 1]; return { s, i, p, cx: px(p[0]), cy: py(p[1]), ty: py(p[1]) + (dentro ? -9 : 4) } }).sort((a, b) => a.cy - b.cy)
+            if (dentro && fin.length > 1) {
+              const u = fin[fin.length - 1]; u.ty = Math.min(H - B - 6, u.cy + 17)
+              fin = fin.filter((f, k) => k === 0 || k === fin.length - 1 || (f.ty - fin[k - 1].cy > 16 && u.ty - f.ty > 16))
+            } else for (let k = 1; k < fin.length; k++) if (fin[k].ty - fin[k - 1].ty < 14) fin[k].ty = fin[k - 1].ty + 14
+            const varias = fin.length > 1
+            return fin.map(({ s, i, p, cx, cy, ty }) => { const alIni = !dentro || cx - fy(p[1]).length * 7 < L; return <motion.g key={s.id} initial={{ opacity: 0 }} animate={{ opacity: seen ? 1 : 0 }} transition={{ delay: 1.2 + i * .15 }}>
+              <circle className="g-end" cx={cx} cy={cy} r={4.5} style={{ fill: s.color }} />
+              <text className="g-endlabel" x={alIni ? cx + 9 : Math.min(W - 2, cx + 6)} y={Math.max(11, ty)} textAnchor={alIni ? 'start' : 'end'} style={varias ? { fill: s.color } : undefined}><CountUp svg value={p[1]} fmt={fy} start={seen} delay={.2} /></text>
+            </motion.g> })
+          })()}
           {hx != null && <g className="g-cross" aria-hidden>
             <line x1={px(hx)} x2={px(hx)} y1={T} y2={H - B} />
             {tip.map(({ s, p }) => <circle key={s.id} cx={px(p[0])} cy={py(p[1])} r={4.5} style={{ fill: s.color }} />)}

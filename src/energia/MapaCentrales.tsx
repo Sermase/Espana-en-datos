@@ -116,25 +116,38 @@ export function MapaCentrales({ puntos, sel, onSel, etiqueta, tip, alto, on3D, r
   useEffect(() => { if (sel) { const q = pos.get(sel); if (q) ir(Math.max(t.k, 3.2), q) } }, [sel]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const k = t.k, kq = Math.pow(2, Math.round(Math.log2(k) * 4) / 4), esc = 1 / Math.pow(kq, 0.72)
+  // cuántas unidades del dibujo mide un píxel: en el móvil el mapa se encoge y sin esto los nombres quedaban en 4 px
+  const [upx, setUpx] = useState(1)
+  useEffect(() => { const el = svgR.current; if (!el) return; const ro = new ResizeObserver(([e]) => setUpx(Math.max(1, Math.max(VB.w / (e.contentRect.width || VB.w), VB.h / (e.contentRect.height || VB.h))))); ro.observe(el); return () => ro.disconnect() }, [])
   const orden = useMemo(() => [...puntos].sort((a, b) => b.mw - a.mw), [puntos])
   // nombres: los mayores de lejos y más cuanto más cerca
   const minEtq = k < 1.6 ? orden[5]?.mw ?? Infinity : k < 3 ? orden[14]?.mw ?? 0 : k < 6 ? 250 : 20
+  const letra = 10.5 * upx / Math.max(1, k) * (k > 1 ? Math.min(k, 1.15) : 1)
+  // de mayor a menor potencia; el nombre que pisaría a otro ya puesto no se escribe
+  const etq = (() => {
+    const cajas: [number, number, number, number][] = [], out: { p: PuntoCentral; x: number; y: number; izq: boolean }[] = []
+    for (const p of [...orden.filter(p => p.id === sel), ...orden.filter(p => p.mw >= minEtq && p.id !== sel)]) {
+      const q = pos.get(p.id)!, w = corto(p.n).length * letra * .62, sep = radio(p.mw) * esc + letra * .3, y = q[1] + letra * .34
+      // cerca del borde derecho (y de los botones) el nombre va a la izquierda del punto
+      const izq = t.applyX(q[0] + sep + w) > VB.x + VB.w - 58 * upx, x = izq ? q[0] - sep - w : q[0] + sep, c: [number, number, number, number] = [x, y - letra, x + w, y + letra * .25]
+      if (cajas.some(o => c[0] < o[2] && c[2] > o[0] && c[1] < o[3] && c[3] > o[1])) continue
+      cajas.push(c); out.push({ p, x: izq ? q[0] - sep : x, y, izq })
+    }
+    return out
+  })()
   const h = hov ? puntos.find(p => p.id === hov.id) : null
   return (
     <div className={`mc ${mueve ? 'is-moving' : ''} ${sel ? 'has-sel' : ''}`} style={{ height: alto }}>
       <svg ref={svgR} viewBox={`${VB.x} ${VB.y} ${VB.w} ${VB.h}`} preserveAspectRatio="xMidYMid meet" role="group" aria-label={etiqueta}
         onClick={e => { if (e.target === e.currentTarget || (e.target as Element).closest('.mc-fondo')) onSel(null) }}>
-        <g transform={t.toString()} style={{ ['--esc' as string]: esc }}>
+        <g transform={t.toString()} style={{ ['--esc' as string]: esc * upx }}>
           <g className="mc-fondo"><Fondo rios={rios} /></g>
           {red && <Lineas red={red} />}
           <g className="mc-puntos">
             <Puntos orden={orden} pos={pos} esc={esc} sel={sel} radio={radio} onSel={onSel} setHov={setHov} />
           </g>
           <g className="mc-etq" aria-hidden>
-            {orden.filter(p => p.mw >= minEtq || p.id === sel).map(p => {
-              const q = pos.get(p.id)!, r = radio(p.mw) * esc
-              return <text key={p.id} x={q[0] + r + 3 * esc} y={q[1] + 3.6 * esc} style={{ fontSize: 10.5 * esc }} className={p.id === sel ? 'is-on' : ''}>{corto(p.n)}</text>
-            })}
+            {etq.map(({ p, x, y, izq }) => <text key={p.id} x={x} y={y} textAnchor={izq ? 'end' : 'start'} style={{ fontSize: letra }} className={p.id === sel ? 'is-on' : ''}>{corto(p.n)}</text>)}
           </g>
         </g>
       </svg>

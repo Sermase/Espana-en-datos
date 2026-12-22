@@ -89,7 +89,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .li-regla { stroke: rgba(255,255,255,.35) }
 .li-t { font: 500 11px Oxanium, sans-serif; fill: var(--muted); text-anchor: middle }
 .li-meta { stroke: #ffd166; stroke-dasharray: 4 4 }
-.li-meta-t { font: 600 11px Oxanium, sans-serif; fill: #ffd166 }
+.li-meta-t { font: 600 11px Oxanium, sans-serif; fill: #ffd166; paint-order: stroke; stroke: var(--panel, #07141d); stroke-width: 4px }
 .li-cuenta { transition: transform .65s cubic-bezier(.2, .8, .2, 1); cursor: pointer }
 .li-n { font: 600 12px Barlow, sans-serif; fill: #c7dde4; text-anchor: middle; transition: transform .65s cubic-bezier(.2, .8, .2, 1) }
 .li-n.li-es { fill: var(--acc) }

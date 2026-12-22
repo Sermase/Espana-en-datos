@@ -81,7 +81,7 @@ export function Sol() {
         </div>
         <div className="sol-tabla" role="list" aria-label="Salida y puesta del sol por capital, de oeste a este">
           <div className="sol-fila sol-eje" aria-hidden><span />
-            <span className="sol-pista">{[6, 9, 12, 15, 18, 21].map(h => <em key={h} style={{ left: `${x(h * 60)}%` }}>{h}:00</em>)}{esHoy && <i className="sol-ahora" style={{ left: `${x(ahora)}%` }} />}</span>
+            <span className="sol-pista">{[6, 9, 12, 15, 18, 21].map(h => <em key={h} style={{ left: `${x(h * 60)}%` }}>{h}:00</em>)}{esHoy && x(ahora) >= 0 && x(ahora) <= 100 && <i className="sol-ahora" style={{ left: `${x(ahora)}%` }} />}</span>
           </div>
           {filas.map((f, i) => {
             const canaria = f.tz === 'Atlantic/Canary', sepa = canaria && filas[i - 1]?.tz !== f.tz
@@ -90,7 +90,7 @@ export function Sol() {
               <span className="sol-pista" onClick={() => setSel(sel === f.cod ? null : f.cod)}>
                 <i className="sol-luz" style={{ left: `${x(f.sale)}%`, width: `${x(f.pone) - x(f.sale)}%` }} aria-label={`${f.n}: sale a las ${hhmm(f.sale)} y se pone a las ${hhmm(f.pone)}`} />
                 <i className="sol-cenit" style={{ left: `${x(f.mediodia)}%` }} />
-                {esHoy && <i className="sol-ahora" style={{ left: `${x(ahora)}%` }} />}
+                {esHoy && x(ahora) >= 0 && x(ahora) <= 100 && <i className="sol-ahora" style={{ left: `${x(ahora)}%` }} />}
               </span>
             </div>
           })}
@@ -116,7 +116,7 @@ export function Sol() {
 
 /** El año de Madrid: la franja de luz entre la salida y la puesta, día a día; la raya marca el día elegido. */
 function Año({ madrid, n, onN, año }: { madrid: { k: number; sale: number; pone: number }[]; n: number; onN: (k: number) => void; año: number }) {
-  const W = 520, H = 260, L = 34, B = 22, D = madrid.length
+  const W = 520, H = 260, L = 40, B = 24, D = madrid.length
   const y0 = 4 * 60, y1 = 23 * 60
   const X = (k: number) => L + (k / (D - 1)) * (W - L - 6), Y = (m: number) => 6 + ((m - y0) / (y1 - y0)) * (H - B - 6)
   const zona = `M${madrid.map(d => `${X(d.k).toFixed(1)},${Y(d.sale).toFixed(1)}`).join('L')}L${[...madrid].reverse().map(d => `${X(d.k).toFixed(1)},${Y(d.pone).toFixed(1)}`).join('L')}Z`
@@ -126,7 +126,7 @@ function Año({ madrid, n, onN, año }: { madrid: { k: number; sale: number; pon
   return (
     <svg className="sol-año" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Horas de sol en Madrid a lo largo de ${año}: la franja va de la salida a la puesta del sol`} onPointerDown={elige} onPointerMove={e => e.buttons && elige(e)}>
       <defs><linearGradient id="sol-g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#ff8a5c" /><stop offset=".45" stopColor="#ffd36a" /><stop offset="1" stopColor="#ff7a6b" /></linearGradient></defs>
-      {[6, 9, 12, 15, 18, 21].map(h => <g key={h}><line x1={L} x2={W - 6} y1={Y(h * 60)} y2={Y(h * 60)} className="sol-reja" /><text x={L - 5} y={Y(h * 60) + 4} textAnchor="end">{h}:00</text></g>)}
+      {[6, 9, 12, 15, 18, 21].map(h => <g key={h}><line x1={L} x2={W - 6} y1={Y(h * 60)} y2={Y(h * 60)} className="sol-reja" /><text x={L - 5} y={Y(h * 60) + 4} textAnchor="end">{h} h</text></g>)}
       <path d={zona} fill="url(#sol-g)" opacity=".85" />
       {meses.map(m => <text key={m.k} x={X(m.k) + 4} y={H - 6}>{m.m}</text>)}
       <line x1={X(n)} x2={X(n)} y1={Y(d.sale) - 8} y2={Y(d.pone) + 8} className="sol-dia" />

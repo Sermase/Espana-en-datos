@@ -1,7 +1,7 @@
 import { motion } from 'motion/react'
 import { useState } from 'react'
 import { CountUp } from './CountUp'
-import { useInView } from './util'
+import { esMovil, useInView } from './util'
 
 export type Barra = { id: string | number; nombre: string; sub?: string; valor: number; color?: string; destacado?: boolean; onClick?: () => void }
 
@@ -11,7 +11,7 @@ export type Barra = { id: string | number; nombre: string; sub?: string; valor: 
  * Se pueden tocar: sin `onClick` propio, tocar una barra la resalta y cuenta su puesto, su parte del total
  * (si todas son positivas) y cuánto está del primero; otro toque la suelta.
  */
-export function Barras({ items, fmt, titulo, desde = 0, max, limite = 12, unidad, suma = false }: {
+export function Barras({ items, fmt, titulo, desde = 0, max, limite: tope = 12, unidad, suma = false }: {
   items: Barra[]; fmt: (v: number) => string; titulo: string; desde?: number; max?: number; limite?: number
   /** qué se mide, encima de las barras (p. ej. «Médicos por cada 100.000 habitantes») */
   unidad?: string
@@ -20,7 +20,10 @@ export function Barras({ items, fmt, titulo, desde = 0, max, limite = 12, unidad
 }) {
   const [ref, seen] = useInView<HTMLUListElement>()
   const [all, setAll] = useState(false), [ojo, setOjo] = useState<Barra['id'] | null>(null)
-  const shown = all ? items : items.slice(0, limite)
+  // en el móvil, ocho filas y el resto a un toque; lo destacado (España, tu comunidad) sale siempre, con su puesto
+  const limite = esMovil() && items.length > 10 ? Math.min(tope, 8) : tope
+  const lejos = all ? [] : items.flatMap((x, i) => i >= limite && x.destacado ? [{ x, puesto: i + 1 }] : []).slice(0, 2)
+  const shown = all ? items : [...items.slice(0, limite), ...lejos.map(l => l.x)], puestoDe = new Map(lejos.map(l => [l.x.id, l.puesto]))
   const hi = max ?? Math.max(...items.map(i => i.valor))
   // con valores negativos, las barras salen de un cero común (divergentes)
   const neg = items.some(i => i.valor < 0)
@@ -35,9 +38,9 @@ export function Barras({ items, fmt, titulo, desde = 0, max, limite = 12, unidad
       <ul className={`g-bars ${ojo != null ? 'is-ojo' : ''}`} ref={ref} aria-label={titulo}>
         {shown.map((it, i) => {
           const propio = !!it.onClick, mira = ojo === it.id
-          return <li key={it.id} className={`${it.destacado ? 'is-dest' : ''} ${mira ? 'is-mira' : ''}`}>
+          return <li key={it.id} className={`${it.destacado ? 'is-dest' : ''} ${mira ? 'is-mira' : ''} ${puestoDe.has(it.id) ? 'is-lejos' : ''}`}>
             <button type="button" className="g-bar" aria-expanded={propio ? undefined : mira} onClick={propio ? it.onClick : () => setOjo(mira ? null : it.id)}>
-              <span className="g-bar-n">{it.nombre}{it.sub && <small>{it.sub}</small>}</span>
+              <span className="g-bar-n">{puestoDe.has(it.id) && <em>{puestoDe.get(it.id)}.º</em>}<span className="g-bar-nom">{it.nombre}</span>{it.sub && <small>{it.sub}</small>}</span>
               <span className={`g-bar-t ${neg ? 'is-div' : ''}`}>
                 {neg && <span className="g-zero" style={{ left: `${(-lo / span) * 100}%` }} />}
                 <motion.i className={it.valor < 0 ? 'is-neg' : ''} style={{ background: it.color, left: geo(it.valor).left }} initial={{ width: 0 }} animate={{ width: seen ? geo(it.valor).width : 0 }} transition={{ duration: .8, delay: Math.min(i, 14) * .05, ease: [0.2, 0.8, 0.2, 1] }} />

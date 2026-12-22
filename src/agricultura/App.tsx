@@ -137,6 +137,7 @@ export default function App() {
   const go = (s: Sec) => { setSec(s); history.replaceState(null, '', `#${s}`); scrollTo({ top: 0, behavior: 'smooth' }) }
   if (err) return <main className="eco boot"><p>No se han podido cargar los datos. Vuelve a intentarlo en un rato.</p></main>
   if (!d) return <main className="eco boot"><Wheat size={28} /><p>Cargando…</p></main>
+  if (sec === 'territorio' && !d.regiones) setSec('produce')
   const t = ult(d.produccion?.total), ce = ult(d.cabaña?.cerdos?.es), ec = ult(d.ecologica?.series.ES)
   return (
     <main className="eco">

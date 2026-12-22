@@ -59,7 +59,7 @@ export function MapaPuntos({ puntos, hasta, titulo, sel, onSel, alto = 0.78, ciu
           ) })}
         </svg>
         {s && sp && (
-          <div className="mpu-ficha" style={{ left: Math.min(Math.max(sp[0], 110), W - 110), top: sp[1] }} role="status">
+          <div className={`mpu-ficha ${sp[1] < 110 ? 'is-abajo' : ''}`} style={{ left: Math.min(Math.max(sp[0], 110), W - 110), top: sp[1] }} role="status">
             <b>{s.n}</b>{s.sub && <span>{s.sub}</span>}
           </div>
         )}

@@ -12,7 +12,7 @@
 .g-end { fill: currentColor }
 .g-mark { fill: var(--g-ink) }
 .g-mark.is-bajo { fill: #ff4d5e }
-.g-endlabel { font: 600 12.5px Barlow, system-ui, sans-serif; fill: var(--g-ink) }
+.g-endlabel { font: 600 12.5px Barlow, system-ui, sans-serif; fill: var(--g-ink); paint-order: stroke; stroke: var(--g-surface); stroke-width: 4px; stroke-linejoin: round }
 .g-mlabel { font: 600 11px Barlow, system-ui, sans-serif; fill: var(--g-ink2); paint-order: stroke; stroke: var(--g-surface); stroke-width: 3px }
 .g-cross line { stroke: var(--g-ink2); stroke-width: 1 }
 .g-cross circle { fill: currentColor }
@@ -46,7 +46,7 @@
 button.g-bar { cursor: pointer }
 button.g-bar:hover, button.g-bar:focus-visible { background: rgba(255, 255, 255, .045) }
 .g-bar-n { grid-area: n; min-width: 0; font-size: 14.5px; line-height: 1.3; display: block }
-.g-bar-n small { color: #86a9b5; font-size: 12px; margin-left: 8px; white-space: nowrap }
+.g-bar-n small { color: #86a9b5; font-size: 12px; display: inline-block } .g-bar-n .g-bar-nom { margin-right: 8px }
 .g-bar-t { grid-area: t; position: relative; height: 6px; border-radius: 3px; background: rgba(160, 220, 240, .06) }
 .g-bar-t i { position: absolute; top: 0; display: block; height: 6px; border-radius: 0 4px 4px 0; background: currentColor }
 .g-bar-t i.is-neg { border-radius: 4px 0 0 4px; transform-origin: right }
@@ -54,7 +54,7 @@ button.g-bar:hover, button.g-bar:focus-visible { background: rgba(255, 255, 255,
 .g-bars li:not(.is-dest) .g-bar-t i { opacity: .85 }
 .g-bars li.is-dest .g-bar-n { color: #fff; font-weight: 600 }
 .g-bar b { grid-area: v; white-space: nowrap; text-align: right; font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums }
-.g-more { margin-top: 4px; background: none; border: 0; color: var(--acc, #3fe6ff); font: 600 13px Barlow, sans-serif; cursor: pointer; padding: 4px }
+.g-more { margin-top: 4px; min-height: 40px; background: none; border: 0; color: var(--acc, #3fe6ff); font: 600 13px Barlow, sans-serif; cursor: pointer; padding: 4px }
 
 /* Columnas */
 .g-col path { fill: currentColor; opacity: .75; transition: opacity .15s }
@@ -94,7 +94,7 @@ button.g-bar:hover, button.g-bar:focus-visible { background: rgba(255, 255, 255,
 .sk-hilo { fill: none; stroke: #fff; stroke-dasharray: 1 14; stroke-linecap: round; animation: sk-flujo 2.4s linear infinite; pointer-events: none; transition: opacity .25s }
 @keyframes sk-flujo { to { stroke-dashoffset: -30 } }
 @media (prefers-reduced-motion: reduce) { .sk-hilo { animation: none; stroke-dasharray: none; opacity: .12 !important } }
-@media (max-width: 620px) { .sk-lab { font-size: 11.5px } .sk-v { font-size: 10.5px } }
+@media (max-width: 620px) { .sk-lab { font-size: 11.5px } .sk-v { font-size: 11.5px } }
 .sk-guia { fill: none; stroke: var(--g-muted); stroke-width: 1; opacity: .7 }
 
 /* leyendas que ocultan y enseñan series */
@@ -142,3 +142,11 @@ button.g-bar:hover, button.g-bar:focus-visible { background: rgba(255, 255, 255,
 /* Qué mide el gráfico, encima: «Muertes al año», «Médicos por cada 100.000 habitantes»… */
 .g-unidad { margin: 0 0 6px; font-size: 12.5px; color: var(--g-muted, #86a9b5); letter-spacing: .01em }
 .carrera > .g-unidad { margin-bottom: 4px }
+
+.g-bar-n em { font-style: normal; color: #86a9b5; font-weight: 500; margin-right: 6px; font-variant-numeric: tabular-nums }
+.g-bars li.is-lejos { border-top: 1px dashed rgba(160, 220, 240, .22) } .g-bars li.is-lejos + li.is-lejos { border-top: 0 }
+.cr-n.is-fuera { flex: none; padding: 0 }
+@media (max-width: 700px) {
+  .g-bar { padding: 5px 2px 6px; row-gap: 3px; column-gap: 10px } .g-bar-n { font-size: 14px; line-height: 1.25 }
+  .g-bar-t, .g-bar-t i { height: 5px }
+}

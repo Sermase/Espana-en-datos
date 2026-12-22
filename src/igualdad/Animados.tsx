@@ -59,7 +59,7 @@ export function RelojBrecha({ brecha, año, sub }: { brecha: number; año: numbe
       </g>
       <circle cx={C} cy={C} r={4} className="rl-eje" />
       <text x={C} y={C + 34} textAnchor="middle" className="rl-n">{n}</text>
-      <text x={C} y={C + 52} textAnchor="middle" className="rl-u">días sin cobrar</text>
+      <text x={C} y={C + 57} textAnchor="middle" className="rl-u">días sin cobrar</text>
     </svg>
     <p className="rl-pie">Desde el <b>{fechaDe(dias, año)}</b>{sub ? <>, {sub}</> : null}</p>
   </div>

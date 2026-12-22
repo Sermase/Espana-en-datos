@@ -136,7 +136,7 @@ function Estado({ d }: { d: Datos }) {
     {ind && (() => {
       const lleno = (i: number) => ind.lista.filter(x => x.v[i] != null).length
       let k = ind.años.length - 1; while (k > 0 && lleno(k) < lleno(k - 1) * 0.6) k--
-      const it = ind.lista.filter(x => x.v[k] != null).sort((a, b) => (b.v[k] ?? 0) - (a.v[k] ?? 0))
+      const it = ind.lista.filter(x => x.v[k] != null).map(x => ({ ...x, n: CNAE[x.id] ?? x.n })).sort((a, b) => (b.v[k] ?? 0) - (a.v[k] ?? 0))
       return <Card t="Qué industrias investigan" wide lead={<>Gasto en I+D de las empresas por actividad en {ind.años[k]}. Encabeza <b>{it[0]?.n.toLowerCase()}</b> ({mill(it[0]?.v[k] ?? 0)}), seguida de {it[1]?.n.toLowerCase()} y {it[2]?.n.toLowerCase()}.</>}>
         <Barras titulo={`Gasto en I+D de las empresas por actividad, ${ind.años[k]}`} fmt={mill} limite={14} items={it.map(x => ({ id: x.id, nombre: x.n, valor: x.v[k] ?? 0, color: ACC }))} />
         <p className="nota">Eurostat, I+D de las empresas por rama (CNAE). Algunas ramas no se publican por secreto estadístico.</p>
@@ -164,6 +164,9 @@ function curiosidades(d: Datos) {
     rg && <>Por comunidades, la I+D va del {nf(rg.l.at(-1)!.v, 2)} % del PIB de {rg.l.at(-1)!.n} al <b>{nf(rg.l[0].v, 2)} %</b> de {rg.l[0].n} ({rg.año}).</>,
   ]
 }
+
+/** Actividades que el dato guardado aún trae en inglés. */
+const CNAE: Record<string, string> = { 'C13-C15': 'Textil, ropa y cuero', 'C16-C18': 'Madera, papel e impresión', C19: 'Refino de petróleo', 'C25-C30': 'Metal, electrónica, maquinaria y vehículos', C31: 'Muebles', D35_E36: 'Electricidad, gas y agua', 'E37-E39': 'Residuos y saneamiento', H50: 'Transporte marítimo', H51: 'Transporte aéreo', H52: 'Almacenes y logística', H53: 'Correos y mensajería', 'J58-J60': 'Edición, cine y televisión', L68: 'Inmobiliarias', 'M69-M71': 'Consultoría, ingeniería y servicios jurídicos', 'M73-M75': 'Publicidad y otros servicios profesionales', N77: 'Alquiler de equipos', N78: 'Empleo temporal', N79: 'Agencias de viajes', N80: 'Seguridad privada', N81: 'Limpieza y jardinería', N82: 'Servicios de oficina', P85: 'Educación', Q87_Q88: 'Residencias y servicios sociales' }
 
 export default function App() {
   const [d, setD] = useState<Datos | null>(null), [err, setErr] = useState(false)
