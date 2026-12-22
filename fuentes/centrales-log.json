@@ -1,17 +1,16 @@
 {
  "osm": {
   "errores": [
-   "centrales overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the req",
+   "centrales overpass-api.de: fetch failed",
    "centrales overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.",
-   "centrales maps.mail.ru: HTTP 504 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</h1></center> <",
-   "centrales overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the req",
-   "centrales overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.",
-   "red overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the req",
+   "red overpass-api.de: fetch failed",
    "red overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.",
-   "red maps.mail.ru: HTTP 504 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3."
+   "red maps.mail.ru: HTTP 504 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</h1></center> <",
+   "red overpass-api.de: fetch failed",
+   "red overpass.kumi.systems: HTTP 200 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3."
   ],
-  "plantas": 5569,
-  "conPotencia": 2058
+  "plantas": 5582,
+  "conPotencia": 2065
  },
  "wikidata": {
   "centrales": 164
@@ -23,10 +22,10 @@
   ]
  },
  "red": {
-  "tramos400": 1890,
-  "tramos220": 3192,
-  "km400": 15409,
-  "km220": 15781
+  "tramos400": 1913,
+  "tramos220": 3218,
+  "km400": 15411,
+  "km220": 15782
  },
  "corregidas": [
   "Planta Solar Saucedilla I solar: 3475 → 3.5",
@@ -44,6 +43,8 @@
   "Planta Solar Vegasolar 2 solar: 4998 → 5",
   "Planta Solar Fotovoltaica Almansa II solar: 2966 → 3",
   "Central Hidráulica de Aribe hidraulica: 625 → 0.6",
+  "null solar: 1287 → 1.3",
+  "null solar: 1477 → 1.5",
   "Parque Eólico I+D+i Walqa eolica: 625 → 0.6",
   "Parque Eólico La Estancia eolica: 7875 → 7.9"
  ],
@@ -64,7 +65,7 @@
   "Arranbideko zentrala"
  ],
  "unidas": {
-  "total": 1916,
+  "total": 1918,
   "soloWikidata": 35,
   "porTec": {
    "nuclear": {
@@ -84,8 +85,8 @@
     "mw": 4429
    },
    "solar": {
-    "n": 619,
-    "mw": 26010
+    "n": 621,
+    "mw": 26013
    },
    "termica": {
     "n": 32,

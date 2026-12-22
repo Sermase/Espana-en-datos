@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-16T08:18:32.828Z",
+ "fecha": "2026-12-22T21:49:30.774Z",
  "avisos": [],
  "uso_I_IU3": {
-  "filas": 73544,
+  "filas": 78177,
   "dims": {
    "freq": [
     "A"
@@ -79,7 +79,7 @@
  },
  "usoIndic": "I_IU3",
  "nunca": {
-  "filas": 67774,
+  "filas": 72204,
   "dims": {
    "freq": [
     "A"
@@ -155,7 +155,7 @@
   }
  },
  "actividades": {
-  "filas": 33072,
+  "filas": 36130,
   "dims": {
    "freq": [
     "A"
@@ -242,7 +242,7 @@
   }
  },
  "compras": {
-  "filas": 21425,
+  "filas": 25371,
   "dims": {
    "freq": [
     "A"
@@ -318,7 +318,7 @@
   }
  },
  "competencias": {
-  "filas": 12481,
+  "filas": 17066,
   "dims": {
    "freq": [
     "A"

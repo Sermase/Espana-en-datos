@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-16T08:18:59.624Z",
+ "fecha": "2026-12-22T21:50:03.958Z",
  "avisos": [],
  "emancipacion": {
   "filas": 777,
@@ -106,7 +106,7 @@
   }
  },
  "tamHogar": {
-  "filas": 824,
+  "filas": 835,
   "fijo": {},
   "dims": {
    "freq": [
@@ -149,7 +149,7 @@
   }
  },
  "satisfaccion": {
-  "filas": 988,
+  "filas": 1012,
   "fijo": {},
   "dims": {
    "freq": [

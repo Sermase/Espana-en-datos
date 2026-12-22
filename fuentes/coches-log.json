@@ -1,29 +1,10 @@
 {
  "avisos": [],
- "propulsion": {
-  "0": 232022,
-  "1": 48409,
-  "2": 56074,
-  "3": 12,
-  "6": 13327,
-  "7": 22,
-  "8": 2,
-  "9": 2,
-  "": 1673,
-  "A": 1,
-  "B": 2
- },
- "catElec": {
-  "HEV": 130996,
-  "BEV": 54816,
-  "PHEV": 44889,
-  "REEV": 846,
-  "FCEV": 1
- },
+ "propulsion": {},
+ "catElec": {},
  "meses": [
-  "2026-11: 106841 nuevos, 16216 usados importados",
-  "2026-10: 101556 nuevos, 16064 usados importados",
-  "2026-09: 96677 nuevos, 14192 usados importados"
+  "2026-11: 404 10",
+  "2026-10: 404 10"
  ],
  "topModelos": [
   "DACIA|SANDERO 340193",

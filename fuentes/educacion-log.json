@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-16T08:18:43.149Z",
+ "fecha": "2026-12-22T21:49:47.135Z",
  "avisos": [],
  "abandono": {
   "filas": 3007,
@@ -200,7 +200,7 @@
  },
  "gastoNivel": "ED02-8",
  "campos": {
-  "filas": 5067,
+  "filas": 5616,
   "fijo": {},
   "dims": {
    "freq": [

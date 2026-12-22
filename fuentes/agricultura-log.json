@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-16T08:21:50.577Z",
+ "fecha": "2026-12-22T22:11:00.075Z",
  "avisos": [
   "regiones: sin tabla regional"
  ],
  "cuentas": {
-  "filas": 8877,
+  "filas": 9027,
   "fijo": {
    "indic_agr": "PRD_BP"
   },

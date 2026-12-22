@@ -1,15 +1,15 @@
 {
  "avisos": [],
+ "tiempo": "HTTP 429",
  "ree": [
   "PVPC: 24",
   "Precio mercado spot: 96"
  ],
- "fecha": "2026-12-22T14:52:24.571Z",
+ "fecha": "2026-12-22T22:43:38.634Z",
  "claves": [
   "actualizado",
   "sismos",
   "avisos",
-  "tiempo",
   "boe",
   "mercado"
  ]

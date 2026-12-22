@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-16T08:16:41.474Z",
+ "fecha": "2026-12-22T21:47:22.823Z",
  "avisos": [],
- "unesco": 49,
+ "unesco": 50,
  "museos": 2488,
  "visitas": [
   "Museo Picasso de Barcelona 1130500 2024",
@@ -25,7 +25,7 @@
   "Bibliotecas públicas: 118"
  ],
  "resumen": {
-  "unesco": 49,
+  "unesco": 50,
   "museos": 2488,
   "cinePct": 36.8,
   "cineAño": "2022",
@@ -53,6 +53,7 @@
    1994,
    1996,
    1996,
+   1997,
    1997,
    1997,
    1997,

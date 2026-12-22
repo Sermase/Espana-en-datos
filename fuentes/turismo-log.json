@@ -533,6 +533,7 @@
    "Melilla. Pernoctaciones. Residentes en el extranjero."
   ],
   "periodos": [
+   11,
    10,
    9,
    8,
@@ -543,15 +544,14 @@
    3,
    2,
    1,
-   12,
-   11
+   12
   ]
  },
  "provinciasSinCodigo": [],
  "hotel": {
-  "meses": 334,
+  "meses": 335,
   "primero": "1999-01",
-  "ultimo": "2026-10",
+  "ultimo": "2026-11",
   "provincias": 52
  },
  "tabla2066": {
@@ -571,6 +571,7 @@
    "Melilla. Personal empleado."
   ],
   "periodos": [
+   11,
    10,
    9,
    8,
@@ -581,8 +582,7 @@
    3,
    2,
    1,
-   12,
-   11
+   12
   ]
  },
  "ocupacion": 53,
@@ -603,6 +603,7 @@
    "Chiclana de la Frontera. Pernoctaciones. Total categorías. Residentes en el Extranjero. Dato. "
   ],
   "periodos": [
+   11,
    10,
    9,
    8,
@@ -613,8 +614,7 @@
    3,
    2,
    1,
-   12,
-   11
+   12
   ]
  },
  "tabla75197": {
@@ -634,6 +634,7 @@
    "Chiclana de la Frontera. Pernoctaciones. Total categorías. Residentes en el Extranjero. Dato. "
   ],
   "periodos": [
+   11,
    10,
    9,
    8,
@@ -644,50 +645,49 @@
    3,
    2,
    1,
-   12,
-   11
+   12
   ]
  },
  "puntos": [
   {
    "n": "Barcelona",
-   "tot": 22129486,
-   "ext": 19203096
+   "tot": 22067551,
+   "ext": 19148176
   },
   {
    "n": "Madrid",
-   "tot": 21713274,
-   "ext": 14392301
+   "tot": 21723052,
+   "ext": 14423970
   },
   {
    "n": "San Bartolomé De Tirajana",
-   "tot": 13160164,
-   "ext": 11722309
+   "tot": 13164210,
+   "ext": 11728126
   },
   {
    "n": "Benidorm",
-   "tot": 11366096,
-   "ext": 7257652
+   "tot": 11326152,
+   "ext": 7243543
   },
   {
    "n": "Adeje",
-   "tot": 10977381,
-   "ext": 10402725
+   "tot": 10962706,
+   "ext": 10388933
   },
   {
    "n": "Palma De Mallorca",
-   "tot": 10316941,
-   "ext": 9488034
+   "tot": 10276563,
+   "ext": 9447676
   },
   {
    "n": "Calviá",
-   "tot": 9849093,
-   "ext": 9235304
+   "tot": 9857372,
+   "ext": 9241617
   },
   {
    "n": "Pajara",
-   "tot": 8175364,
-   "ext": 7183009
+   "tot": 8175158,
+   "ext": 7224258
   }
  ],
  "tabla46141": {

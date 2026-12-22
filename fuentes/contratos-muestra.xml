@@ -1,35 +1,37 @@
 
-        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232762</id>
-        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=ONYk6r5m8%2F9eKgd8LfVV9g%3D%3D"/>
-        <summary type="text">Id licitación: 7547/2026; Órgano de Contratación: Concejalía Delegada en Materia de Contratación del Ayuntamiento de Torremolinos; Importe: 102340 EUR; Estado: RES</summary>
-        <title>Suministro e Instalación de pavimento deportivo en el pabellón San Francisco de Asís de Torremolinos</title>
-        <updated>2026-12-14T20:06:34.421+01:00</updated>
+        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20287702</id>
+        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=6dpXSzIBFexVYjgxA4nMUw%3D%3D"/>
+        <summary type="text">Id licitación: 26/041/3; Órgano de Contratación: Empresa Municipal de Transportes de Madrid, S.A.; Importe: 1328551.34 EUR; Estado: ADJ</summary>
+        <title>Servicio de mantenimiento integral de la estación de repostado de gas natural comprimido del centro de operaciones de Sanchinarro de EMT Madrid.</title>
+        <updated>2026-12-21T20:08:07.940+01:00</updated>
         <cac-place-ext:ContractFolderStatus>
-            <cbc:ContractFolderID>7547/2026</cbc:ContractFolderID>
-            <cbc-place-ext:ContractFolderStatusCode languageID="es" listURI="https://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc">RES</cbc-place-ext:ContractFolderStatusCode>
+            <cbc:ContractFolderID>26/041/3</cbc:ContractFolderID>
+            <cbc-place-ext:ContractFolderStatusCode languageID="es" listURI="https://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc">ADJ</cbc-place-ext:ContractFolderStatusCode>
+            <cbc:UUID schemeName="TED">515356d1-08c1-448c-9d54-8ad57eab5332</cbc:UUID>
             <cac-place-ext:LocatedContractingParty>
-                <cbc:ContractingPartyTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc">3</cbc:ContractingPartyTypeCode>
+                <cbc:ContractingPartyTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc">11</cbc:ContractingPartyTypeCode>
                 <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">1</cbc:ActivityCode>
-                <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=ceyRJFEbiv2iEJrVRqloyA%3D%3D</cbc:BuyerProfileURIID>
+                <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">109</cbc:ActivityCode>
+                <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=CLE9%2BrG4JuMQK2TEfXGy%2BA%3D%3D</cbc:BuyerProfileURIID>
                 <cac:Party>
-                    <cbc:WebsiteURI>http://www.torremolinos.es</cbc:WebsiteURI>
+                    <cbc:WebsiteURI>http://www.emtmadrid.es</cbc:WebsiteURI>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="DIR3">L01299018</cbc:ID>
+                        <cbc:ID schemeName="DIR3">LA0008678</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="NIF">P2910300I</cbc:ID>
+                        <cbc:ID schemeName="NIF">A28046316</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="ID_PLATAFORMA">31274130171173</cbc:ID>
+                        <cbc:ID schemeName="ID_PLATAFORMA">51011200144880</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyName>
-                        <cbc:Name>Concejalía Delegada en Materia de Contratación del Ayuntamiento de Torremolinos</cbc:Name>
+                        <cbc:Name>Empresa Municipal de Transportes de Madrid, S.A.</cbc:Name>
                     </cac:PartyName>
                     <cac:PostalAddress>
-                        <cbc:CityName>Torremolinos</cbc:CityName>
-                        <cbc:PostalZone>29620</cbc:PostalZone>
+                        <cbc:CityName>Madrid</cbc:CityName>
+                        <cbc:PostalZone>28007</cbc:PostalZone>
                         <cac:AddressLine>
-                            <cbc:Line>Plaza Blas Infante, 1</cbc:Line>
+                            <cbc:Line>Cerro de la Plata, 4</cbc:Line>
                         </cac:AddressLine>
                         <cac:Country>
                             <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
@@ -37,30 +39,30 @@
                         </cac:Country>
                     </cac:PostalAddress>
                     <cac:Contact>
-                        <cbc:Name>Concejalía Delegada en Materia de Contratación del Ayuntamiento de Torremolinos</cbc:Name>
-                        <cbc:Telephone>952379439</cbc:Telephone>
-                        <cbc:ElectronicMail>contratacion@ayto-torremolinos.es</cbc:ElectronicMail>
+                        <cbc:Name>Empresa Municipal de Transportes de Madrid, S.A.</cbc:Name>
+                        <cbc:Telephone>912093839</cbc:Telephone>
+                        <cbc:ElectronicMail>contratacion@emtmadrid.es</cbc:ElectronicMail>
                     </cac:Contact>
                 </cac:Party>
                 <cac-place-ext:ParentLocatedParty>
                     <cac:PartyName>
-                        <cbc:Name>Torremolinos</cbc:Name>
+                        <cbc:Name>Empresa Municipal de Transportes de Madrid, S.A.</cbc:Name>
                     </cac:PartyName>
                     <cac-place-ext:ParentLocatedParty>
                         <cac:PartyName>
-                            <cbc:Name>Ayuntamientos</cbc:Name>
+                            <cbc:Name>Madrid</cbc:Name>
                         </cac:PartyName>
                         <cac-place-ext:ParentLocatedParty>
                             <cac:PartyName>
-<cbc:Name>Málaga</cbc:Name>
+<cbc:Name>Comunidad de Madrid</cbc:Name>
                             </cac:PartyName>
                             <cac-place-ext:ParentLocatedParty>
 <cac:PartyName>
-    <cbc:Name>Andalucía</cbc:Name>
+    <cbc:Name>SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES</cbc:Name>
 </cac:PartyName>
 <cac-place-ext:ParentLocatedParty>
     <cac:PartyName>
-        <cbc:Name>ENTIDADES LOCALES</cbc:Name>
+        <cbc:Name>OTRAS ENTIDADES DEL SECTOR PÚBLICO</cbc:Name>
     </cac:PartyName>
     <cac-place-ext:ParentLocatedParty>
         <cac:PartyName>
@@ -74,24 +76,23 @@
                 </cac-place-ext:ParentLocatedParty>
             </cac-place-ext:LocatedContractingParty>
             <cac:ProcurementProject>
-                <cbc:Name>Suministro e Instalación de pavimento deportivo en el pabellón San Francisco de Asís de Torremolinos</cbc:Name>
-                <cbc:TypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractCode-2.08.gc">1</cbc:TypeCode>
-                <cbc:SubTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/GoodsContractCode-1.04.gc">2</cbc:SubTypeCode>
-                <cbc:MixContractIndicator>true</cbc:MixContractIndicator>
+                <cbc:Name>Servicio de mantenimiento integral de la estación de repostado de gas natural comprimido del centro de operaciones de Sanchinarro de EMT Madrid.</cbc:Name>
+                <cbc:TypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractCode-2.08.gc">2</cbc:TypeCode>
+                <cbc:SubTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/ServiceContractCode-1.04.gc">27</cbc:SubTypeCode>
+                <cbc:MixContractIndicator>false</cbc:MixContractIndicator>
                 <cac:BudgetAmount>
-                    <cbc:EstimatedOverallContractAmount currencyID="EUR">102340</cbc:EstimatedOverallContractAmount>
-                    <cbc:TotalAmount currencyID="EUR">123831.4</cbc:TotalAmount>
-                    <cbc:TaxExclusiveAmount currencyID="EUR">102340</cbc:TaxExclusiveAmount>
+                    <cbc:EstimatedOverallContractAmount currencyID="EUR">1594261.61</cbc:EstimatedOverallContractAmount>
+                    <cbc:TotalAmount currencyID="EUR">1607547.12</cbc:TotalAmount>
+                    <cbc:TaxExclusiveAmount currencyID="EUR">1328551.34</cbc:TaxExclusiveAmount>
                 </cac:BudgetAmount>
                 <cac:RequiredCommodityClassification>
-                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">44112240</cbc:ItemClassificationCode>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">50531200</cbc:ItemClassificationCode>
                 </cac:RequiredCommodityClassification>
                 <cac:RequiredCommodityClassification>
-                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">45432113</cbc:ItemClassificationCode>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">50531300</cbc:ItemClassificationCode>
                 </cac:RequiredCommodityClassification>
                 <cac:RealizedLocation>
-                    <cbc:CountrySubentity>Málaga</cbc:CountrySubentity>
-                    <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES617</cbc:CountrySubentityCode>
+                    <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
                     <cac:Address>
                         <cac:Country>
                             <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
@@ -100,38 +101,32 @@
                     </cac:Address>
                 </cac:RealizedLocation>
                 <cac:PlannedPeriod>
-                    <cbc:DurationMeasure unitCode="DAY">60</cbc:DurationMeasure>
+                    <cbc:DurationMeasure unitCode="MON">36</cbc:DurationMeasure>
                 </cac:PlannedPeriod>
-                <cac:ContractExtension>
-                    <cac:OptionValidityPeriod>
-                        <cbc:Description>El contrato no prorrogable, rigiendo el art 29 LCSP</cbc:Description>
-                    </cac:OptionValidityPeriod>
-                </cac:ContractExtension>
             </cac:ProcurementProject>
             <cac:TenderResult>
-                <cbc:ResultCode listURI="http://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc">9</cbc:ResultCode>
-                <cbc:Description>Mejor oferta</cbc:Description>
-                <cbc:AwardDate>2026-11-16</cbc:AwardDate>
-                <cbc:ReceivedTenderQuantity>7</cbc:ReceivedTenderQuantity>
-                <cbc:SMEsReceivedTenderQuantity>7</cbc:SMEsReceivedTenderQuantity>
-                <cbc:SMEAwardedIndicator>false</cbc:SMEAwardedIndicator>
+                <cbc:ResultCode listURI="http://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc">8</cbc:ResultCode>
+                <cbc:Description>Ser la mejor oferta calidad/precio para EMT</cbc:Description>
+                <cbc:AwardDate>2026-12-03</cbc:AwardDate>
+                <cbc:ReceivedTenderQuantity>3</cbc:ReceivedTenderQuantity>
+                <cbc:SMEsReceivedTenderQuantity>3</cbc:SMEsReceivedTenderQuantity>
+                <cbc:SMEAwardedIndicator>true</cbc:SMEAwardedIndicator>
                 <cbc:AwardedOwnerNationalityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:AwardedOwnerNationalityCode>
                 <cac:Contract>
                     <cbc:ID>1</cbc:ID>
-                    <cbc:IssueDate>2026-12-11</cbc:IssueDate>
                 </cac:Contract>
                 <cac:WinningParty>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="NIF">B91935098</cbc:ID>
+                        <cbc:ID schemeName="NIF">B87192829</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyName>
-                        <cbc:Name>IBEROSPORT INNOVACIÓN Y EQUIPAMIENTOS S.L.</cbc:Name>
+                        <cbc:Name>GAS AND GO GLOBAL SERVICES, S.L.</cbc:Name>
                     </cac:PartyName>
                     <cac:PhysicalLocation>
-                        <cbc:CountrySubentityCode name="España" listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES618</cbc:CountrySubentityCode>
+                        <cbc:CountrySubentityCode name="España" listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
                         <cac:Address>
-                            <cbc:CityName>Tomares</cbc:CityName>
-                            <cbc:PostalZone>41940</cbc:PostalZone>
+                            <cbc:CityName>LEGANES</cbc:CityName>
+                            <cbc:PostalZone>28919</cbc:PostalZone>
                             <cac:Country>
 <cbc:IdentificationCode name="España" listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
                             </cac:Country>
@@ -140,37 +135,39 @@
                 </cac:WinningParty>
                 <cac:AwardedTenderedProject>
                     <cac:LegalMonetaryTotal>
-                        <cbc:TaxExclusiveAmount currencyID="EUR">81963.53</cbc:TaxExclusiveAmount>
-                        <cbc:PayableAmount currencyID="EUR">99175.87</cbc:PayableAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">1300396.86</cbc:TaxExclusiveAmount>
+                        <cbc:PayableAmount currencyID="EUR">1573480.2</cbc:PayableAmount>
                     </cac:LegalMonetaryTotal>
                 </cac:AwardedTenderedProject>
             </cac:TenderResult>
             <cac:TenderingTerms>
-                <cbc:RequiredCurriculaIndicator>false</cbc:RequiredCurriculaIndicator>
                 <cbc:VariantConstraintIndicator>false</cbc:VariantConstraintIndicator>
                 <cbc:FundingProgramCode name="No hay financiación con fondos de la UE" listURI="http://contrataciondelestado.es/codice/cl/2.08/FundingProgramCode-2.08.gc">NO-EU</cbc:FundingProgramCode>
-                <cbc:ProcurementNationalLegislationCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ProcurementNationalLegislationCode-2.08.gc">3</cbc:ProcurementNationalLegislationCode>
+                <cbc:ProcurementNationalLegislationCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ProcurementNationalLegislationCode-2.08.gc">1</cbc:ProcurementNationalLegislationCode>
                 <cbc:ReceivedAppealQuantity>0</cbc:ReceivedAppealQuantity>
+                <cac:RequiredFinancialGuarantee>
+                    <cbc:GuaranteeTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/GuaranteeTypeCode-1.04.gc">2</cbc:GuaranteeTypeCode>
+                    <cbc:AmountRate>5</cbc:AmountRate>
+                </cac:RequiredFinancialGuarantee>
                 <cac:ProcurementLegislationDocumentReference>
-                    <cbc:ID>2014/24/EU</cbc:ID>
+                    <cbc:ID>2014/25/EU</cbc:ID>
                 </cac:ProcurementLegislationDocumentReference>
                 <cac:TendererQualificationRequest>
+                    <cbc:Description>El artículo 77.1 b) LCSP establece que, para los contratos de servicios no será exigible clasificación del empresario, si bien, siempre que el objeto del contrato esté incluido en el ámbito de clasificación de alguno de los grupos o subgrupos de clasificación vigentes, el empresario podrá acreditar su  solvencia indistintamente mediante su clasificación en el grupo o subgrupo de clasificación y categoría de clasificación correspondientes al contrato o bien acreditando el cumplimiento de los requisitos específicos de solvencia detallados en el presente pliego.</cbc:Description>
+                    <cac:RequiredBusinessClassificationScheme>
+                        <cbc:ID>RequiredBusinessProfileCode</cbc:ID>
+                        <cac:ClassificationCategory>
+                            <cbc:CodeValue>Q1-3</cbc:CodeValue>
+                        </cac:ClassificationCategory>
+                    </cac:RequiredBusinessClassificationScheme>
                     <cac:TechnicalEvaluationCriteria>
-                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/TechnicalCapabilityTypeCode-2.0.gc">ZZZ</cbc:EvaluationCriteriaTypeCode>
-                        <cbc:Description>DR</cbc:Description>
+                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/TechnicalCapabilityTypeCode-2.0.gc">OSR-COMPTASK</cbc:EvaluationCriteriaTypeCode>
+                        <cbc:Description>a) Una relación de los principales servicios o trabajos realizados de igual o similar naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los tres últimos años, en la que se indique el importe, la fecha y el destinatario, público o privado de los mismos</cbc:Description>
                     </cac:TechnicalEvaluationCriteria>
                     <cac:FinancialEvaluationCriteria>
-                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/FinancialCapabilityTypeCode-2.0.gc">ZZZ</cbc:EvaluationCriteriaTypeCode>
-                        <cbc:Description>DR</cbc:Description>
+                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/FinancialCapabilityTypeCode-2.0.gc">5</cbc:EvaluationCriteriaTypeCode>
+                        <cbc:Description>a) Volumen anual de negocios, o bien volumen anual de negocios en el ámbito al que se refiera el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario y de presentación de las ofertas por importe igual o superior al exigido en el anuncio de licitación o en la invitación a participar en el procedimiento y en los pliegos del contrato o, en su defecto, al establecido reglamentariamente</cbc:Description>
                     </cac:FinancialEvaluationCriteria>
-                    <cac:SpecificTendererRequirement>
-                        <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">4</cbc:RequirementTypeCode>
-                        <cbc:Description>Cumplimiento con las obligaciones con la Seguridad Social</cbc:Description>
-                    </cac:SpecificTendererRequirement>
-                    <cac:SpecificTendererRequirement>
-                        <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">9</cbc:RequirementTypeCode>
-                        <cbc:Description>Para las empresas extranjeras, declaración de sometimiento a la legislación española.</cbc:Description>
-                    </cac:SpecificTendererRequirement>
                     <cac:SpecificTendererRequirement>
                         <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">3</cbc:RequirementTypeCode>
                         <cbc:Description>No estar incurso en incompatibilidades</cbc:Description>
@@ -180,87 +177,67 @@
                         <cbc:Description>Capacidad de obrar</cbc:Description>
                     </cac:SpecificTendererRequirement>
                     <cac:SpecificTendererRequirement>
-                        <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">2</cbc:RequirementTypeCode>
-                        <cbc:Description>No prohibición para contratar</cbc:Description>
+                        <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">4</cbc:RequirementTypeCode>
+                        <cbc:Description>Cumplimiento con las obligaciones con la Seguridad Social</cbc:Description>
                     </cac:SpecificTendererRequirement>
                     <cac:SpecificTendererRequirement>
                         <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">5</cbc:RequirementTypeCode>
                         <cbc:Description>Cumplimiento con las obligaciones tributarias</cbc:Description>
                     </cac:SpecificTendererRequirement>
+                    <cac:SpecificTendererRequirement>
+                        <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">2</cbc:RequirementTypeCode>
+                        <cbc:Description>No prohibición para contratar</cbc:Description>
+                    </cac:SpecificTendererRequirement>
                 </cac:TendererQualificationRequest>
+                <cac:AllowedSubcontractTerms>
+                    <cbc:Description>Según lo indicado en el PCG</cbc:Description>
+                </cac:AllowedSubcontractTerms>
                 <cac:ContractExecutionRequirement>
                     <cbc:Name>Consideraciones de tipo medioambiental</cbc:Name>
                     <cbc:ExecutionRequirementCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ExecutionRequirementCode-2.08.gc">1</cbc:ExecutionRequirementCode>
-                    <cbc:Description>Toda la documentación que genere el contrato será digital</cbc:Description>
+                    <cbc:Description>Ver Apartado X del Anexo I del PCG</cbc:Description>
                 </cac:ContractExecutionRequirement>
                 <cac:ContractExecutionRequirement>
-                    <cbc:Name>Favorecer la formación en el lugar de trabajo</cbc:Name>
-                    <cbc:ExecutionRequirementCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ExecutionRequirementCode-2.08.gc">6</cbc:ExecutionRequirementCode>
-                    <cbc:Description>Formación del personal</cbc:Description>
-                </cac:ContractExecutionRequirement>
-                <cac:ContractExecutionRequirement>
-                    <cbc:Name>Consideraciones de tipo social</cbc:Name>
-                    <cbc:ExecutionRequirementCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ExecutionRequirementCode-2.08.gc">2</cbc:ExecutionRequirementCode>
-                    <cbc:Description>Garantizar el respeto a los derechos laborales básicos</cbc:Description>
-                </cac:ContractExecutionRequirement>
-                <cac:ContractExecutionRequirement>
-                    <cbc:Name>Sometimiento del contratista a la normativa de protección de datos</cbc:Name>
-                    <cbc:ExecutionRequirementCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ExecutionRequirementCode-2.08.gc">8</cbc:ExecutionRequirementCode>
-                    <cbc:Description>Sujeción a la normativa estatal, LOPDPyGDD y&#xD;
-normativa europea</cbc:Description>
-                </cac:ContractExecutionRequirement>
-                <cac:ContractExecutionRequirement>
-                    <cbc:Name>Cumplimiento de las Convenciones fundamentales de la Organización Mundial del Trabajo</cbc:Name>
-                    <cbc:ExecutionRequirementCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ExecutionRequirementCode-2.08.gc">7</cbc:ExecutionRequirementCode>
-                    <cbc:Description>Cumplimiento Convenios Colectivos de aplicación</cbc:Description>
+                    <cbc:Name>Combatir el paro</cbc:Name>
+                    <cbc:ExecutionRequirementCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ExecutionRequirementCode-2.08.gc">5</cbc:ExecutionRequirementCode>
+                    <cbc:Description>Ver Apartado X del Anexo I del PCG</cbc:Description>
                 </cac:ContractExecutionRequirement>
                 <cac:AwardingTerms>
                     <cac:AwardingCriteria>
-                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
-                        <cbc:Description>Ampliación del plazo de garantía (2 años): hasta 10 puntos</cbc:Description>
-                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
-                        <cbc:WeightNumeric>10</cbc:WeightNumeric>
+                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">SUBJ</cbc:AwardingCriteriaTypeCode>
+                        <cbc:Description>Capacidad para asegurar la disponibilidad e inmediatez del suministro</cbc:Description>
+                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaNotAutomaticallyEvaluatedSubTypeCode-2.09.gc">99</cbc:AwardingCriteriaSubTypeCode>
+                        <cbc:WeightNumeric>6</cbc:WeightNumeric>
                     </cac:AwardingCriteria>
                     <cac:AwardingCriteria>
-                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
-                        <cbc:Description>Mejor oferta económica: hasta 75 puntos</cbc:Description>
-                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">1</cbc:AwardingCriteriaSubTypeCode>
-                        <cbc:WeightNumeric>75</cbc:WeightNumeric>
-                    </cac:AwardingCriteria>
-                    <cac:AwardingCriteria>
-                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
-                        <cbc:Description>Reducción del plazo de ejecución: hasta 15 puntos </cbc:Description>
-                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
+                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">SUBJ</cbc:AwardingCriteriaTypeCode>
+                        <cbc:Description>Soluciones técnicas</cbc:Description>
+                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaNotAutomaticallyEvaluatedSubTypeCode-2.09.gc">99</cbc:AwardingCriteriaSubTypeCode>
                         <cbc:WeightNumeric>15</cbc:WeightNumeric>
                     </cac:AwardingCriteria>
-                </cac:AwardingTerms>
-                <cac:TenderRecipientParty>
-                    <cbc:EndpointID>https://contrataciondelestado.es</cbc:EndpointID>
-                </cac:TenderRecipientParty>
-                <cac:Language>
-                    <cbc:ID>es</cbc:ID>
-                </cac:Language>
-            </cac:TenderingTerms>
-            <cac:TenderingProcess>
-                <cbc:ProcedureCode listURI="https://contrataciondelestado.es/codice/cl/2.13/SyndicationTenderingProcessCode-2.13.gc">9</cbc:ProcedureCode>
-                <cbc:UrgencyCode listURI="http://contrataciondelestado.es/codice/cl/1.04/DiligenceTypeCode-1.04.gc">1</cbc:UrgencyCode>
-                <cbc:ContractingSystemCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractingSystemTypeCode-2.08.gc">0</cbc:ContractingSystemCode>
-                <cbc:SubmissionMethodCode listURI="http://contrataciondelestado.es/codice/cl/1.04/TenderDeliveryCode-1.04.gc">1</cbc:SubmissionMethodCode>
-                <cbc:OverThresholdIndicator>false</cbc:OverThresholdIndicator>
-                <cac:TenderSubmissionDeadlinePeriod>
-                    <cbc:EndDate>2026-08-17</cbc:EndDate>
-                    <cbc:EndTime>23:59:00</cbc:EndTime>
-                </cac:TenderSubmissionDeadlinePeriod>
-                <cac:AuctionTerms>
-                    <cbc:AuctionConstraintIndicator>false</cbc:AuctionConstraintIndicator>
-                </cac:AuctionTerms>
-            </cac:TenderingProcess>
-            <cac:LegalDocumentReference>
-                <cbc:ID>PCAP_PAS.pdf</cbc:ID>
-                <cac:Attachment>
-                    <cac:ExternalReference>
-                        <cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&amp;DocumentIdParam=QtIdRQmJeZszo4XWd4GlSZ24ixgRZlllKDgzX1hK/qqI1cqSTNiSQRH52xTzSGmOis2UxPuruh8xWNk2n%2BoSDTF5UsdBbf83q0bJNKzVWbT3GVhXrFFqN7yFncy7YfRK</cbc:URI>
-                        <cbc:DocumentHash>UOVpyAEY5H5bUPuFrV60lzTlKVo=</cbc:DocumentHash>
-                    </cac:ExternalReference>
-                </cac:Attachment>
-       
+                    <cac:AwardingCriteria>
+                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                        <cbc:Description>Oferta económica para el mantenimiento preventivo</cbc:Description>
+                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">1</cbc:AwardingCriteriaSubTypeCode>
+                        <cbc:WeightNumeric>30</cbc:WeightNumeric>
+                    </cac:AwardingCriteria>
+                    <cac:AwardingCriteria>
+                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">SUBJ</cbc:AwardingCriteriaTypeCode>
+                        <cbc:Description>Calidad, actualización y modelos</cbc:Description>
+                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaNotAutomaticallyEvaluatedSubTypeCode-2.09.gc">99</cbc:AwardingCriteriaSubTypeCode>
+                        <cbc:WeightNumeric>2</cbc:WeightNumeric>
+                    </cac:AwardingCriteria>
+                    <cac:AwardingCriteria>
+                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                        <cbc:Description>Oferta por la sustitución de aerorrefrigeradores</cbc:Description>
+                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">1</cbc:AwardingCriteriaSubTypeCode>
+                        <cbc:WeightNumeric>15</cbc:WeightNumeric>
+                    </cac:AwardingCriteria>
+                    <cac:AwardingCriteria>
+                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                        <cbc:Description>Incremento plazo de garantía</cbc:Description>
+                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
+                        <cbc:WeightNumeric>6</cbc:WeightNumeric>
+                    </cac:AwardingCriteria>
+                    <cac:AwardingCriteria>
+                       
