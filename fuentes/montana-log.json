@@ -1,9 +1,8 @@
 {
- "fecha": "2026-12-21T15:51:06.543Z",
- "avisos": [
-  "cumbres: HTTP 403",
-  "esqui: HTTP 403"
- ],
+ "fecha": "2026-12-22T00:00:51.442Z",
+ "avisos": [],
+ "cumbres": 786,
+ "esqui": 47,
  "nieveCandidatas": [
   [
    "SP000008027",
