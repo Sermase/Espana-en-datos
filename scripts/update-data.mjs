@@ -27,7 +27,7 @@ async function arcgis(service, params, label = service) {
     let json
     for (let tries = 0; ; tries++) {
       try {
-        const res = await fetch(`${ARC}/${service}/FeatureServer/0/query`, { method: 'POST', body })
+        const res = await fetch(`${ARC}/${service}/FeatureServer/0/query`, { method: 'POST', body, signal: AbortSignal.timeout(120000) })
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
         json = await res.json()
         if (json.error) throw new Error(json.error.message)
