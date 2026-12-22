@@ -22,27 +22,27 @@
   "2013: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
  ],
  "intercambios": {
-  "francia/Exportación": "156 · 2014-01 → 2026-12 -618794.85",
-  "francia/Importación": "156 · 2014-01 → 2026-12 402147.08",
-  "francia/saldo": "156 · 2014-01 → 2026-12 -216647.77",
-  "portugal/Exportación": "156 · 2014-01 → 2026-12 -1161794.17",
-  "portugal/Importación": "156 · 2014-01 → 2026-12 174543.13",
-  "portugal/saldo": "156 · 2014-01 → 2026-12 -987251.05",
-  "marruecos/Exportación": "156 · 2014-01 → 2026-12 -161951.15",
-  "marruecos/saldo": "156 · 2014-01 → 2026-12 -151641.15",
-  "andorra/Exportación": "153 · 2014-01 → 2026-12 -23696.02",
-  "andorra/saldo": "153 · 2014-01 → 2026-12 -23696.02",
-  "marruecos/Importación": "99 · 2015-07 → 2026-12 10310"
+  "francia/Exportación": "156 · 2014-01 → 2026-12 -676728.72",
+  "francia/Importación": "156 · 2014-01 → 2026-12 413148.68",
+  "francia/saldo": "156 · 2014-01 → 2026-12 -263580.05",
+  "portugal/Exportación": "156 · 2014-01 → 2026-12 -1229498.67",
+  "portugal/Importación": "156 · 2014-01 → 2026-12 187056.3",
+  "portugal/saldo": "156 · 2014-01 → 2026-12 -1042442.37",
+  "marruecos/Exportación": "156 · 2014-01 → 2026-12 -168646.15",
+  "marruecos/saldo": "156 · 2014-01 → 2026-12 -156128.12",
+  "andorra/Exportación": "153 · 2014-01 → 2026-12 -25268.27",
+  "andorra/saldo": "153 · 2014-01 → 2026-12 -25268.27",
+  "marruecos/Importación": "99 · 2015-07 → 2026-12 12518.03"
  },
  "ire": {
-  "Índice general": "202 · 2010-01 → 2026-10 103.35",
-  "Índice general corregido": "202 · 2010-01 → 2026-10 101.35",
-  "Variación mensual": "190 · 2011-01 → 2026-10 2.76",
-  "Variación mensual corregida": "190 · 2011-01 → 2026-10 6.09",
-  "Índice industria": "202 · 2010-01 → 2026-10 99.35",
-  "Índice industria corregido": "202 · 2010-01 → 2026-10 96.99",
-  "Índice servicios": "202 · 2010-01 → 2026-10 113.44",
-  "Índice servicios corregido": "202 · 2010-01 → 2026-10 114.67"
+  "Índice general": "203 · 2010-01 → 2026-11 97.62",
+  "Índice general corregido": "203 · 2010-01 → 2026-11 101.52",
+  "Variación mensual": "191 · 2011-01 → 2026-11 2.49",
+  "Variación mensual corregida": "191 · 2011-01 → 2026-11 2.49",
+  "Índice industria": "203 · 2010-01 → 2026-11 94.86",
+  "Índice industria corregido": "203 · 2010-01 → 2026-11 96.33",
+  "Índice servicios": "203 · 2010-01 → 2026-11 105.17",
+  "Índice servicios corregido": "203 · 2010-01 → 2026-11 114.63"
  },
  "sectores": {
   "FC_E": "26 · 2000 → 2025 236168.88",
