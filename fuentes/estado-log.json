@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-23T10:02:48.911Z",
+ "fecha": "2026-12-23T14:39:47.857Z",
  "ficheros": {
   "EXTRACTO ENERO 2026 (EXCEL).xlsx": "9 hojas",
   "EXTRACTO FEBRERO 2026 (EXCEL).xlsx": "9 hojas",
@@ -11,7 +11,8 @@
   "EXTRACTO AGOSTO 2026 (EXCEL).xlsx": "9 hojas",
   "EXTRACTO SEPTIEMBRE 2026 (EXCEL).xlsx": "9 hojas",
   "EXTRACTO OCTUBRE 2026 (EXCEL).xlsx": "9 hojas",
-  "MENSUAL OCTUBRE 2026.xlsx": "104 hojas",
+  "EXTRACTO NOVIEMBRE 2026 (EXCEL).xlsx": "9 hojas",
+  "MENSUAL NOVIEMBRE 2026.xlsx": "no está",
   "MENSUAL DICIEMBRE 2021.xlsx": "no está",
   "MENSUAL DICIEMBRE 2022.xlsx": "no está",
   "MENSUAL DICIEMBRE 2023.xlsx": "no está",
@@ -19,7 +20,7 @@
   "MENSUAL DICIEMBRE 2025.xlsx": "104 hojas"
  },
  "avisos": [],
- "ultimo": "OCTUBRE 2026",
+ "ultimo": "NOVIEMBRE 2026",
  "gov_rrf_fa": {
   "dims": {
    "freq": [

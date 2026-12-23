@@ -5,7 +5,7 @@
  },
  "pib_trim": {
   "EU27_2020": "123 datos, último 2026-Q3 = 0.5",
-  "ES": "123 datos, último 2026-Q3 = 0.6"
+  "ES": "123 datos, último 2026-Q3 = 0.7"
  },
  "pib_nivel": {
   "ES": "31 datos, último 2025 = 1690012"
@@ -17,7 +17,7 @@
   "DK": "31 datos, último 2025 = 129.1",
   "DE": "31 datos, último 2025 = 116.4",
   "IE": "31 datos, último 2025 = 223.5",
-  "ES": "31 datos, último 2025 = 91.4",
+  "ES": "31 datos, último 2025 = 93.2",
   "FR": "31 datos, último 2025 = 97.5",
   "IT": "31 datos, último 2025 = 96",
   "HU": "31 datos, último 2025 = 76.2",
