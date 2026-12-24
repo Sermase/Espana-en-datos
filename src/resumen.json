@@ -5,10 +5,10 @@
   "c": 56049
  },
  "gasolineras": {
-  "fecha": "2026-12-23T23:00",
-  "g95": 1.45,
+  "fecha": "2026-12-24T10:00",
+  "g95": 1.458,
   "dsl": 1.629,
-  "n": 11405
+  "n": 11404
  },
  "poblacion": {
   "año": 2026,
@@ -30,9 +30,9 @@
   ]
  },
  "energia": {
-  "ren": 64.5,
-  "pvpc": 0.215,
-  "fecha": "2026-12-23"
+  "ren": 62.6,
+  "pvpc": 0.22,
+  "fecha": "2026-12-24"
  },
  "comercio": {
   "año": "2025",
@@ -55,9 +55,9 @@
   "deuda": 1698354.8
  },
  "impuestos": {
-  "hasta": "2026-10",
-  "total12": 353909,
-  "var": 11.1
+  "hasta": "2026-11",
+  "total12": 356033,
+  "var": 10.5
  },
  "subvenciones": {
   "hasta": "2026-11",
@@ -888,27 +888,19 @@
   ]
  },
  "contratos": {
-  "n": 1381,
-  "eur": 3735012525,
-  "desde": "2026-12-23",
-  "hasta": "2026-12-23",
-  "unaOferta": 39,
+  "n": 4,
+  "eur": 70345,
+  "desde": "2026-12-24",
+  "hasta": "2026-12-24",
+  "unaOferta": 71,
   "tipos": [
    [
     "Suministros",
-    2551978273
+    42124
    ],
    [
     "Servicios",
-    886568922
-   ],
-   [
-    "Obras",
-    278997119
-   ],
-   [
-    "Privado",
-    8908956
+    28221
    ]
   ]
  },
@@ -976,11 +968,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-23T22:23:41.595Z",
-  "trenes": 45,
-  "cercanias": 162,
-  "incidencias": 750,
-  "cortes": 27,
-  "aviones": 207
+  "fecha": "2026-12-24T09:48:57.516Z",
+  "trenes": 131,
+  "cercanias": 406,
+  "incidencias": 898,
+  "cortes": 29,
+  "aviones": 467
  }
 }

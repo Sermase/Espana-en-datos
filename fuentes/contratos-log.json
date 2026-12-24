@@ -1,67 +1,68 @@
 {
- "fecha": "2026-12-23T22:23:52.264Z",
+ "fecha": "2026-12-24T09:49:09.775Z",
  "avisos": [
-  "plataforma página 7: The operation was aborted due to timeout"
+  "plataforma página 3: The operation was aborted due to timeout",
+  "agregadas página 3: The operation was aborted due to timeout"
  ],
  "paginas": {
-  "plataforma": 7,
-  "agregadas": 8
+  "plataforma": 3,
+  "agregadas": 3
  },
  "codigos": {
   "estado": {
-   "RES": 2227,
-   "PUB": 1369,
-   "EV": 1789,
-   "ADJ": 1282,
-   "PRE": 24,
-   "ANUL": 22
+   "RES": 644,
+   "PUB": 606,
+   "EV": 669,
+   "ADJ": 542,
+   "PRE": 7,
+   "ANUL": 7
   },
   "tipo": {
-   "1": 1985,
-   "2": 3228,
-   "3": 1190,
-   "7": 26,
-   "8": 114,
-   "21": 5,
-   "22": 67,
-   "32": 3,
-   "50": 69,
-   "999": 26
+   "1": 713,
+   "2": 1200,
+   "3": 454,
+   "7": 9,
+   "8": 34,
+   "22": 26,
+   "32": 1,
+   "50": 30,
+   "999": 8
   },
   "proc": {
-   "1": 3667,
-   "2": 180,
-   "3": 425,
-   "4": 5,
-   "7": 26,
-   "8": 11,
-   "9": 1769,
+   "1": 1288,
+   "2": 82,
+   "3": 139,
+   "4": 1,
+   "5": 1,
+   "7": 9,
+   "8": 4,
+   "9": 717,
    "10": 1,
-   "13": 20,
-   "14": 116,
-   "100": 70,
-   "999": 423
+   "13": 14,
+   "14": 62,
+   "100": 37,
+   "999": 120
   },
   "nivel": {
-   "Empresas y entes públicos": 610,
-   "Ayuntamientos y entes locales": 2660,
-   "Otros": 499,
-   "Estado": 310,
-   "Comunidades autónomas": 2162,
-   "Universidades": 472
+   "Empresas y entes públicos": 252,
+   "Ayuntamientos y entes locales": 1202,
+   "Otros": 191,
+   "Estado": 95,
+   "Comunidades autónomas": 582,
+   "Universidades": 153
   },
   "sistema": {
-   "0": 5705,
-   "1": 207,
-   "2": 39,
-   "3": 657,
-   "4": 101,
-   "?": 4
+   "0": 2200,
+   "1": 55,
+   "2": 14,
+   "3": 159,
+   "4": 46,
+   "?": 1
   },
   "sistemaAM": {
-   "0": 17,
-   "1": 138,
-   "3": 177
+   "0": 9,
+   "1": 41,
+   "3": 64
   }
  },
  "cadenas": {
@@ -126,11 +127,11 @@
   "Estado · Presidencia / Sector Público": "Presidencia de la Confederación Hidrográfica del Segura",
   "Estado · Secretaría General de Transporte Terrestre / Secretaría de Estado de Transportes y Movilidad Sostenible / Sector Público": "Dirección General de Carreteras"
  },
- "segundos": 1071,
- "expedientes": 6713,
+ "segundos": 1017,
+ "expedientes": 2475,
  "desdeFeed": {
-  "plataforma": "2026-12-22T13:11:48.520Z",
-  "agregadas": "2026-12-18T19:22:06.723Z"
+  "plataforma": "2026-12-23T11:00:08.405Z",
+  "agregadas": "2026-12-23T09:01:45.050Z"
  },
- "corte": "2026-12-23"
+ "corte": "2026-12-24"
 }
