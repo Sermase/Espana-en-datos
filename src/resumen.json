@@ -697,7 +697,7 @@
    "Teide",
    3715
   ],
-  "conNieve": 40,
+  "conNieve": 38,
   "estaciones": 47,
   "perfil": [
    3715,
@@ -823,7 +823,7 @@
   ]
  },
  "trenes": {
-  "hoy": 1344,
+  "hoy": 1128,
   "viajeros": 695,
   "año": "2025",
   "serie": [
@@ -888,19 +888,27 @@
   ]
  },
  "contratos": {
-  "n": 4,
-  "eur": 70345,
-  "desde": "2026-12-24",
+  "n": 4106,
+  "eur": 7343943287,
+  "desde": "2026-12-22",
   "hasta": "2026-12-24",
-  "unaOferta": 71,
+  "unaOferta": 41,
   "tipos": [
    [
     "Suministros",
-    42124
+    2982573814
    ],
    [
     "Servicios",
-    28221
+    2428104249
+   ],
+   [
+    "Concesión de servicios",
+    1163308035
+   ],
+   [
+    "Obras",
+    738899429
    ]
   ]
  },
@@ -968,11 +976,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-24T14:21:59.126Z",
-  "trenes": 142,
-  "cercanias": 448,
-  "incidencias": 865,
-  "cortes": 30,
-  "aviones": 431
+  "fecha": "2026-12-24T22:24:27.575Z",
+  "trenes": 10,
+  "cercanias": 12,
+  "incidencias": 596,
+  "cortes": 29,
+  "aviones": 99
  }
 }
