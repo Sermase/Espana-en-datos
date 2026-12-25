@@ -1,68 +1,68 @@
 {
- "fecha": "2026-12-24T22:24:38.041Z",
+ "fecha": "2026-12-25T09:58:51.774Z",
  "avisos": [],
  "paginas": {
-  "plataforma": 14,
+  "plataforma": 16,
   "agregadas": 18
  },
  "codigos": {
   "estado": {
-   "PUB": 2656,
-   "RES": 4639,
-   "ADJ": 2484,
-   "EV": 3410,
-   "PRE": 34,
-   "ANUL": 31
+   "PUB": 2890,
+   "RES": 4971,
+   "ADJ": 2684,
+   "EV": 3721,
+   "PRE": 36,
+   "ANUL": 34
   },
   "tipo": {
-   "1": 4036,
-   "2": 6353,
-   "3": 2295,
-   "7": 39,
-   "8": 204,
+   "1": 4357,
+   "2": 6835,
+   "3": 2511,
+   "7": 42,
+   "8": 221,
    "21": 5,
-   "22": 132,
+   "22": 147,
    "31": 1,
-   "32": 4,
-   "50": 136,
-   "999": 49
+   "32": 5,
+   "50": 159,
+   "999": 53
   },
   "proc": {
-   "1": 7287,
-   "2": 370,
-   "3": 868,
-   "4": 16,
+   "1": 7830,
+   "2": 402,
+   "3": 934,
+   "4": 27,
    "5": 1,
-   "7": 62,
+   "7": 82,
    "8": 17,
-   "9": 3515,
+   "9": 3853,
    "10": 2,
-   "13": 40,
-   "14": 206,
-   "100": 158,
-   "999": 709,
+   "13": 43,
+   "14": 228,
+   "100": 177,
+   "999": 737,
    "?": 3
   },
   "nivel": {
-   "Estado": 722,
-   "Ayuntamientos y entes locales": 5290,
-   "Universidades": 1096,
-   "Empresas y entes públicos": 1269,
-   "Comunidades autónomas": 3832,
-   "Otros": 1045
+   "Estado": 791,
+   "Ayuntamientos y entes locales": 5874,
+   "Universidades": 1155,
+   "Empresas y entes públicos": 1414,
+   "Comunidades autónomas": 3966,
+   "Otros": 1136
   },
   "sistema": {
-   "0": 11486,
-   "1": 352,
-   "2": 63,
-   "3": 1166,
-   "4": 180,
-   "?": 7
+   "0": 12428,
+   "1": 382,
+   "2": 66,
+   "3": 1250,
+   "4": 200,
+   "?": 10
   },
   "sistemaAM": {
-   "0": 38,
-   "1": 238,
-   "3": 378
+   "0": 39,
+   "1": 255,
+   "3": 405
   }
  },
  "cadenas": {
@@ -127,10 +127,10 @@
   "Comunidades autónomas · Gerencia Sector Sanitario de Teruel / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Gerencia Sector Sanitario de Teruel",
   "Comunidades autónomas · Comunidad Autónoma Illes Balears / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Consejería de Familias, Bienestar Social y Atención a la Dependencia de las Illes Balears"
  },
- "segundos": 1030,
- "expedientes": 13254,
+ "segundos": 1041,
+ "expedientes": 14336,
  "desdeFeed": {
-  "plataforma": "2026-12-21T12:44:48.108Z",
+  "plataforma": "2026-12-21T09:46:50.201Z",
   "agregadas": "2026-12-03T14:41:47.550Z"
  },
  "corte": "2026-12-22"
