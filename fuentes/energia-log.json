@@ -1,8 +1,8 @@
 {
  "tiempo_real": {
-  "filas": 215,
+  "filas": 313,
   "primera": "2026-12-24 21:00",
-  "ultima": "2026-12-25 14:50",
+  "ultima": "2026-12-25 23:00",
   "claves": "ts,dem,eol,nuc,gf,car,cc,hid,aut,inter,icb,iepc,sol,solFot,solTer,bio,cogenResto,expAnd,expMar,expPor,expFra,expTot,impFra,impPor,impMar,impAnd,impTot,conb,turb,gnhd,bat,consBat,dif,vap"
  },
  "_cors": "*",
@@ -10,11 +10,11 @@
  "demanda_tr": {
   "Prevista": "36 datos · 2026-12-25T00:00 → 2026-12-25T02:55 21718 0.25",
   "Programada": "36 datos · 2026-12-25T00:00 → 2026-12-25T02:55 21510 0.248",
-  "Real": "178 datos · 2026-12-25T00:00 → 2026-12-25T14:45 28599 1",
+  "Real": "275 datos · 2026-12-25T00:00 → 2026-12-25T22:50 28011 1",
   "Programada total": "36 datos · 2026-12-25T00:00 → 2026-12-25T02:55 21887 0.252"
  },
  "precios_hora": {
-  "PVPC": "48 datos · 2026-12-24T00:00 → 2026-12-25T23:00 204.23 0.57",
+  "PVPC": "72 datos · 2026-12-24T00:00 → 2026-12-26T23:00 158.94 0.567",
   "Precio mercado spot": "288 datos · 2026-12-24T00:00 → 2026-12-26T23:45 115 1"
  },
  "balance_dia": "ERROR HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
@@ -96,7 +96,7 @@
   "pedidos": 2,
   "fallos": [],
   "series": {
-   "PVPC": "2034 días · 2021-06-01T00:00 → 2026-12-25T00:00",
+   "PVPC": "2035 días · 2021-06-01T00:00 → 2026-12-26T00:00",
    "Precio mercado spot": "4743 días · 2014-01-01T00:00 → 2026-12-26T00:00"
   }
  }
