@@ -1,68 +1,68 @@
 {
- "fecha": "2026-12-25T09:58:51.774Z",
+ "fecha": "2026-12-25T14:11:58.286Z",
  "avisos": [],
  "paginas": {
-  "plataforma": 16,
-  "agregadas": 18
+  "plataforma": 18,
+  "agregadas": 22
  },
  "codigos": {
   "estado": {
-   "PUB": 2890,
-   "RES": 4971,
-   "ADJ": 2684,
-   "EV": 3721,
-   "PRE": 36,
-   "ANUL": 34
+   "PUB": 3236,
+   "RES": 5761,
+   "ADJ": 3130,
+   "EV": 4187,
+   "PRE": 45,
+   "ANUL": 38
   },
   "tipo": {
-   "1": 4357,
-   "2": 6835,
-   "3": 2511,
-   "7": 42,
-   "8": 221,
-   "21": 5,
-   "22": 147,
+   "1": 5007,
+   "2": 7810,
+   "3": 2850,
+   "7": 57,
+   "8": 245,
+   "21": 6,
+   "22": 169,
    "31": 1,
-   "32": 5,
-   "50": 159,
-   "999": 53
+   "32": 6,
+   "50": 174,
+   "999": 72
   },
   "proc": {
-   "1": 7830,
-   "2": 402,
-   "3": 934,
-   "4": 27,
+   "1": 8941,
+   "2": 464,
+   "3": 1062,
+   "4": 32,
    "5": 1,
-   "7": 82,
-   "8": 17,
-   "9": 3853,
+   "7": 90,
+   "8": 20,
+   "9": 4368,
    "10": 2,
-   "13": 43,
-   "14": 228,
-   "100": 177,
-   "999": 737,
+   "13": 53,
+   "14": 247,
+   "100": 221,
+   "999": 893,
    "?": 3
   },
   "nivel": {
-   "Estado": 791,
-   "Ayuntamientos y entes locales": 5874,
-   "Universidades": 1155,
-   "Empresas y entes públicos": 1414,
-   "Comunidades autónomas": 3966,
-   "Otros": 1136
+   "Estado": 859,
+   "Ayuntamientos y entes locales": 6768,
+   "Universidades": 1306,
+   "Empresas y entes públicos": 1587,
+   "Comunidades autónomas": 4557,
+   "Otros": 1320
   },
   "sistema": {
-   "0": 12428,
-   "1": 382,
-   "2": 66,
-   "3": 1250,
-   "4": 200,
-   "?": 10
+   "0": 14226,
+   "1": 432,
+   "2": 70,
+   "3": 1418,
+   "4": 240,
+   "?": 11
   },
   "sistemaAM": {
-   "0": 39,
-   "1": 255,
-   "3": 405
+   "0": 46,
+   "1": 284,
+   "3": 440
   }
  },
  "cadenas": {
@@ -127,11 +127,11 @@
   "Comunidades autónomas · Gerencia Sector Sanitario de Teruel / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Gerencia Sector Sanitario de Teruel",
   "Comunidades autónomas · Comunidad Autónoma Illes Balears / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Consejería de Familias, Bienestar Social y Atención a la Dependencia de las Illes Balears"
  },
- "segundos": 1041,
- "expedientes": 14336,
+ "segundos": 1044,
+ "expedientes": 16397,
  "desdeFeed": {
-  "plataforma": "2026-12-21T09:46:50.201Z",
-  "agregadas": "2026-12-03T14:41:47.550Z"
+  "plataforma": "2026-12-21T07:06:33.512Z",
+  "agregadas": "2026-12-02T09:41:46.760Z"
  },
  "corte": "2026-12-22"
 }
