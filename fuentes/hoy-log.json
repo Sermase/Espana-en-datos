@@ -1,16 +1,16 @@
 {
  "avisos": [],
+ "boe": "sin sumario",
  "ree": [
   "PVPC: 24",
   "Precio mercado spot: 96"
  ],
- "fecha": "2026-12-26T09:51:19.792Z",
+ "fecha": "2026-12-26T13:45:05.532Z",
  "claves": [
   "actualizado",
   "sismos",
   "avisos",
   "tiempo",
-  "boe",
   "mercado"
  ]
 }

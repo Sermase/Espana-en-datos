@@ -1,67 +1,69 @@
 {
- "fecha": "2026-12-26T09:33:26.943Z",
- "avisos": [],
+ "fecha": "2026-12-26T13:26:44.004Z",
+ "avisos": [
+  "plataforma página 15: The operation was aborted due to timeout"
+ ],
  "paginas": {
-  "plataforma": 16,
+  "plataforma": 15,
   "agregadas": 16
  },
  "codigos": {
   "estado": {
-   "RES": 4914,
-   "ADJ": 2586,
-   "EV": 3688,
-   "PUB": 2844,
+   "RES": 4772,
+   "ADJ": 2518,
+   "EV": 3580,
+   "PUB": 2752,
    "PRE": 33,
    "ANUL": 34
   },
   "tipo": {
-   "1": 4286,
-   "2": 6717,
-   "3": 2467,
+   "1": 4160,
+   "2": 6535,
+   "3": 2392,
    "7": 42,
-   "8": 220,
+   "8": 211,
    "21": 5,
-   "22": 145,
+   "22": 141,
    "31": 1,
    "32": 5,
-   "50": 160,
+   "50": 146,
    "999": 51
   },
   "proc": {
-   "1": 7713,
-   "2": 398,
-   "3": 912,
-   "4": 27,
+   "1": 7522,
+   "2": 387,
+   "3": 888,
+   "4": 20,
    "5": 1,
-   "7": 82,
+   "7": 70,
    "8": 17,
-   "9": 3791,
+   "9": 3656,
    "10": 2,
-   "13": 44,
-   "14": 228,
-   "100": 177,
-   "999": 707
+   "13": 43,
+   "14": 216,
+   "100": 161,
+   "999": 706
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 5800,
-   "Estado": 793,
-   "Empresas y entes públicos": 1417,
-   "Comunidades autónomas": 3856,
-   "Universidades": 1121,
-   "Otros": 1112
+   "Ayuntamientos y entes locales": 5581,
+   "Estado": 760,
+   "Empresas y entes públicos": 1327,
+   "Comunidades autónomas": 3811,
+   "Universidades": 1100,
+   "Otros": 1110
   },
   "sistema": {
-   "0": 12232,
-   "1": 371,
+   "0": 11879,
+   "1": 361,
    "2": 66,
-   "3": 1223,
-   "4": 197,
-   "?": 10
+   "3": 1185,
+   "4": 189,
+   "?": 9
   },
   "sistemaAM": {
    "0": 38,
-   "1": 249,
-   "3": 403
+   "1": 242,
+   "3": 387
   }
  },
  "cadenas": {
@@ -126,10 +128,10 @@
   "Estado · Entidad Pública Empresarial Red.es / Ministerio para la Transformación Digital y de la Función Pública / Sector Público": "Dirección General de la Entidad Pública Empresarial RED.ES",
   "Estado · Dirección Provincial del INSS de Cordoba / Sector Público": "INSS-Dirección provincial de Córdoba"
  },
- "segundos": 1035,
- "expedientes": 14099,
+ "segundos": 1065,
+ "expedientes": 13689,
  "desdeFeed": {
-  "plataforma": "2026-12-21T09:46:50.201Z",
+  "plataforma": "2026-12-21T11:26:28.285Z",
   "agregadas": "2026-12-18T17:39:25.492Z"
  },
  "corte": "2026-12-22"
