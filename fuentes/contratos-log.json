@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25T22:20:40.344Z",
+ "fecha": "2026-12-26T09:33:26.943Z",
  "avisos": [],
  "paginas": {
   "plataforma": 16,
@@ -7,18 +7,18 @@
  },
  "codigos": {
   "estado": {
-   "RES": 4913,
-   "ADJ": 2585,
-   "EV": 3685,
-   "PUB": 2845,
+   "RES": 4914,
+   "ADJ": 2586,
+   "EV": 3688,
+   "PUB": 2844,
    "PRE": 33,
    "ANUL": 34
   },
   "tipo": {
    "1": 4286,
-   "2": 6715,
-   "3": 2466,
-   "7": 41,
+   "2": 6717,
+   "3": 2467,
+   "7": 42,
    "8": 220,
    "21": 5,
    "22": 145,
@@ -28,7 +28,7 @@
    "999": 51
   },
   "proc": {
-   "1": 7710,
+   "1": 7713,
    "2": 398,
    "3": 912,
    "4": 27,
@@ -40,18 +40,18 @@
    "13": 44,
    "14": 228,
    "100": 177,
-   "999": 706
+   "999": 707
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 5797,
+   "Ayuntamientos y entes locales": 5800,
    "Estado": 793,
    "Empresas y entes públicos": 1417,
-   "Comunidades autónomas": 3855,
+   "Comunidades autónomas": 3856,
    "Universidades": 1121,
    "Otros": 1112
   },
   "sistema": {
-   "0": 12228,
+   "0": 12232,
    "1": 371,
    "2": 66,
    "3": 1223,
@@ -126,8 +126,8 @@
   "Estado · Entidad Pública Empresarial Red.es / Ministerio para la Transformación Digital y de la Función Pública / Sector Público": "Dirección General de la Entidad Pública Empresarial RED.ES",
   "Estado · Dirección Provincial del INSS de Cordoba / Sector Público": "INSS-Dirección provincial de Córdoba"
  },
- "segundos": 1042,
- "expedientes": 14095,
+ "segundos": 1035,
+ "expedientes": 14099,
  "desdeFeed": {
   "plataforma": "2026-12-21T09:46:50.201Z",
   "agregadas": "2026-12-18T17:39:25.492Z"
