@@ -1,69 +1,68 @@
 {
- "fecha": "2026-12-27T09:51:28.751Z",
- "avisos": [
-  "plataforma página 20: The operation was aborted due to timeout"
- ],
+ "fecha": "2026-12-27T13:41:52.941Z",
+ "avisos": [],
  "paginas": {
-  "plataforma": 20,
-  "agregadas": 17
+  "plataforma": 18,
+  "agregadas": 22
  },
  "codigos": {
   "estado": {
-   "PUB": 3188,
-   "ADJ": 2900,
+   "PUB": 3228,
+   "ADJ": 3052,
    "ANUL": 38,
-   "EV": 4098,
-   "RES": 5604,
-   "PRE": 41
+   "EV": 4142,
+   "RES": 5676,
+   "PRE": 43
   },
   "tipo": {
-   "1": 4827,
-   "2": 7495,
-   "3": 2835,
-   "7": 49,
-   "8": 247,
-   "21": 6,
-   "22": 163,
+   "1": 4946,
+   "2": 7695,
+   "3": 2814,
+   "7": 56,
+   "8": 243,
+   "21": 7,
+   "22": 166,
    "31": 1,
    "32": 6,
-   "50": 189,
-   "999": 51
+   "50": 176,
+   "999": 69
   },
   "proc": {
-   "1": 8526,
-   "2": 458,
-   "3": 1005,
+   "1": 8851,
+   "2": 456,
+   "3": 1042,
    "4": 32,
    "5": 1,
-   "7": 103,
+   "7": 90,
    "8": 21,
-   "9": 4456,
+   "9": 4310,
    "10": 2,
-   "13": 47,
-   "14": 274,
-   "100": 233,
-   "999": 711
+   "13": 50,
+   "14": 247,
+   "100": 221,
+   "999": 853,
+   "?": 3
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 6761,
-   "Empresas y entes públicos": 1710,
-   "Estado": 963,
-   "Comunidades autónomas": 4052,
-   "Universidades": 1197,
-   "Otros": 1186
+   "Ayuntamientos y entes locales": 6713,
+   "Empresas y entes públicos": 1594,
+   "Estado": 864,
+   "Comunidades autónomas": 4448,
+   "Universidades": 1291,
+   "Otros": 1269
   },
   "sistema": {
-   "0": 13795,
-   "1": 391,
-   "2": 73,
-   "3": 1355,
-   "4": 243,
+   "0": 14036,
+   "1": 421,
+   "2": 69,
+   "3": 1404,
+   "4": 237,
    "?": 12
   },
   "sistemaAM": {
-   "0": 44,
-   "1": 269,
-   "3": 442
+   "0": 45,
+   "1": 280,
+   "3": 439
   }
  },
  "cadenas": {
@@ -128,11 +127,11 @@
   "Otros · SEA 22 Base Aérea de Torrejon / Sector Público": "Jefatura de la Sección Económico Administrativa 22 - Base Aérea de Torrejón (Agrupación de Base)",
   "Ayuntamientos y entes locales · Principado de Asturias / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Dirección General del Consorcio de Transportes de Asturias"
  },
- "segundos": 1072,
- "expedientes": 15869,
+ "segundos": 1031,
+ "expedientes": 16179,
  "desdeFeed": {
-  "plataforma": "2026-12-18T12:23:39.978Z",
-  "agregadas": "2026-12-18T17:39:25.492Z"
+  "plataforma": "2026-12-21T07:06:33.512Z",
+  "agregadas": "2026-12-02T13:06:40.897Z"
  },
- "corte": "2026-12-19"
+ "corte": "2026-12-22"
 }
