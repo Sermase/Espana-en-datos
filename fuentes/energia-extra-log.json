@@ -22,16 +22,16 @@
   "2013: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
  ],
  "intercambios": {
-  "francia/Exportación": "156 · 2014-01 → 2026-12 -825234.2",
-  "francia/Importación": "156 · 2014-01 → 2026-12 682209.33",
-  "francia/saldo": "156 · 2014-01 → 2026-12 -143024.87",
-  "portugal/Exportación": "156 · 2014-01 → 2026-12 -1498422.2",
-  "portugal/Importación": "156 · 2014-01 → 2026-12 259673.68",
-  "portugal/saldo": "156 · 2014-01 → 2026-12 -1238748.52",
-  "marruecos/Exportación": "156 · 2014-01 → 2026-12 -204491.65",
-  "marruecos/saldo": "156 · 2014-01 → 2026-12 -185160.95",
-  "andorra/Exportación": "153 · 2014-01 → 2026-12 -32233.62",
-  "andorra/saldo": "153 · 2014-01 → 2026-12 -32233.62",
+  "francia/Exportación": "156 · 2014-01 → 2026-12 -845579.05",
+  "francia/Importación": "156 · 2014-01 → 2026-12 734159.65",
+  "francia/saldo": "156 · 2014-01 → 2026-12 -111419.4",
+  "portugal/Exportación": "156 · 2014-01 → 2026-12 -1551562.02",
+  "portugal/Importación": "156 · 2014-01 → 2026-12 275508.83",
+  "portugal/saldo": "156 · 2014-01 → 2026-12 -1276053.2",
+  "marruecos/Exportación": "156 · 2014-01 → 2026-12 -215647.75",
+  "marruecos/saldo": "156 · 2014-01 → 2026-12 -196317.05",
+  "andorra/Exportación": "153 · 2014-01 → 2026-12 -33582.68",
+  "andorra/saldo": "153 · 2014-01 → 2026-12 -33582.68",
   "marruecos/Importación": "99 · 2015-07 → 2026-12 19330.7"
  },
  "ire": {

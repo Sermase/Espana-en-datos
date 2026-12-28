@@ -1,48 +1,58 @@
 {
  "tiempo_real": {
-  "filas": 306,
-  "primera": "2026-12-26 21:00",
-  "ultima": "2026-12-27 22:25",
+  "filas": 173,
+  "primera": "2026-12-27 21:00",
+  "ultima": "2026-12-28 11:20",
   "claves": "ts,dem,eol,nuc,gf,car,cc,hid,aut,inter,icb,iepc,sol,solFot,solTer,bio,cogenResto,expAnd,expMar,expPor,expFra,expTot,impFra,impPor,impMar,impAnd,impTot,conb,turb,gnhd,bat,consBat,dif,vap"
  },
  "_cors": "*",
  "mix_hora": "ERROR HTTP 400 {\"errors\":[{\"status\":\"400\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
  "demanda_tr": {
-  "Real": "134 datos · 2026-12-27T00:00 → 2026-12-27T11:05 30925 1"
+  "Real": "136 datos · 2026-12-28T00:00 → 2026-12-28T11:15 35816 1"
  },
  "precios_hora": {
-  "PVPC": "72 datos · 2026-12-26T00:00 → 2026-12-28T23:00 190.74 0.644",
-  "Precio mercado spot": "288 datos · 2026-12-26T00:00 → 2026-12-28T23:45 88.88 1"
+  "PVPC": "48 datos · 2026-12-27T00:00 → 2026-12-28T23:00 190.74 0.644",
+  "Precio mercado spot": "192 datos · 2026-12-27T00:00 → 2026-12-28T23:45 88.88 1"
  },
- "balance_dia": "ERROR HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
+ "balance_dia": {
+  "Generación renovable": "1 datos · 2026-12-27T00:00 → 2026-12-27T00:00 423733.59 1",
+  "Nuclear": "1 datos · 2026-12-27T00:00 → 2026-12-27T00:00 155746.6 1",
+  "Generación no renovable": "1 datos · 2026-12-27T00:00 → 2026-12-27T00:00 277848.57 1",
+  "Generación total": "1 datos · 2026-12-27T00:00 → 2026-12-27T00:00 701582.16 1",
+  "Turbinación bombeo": "1 datos · 2026-12-27T00:00 → 2026-12-27T00:00 11508.5 0.187",
+  "Consumo bombeo": "1 datos · 2026-12-27T00:00 → 2026-12-27T00:00 -50132.4 0.813",
+  "Saldo almacenamiento": "1 datos · 2026-12-27T00:00 → 2026-12-27T00:00 -38623.9 1",
+  "Saldo I. internacionales": "1 datos · 2026-12-27T00:00 → 2026-12-27T00:00 -29022.9 1",
+  "Demanda en b.c.": "1 datos · 2026-12-27T00:00 → 2026-12-27T00:00 633935.36 1"
+ },
  "co2_dia": {
-  "Carbón": "22 datos · 2026-11-27T00:00 → 2026-12-19T00:00 87.65 0.002",
-  "Turbina de gas": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 629.69 0.01",
-  "Turbina de vapor": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 7443.3 0.118",
-  "Ciclo combinado": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 40111.12 0.638",
-  "Cogeneración": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 13992.74 0.222",
-  "Residuos no renovables": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 735.84 0.012",
-  "Total tCO2 eq.": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 62912.69 1",
-  "tCO2 eq./MWh": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 0.08 1"
+  "Carbón": "21 datos · 2026-11-28T00:00 → 2026-12-19T00:00 87.65 0.002",
+  "Turbina de gas": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 629.69 0.01",
+  "Turbina de vapor": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 7443.3 0.118",
+  "Ciclo combinado": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 40111.12 0.638",
+  "Cogeneración": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 13992.74 0.222",
+  "Residuos no renovables": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 735.84 0.012",
+  "Total tCO2 eq.": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 62912.69 1",
+  "tCO2 eq./MWh": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 0.08 1"
  },
  "mix_30d": {
-  "Hidráulica": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 104705.2 0.127",
-  "Nuclear": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 146180.3 0.178",
-  "Carbón": "23 datos · 2026-11-27T00:00 → 2026-12-19T00:00 59.7 0",
-  "Motor combustión interna": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 6119.2 0.007",
-  "Turbina de gas": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 562.22 0.001",
-  "Turbina de vapor": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 11062.72 0.013",
-  "Ciclo combinado": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 102324.66 0.124",
-  "Hidroeólica": "13 datos · 2026-11-27T00:00 → 2026-12-10T00:00 99.84 0",
-  "Eólica": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 260385.21 0.316",
-  "Solar fotovoltaica": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 129008.72 0.157",
-  "Solar térmica": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 5718.4 0.007",
-  "Biocombustibles": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 13374.35 0.016",
-  "Otras renovables": "14 datos · 2026-11-27T00:00 → 2026-12-10T00:00 0.1 0",
-  "Cogeneración": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 38169.82 0.046",
-  "Residuos no renovables": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 3066 0.004",
-  "Residuos renovables": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 2200 0.003",
-  "Generación total": "27 datos · 2026-11-27T00:00 → 2026-12-23T00:00 822876.8 1"
+  "Hidráulica": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 104705.2 0.127",
+  "Nuclear": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 146180.3 0.178",
+  "Carbón": "22 datos · 2026-11-28T00:00 → 2026-12-19T00:00 59.7 0",
+  "Motor combustión interna": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 6119.2 0.007",
+  "Turbina de gas": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 562.22 0.001",
+  "Turbina de vapor": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 11062.72 0.013",
+  "Ciclo combinado": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 102324.66 0.124",
+  "Hidroeólica": "12 datos · 2026-11-28T00:00 → 2026-12-10T00:00 99.84 0",
+  "Eólica": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 260385.21 0.316",
+  "Solar fotovoltaica": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 129008.72 0.157",
+  "Solar térmica": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 5718.4 0.007",
+  "Biocombustibles": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 13374.35 0.016",
+  "Otras renovables": "13 datos · 2026-11-28T00:00 → 2026-12-10T00:00 0.1 0",
+  "Cogeneración": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 38169.82 0.046",
+  "Residuos no renovables": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 3066 0.004",
+  "Residuos renovables": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 2200 0.003",
+  "Generación total": "26 datos · 2026-11-28T00:00 → 2026-12-23T00:00 822876.8 1"
  },
  "mix_mes": {
   "Hidráulica": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 1888798.81 0.098",
@@ -72,16 +82,16 @@
   "Demanda": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 17485817.43 1"
  },
  "co2_mes": {
-  "Carbón": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 76188.77 0.028",
+  "Carbón": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 76188.77 0.025",
   "Fuel + Gas": "110 datos · 2007-01-01T00:00 → 2026-11-01T00:00 0.01 0",
   "Motor combustión interna": "239 datos · 2007-01-01T00:00 → 2026-11-01T00:00 124524.33 0.047",
-  "Turbina de gas": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 41243.93 0.015",
-  "Turbina de vapor": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 168626.28 0.062",
-  "Ciclo combinado": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 2064424.63 0.756",
-  "Cogeneración": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 358845.98 0.131",
-  "Residuos no renovables": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 19725.14 0.007",
-  "Total tCO2 eq.": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 2729054.72 1",
-  "tCO2 eq./MWh": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 0.14 1"
+  "Turbina de gas": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 45898.47 0.015",
+  "Turbina de vapor": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 204698.42 0.068",
+  "Ciclo combinado": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 2254670.6 0.748",
+  "Cogeneración": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 410580.45 0.136",
+  "Residuos no renovables": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 23208.31 0.008",
+  "Total tCO2 eq.": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 3015245.01 1",
+  "tCO2 eq./MWh": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 0.13 1"
  },
  "intercambios_mes": {
   "Exportación": "239 datos · 2007-01-01T00:00 → 2026-12-01T00:00 -13241.26 1",
