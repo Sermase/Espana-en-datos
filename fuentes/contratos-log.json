@@ -1,68 +1,68 @@
 {
- "fecha": "2026-12-28T10:50:13.326Z",
- "avisos": [
-  "plataforma página 7: The operation was aborted due to timeout"
- ],
+ "fecha": "2026-12-28T17:02:44.590Z",
+ "avisos": [],
  "paginas": {
-  "plataforma": 7,
-  "agregadas": 9
+  "plataforma": 17,
+  "agregadas": 22
  },
  "codigos": {
   "estado": {
-   "EV": 1621,
-   "RES": 1917,
-   "PUB": 1558,
-   "ADJ": 1318,
-   "PRE": 18,
-   "ANUL": 25
+   "EV": 3968,
+   "RES": 5348,
+   "PUB": 3083,
+   "ADJ": 2921,
+   "PRE": 38,
+   "ANUL": 37
   },
   "tipo": {
-   "1": 1872,
-   "2": 3208,
-   "3": 1127,
-   "7": 21,
-   "8": 65,
-   "21": 5,
-   "22": 59,
-   "32": 1,
-   "50": 65,
-   "999": 34
+   "1": 4692,
+   "2": 7335,
+   "3": 2673,
+   "7": 53,
+   "8": 232,
+   "21": 7,
+   "22": 159,
+   "31": 1,
+   "32": 6,
+   "50": 168,
+   "999": 69
   },
   "proc": {
-   "1": 3626,
-   "2": 170,
-   "3": 422,
-   "4": 4,
+   "1": 8457,
+   "2": 429,
+   "3": 1000,
+   "4": 27,
    "5": 1,
-   "7": 26,
-   "8": 10,
-   "9": 1624,
-   "10": 1,
-   "13": 21,
-   "14": 93,
-   "100": 70,
-   "999": 389
+   "7": 85,
+   "8": 18,
+   "9": 4068,
+   "10": 2,
+   "13": 48,
+   "14": 228,
+   "100": 178,
+   "999": 851,
+   "?": 3
   },
   "nivel": {
-   "Estado": 296,
-   "Ayuntamientos y entes locales": 2779,
-   "Comunidades autónomas": 1687,
-   "Empresas y entes públicos": 512,
-   "Universidades": 523,
-   "Otros": 660
+   "Estado": 799,
+   "Ayuntamientos y entes locales": 6315,
+   "Comunidades autónomas": 4333,
+   "Empresas y entes públicos": 1424,
+   "Universidades": 1261,
+   "Otros": 1263
   },
   "sistema": {
-   "0": 5691,
-   "1": 190,
-   "2": 30,
-   "3": 439,
-   "4": 96,
-   "?": 11
+   "0": 13340,
+   "1": 408,
+   "2": 68,
+   "3": 1351,
+   "4": 215,
+   "?": 13
   },
   "sistemaAM": {
-   "0": 14,
-   "1": 123,
-   "3": 144
+   "0": 41,
+   "1": 267,
+   "3": 419
   }
  },
  "cadenas": {
@@ -127,11 +127,11 @@
   "Estado · Confederación Hidrográfica del Duero / Sector Público": "Confederación Hidrográfica del Duero, O.A.",
   "Comunidades autónomas · Instituto Aragonés de Servicios Sociales (IASS) / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Instituto Aragonés de Servicios Sociales (IASS)"
  },
- "segundos": 1059,
- "expedientes": 6457,
+ "segundos": 1041,
+ "expedientes": 15395,
  "desdeFeed": {
-  "plataforma": "2026-12-23T08:33:38.255Z",
-  "agregadas": "2026-12-21T12:12:18.464Z"
+  "plataforma": "2026-12-21T09:46:50.201Z",
+  "agregadas": "2026-12-02T13:06:40.897Z"
  },
- "corte": "2026-12-24"
+ "corte": "2026-12-22"
 }
