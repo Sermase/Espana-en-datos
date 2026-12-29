@@ -1,14 +1,14 @@
 {
  "agua": {
-  "fecha": "2026-12-22",
-  "a": 32038,
+  "fecha": "2026-12-29",
+  "a": 32494,
   "c": 56049
  },
  "gasolineras": {
-  "fecha": "2026-12-29T11:00",
+  "fecha": "2026-12-29T16:00",
   "g95": 1.459,
   "dsl": 1.629,
-  "n": 11346
+  "n": 11321
  },
  "poblacion": {
   "año": 2026,
@@ -187,7 +187,7 @@
  "elecciones": {
   "fecha": "2026-11-29",
   "participacion": 79.52,
-  "escrutado": 99.99,
+  "escrutado": 100,
   "n": 17,
   "partidos": [
    {
@@ -697,7 +697,7 @@
    "Teide",
    3715
   ],
-  "conNieve": 24,
+  "conNieve": 22,
   "estaciones": 47,
   "perfil": [
    3715,
@@ -888,27 +888,27 @@
   ]
  },
  "contratos": {
-  "n": 1624,
-  "eur": 1105734706,
-  "desde": "2026-12-28",
+  "n": 3877,
+  "eur": 6914152273,
+  "desde": "2026-12-23",
   "hasta": "2026-12-29",
-  "unaOferta": 45,
+  "unaOferta": 42,
   "tipos": [
    [
+    "Suministros",
+    3167525296
+   ],
+   [
     "Servicios",
-    388417997
+    1648040351
+   ],
+   [
+    "Concesión de servicios",
+    1162583872
    ],
    [
     "Obras",
-    349346879
-   ],
-   [
-    "Suministros",
-    340241172
-   ],
-   [
-    "Administrativo especial",
-    22867401
+    886344681
    ]
   ]
  },
@@ -976,11 +976,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-29T10:38:34.882Z",
-  "trenes": 130,
-  "cercanias": 382,
-  "incidencias": 1353,
+  "fecha": "2026-12-29T15:27:07.125Z",
+  "trenes": 150,
+  "cercanias": 435,
+  "incidencias": 1042,
   "cortes": 28,
-  "aviones": 519
+  "aviones": 568
  }
 }
