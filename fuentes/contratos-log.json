@@ -1,68 +1,66 @@
 {
- "fecha": "2026-12-29T01:22:42.313Z",
- "avisos": [],
+ "fecha": "2026-12-29T10:38:45.598Z",
+ "avisos": [
+  "plataforma página 5: The operation was aborted due to timeout"
+ ],
  "paginas": {
-  "plataforma": 23,
-  "agregadas": 32
+  "plataforma": 5,
+  "agregadas": 8
  },
  "codigos": {
   "estado": {
-   "PUB": 4003,
-   "RES": 7425,
-   "ADJ": 4019,
-   "EV": 4976,
-   "PRE": 67,
-   "ANUL": 52
+   "PUB": 1177,
+   "RES": 1739,
+   "ADJ": 1176,
+   "EV": 1207,
+   "PRE": 17,
+   "ANUL": 16
   },
   "tipo": {
-   "1": 6225,
-   "2": 9720,
-   "3": 3679,
-   "7": 77,
-   "8": 315,
-   "21": 9,
-   "22": 208,
-   "31": 1,
-   "32": 7,
-   "50": 204,
-   "999": 97
+   "1": 1547,
+   "2": 2541,
+   "3": 1029,
+   "7": 20,
+   "8": 75,
+   "21": 3,
+   "22": 45,
+   "50": 41,
+   "999": 31
   },
   "proc": {
-   "1": 11122,
-   "2": 645,
-   "3": 1325,
-   "4": 38,
+   "1": 2908,
+   "2": 152,
+   "3": 374,
+   "4": 8,
    "5": 2,
-   "7": 121,
-   "8": 25,
-   "9": 5422,
-   "10": 2,
-   "13": 65,
-   "14": 317,
-   "100": 252,
-   "999": 1203,
-   "?": 3
+   "7": 36,
+   "8": 13,
+   "9": 1377,
+   "13": 18,
+   "14": 87,
+   "100": 32,
+   "999": 325
   },
   "nivel": {
-   "Estado": 1158,
-   "Comunidades autónomas": 5579,
-   "Empresas y entes públicos": 1869,
-   "Ayuntamientos y entes locales": 8719,
-   "Universidades": 1554,
-   "Otros": 1663
+   "Estado": 411,
+   "Comunidades autónomas": 1315,
+   "Empresas y entes públicos": 347,
+   "Ayuntamientos y entes locales": 2349,
+   "Universidades": 336,
+   "Otros": 574
   },
   "sistema": {
-   "0": 17668,
-   "1": 516,
-   "2": 86,
-   "3": 1896,
-   "4": 360,
-   "?": 16
+   "0": 4649,
+   "1": 129,
+   "2": 27,
+   "3": 431,
+   "4": 88,
+   "?": 8
   },
   "sistemaAM": {
-   "0": 50,
-   "1": 324,
-   "3": 548
+   "0": 12,
+   "1": 80,
+   "3": 95
   }
  },
  "cadenas": {
@@ -127,11 +125,11 @@
   "Comunidades autónomas · Conselleria de Sanidad / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Departamento de Salud de Orihuela. Dirección Económica-Gerencia",
   "Universidades · Secretaría General de Investigación / Ministerio de Ciencia, Innovación y Universidades / Sector Público": "Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas"
  },
- "segundos": 1035,
- "expedientes": 20542,
+ "segundos": 1059,
+ "expedientes": 5332,
  "desdeFeed": {
-  "plataforma": "2026-12-21T07:06:33.512Z",
-  "agregadas": "2026-11-27T01:00:03.883Z"
+  "plataforma": "2026-12-27T08:04:41.593Z",
+  "agregadas": "2026-12-22T11:42:50.855Z"
  },
- "corte": "2026-12-22"
+ "corte": "2026-12-28"
 }
