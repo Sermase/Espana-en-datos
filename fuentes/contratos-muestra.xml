@@ -1,35 +1,31 @@
 
-        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211629</id>
-        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=gAbQbicXNe1eKgd8LfVV9g%3D%3D"/>
-        <summary type="text">Id licitación: 2948132D (Lote 2); Órgano de Contratación: Director de la Agencia de Prevención y Lucha contra el Fraude y la corrupción de la Comunidad Valenciana; Importe: 23370 EUR; Estado: RES</summary>
-        <title>Servicio de conectividad de sedes (conexiones públicas) para la Agencia de Prevención y Lucha contra el Fraude y la Corrupción de la Comunitat Valenciana en su sede situada en la calle Amadeo de Saboya, nº. 2, mediante contrato basado en el Acuerdo Marco 2/21CC - Lote 2</title>
-        <updated>2026-12-28T19:57:15.745+01:00</updated>
+        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15214118</id>
+        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=uaKm3iljS9Bt5r0ngvMetA%3D%3D"/>
+        <summary type="text">Id licitación: 05/2024-Obras; Órgano de Contratación: Servicio de Contratación y Compras del Ayuntamiento de San Bartolomé de Tirajana; Importe: 1349099.69 EUR; Estado: RES</summary>
+        <title>Regeneración y renovación urbana del conjunto de viviendas GRUPO IFA SBT. Ver cláusula 4 del PCAP</title>
+        <updated>2026-12-29T20:06:01.636+01:00</updated>
         <cac-place-ext:ContractFolderStatus>
-            <cbc:ContractFolderID>2948132D (Lote 2)</cbc:ContractFolderID>
+            <cbc:ContractFolderID>05/2024-Obras</cbc:ContractFolderID>
             <cbc-place-ext:ContractFolderStatusCode languageID="es" listURI="https://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc">RES</cbc-place-ext:ContractFolderStatusCode>
             <cac-place-ext:LocatedContractingParty>
-                <cbc:ContractingPartyTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc">2</cbc:ContractingPartyTypeCode>
+                <cbc:ContractingPartyTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc">3</cbc:ContractingPartyTypeCode>
                 <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">1</cbc:ActivityCode>
-                <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=2Sgrifox7UEQK2TEfXGy%2BA%3D%3D</cbc:BuyerProfileURIID>
+                <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=yN1nqG9Opw%2BXQV0WE7lYPw%3D%3D</cbc:BuyerProfileURIID>
                 <cac:Party>
-                    <cbc:WebsiteURI>https://www.antifraucv.es</cbc:WebsiteURI>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="DIR3">A10002983</cbc:ID>
+                        <cbc:ID schemeName="NIF">P3502000G</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="NIF">Q4601431B</cbc:ID>
-                    </cac:PartyIdentification>
-                    <cac:PartyIdentification>
-                        <cbc:ID schemeName="ID_PLATAFORMA">21054590149219</cbc:ID>
+                        <cbc:ID schemeName="ID_PLATAFORMA">31075940151354</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyName>
-                        <cbc:Name>Director de la Agencia de Prevención y Lucha contra el Fraude y la corrupción de la Comunidad Valenciana</cbc:Name>
+                        <cbc:Name>Servicio de Contratación y Compras del Ayuntamiento de San Bartolomé de Tirajana</cbc:Name>
                     </cac:PartyName>
                     <cac:PostalAddress>
-                        <cbc:CityName>València</cbc:CityName>
-                        <cbc:PostalZone>46010</cbc:PostalZone>
+                        <cbc:CityName>San Fernando de Maspalomas</cbc:CityName>
+                        <cbc:PostalZone>35100</cbc:PostalZone>
                         <cac:AddressLine>
-                            <cbc:Line>C/ Amadeu de Savoia, 2, 5ª planta</cbc:Line>
+                            <cbc:Line>Plaza de Timanfaya s/n</cbc:Line>
                         </cac:AddressLine>
                         <cac:Country>
                             <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
@@ -37,46 +33,59 @@
                         </cac:Country>
                     </cac:PostalAddress>
                     <cac:Contact>
-                        <cbc:Name>Director de la Agencia de Prevención y Lucha contra el Fraude y la corrupción de la Comunidad Valenciana</cbc:Name>
-                        <cbc:Telephone>962787450</cbc:Telephone>
-                        <cbc:ElectronicMail>contractacio@antifraucv.es</cbc:ElectronicMail>
+                        <cbc:Name>Servicio de Contratación y Compras del Ayuntamiento de San Bartolomé de Tirajana</cbc:Name>
+                        <cbc:Telephone>928723900</cbc:Telephone>
+                        <cbc:ElectronicMail>plataformacontratacion@maspalomas.com</cbc:ElectronicMail>
                     </cac:Contact>
                 </cac:Party>
                 <cac-place-ext:ParentLocatedParty>
                     <cac:PartyName>
-                        <cbc:Name>Comunidad Valenciana</cbc:Name>
+                        <cbc:Name>San Bartolomé de Tirajana</cbc:Name>
                     </cac:PartyName>
                     <cac-place-ext:ParentLocatedParty>
                         <cac:PartyName>
-                            <cbc:Name>COMUNIDADES Y CIUDADES AUTÓNOMAS</cbc:Name>
+                            <cbc:Name>Ayuntamientos</cbc:Name>
                         </cac:PartyName>
                         <cac-place-ext:ParentLocatedParty>
                             <cac:PartyName>
-<cbc:Name>Sector Público</cbc:Name>
+<cbc:Name>Las Palmas</cbc:Name>
                             </cac:PartyName>
+                            <cac-place-ext:ParentLocatedParty>
+<cac:PartyName>
+    <cbc:Name>Canarias</cbc:Name>
+</cac:PartyName>
+<cac-place-ext:ParentLocatedParty>
+    <cac:PartyName>
+        <cbc:Name>ENTIDADES LOCALES</cbc:Name>
+    </cac:PartyName>
+    <cac-place-ext:ParentLocatedParty>
+        <cac:PartyName>
+            <cbc:Name>Sector Público</cbc:Name>
+        </cac:PartyName>
+    </cac-place-ext:ParentLocatedParty>
+</cac-place-ext:ParentLocatedParty>
+                            </cac-place-ext:ParentLocatedParty>
                         </cac-place-ext:ParentLocatedParty>
                     </cac-place-ext:ParentLocatedParty>
                 </cac-place-ext:ParentLocatedParty>
             </cac-place-ext:LocatedContractingParty>
             <cac:ProcurementProject>
-                <cbc:Name>Servicio de conectividad de sedes (conexiones públicas) para la Agencia de Prevención y Lucha contra el Fraude y la Corrupción de la Comunitat Valenciana en su sede situada en la calle Amadeo de Saboya, nº. 2, mediante contrato basado en el Acuerdo Marco 2/21CC - Lote 2</cbc:Name>
-                <cbc:TypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractCode-2.08.gc">2</cbc:TypeCode>
-                <cbc:SubTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/ServiceContractCode-1.04.gc">5</cbc:SubTypeCode>
+                <cbc:Name>Regeneración y renovación urbana del conjunto de viviendas GRUPO IFA SBT. Ver cláusula 4 del PCAP</cbc:Name>
+                <cbc:TypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractCode-2.08.gc">3</cbc:TypeCode>
+                <cbc:SubTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/WorksContractCode-1.04.gc">4500</cbc:SubTypeCode>
                 <cbc:MixContractIndicator>false</cbc:MixContractIndicator>
                 <cac:BudgetAmount>
-                    <cbc:EstimatedOverallContractAmount currencyID="EUR">23370</cbc:EstimatedOverallContractAmount>
-                    <cbc:TotalAmount currencyID="EUR">28278</cbc:TotalAmount>
-                    <cbc:TaxExclusiveAmount currencyID="EUR">23370</cbc:TaxExclusiveAmount>
+                    <cbc:EstimatedOverallContractAmount currencyID="EUR">1349099.69</cbc:EstimatedOverallContractAmount>
+                    <cbc:TotalAmount currencyID="EUR">1443536.67</cbc:TotalAmount>
+                    <cbc:TaxExclusiveAmount currencyID="EUR">1349099.69</cbc:TaxExclusiveAmount>
                 </cac:BudgetAmount>
                 <cac:RequiredCommodityClassification>
-                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">64200000</cbc:ItemClassificationCode>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">45200000</cbc:ItemClassificationCode>
                 </cac:RequiredCommodityClassification>
                 <cac:RealizedLocation>
-                    <cbc:CountrySubentity>Valencia/València</cbc:CountrySubentity>
-                    <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES523</cbc:CountrySubentityCode>
+                    <cbc:CountrySubentity>Canarias</cbc:CountrySubentity>
+                    <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES70</cbc:CountrySubentityCode>
                     <cac:Address>
-                        <cbc:CityName>València</cbc:CityName>
-                        <cbc:PostalZone>46003</cbc:PostalZone>
                         <cac:Country>
                             <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
                             <cbc:Name>España</cbc:Name>
@@ -84,29 +93,33 @@
                     </cac:Address>
                 </cac:RealizedLocation>
                 <cac:PlannedPeriod>
-                    <cbc:DurationMeasure unitCode="ANN">5</cbc:DurationMeasure>
+                    <cbc:DurationMeasure unitCode="MON">18</cbc:DurationMeasure>
                 </cac:PlannedPeriod>
             </cac:ProcurementProject>
             <cac:TenderResult>
-                <cbc:ResultCode listURI="http://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc">8</cbc:ResultCode>
-                <cbc:Description>Resolución número 490 de adjudicación del contrato del servicio de conectividad de sedes para la Agencia de Prevención y Lucha contra el Fraude y la Corrupción de la Comunitat Valenciana en su sede situada en la calle Amadeo de Saboya, nº. 2, mediante contrato basado en el Acuerdo Marco 2/21CC para las comunicaciones corporativas de la administración de la Generalitat, su sector público instrumental y entidades adheridas, en sus Lotes 1 “Conectividad de sedes. Conexiones privadas” y Lote 2 “Conectividad de sedes. Conexiones públicas”&#xD;
-</cbc:Description>
-                <cbc:AwardDate>2026-07-10</cbc:AwardDate>
-                <cbc:ReceivedTenderQuantity>1</cbc:ReceivedTenderQuantity>
-                <cbc:SMEsReceivedTenderQuantity>0</cbc:SMEsReceivedTenderQuantity>
-                <cbc:SMEAwardedIndicator>false</cbc:SMEAwardedIndicator>
+                <cbc:ResultCode listURI="http://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc">9</cbc:ResultCode>
+                <cbc:Description>Oferta más ventajosa</cbc:Description>
+                <cbc:AwardDate>2024-11-26</cbc:AwardDate>
+                <cbc:ReceivedTenderQuantity>3</cbc:ReceivedTenderQuantity>
+                <cbc:SMEsReceivedTenderQuantity>1</cbc:SMEsReceivedTenderQuantity>
+                <cbc:SMEAwardedIndicator>true</cbc:SMEAwardedIndicator>
+                <cbc:AwardedOwnerNationalityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:AwardedOwnerNationalityCode>
+                <cac:Contract>
+                    <cbc:ID>05/2024-Obras</cbc:ID>
+                    <cbc:IssueDate>2024-12-13</cbc:IssueDate>
+                </cac:Contract>
                 <cac:WinningParty>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="NIF">A82018474</cbc:ID>
+                        <cbc:ID schemeName="NIF">B35543958</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyName>
-                        <cbc:Name>TELEFÓNICA DE ESPAÑA S.A.U.</cbc:Name>
+                        <cbc:Name>CONSTRUPLAN, CONSTRUCCIONES Y PLANIFICACIÓN, S.L.</cbc:Name>
                     </cac:PartyName>
                     <cac:PhysicalLocation>
-                        <cbc:CountrySubentityCode name="España" listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                        <cbc:CountrySubentityCode name="España" listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES705</cbc:CountrySubentityCode>
                         <cac:Address>
-                            <cbc:CityName>Madrid</cbc:CityName>
-                            <cbc:PostalZone>28013</cbc:PostalZone>
+                            <cbc:CityName>Las Palmas de Gran Canaria</cbc:CityName>
+                            <cbc:PostalZone>35010</cbc:PostalZone>
                             <cac:Country>
 <cbc:IdentificationCode name="España" listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
                             </cac:Country>
@@ -115,19 +128,75 @@
                 </cac:WinningParty>
                 <cac:AwardedTenderedProject>
                     <cac:LegalMonetaryTotal>
-                        <cbc:TaxExclusiveAmount currencyID="EUR">23370</cbc:TaxExclusiveAmount>
-                        <cbc:PayableAmount currencyID="EUR">28278</cbc:PayableAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">1212570.8</cbc:TaxExclusiveAmount>
+                        <cbc:PayableAmount currencyID="EUR">1297450.76</cbc:PayableAmount>
                     </cac:LegalMonetaryTotal>
                 </cac:AwardedTenderedProject>
             </cac:TenderResult>
             <cac:TenderingTerms>
                 <cbc:RequiredCurriculaIndicator>false</cbc:RequiredCurriculaIndicator>
-                <cbc:PriceRevisionFormulaDescription>No existe revisión de precios. Por aplicación de las previsiones del artículo 103 de la Ley 9/2017 LCSP</cbc:PriceRevisionFormulaDescription>
+                <cbc:VariantConstraintIndicator>false</cbc:VariantConstraintIndicator>
                 <cbc:FundingProgramCode name="No hay financiación con fondos de la UE" listURI="http://contrataciondelestado.es/codice/cl/2.08/FundingProgramCode-2.08.gc">NO-EU</cbc:FundingProgramCode>
                 <cbc:ProcurementNationalLegislationCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ProcurementNationalLegislationCode-2.08.gc">3</cbc:ProcurementNationalLegislationCode>
+                <cbc:ReceivedAppealQuantity>0</cbc:ReceivedAppealQuantity>
+                <cac:RequiredFinancialGuarantee>
+                    <cbc:GuaranteeTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/GuaranteeTypeCode-1.04.gc">2</cbc:GuaranteeTypeCode>
+                    <cbc:AmountRate>5</cbc:AmountRate>
+                </cac:RequiredFinancialGuarantee>
                 <cac:ProcurementLegislationDocumentReference>
-                    <cbc:ID>N/A</cbc:ID>
+                    <cbc:ID>2014/24/EU</cbc:ID>
                 </cac:ProcurementLegislationDocumentReference>
+                <cac:TendererQualificationRequest>
+                    <cac:RequiredBusinessClassificationScheme>
+                        <cbc:ID>RequiredBusinessProfileCode</cbc:ID>
+                        <cac:ClassificationCategory>
+                            <cbc:CodeValue>I9-2</cbc:CodeValue>
+                        </cac:ClassificationCategory>
+                        <cac:ClassificationCategory>
+                            <cbc:CodeValue>C2-4</cbc:CodeValue>
+                        </cac:ClassificationCategory>
+                        <cac:ClassificationCategory>
+                            <cbc:CodeValue>C3-2</cbc:CodeValue>
+                        </cac:ClassificationCategory>
+                    </cac:RequiredBusinessClassificationScheme>
+                    <cac:TechnicalEvaluationCriteria>
+                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/TechnicalCapabilityTypeCode-2.0.gc">OSR-TECH</cbc:EvaluationCriteriaTypeCode>
+                        <cbc:Description>Los licitadores deberán adscribir obligatoriamente:&#xD;
+1. Un JEFE DE OBRA con dedicación al 100% para esta obra, que deberá cumplir con los siguientes &#xD;
+requisitos de titulación y experiencia:&#xD;
+Titulación: Arquitecto/Arquitecto Técnico/Aparejador/ Ingeniero de Caminos, Canales y&#xD;
+puertos/Ingeniero de Obras Públicas.</cbc:Description>
+                    </cac:TechnicalEvaluationCriteria>
+                    <cac:SpecificTendererRequirement>
+                        <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">1</cbc:RequirementTypeCode>
+                        <cbc:Description>Capacidad de obrar</cbc:Description>
+                    </cac:SpecificTendererRequirement>
+                    <cac:SpecificTendererRequirement>
+                        <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">2</cbc:RequirementTypeCode>
+                        <cbc:Description>No prohibición para contratar</cbc:Description>
+                    </cac:SpecificTendererRequirement>
+                    <cac:SpecificTendererRequirement>
+                        <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">5</cbc:RequirementTypeCode>
+                        <cbc:Description>Cumplimiento con las obligaciones tributarias</cbc:Description>
+                    </cac:SpecificTendererRequirement>
+                    <cac:SpecificTendererRequirement>
+                        <cbc:RequirementTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/DeclarationTypeCode-2.08.gc">4</cbc:RequirementTypeCode>
+                        <cbc:Description>Cumplimiento con las obligaciones con la Seguridad Social</cbc:Description>
+                    </cac:SpecificTendererRequirement>
+                </cac:TendererQualificationRequest>
+                <cac:ContractExecutionRequirement>
+                    <cbc:Name>Favorecer la formación en el lugar de trabajo</cbc:Name>
+                    <cbc:ExecutionRequirementCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ExecutionRequirementCode-2.08.gc">6</cbc:ExecutionRequirementCode>
+                    <cbc:Description>Ver cláusula 28 del PCAP</cbc:Description>
+                </cac:ContractExecutionRequirement>
+                <cac:AwardingTerms>
+                    <cac:AwardingCriteria>
+                        <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                        <cbc:Description>Oferta Económica</cbc:Description>
+                        <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">1</cbc:AwardingCriteriaSubTypeCode>
+                        <cbc:WeightNumeric>100</cbc:WeightNumeric>
+                    </cac:AwardingCriteria>
+                </cac:AwardingTerms>
                 <cac:TenderRecipientParty>
                     <cbc:EndpointID>https://contrataciondelestado.es</cbc:EndpointID>
                 </cac:TenderRecipientParty>
@@ -136,29 +205,80 @@
                 </cac:Language>
             </cac:TenderingTerms>
             <cac:TenderingProcess>
-                <cbc:ProcedureCode listURI="https://contrataciondelestado.es/codice/cl/2.13/SyndicationTenderingProcessCode-2.13.gc">13</cbc:ProcedureCode>
+                <cbc:ProcedureCode listURI="https://contrataciondelestado.es/codice/cl/2.13/SyndicationTenderingProcessCode-2.13.gc">9</cbc:ProcedureCode>
                 <cbc:UrgencyCode listURI="http://contrataciondelestado.es/codice/cl/1.04/DiligenceTypeCode-1.04.gc">1</cbc:UrgencyCode>
-                <cbc:ContractingSystemCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractingSystemTypeCode-2.08.gc">3</cbc:ContractingSystemCode>
+                <cbc:ContractingSystemCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractingSystemTypeCode-2.08.gc">0</cbc:ContractingSystemCode>
                 <cbc:SubmissionMethodCode listURI="http://contrataciondelestado.es/codice/cl/1.04/TenderDeliveryCode-1.04.gc">1</cbc:SubmissionMethodCode>
                 <cbc:OverThresholdIndicator>false</cbc:OverThresholdIndicator>
+                <cac:DocumentAvailabilityPeriod>
+                    <cbc:EndDate>2024-07-18</cbc:EndDate>
+                    <cbc:EndTime>23:59:00</cbc:EndTime>
+                </cac:DocumentAvailabilityPeriod>
+                <cac:TenderSubmissionDeadlinePeriod>
+                    <cbc:EndDate>2024-07-18</cbc:EndDate>
+                    <cbc:EndTime>23:59:00</cbc:EndTime>
+                    <cbc:Description>Horario de la península</cbc:Description>
+                </cac:TenderSubmissionDeadlinePeriod>
+                <cac:AuctionTerms>
+                    <cbc:AuctionConstraintIndicator>false</cbc:AuctionConstraintIndicator>
+                </cac:AuctionTerms>
             </cac:TenderingProcess>
-            <cac-place-ext:ValidNoticeInfo>
-                <cbc-place-ext:NoticeTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.11/TenderingNoticeTypeCode-2.11.gc">DOC_CAN_ADJ</cbc-place-ext:NoticeTypeCode>
-                <cac-place-ext:AdditionalPublicationStatus>
-                    <cbc-place-ext:PublicationMediaName>Perfil del contratante</cbc-place-ext:PublicationMediaName>
-                    <cac-place-ext:AdditionalPublicationDocumentReference>
-                        <cbc:IssueDate>2026-12-28</cbc:IssueDate>
-                    </cac-place-ext:AdditionalPublicationDocumentReference>
-                    <cac-place-ext:AdditionalPublicationDocumentReference>
-                        <cbc:DocumentTypeCode name="Documento de Acta de Adjudicación" listURI="http://contrataciondelestado.es/codice/cl/2.11/TenderingDocumentTypeCode-2.11.gc">ACTA_ADJ</cbc:DocumentTypeCode>
-                        <cac:Attachment>
-                            <cac:ExternalReference>
-<cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&amp;DocumentIdParam=vjpdFNGIVuc16ARkOWG6QzNBIa7TRSy59lg148YTgnGST6bWv/7%2B2q0jpU1B%2B344rlX7FClx2euN3wRlIk5Lg3BT2lA/EgAle8VZ4%2BHp35R7QB3HKyQaFUExmUVQCerk</cbc:URI>
-<cbc:FileName>Resolucion 490 Adjudicacion SE conectividad de sedes_2 Lotes CL Amadeo de Saboya.pdf</cbc:FileName>
-                            </cac:ExternalReference>
-                        </cac:Attachment>
-                    </cac-place-ext:AdditionalPublicationDocumentReference>
-                </cac-place-ext:AdditionalPublicationStatus>
-            </cac-place-ext:ValidNoticeInfo>
-        </cac-place-ext:ContractFolderStatus>
-    
+            <cac:LegalDocumentReference>
+                <cbc:ID>PCAP.PDF</cbc:ID>
+                <cac:Attachment>
+                    <cac:ExternalReference>
+                        <cbc:URI>https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&amp;cmpntname=GetDocumentsById&amp;source=library&amp;DocumentIdParam=06c9bacc-15ab-4a53-b1aa-f0a82d8661fa</cbc:URI>
+                        <cbc:DocumentHash>81I/7Rdw7JhsHHviNkuauKqYUHA=</cbc:DocumentHash>
+                    </cac:ExternalReference>
+                </cac:Attachment>
+            </cac:LegalDocumentReference>
+            <cac:TechnicalDocumentReference>
+                <cbc:ID>PROYECTO DE EJECUCION GRUPO IFA_F3.pdf</cbc:ID>
+                <cac:Attachment>
+                    <cac:ExternalReference>
+                        <cbc:URI>https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&amp;cmpntname=GetDocumentsById&amp;source=library&amp;DocumentIdParam=5ae22575-cd7e-4007-861d-e4517be6fad1</cbc:URI>
+                        <cbc:DocumentHash>BY1t+He/cQETn6u+F/HC4P6jS58=</cbc:DocumentHash>
+                    </cac:ExternalReference>
+                </cac:Attachment>
+            </cac:TechnicalDocumentReference>
+            <cac:AdditionalDocumentReference>
+                <cbc:ID>PROYECTO REHABILITACION INTALACIONES Y ANEXO lanzarote5 FIR.pdf</cbc:ID>
+                <cac:Attachment>
+                    <cac:ExternalReference>
+                        <cbc:URI>https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&amp;cmpntname=GetDocumentsById&amp;source=library&amp;DocumentIdParam=045037c8-da25-4bad-8c3e-0ceadd766645</cbc:URI>
+                        <cbc:DocumentHash>GSxZmjiCRoC4J1CL+py42upR7YA=</cbc:DocumentHash>
+                    </cac:ExternalReference>
+                </cac:Attachment>
+            </cac:AdditionalDocumentReference>
+            <cac:AdditionalDocumentReference>
+                <cbc:ID>ANEXO I.pdf</cbc:ID>
+                <cac:Attachment>
+                    <cac:ExternalReference>
+                        <cbc:URI>https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&amp;cmpntname=GetDocumentsById&amp;source=library&amp;DocumentIdParam=f66b2c73-2f16-41c9-8722-87fa0b98bdb1</cbc:URI>
+                        <cbc:DocumentHash>FC8/WgtXMBemsglLfh2RJ7vbcjw=</cbc:DocumentHash>
+                    </cac:ExternalReference>
+                </cac:Attachment>
+            </cac:AdditionalDocumentReference>
+            <cac:AdditionalDocumentReference>
+                <cbc:ID>PROYECTO REHABILITACION INTALACIONES Y ANEXO lanzarote7 FIR.pdf</cbc:ID>
+                <cac:Attachment>
+                    <cac:ExternalReference>
+                        <cbc:URI>https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&amp;cmpntname=GetDocumentsById&amp;source=library&amp;DocumentIdParam=6c1b1f25-0128-45a1-8e7e-e2834af08daf</cbc:URI>
+                        <cbc:DocumentHash>sjZNraLmICsBL3BG2yFbvoQPLGI=</cbc:DocumentHash>
+                    </cac:ExternalReference>
+                </cac:Attachment>
+            </cac:AdditionalDocumentReference>
+            <cac:AdditionalDocumentReference>
+                <cbc:ID>ANEXO II.pdf</cbc:ID>
+                <cac:Attachment>
+                    <cac:ExternalReference>
+                        <cbc:URI>https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&amp;cmpntname=GetDocumentsById&amp;source=library&amp;DocumentIdParam=bc48bf73-061e-42ba-9f45-1629960ff384</cbc:URI>
+                        <cbc:DocumentHash>9WpZNGJdK4MacJCJWkMjSoqI5xs=</cbc:DocumentHash>
+                    </cac:ExternalReference>
+                </cac:Attachment>
+            </cac:AdditionalDocumentReference>
+            <cac:AdditionalDocumentReference>
+                <cbc:ID>PROYECTO REHABILITACION INTALACIONES Y ANEXO lanzarote9 FIR.pdf</cbc:ID>
+                <cac:Attachment>
+                    <cac:ExternalReference>
+              
