@@ -5,10 +5,10 @@
   "c": 56049
  },
  "gasolineras": {
-  "fecha": "2026-12-30T11:00",
-  "g95": 1.462,
+  "fecha": "2026-12-30T15:00",
+  "g95": 1.459,
   "dsl": 1.629,
-  "n": 11306
+  "n": 11294
  },
  "poblacion": {
   "año": 2026,
@@ -976,11 +976,11 @@
   ]
  },
  "visor": {
-  "fecha": "2026-12-30T10:38:14.009Z",
-  "trenes": 131,
-  "cercanias": 389,
-  "incidencias": 1287,
-  "cortes": 29,
-  "aviones": 487
+  "fecha": "2026-12-30T14:53:16.788Z",
+  "trenes": 152,
+  "cercanias": 443,
+  "incidencias": 721,
+  "cortes": 30,
+  "aviones": 486
  }
 }

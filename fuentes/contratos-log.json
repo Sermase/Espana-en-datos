@@ -1,68 +1,68 @@
 {
- "fecha": "2026-12-30T10:38:24.985Z",
+ "fecha": "2026-12-30T14:53:28.505Z",
  "avisos": [
-  "plataforma página 6: The operation was aborted due to timeout"
+  "agregadas página 8: The operation was aborted due to timeout"
  ],
  "paginas": {
   "plataforma": 6,
-  "agregadas": 7
+  "agregadas": 8
  },
  "codigos": {
   "estado": {
-   "RES": 1808,
-   "ADJ": 1192,
-   "PUB": 1359,
-   "EV": 1204,
+   "RES": 1922,
+   "ADJ": 1273,
+   "PUB": 1449,
+   "EV": 1280,
    "PRE": 20,
-   "ANUL": 13
+   "ANUL": 14
   },
   "tipo": {
-   "1": 1598,
-   "2": 2702,
-   "3": 1004,
-   "7": 19,
-   "8": 95,
-   "21": 2,
-   "22": 89,
+   "1": 1713,
+   "2": 2888,
+   "3": 1055,
+   "7": 20,
+   "8": 97,
+   "21": 3,
+   "22": 90,
    "32": 2,
    "50": 53,
-   "999": 32
+   "999": 37
   },
   "proc": {
-   "1": 2968,
-   "2": 180,
-   "3": 381,
+   "1": 3187,
+   "2": 190,
+   "3": 403,
    "4": 8,
    "5": 1,
    "7": 22,
-   "8": 10,
-   "9": 1537,
+   "8": 12,
+   "9": 1609,
    "13": 25,
    "14": 99,
    "100": 48,
-   "999": 316,
+   "999": 353,
    "?": 1
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 2671,
-   "Comunidades autónomas": 1349,
+   "Ayuntamientos y entes locales": 2805,
+   "Comunidades autónomas": 1492,
    "Empresas y entes públicos": 384,
-   "Universidades": 337,
+   "Universidades": 377,
    "Estado": 335,
-   "Otros": 520
+   "Otros": 565
   },
   "sistema": {
-   "0": 5005,
-   "1": 129,
-   "2": 27,
-   "3": 335,
-   "4": 92,
-   "?": 8
+   "0": 5319,
+   "1": 150,
+   "2": 28,
+   "3": 353,
+   "4": 99,
+   "?": 9
   },
   "sistemaAM": {
-   "0": 15,
-   "1": 80,
-   "3": 87
+   "0": 16,
+   "1": 90,
+   "3": 94
   }
  },
  "cadenas": {
@@ -127,11 +127,11 @@
   "Empresas y entes públicos · INSTITUCIONES INDEPENDIENTES / OTRAS ENTIDADES DEL SECTOR PÚBLICO / Sector Público": "Mesa de las Cortes de Castilla y León",
   "Comunidades autónomas · Centro de Investigación y Tecnología Agroalimentaria (CITA) / COMUNIDADES Y CIUDADES AUTÓNOMAS / Sector Público": "Centro de Investigación y Tecnología Agroalimentaria (CITA)"
  },
- "segundos": 1063,
- "expedientes": 5596,
+ "segundos": 1029,
+ "expedientes": 5958,
  "desdeFeed": {
   "plataforma": "2026-12-28T13:13:53.051Z",
-  "agregadas": "2026-12-23T09:01:45.050Z"
+  "agregadas": "2026-12-22T14:41:44.480Z"
  },
  "corte": "2026-12-29"
 }
