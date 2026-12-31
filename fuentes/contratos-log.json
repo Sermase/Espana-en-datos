@@ -1,70 +1,68 @@
 {
- "fecha": "2026-12-31T10:23:59.696Z",
- "avisos": [
-  "plataforma página 16: The operation was aborted due to timeout"
- ],
+ "fecha": "2026-12-31T14:56:39.828Z",
+ "avisos": [],
  "paginas": {
-  "plataforma": 16,
-  "agregadas": 22
+  "plataforma": 18,
+  "agregadas": 25
  },
  "codigos": {
   "estado": {
-   "EV": 3306,
-   "PUB": 3178,
-   "ADJ": 2923,
-   "RES": 5531,
-   "PRE": 52,
-   "ANUL": 31
+   "EV": 3613,
+   "PUB": 3491,
+   "ADJ": 3241,
+   "RES": 5969,
+   "PRE": 56,
+   "ANUL": 32
   },
   "tipo": {
-   "1": 4424,
-   "2": 7186,
-   "3": 2697,
-   "7": 58,
-   "8": 265,
-   "21": 8,
-   "22": 168,
+   "1": 4835,
+   "2": 7836,
+   "3": 2955,
+   "7": 64,
+   "8": 277,
+   "21": 9,
+   "22": 186,
    "31": 1,
-   "32": 4,
-   "50": 141,
-   "999": 69
+   "32": 5,
+   "50": 156,
+   "999": 78
   },
   "proc": {
-   "1": 8206,
-   "2": 459,
-   "3": 1034,
-   "4": 20,
+   "1": 8909,
+   "2": 508,
+   "3": 1123,
+   "4": 21,
    "5": 3,
-   "7": 67,
+   "7": 77,
    "8": 19,
-   "9": 3926,
+   "9": 4333,
    "10": 1,
-   "13": 58,
-   "14": 219,
-   "100": 110,
-   "999": 898,
-   "?": 1
+   "13": 60,
+   "14": 258,
+   "100": 125,
+   "999": 961,
+   "?": 4
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 6420,
-   "Empresas y entes públicos": 959,
-   "Otros": 1368,
-   "Comunidades autónomas": 4319,
-   "Estado": 915,
-   "Universidades": 1040
+   "Ayuntamientos y entes locales": 7044,
+   "Empresas y entes públicos": 1124,
+   "Otros": 1447,
+   "Comunidades autónomas": 4654,
+   "Estado": 988,
+   "Universidades": 1145
   },
   "sistema": {
-   "0": 13073,
-   "1": 400,
-   "2": 63,
-   "3": 1238,
-   "4": 232,
+   "0": 14250,
+   "1": 428,
+   "2": 69,
+   "3": 1378,
+   "4": 262,
    "?": 15
   },
   "sistemaAM": {
-   "0": 40,
-   "1": 259,
-   "3": 319
+   "0": 43,
+   "1": 277,
+   "3": 366
   }
  },
  "cadenas": {
@@ -129,11 +127,11 @@
   "Estado · Autoridad Portuaria de Vigo / Secretaría de Estado de Transportes y Movilidad Sostenible / Sector Público": "Autoridad Portuaria de Vigo",
   "Ayuntamientos y entes locales · Región de Murcia / ENTIDADES LOCALES / Sector Público": "Junta de Gobierno del Ayuntamiento de Murcia"
  },
- "segundos": 1064,
- "expedientes": 15021,
+ "segundos": 1044,
+ "expedientes": 16402,
  "desdeFeed": {
-  "plataforma": "2026-12-24T07:05:52.147Z",
-  "agregadas": "2026-12-18T17:39:25.492Z"
+  "plataforma": "2026-12-23T12:15:11.005Z",
+  "agregadas": "2026-12-03T11:06:18.428Z"
  },
- "corte": "2026-12-25"
+ "corte": "2026-12-24"
 }
