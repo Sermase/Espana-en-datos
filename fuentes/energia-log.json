@@ -1,17 +1,17 @@
 {
  "tiempo_real": {
-  "filas": 48,
+  "filas": 168,
   "primera": "2026-12-30 21:00",
-  "ultima": "2026-12-31 00:55",
+  "ultima": "2026-12-31 10:55",
   "claves": "ts,dem,eol,nuc,gf,car,cc,hid,aut,inter,icb,iepc,sol,solFot,solTer,bio,cogenResto,expAnd,expMar,expPor,expFra,expTot,impFra,impPor,impMar,impAnd,impTot,conb,turb,gnhd,bat,consBat,dif,vap"
  },
  "_cors": "*",
  "mix_hora": "ERROR HTTP 400 {\"errors\":[{\"status\":\"400\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
  "demanda_tr": {
-  "Prevista": "37 datos · 2026-12-31T00:00 → 2026-12-31T03:00 22673 0.335",
-  "Programada": "37 datos · 2026-12-31T00:00 → 2026-12-31T03:00 22489 0.332",
-  "Real": "10 datos · 2026-12-31T00:00 → 2026-12-31T00:45 26136 0.251",
-  "Programada total": "37 datos · 2026-12-31T00:00 → 2026-12-31T03:00 22489 0.332"
+  "Prevista": "288 datos · 2026-12-31T00:00 → 2026-12-31T23:55 26754 0.343",
+  "Programada": "288 datos · 2026-12-31T00:00 → 2026-12-31T23:55 25587 0.328",
+  "Real": "131 datos · 2026-12-31T00:00 → 2026-12-31T10:50 33168 0.255",
+  "Programada total": "288 datos · 2026-12-31T00:00 → 2026-12-31T23:55 25587 0.328"
  },
  "precios_hora": {
   "PVPC": "48 datos · 2026-12-30T00:00 → 2026-12-31T23:00 155.84 0.695",
@@ -70,31 +70,31 @@
   "Generación total": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 690790.08 1"
  },
  "mix_mes": {
-  "Hidráulica": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 2403400.88 0.099",
-  "Nuclear": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 4465853.81 0.185",
+  "Hidráulica": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 2404454.08 0.099",
+  "Nuclear": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 4465829.81 0.185",
   "Carbón": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 85463 0.004",
   "Fuel + Gas": "137 datos · 2007-01-01T00:00 → 2026-11-01T00:00 0.01 0",
   "Motor combustión interna": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 197958.69 0.008",
   "Turbina de gas": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 44836.61 0.002",
   "Turbina de vapor": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 323229.69 0.013",
-  "Ciclo combinado": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 6144696.02 0.254",
-  "Eólica": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 5387135.24 0.223",
-  "Solar fotovoltaica": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 3260188.34 0.135",
-  "Solar térmica": "238 datos · 2007-03-01T00:00 → 2026-12-01T00:00 115490.98 0.005",
-  "Biocombustibles": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 369218.82 0.015",
-  "Cogeneración": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 1198739.09 0.05",
-  "Residuos no renovables": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 101195.23 0.004",
+  "Ciclo combinado": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 6148549.42 0.254",
+  "Eólica": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 5391633.44 0.223",
+  "Solar fotovoltaica": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 3260079.12 0.135",
+  "Solar térmica": "238 datos · 2007-03-01T00:00 → 2026-12-01T00:00 114898.41 0.005",
+  "Biocombustibles": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 369420.32 0.015",
+  "Cogeneración": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 1198367.99 0.05",
+  "Residuos no renovables": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 101095.83 0.004",
   "Residuos renovables": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 71192.88 0.003",
-  "Generación total": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 24168888.77 1",
+  "Generación total": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 24177298.77 1",
   "Otras renovables": "192 datos · 2011-01-01T00:00 → 2026-12-01T00:00 6.1 0",
   "Hidroeólica": "151 datos · 2014-06-01T00:00 → 2026-12-01T00:00 283.38 0"
  },
  "renovable_mes": {
-  "Renovable": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 11606916.63 0.48",
-  "No renovable": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 12561972.15 0.52"
+  "Renovable": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 11611967.73 0.48",
+  "No renovable": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 12565331.05 0.52"
  },
  "demanda_mes": {
-  "Demanda": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 21471183.75 1"
+  "Demanda": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 22159546.82 1"
  },
  "co2_mes": {
   "Carbón": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 82044.48 0.026",
@@ -102,10 +102,10 @@
   "Motor combustión interna": "239 datos · 2007-01-01T00:00 → 2026-11-01T00:00 124524.33 0.047",
   "Turbina de gas": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 49528.28 0.016",
   "Turbina de vapor": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 223718.6 0.071",
-  "Ciclo combinado": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 2354146.28 0.743",
-  "Cogeneración": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 436813.5 0.138",
-  "Residuos no renovables": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 24286.85 0.008",
-  "Total tCO2 eq.": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 3170538 1",
+  "Ciclo combinado": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 2355572.04 0.743",
+  "Cogeneración": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 436679.9 0.138",
+  "Residuos no renovables": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 24263 0.008",
+  "Total tCO2 eq.": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 3171806.3 1",
   "tCO2 eq./MWh": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 0.13 1"
  },
  "intercambios_mes": {
