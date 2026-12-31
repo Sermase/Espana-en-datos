@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-30T14:53:12.689Z",
+ "fecha": "2026-12-31T00:16:08.102Z",
  "avisos": [],
  "recursos": [
   {
@@ -34,7 +34,7 @@
   }
  ],
  "gtfs": "https://ssl.renfe.com/gtransit/Fichero_AV_LD/google_transit.zip",
- "trenesHoy": 1499,
+ "trenesHoy": 1344,
  "tipos": [
   "Intercity",
   "AVE Euromed",
