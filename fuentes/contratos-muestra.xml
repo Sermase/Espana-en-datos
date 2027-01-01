@@ -1,37 +1,36 @@
 
-        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20586305</id>
-        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=muxcjxrU6yr10HRJw8TEnQ%3D%3D"/>
-        <summary type="text">Id licitación: 2027-S-08; Órgano de Contratación: Rectorado de la Universidad Autónoma de Madrid; Importe: 5072524.47 EUR; Estado: ADJ</summary>
-        <title>Suministro de energía eléctrica, de origen 100% renovable, para los centros de consumo de la Universidad Autónoma de Madrid</title>
-        <updated>2026-12-31T19:53:49.819+01:00</updated>
+        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20078116</id>
+        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=zfjNKX7MhjTi0Kd8%2Brcp6w%3D%3D"/>
+        <summary type="text">Id licitación: 1393/2026; Órgano de Contratación: Diputación Provincial de Zamora; Importe: 1739742.98 EUR; Estado: ADJ</summary>
+        <title>Contrato de suministro adquisición de vehículos, maquinaria y material con cargo al plan de inversiones en materia de prevención de incendios, cofinanciado por la Junta de Castilla y León.</title>
+        <updated>2027-01-01T18:26:55.776+01:00</updated>
         <cac-place-ext:ContractFolderStatus>
-            <cbc:ContractFolderID>2027-S-08</cbc:ContractFolderID>
+            <cbc:ContractFolderID>1393/2026</cbc:ContractFolderID>
             <cbc-place-ext:ContractFolderStatusCode languageID="es" listURI="https://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc">ADJ</cbc-place-ext:ContractFolderStatusCode>
-            <cbc:UUID schemeName="TED">784e845b-8bb4-4fab-9f00-fbe206da3209</cbc:UUID>
+            <cbc:UUID schemeName="TED">52baeea8-4d8d-457d-ab2c-28c0328944f4</cbc:UUID>
             <cac-place-ext:LocatedContractingParty>
-                <cbc:ContractingPartyTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc">7</cbc:ContractingPartyTypeCode>
-                <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">9</cbc:ActivityCode>
+                <cbc:ContractingPartyTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc">3</cbc:ContractingPartyTypeCode>
                 <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">1</cbc:ActivityCode>
-                <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=2S%2Bw20IJp5sQK2TEfXGy%2BA%3D%3D</cbc:BuyerProfileURIID>
+                <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=ECooXw1kDWMQK2TEfXGy%2BA%3D%3D</cbc:BuyerProfileURIID>
                 <cac:Party>
-                    <cbc:WebsiteURI>http://www.uam.es</cbc:WebsiteURI>
+                    <cbc:WebsiteURI>http://www.diputaciondezamora.es</cbc:WebsiteURI>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="DIR3">U02300001</cbc:ID>
+                        <cbc:ID schemeName="DIR3">L02000049</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="NIF">Q2818013A</cbc:ID>
+                        <cbc:ID schemeName="NIF">P4900000C</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyIdentification>
-                        <cbc:ID schemeName="ID_PLATAFORMA">40410210076921</cbc:ID>
+                        <cbc:ID schemeName="ID_PLATAFORMA">30412010077101</cbc:ID>
                     </cac:PartyIdentification>
                     <cac:PartyName>
-                        <cbc:Name>Rectorado de la Universidad Autónoma de Madrid</cbc:Name>
+                        <cbc:Name>Diputación Provincial de Zamora</cbc:Name>
                     </cac:PartyName>
                     <cac:PostalAddress>
-                        <cbc:CityName>Madrid</cbc:CityName>
-                        <cbc:PostalZone>28049</cbc:PostalZone>
+                        <cbc:CityName>Zamora</cbc:CityName>
+                        <cbc:PostalZone>49071</cbc:PostalZone>
                         <cac:AddressLine>
-                            <cbc:Line>C/ Einstein, 3</cbc:Line>
+                            <cbc:Line>Plaza de Viriato, s/n</cbc:Line>
                         </cac:AddressLine>
                         <cac:Country>
                             <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
@@ -39,26 +38,26 @@
                         </cac:Country>
                     </cac:PostalAddress>
                     <cac:Contact>
-                        <cbc:Name>Rectorado de la Universidad Autónoma de Madrid</cbc:Name>
-                        <cbc:Telephone>914976035</cbc:Telephone>
-                        <cbc:ElectronicMail>servicio.contratacion@uam.es</cbc:ElectronicMail>
+                        <cbc:Name>Diputación Provincial de Zamora</cbc:Name>
+                        <cbc:Telephone>980559300</cbc:Telephone>
+                        <cbc:ElectronicMail>juancarlos.gris@zamoradipu.es</cbc:ElectronicMail>
                     </cac:Contact>
                 </cac:Party>
                 <cac-place-ext:ParentLocatedParty>
                     <cac:PartyName>
-                        <cbc:Name>Universidad Autónoma de Madrid</cbc:Name>
+                        <cbc:Name>Diputación Provincial de Zamora</cbc:Name>
                     </cac:PartyName>
                     <cac-place-ext:ParentLocatedParty>
                         <cac:PartyName>
-                            <cbc:Name>Comunidad de Madrid</cbc:Name>
+                            <cbc:Name>Zamora</cbc:Name>
                         </cac:PartyName>
                         <cac-place-ext:ParentLocatedParty>
                             <cac:PartyName>
-<cbc:Name>UNIVERSIDADES</cbc:Name>
+<cbc:Name>Castilla y León</cbc:Name>
                             </cac:PartyName>
                             <cac-place-ext:ParentLocatedParty>
 <cac:PartyName>
-    <cbc:Name>OTRAS ENTIDADES DEL SECTOR PÚBLICO</cbc:Name>
+    <cbc:Name>ENTIDADES LOCALES</cbc:Name>
 </cac:PartyName>
 <cac-place-ext:ParentLocatedParty>
     <cac:PartyName>
@@ -71,21 +70,39 @@
                 </cac-place-ext:ParentLocatedParty>
             </cac-place-ext:LocatedContractingParty>
             <cac:ProcurementProject>
-                <cbc:Name>Suministro de energía eléctrica, de origen 100% renovable, para los centros de consumo de la Universidad Autónoma de Madrid</cbc:Name>
+                <cbc:Name>Contrato de suministro adquisición de vehículos, maquinaria y material con cargo al plan de inversiones en materia de prevención de incendios, cofinanciado por la Junta de Castilla y León.</cbc:Name>
                 <cbc:TypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractCode-2.08.gc">1</cbc:TypeCode>
                 <cbc:SubTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/GoodsContractCode-1.04.gc">2</cbc:SubTypeCode>
                 <cbc:MixContractIndicator>false</cbc:MixContractIndicator>
                 <cac:BudgetAmount>
-                    <cbc:EstimatedOverallContractAmount currencyID="EUR">10652301.39</cbc:EstimatedOverallContractAmount>
-                    <cbc:TotalAmount currencyID="EUR">6137754.61</cbc:TotalAmount>
-                    <cbc:TaxExclusiveAmount currencyID="EUR">5072524.47</cbc:TaxExclusiveAmount>
+                    <cbc:EstimatedOverallContractAmount currencyID="EUR">1739742.98</cbc:EstimatedOverallContractAmount>
+                    <cbc:TotalAmount currencyID="EUR">2105089</cbc:TotalAmount>
+                    <cbc:TaxExclusiveAmount currencyID="EUR">1739742.98</cbc:TaxExclusiveAmount>
                 </cac:BudgetAmount>
                 <cac:RequiredCommodityClassification>
-                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">09310000</cbc:ItemClassificationCode>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34100000</cbc:ItemClassificationCode>
+                </cac:RequiredCommodityClassification>
+                <cac:RequiredCommodityClassification>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35111200</cbc:ItemClassificationCode>
+                </cac:RequiredCommodityClassification>
+                <cac:RequiredCommodityClassification>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">16600000</cbc:ItemClassificationCode>
+                </cac:RequiredCommodityClassification>
+                <cac:RequiredCommodityClassification>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34113000</cbc:ItemClassificationCode>
+                </cac:RequiredCommodityClassification>
+                <cac:RequiredCommodityClassification>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34144212</cbc:ItemClassificationCode>
+                </cac:RequiredCommodityClassification>
+                <cac:RequiredCommodityClassification>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34140000</cbc:ItemClassificationCode>
+                </cac:RequiredCommodityClassification>
+                <cac:RequiredCommodityClassification>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34131000</cbc:ItemClassificationCode>
                 </cac:RequiredCommodityClassification>
                 <cac:RealizedLocation>
-                    <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
-                    <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                    <cbc:CountrySubentity>Zamora</cbc:CountrySubentity>
+                    <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES419</cbc:CountrySubentityCode>
                     <cac:Address>
                         <cac:Country>
                             <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
@@ -94,29 +111,81 @@
                     </cac:Address>
                 </cac:RealizedLocation>
                 <cac:PlannedPeriod>
-                    <cbc:StartDate>2027-01-01</cbc:StartDate>
-                    <cbc:DurationMeasure unitCode="MON">12</cbc:DurationMeasure>
+                    <cbc:DurationMeasure unitCode="MON">8</cbc:DurationMeasure>
                 </cac:PlannedPeriod>
-                <cac:ContractExtension>
-                    <cac:OptionValidityPeriod>
-                        <cbc:Description>Se fija un plazo para la ejecución del contrato hasta el 31 de diciembre de 2027, con inicio previsto el 1 de enero de 2027, o en su caso inicio posterior dependiendo de la fecha de formalización del contrato, con posible prórroga de un año.</cbc:Description>
-                    </cac:OptionValidityPeriod>
-                </cac:ContractExtension>
             </cac:ProcurementProject>
             <cac:ProcurementProjectLot>
                 <cbc:ID schemeName="ID_LOTE">1</cbc:ID>
+                <cac:TenderingTerms>
+                    <cac:AwardingTerms>
+                        <cac:AwardingCriteria>
+                            <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                            <cbc:Description>Mejora en mantenimiento y disponibilidad</cbc:Description>
+                            <cbc:Note>El reparto de puntos viene detallado en el pliego</cbc:Note>
+                            <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
+                            <cbc:WeightNumeric>50</cbc:WeightNumeric>
+                        </cac:AwardingCriteria>
+                        <cac:AwardingCriteria>
+                            <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                            <cbc:Description>Reducción del plazo LOTE 1</cbc:Description>
+                            <cbc:Note>Reducción en meses - 5 puntos por cada mes de reducción </cbc:Note>
+                            <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
+                            <cbc:WeightNumeric>15</cbc:WeightNumeric>
+                        </cac:AwardingCriteria>
+                        <cac:AwardingCriteria>
+                            <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                            <cbc:Description>MEJOR OFERTA ECONÓMICA LOTE 1</cbc:Description>
+                            <cbc:Note>La mayor cantidad de baja ofertada sobre el precio total del contrato (IVA excluido), será valorada con la máxima puntuación establecida para este criterio en cada uno de los lotes, la oferta que no realice ninguna baja con 0 puntos, atribuyéndose a los restantes importes (cantidades) de baja ofertados la puntuación que proceda proporcionalmente, por el procedimiento de regla de tres directa</cbc:Note>
+                            <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">1</cbc:AwardingCriteriaSubTypeCode>
+                            <cbc:WeightNumeric>20</cbc:WeightNumeric>
+                        </cac:AwardingCriteria>
+                        <cac:AwardingCriteria>
+                            <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                            <cbc:Description>Mejora en seguridad y operatividad lote 1</cbc:Description>
+                            <cbc:Note>Varias. El reparto de puntos viene detallado en el pliego</cbc:Note>
+                            <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
+                            <cbc:WeightNumeric>110</cbc:WeightNumeric>
+                        </cac:AwardingCriteria>
+                        <cac:AwardingCriteria>
+                            <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                            <cbc:Description>Ampliación plazo de garantia - Lote 1</cbc:Description>
+                            <cbc:Note>Ampliación del plazo de garantía en piezas y mano de obra, sin limitación de kilometraje/horas de trabajo.&#xD;
+Ampliación en años. 5 puntos por cada año adicional </cbc:Note>
+                            <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
+                            <cbc:WeightNumeric>10</cbc:WeightNumeric>
+                        </cac:AwardingCriteria>
+                    </cac:AwardingTerms>
+                </cac:TenderingTerms>
                 <cac:ProcurementProject>
-                    <cbc:Name>Lote 1</cbc:Name>
+                    <cbc:Name>Suministro de 2 máquina de orugas con pala bulldozer y cabezal desbrozador forestal y ripper</cbc:Name>
                     <cac:BudgetAmount>
-                        <cbc:TotalAmount currencyID="EUR">6044472.56</cbc:TotalAmount>
-                        <cbc:TaxExclusiveAmount currencyID="EUR">4995431.87</cbc:TaxExclusiveAmount>
+                        <cbc:TotalAmount currencyID="EUR">700000</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">578512.4</cbc:TaxExclusiveAmount>
                     </cac:BudgetAmount>
                     <cac:RequiredCommodityClassification>
-                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">09310000</cbc:ItemClassificationCode>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34140000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">16600000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34144212</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34100000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34113000</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">35111200</cbc:ItemClassificationCode>
+                    </cac:RequiredCommodityClassification>
+                    <cac:RequiredCommodityClassification>
+                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">34131000</cbc:ItemClassificationCode>
                     </cac:RequiredCommodityClassification>
                     <cac:RealizedLocation>
-                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
-                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
+                        <cbc:CountrySubentity>Zamora</cbc:CountrySubentity>
+                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES419</cbc:CountrySubentityCode>
                         <cac:Address>
                             <cac:Country>
 <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
@@ -128,118 +197,43 @@
             </cac:ProcurementProjectLot>
             <cac:ProcurementProjectLot>
                 <cbc:ID schemeName="ID_LOTE">2</cbc:ID>
+                <cac:TenderingTerms>
+                    <cac:AwardingTerms>
+                        <cac:AwardingCriteria>
+                            <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                            <cbc:Description>Mejora en mantenimiento y disponibilidad Lote 2</cbc:Description>
+                            <cbc:Note>El reparto de puntos viene detallado en el pliego</cbc:Note>
+                            <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
+                            <cbc:WeightNumeric>10</cbc:WeightNumeric>
+                        </cac:AwardingCriteria>
+                        <cac:AwardingCriteria>
+                            <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                            <cbc:Description>MEJOR OFERTA ECONÓMICA LOTE 2</cbc:Description>
+                            <cbc:Note>La mayor cantidad de baja ofertada sobre el precio total del contrato (IVA excluido), será valorada con la máxima puntuación establecida para este criterio en cada uno de los lotes, la oferta que no realice ninguna baja con 0 puntos, atribuyéndose a los restantes importes (cantidades) de baja ofertados la puntuación que proceda proporcionalmente, por el procedimiento de regla de tres directa</cbc:Note>
+                            <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">1</cbc:AwardingCriteriaSubTypeCode>
+                            <cbc:WeightNumeric>50</cbc:WeightNumeric>
+                        </cac:AwardingCriteria>
+                        <cac:AwardingCriteria>
+                            <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                            <cbc:Description>Condiciones técnicas y de seguridad lote 2</cbc:Description>
+                            <cbc:Note>El reparto de puntos viene detallado en el pliego</cbc:Note>
+                            <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
+                            <cbc:WeightNumeric>30</cbc:WeightNumeric>
+                        </cac:AwardingCriteria>
+                        <cac:AwardingCriteria>
+                            <cbc:AwardingCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/AwardingCriteriaCode-2.0.gc">OBJ</cbc:AwardingCriteriaTypeCode>
+                            <cbc:Description>Ampliación del plazo de garantía lote 2</cbc:Description>
+                            <cbc:Note>El reparto de puntos viene detallado en el pliego</cbc:Note>
+                            <cbc:AwardingCriteriaSubTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.09/AwardingCriteriaAutomaticallyEvaluatedSubTypeCode-2.09.gc">2</cbc:AwardingCriteriaSubTypeCode>
+                            <cbc:WeightNumeric>10</cbc:WeightNumeric>
+                        </cac:AwardingCriteria>
+                    </cac:AwardingTerms>
+                </cac:TenderingTerms>
                 <cac:ProcurementProject>
-                    <cbc:Name>Lote 2</cbc:Name>
+                    <cbc:Name>Suministro de 1 Autobomba Forestal</cbc:Name>
                     <cac:BudgetAmount>
-                        <cbc:TotalAmount currencyID="EUR">93282.05</cbc:TotalAmount>
-                        <cbc:TaxExclusiveAmount currencyID="EUR">77092.6</cbc:TaxExclusiveAmount>
+                        <cbc:TotalAmount currencyID="EUR">458000</cbc:TotalAmount>
+                        <cbc:TaxExclusiveAmount currencyID="EUR">378512.4</cbc:TaxExclusiveAmount>
                     </cac:BudgetAmount>
                     <cac:RequiredCommodityClassification>
-                        <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">09310000</cbc:ItemClassificationCode>
-                    </cac:RequiredCommodityClassification>
-                    <cac:RealizedLocation>
-                        <cbc:CountrySubentity>Madrid</cbc:CountrySubentity>
-                        <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES300</cbc:CountrySubentityCode>
-                        <cac:Address>
-                            <cac:Country>
-<cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
-<cbc:Name>España</cbc:Name>
-                            </cac:Country>
-                        </cac:Address>
-                    </cac:RealizedLocation>
-                </cac:ProcurementProject>
-            </cac:ProcurementProjectLot>
-            <cac:TenderResult>
-                <cbc:ResultCode listURI="http://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc">9</cbc:ResultCode>
-                <cbc:Description>Adjudicar el referido contrato a la empresa RESPIRA ENERGIA MEDITERRANIA, S.A.&#xD;
-(A65376766) por el precio de comercialización y gestión de 2,331 euros (IVA no incluido), al haber presentado la oferta más ventajosa para la Universidad, y cumplir los criterios de adjudicación establecidos en el Pliego de Cláusulas Administrativas Particulares que rige para esta contratación.</cbc:Description>
-                <cbc:AwardDate>2026-11-27</cbc:AwardDate>
-                <cbc:ReceivedTenderQuantity>7</cbc:ReceivedTenderQuantity>
-                <cbc:LowerTenderAmount currencyID="EUR">2.33</cbc:LowerTenderAmount>
-                <cbc:HigherTenderAmount currencyID="EUR">4.8</cbc:HigherTenderAmount>
-                <cbc:StartDate>2027-01-01</cbc:StartDate>
-                <cbc:SMEsReceivedTenderQuantity>7</cbc:SMEsReceivedTenderQuantity>
-                <cbc:SMEAwardedIndicator>true</cbc:SMEAwardedIndicator>
-                <cbc:AwardedOwnerNationalityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:AwardedOwnerNationalityCode>
-                <cbc:AbnormallyLowTendersIndicator>false</cbc:AbnormallyLowTendersIndicator>
-                <cac:Contract>
-                    <cbc:ID>2027-S-08 lote 1</cbc:ID>
-                    <cbc:IssueDate>2026-12-23</cbc:IssueDate>
-                </cac:Contract>
-                <cac:WinningParty>
-                    <cac:PartyIdentification>
-                        <cbc:ID schemeName="NIF">A65376766</cbc:ID>
-                    </cac:PartyIdentification>
-                    <cac:PartyName>
-                        <cbc:Name>RESPIRA ENERGIA MEDITERRANIA, S.A.</cbc:Name>
-                    </cac:PartyName>
-                </cac:WinningParty>
-                <cac:AwardedTenderedProject>
-                    <cbc:ProcurementProjectLotID>1</cbc:ProcurementProjectLotID>
-                    <cac:LegalMonetaryTotal>
-                        <cbc:TaxExclusiveAmount currencyID="EUR">2.33</cbc:TaxExclusiveAmount>
-                        <cbc:PayableAmount currencyID="EUR">2.82</cbc:PayableAmount>
-                    </cac:LegalMonetaryTotal>
-                </cac:AwardedTenderedProject>
-            </cac:TenderResult>
-            <cac:TenderResult>
-                <cbc:ResultCode listURI="http://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc">8</cbc:ResultCode>
-                <cbc:Description>Adjudicar el referido contrato a la empresa RESPIRA ENERGIA MEDITERRANIA, S.A.&#xD;
-(A65376766) por el precio de comercialización y gestión de 2,748 euros (IVA no incluido), al haber presentado la oferta más ventajosa para la Universidad, y cumplir los criterios de adjudicación establecidos en el Pliego de Cláusulas Administrativas Particulares que rige para esta contratación.</cbc:Description>
-                <cbc:AwardDate>2026-11-30</cbc:AwardDate>
-                <cbc:ReceivedTenderQuantity>5</cbc:ReceivedTenderQuantity>
-                <cbc:LowerTenderAmount currencyID="EUR">2.75</cbc:LowerTenderAmount>
-                <cbc:HigherTenderAmount currencyID="EUR">5</cbc:HigherTenderAmount>
-                <cbc:SMEsReceivedTenderQuantity>5</cbc:SMEsReceivedTenderQuantity>
-                <cbc:SMEAwardedIndicator>true</cbc:SMEAwardedIndicator>
-                <cbc:AwardedOwnerNationalityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:AwardedOwnerNationalityCode>
-                <cbc:AbnormallyLowTendersIndicator>false</cbc:AbnormallyLowTendersIndicator>
-                <cac:WinningParty>
-                    <cac:PartyIdentification>
-                        <cbc:ID schemeName="NIF">A65376766</cbc:ID>
-                    </cac:PartyIdentification>
-                    <cac:PartyName>
-                        <cbc:Name>RESPIRA ENERGIA MEDITERRANIA, S.A.</cbc:Name>
-                    </cac:PartyName>
-                </cac:WinningParty>
-                <cac:AwardedTenderedProject>
-                    <cbc:ProcurementProjectLotID>2</cbc:ProcurementProjectLotID>
-                    <cac:LegalMonetaryTotal>
-                        <cbc:TaxExclusiveAmount currencyID="EUR">2.75</cbc:TaxExclusiveAmount>
-                        <cbc:PayableAmount currencyID="EUR">3.32</cbc:PayableAmount>
-                    </cac:LegalMonetaryTotal>
-                </cac:AwardedTenderedProject>
-            </cac:TenderResult>
-            <cac:TenderingTerms>
-                <cbc:RequiredCurriculaIndicator>false</cbc:RequiredCurriculaIndicator>
-                <cbc:VariantConstraintIndicator>false</cbc:VariantConstraintIndicator>
-                <cbc:FundingProgramCode name="No hay financiación con fondos de la UE" listURI="http://contrataciondelestado.es/codice/cl/2.08/FundingProgramCode-2.08.gc">NO-EU</cbc:FundingProgramCode>
-                <cbc:ProcurementNationalLegislationCode listURI="https://contrataciondelestado.es/codice/cl/2.08/ProcurementNationalLegislationCode-2.08.gc">3</cbc:ProcurementNationalLegislationCode>
-                <cbc:ReceivedAppealQuantity>0</cbc:ReceivedAppealQuantity>
-                <cac:RequiredFinancialGuarantee>
-                    <cbc:GuaranteeTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/GuaranteeTypeCode-1.04.gc">2</cbc:GuaranteeTypeCode>
-                    <cbc:AmountRate>5</cbc:AmountRate>
-                </cac:RequiredFinancialGuarantee>
-                <cac:ProcurementLegislationDocumentReference>
-                    <cbc:ID>2014/24/EU</cbc:ID>
-                </cac:ProcurementLegislationDocumentReference>
-                <cac:TendererQualificationRequest>
-                    <cac:TechnicalEvaluationCriteria>
-                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/TechnicalCapabilityTypeCode-2.0.gc">XSR-CONTROL</cbc:EvaluationCriteriaTypeCode>
-                        <cbc:Description>Las empresas licitadoras deberán estar incluidas en el Listado de Comercializadoras de Energía Eléctrica de la Comisión Nacional de los Mercados y la Competencia, debiendo incluir en el sobre B de la correspondiente documentación acreditativa.</cbc:Description>
-                    </cac:TechnicalEvaluationCriteria>
-                    <cac:TechnicalEvaluationCriteria>
-                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/TechnicalCapabilityTypeCode-2.0.gc">OSR-COMPTASK</cbc:EvaluationCriteriaTypeCode>
-                        <cbc:Description>El criterio para la acreditación de la solvencia técnica será la experiencia en la realización de suministros del mismo tipo o naturaleza al que corresponde el objeto del contrato, que se acreditará mediante la relación de los suministros efectuados por el licitador en el curso de los tres últimos años, correspondientes al mismo tipo o naturaleza al del objeto del contrato, avalados por certificados de buena ejecución. El requisito mínimo será que el importe anual acumulado en el año de mayor ejecución sea igual o superior al 70% del valor anual medio de cada lote. A efectos de determinar la correspondencia entre los suministros acreditados y los que constituyen el objeto del contrato se atenderá a la coincidencia entre sus respectivos códigos CPV.</cbc:Description>
-                    </cac:TechnicalEvaluationCriteria>
-                    <cac:TechnicalEvaluationCriteria>
-                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/TechnicalCapabilityTypeCode-2.0.gc">XSX-CERTCALIDAD</cbc:EvaluationCriteriaTypeCode>
-                        <cbc:Description>Las empresas licitadoras deberán disponer de sistemas de gestión de la calidad y medioambiental, según las normas UNE-EN ISO 9001 y 14.001 o equivalentes, certificadas por una Entidad reconocida por ENAC (Empresa Nacional de Acreditación) o entidad equivalente.</cbc:Description>
-                    </cac:TechnicalEvaluationCriteria>
-                    <cac:FinancialEvaluationCriteria>
-                        <cbc:EvaluationCriteriaTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.0/FinancialCapabilityTypeCode-2.0.gc">5</cbc:EvaluationCriteriaTypeCode>
-                        <cbc:Description>El criterio para la acreditación de la solvencia económica y financiera será el volumen anual de negocios del licitador de cada lote, referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario, y de presentación de ofertas, por importe mínimo de al menos una vez y media el valor estimado del contrato de cada lote.&#xD;
-&#xD;
-El volumen anual de negocios del licitador se acreditará por medio de sus cuentas anuales aprobadas y depositadas en el Registro Mercantil, si el empresario estuviera inscrito en dicho registro, y en caso contrario por las depositadas en el registro oficial en que deba estar inscrito. Los empresarios individuales no inscritos en el Registro Mercantil acreditarán su volumen anual de negocios mediante sus libros de inventarios y cuentas anuales legalizados por el Registro Mercantil.&#xD;
-Subsidiariamente, si por razones justificadas documentalmente el empresario no pudiera presentar la documentación acreditativa que se indica en el párrafo anterior, podrá acreditar su solvencia económica y financiera en base a la ratio entre activos y pasivos, al cierre del último ejercicio económico para el que esté vencida la obligación de aprobación de cuentas anuales. Dicha ratio será igual o superior a 1.</cbc:Description>
-                    </cac:
+                        <cbc:ItemClassificationCode listURI="http://co
