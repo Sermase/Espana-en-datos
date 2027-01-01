@@ -1,74 +1,55 @@
 {
  "tiempo_real": {
-  "filas": 321,
-  "primera": "2026-12-30 21:00",
-  "ultima": "2026-12-31 23:40",
+  "filas": 171,
+  "primera": "2026-12-31 21:00",
+  "ultima": "2027-01-01 11:10",
   "claves": "ts,dem,eol,nuc,gf,car,cc,hid,aut,inter,icb,iepc,sol,solFot,solTer,bio,cogenResto,expAnd,expMar,expPor,expFra,expTot,impFra,impPor,impMar,impAnd,impTot,conb,turb,gnhd,bat,consBat,dif,vap"
  },
  "_cors": "*",
  "mix_hora": "ERROR HTTP 400 {\"errors\":[{\"status\":\"400\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
  "demanda_tr": {
-  "Prevista": "288 datos · 2026-12-31T00:00 → 2026-12-31T23:55 25869 0.338",
-  "Programada": "288 datos · 2026-12-31T00:00 → 2026-12-31T23:55 25353 0.331",
-  "Real": "283 datos · 2026-12-31T00:00 → 2026-12-31T23:30 26320 0.251",
-  "Programada total": "288 datos · 2026-12-31T00:00 → 2026-12-31T23:55 25300 0.331"
+  "Prevista": "288 datos · 2027-01-01T00:00 → 2027-01-01T23:55 26238 0.327",
+  "Programada": "288 datos · 2027-01-01T00:00 → 2027-01-01T23:55 26975 0.336",
+  "Real": "135 datos · 2027-01-01T00:00 → 2027-01-01T11:10 26346 0.257",
+  "Programada total": "288 datos · 2027-01-01T00:00 → 2027-01-01T23:55 26975 0.336"
  },
  "precios_hora": {
-  "PVPC": "72 datos · 2026-12-30T00:00 → 2027-01-01T23:00 144.64 0.736",
-  "Precio mercado spot": "288 datos · 2026-12-30T00:00 → 2027-01-01T23:45 46.22 1"
+  "PVPC": "48 datos · 2026-12-31T00:00 → 2027-01-01T23:00 144.64 0.736",
+  "Precio mercado spot": "192 datos · 2026-12-31T00:00 → 2027-01-01T23:45 46.22 1"
  },
- "balance_dia": {
-  "Hidráulica": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 102147.1 0.297",
-  "Eólica": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 141669.13 0.411",
-  "Solar fotovoltaica": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 85040.9 0.247",
-  "Solar térmica": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 1112.12 0.003",
-  "Biocombustibles": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 13253.7 0.038",
-  "Residuos renovables": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 1196.55 0.003",
-  "Generación renovable": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 344419.5 1",
-  "Nuclear": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 169759.8 0.49",
-  "Ciclo combinado": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 115337.1 0.333",
-  "Motor combustión interna": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 7294.07 0.021",
-  "Turbina de gas": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 968.16 0.003",
-  "Turbina de vapor": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 13547 0.039",
-  "Cogeneración": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 37403.7 0.108",
-  "Residuos no renovables": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 2060.75 0.006",
-  "Generación no renovable": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 346370.58 1",
-  "Generación total": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 690790.08 1",
-  "Turbinación bombeo": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 20579.5 0.884",
-  "Consumo bombeo": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 -2688.9 0.116",
-  "Saldo almacenamiento": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 17890.6 1",
-  "Saldo I. internacionales": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 -11075.4 1",
-  "Demanda en b.c.": "1 datos · 2026-12-30T00:00 → 2026-12-30T00:00 693845.28 1"
- },
+ "balance_dia": "ERROR HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\",\"detail\":\"Los datos solicitados no est\\u00e1n disponibles en este momento. Int\\u00e9ntelo de nuevo m\\u00e1s t",
  "co2_dia": {
-  "Carbón": "20 datos · 2026-12-01T00:00 → 2026-12-30T00:00 4646.11 0.062",
-  "Turbina de gas": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 1084.34 0.015",
-  "Turbina de vapor": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 9607.21 0.129",
-  "Ciclo combinado": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 45120.41 0.605",
-  "Cogeneración": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 13631.98 0.183",
-  "Residuos no renovables": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 494.58 0.007",
-  "Total tCO2 eq.": "30 datos · 2026-12-01T00:00 → 2026-12-28T00:00 51949.47 1",
-  "tCO2 eq./MWh": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 0.08 1"
+  "Carbón": "19 datos · 2026-12-02T00:00 → 2026-12-30T00:00 4646.11 0.062",
+  "Turbina de gas": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 1084.34 0.015",
+  "Turbina de vapor": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 9607.21 0.129",
+  "Ciclo combinado": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 45120.41 0.605",
+  "Cogeneración": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 13631.98 0.183",
+  "Residuos no renovables": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 494.58 0.007",
+  "Total tCO2 eq.": "29 datos · 2026-12-02T00:00 → 2026-12-28T00:00 51949.47 1",
+  "tCO2 eq./MWh": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 0.08 1"
  },
  "mix_30d": {
-  "Hidráulica": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 102147.1 0.148",
-  "Nuclear": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 169759.8 0.246",
-  "Carbón": "20 datos · 2026-12-01T00:00 → 2026-12-20T00:00 4839.7 0.006",
-  "Motor combustión interna": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 7294.07 0.011",
-  "Turbina de gas": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 968.16 0.001",
-  "Turbina de vapor": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 13547 0.02",
-  "Ciclo combinado": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 115337.1 0.167",
-  "Hidroeólica": "10 datos · 2026-12-01T00:00 → 2026-12-10T00:00 99.84 0",
-  "Eólica": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 141669.13 0.205",
-  "Solar fotovoltaica": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 85040.9 0.123",
-  "Solar térmica": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 1112.12 0.002",
-  "Biocombustibles": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 13253.7 0.019",
-  "Otras renovables": "10 datos · 2026-12-01T00:00 → 2026-12-10T00:00 0.1 0",
-  "Cogeneración": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 37403.7 0.054",
-  "Residuos no renovables": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 2060.75 0.003",
-  "Residuos renovables": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 1196.55 0.002",
-  "Generación total": "30 datos · 2026-12-01T00:00 → 2026-12-30T00:00 690790.08 1"
+  "Hidráulica": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 102147.1 0.148",
+  "Nuclear": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 169759.8 0.246",
+  "Carbón": "19 datos · 2026-12-02T00:00 → 2026-12-20T00:00 4839.7 0.006",
+  "Motor combustión interna": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 7294.07 0.011",
+  "Turbina de gas": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 968.16 0.001",
+  "Turbina de vapor": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 13547 0.02",
+  "Ciclo combinado": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 115337.1 0.167",
+  "Hidroeólica": "9 datos · 2026-12-02T00:00 → 2026-12-10T00:00 99.84 0",
+  "Eólica": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 141669.13 0.205",
+  "Solar fotovoltaica": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 85040.9 0.123",
+  "Solar térmica": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 1112.12 0.002",
+  "Biocombustibles": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 13253.7 0.019",
+  "Otras renovables": "9 datos · 2026-12-02T00:00 → 2026-12-10T00:00 0.1 0",
+  "Cogeneración": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 37403.7 0.054",
+  "Residuos no renovables": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 2060.75 0.003",
+  "Residuos renovables": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 1196.55 0.002",
+  "Generación total": "29 datos · 2026-12-02T00:00 → 2026-12-30T00:00 690790.08 1"
  },
+ "_fallos_generacion/estructura-generacion": [
+  "2027: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
+ ],
  "mix_mes": {
   "Hidráulica": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 2404454.08 0.099",
   "Nuclear": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 4465829.81 0.185",
@@ -89,13 +70,22 @@
   "Otras renovables": "192 datos · 2011-01-01T00:00 → 2026-12-01T00:00 6.1 0",
   "Hidroeólica": "151 datos · 2014-06-01T00:00 → 2026-12-01T00:00 283.38 0"
  },
+ "_fallos_generacion/evolucion-renovable-no-renovable": [
+  "2027: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
+ ],
  "renovable_mes": {
   "Renovable": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 11611967.73 0.48",
   "No renovable": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 12565331.05 0.52"
  },
+ "_fallos_demanda/evolucion": [
+  "2027: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
+ ],
  "demanda_mes": {
   "Demanda": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 22159546.82 1"
  },
+ "_fallos_generacion/no-renovables-detalle-emisiones-CO2": [
+  "2027: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
+ ],
  "co2_mes": {
   "Carbón": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 82044.48 0.026",
   "Fuel + Gas": "110 datos · 2007-01-01T00:00 → 2026-11-01T00:00 0.01 0",
@@ -108,17 +98,20 @@
   "Total tCO2 eq.": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 3171806.3 1",
   "tCO2 eq./MWh": "240 datos · 2007-01-01T00:00 → 2026-12-01T00:00 0.13 1"
  },
+ "_fallos_intercambios/todas-fronteras-fisicos": [
+  "2027: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
+ ],
  "intercambios_mes": {
   "Exportación": "239 datos · 2007-01-01T00:00 → 2026-12-01T00:00 -13241.26 1",
   "Importación": "203 datos · 2007-05-01T00:00 → 2026-12-01T00:00 0 0",
   "saldo": "239 datos · 2007-01-01T00:00 → 2026-12-01T00:00 -13241.26 1"
  },
  "precio_dia": {
-  "pedidos": 2,
+  "pedidos": 3,
   "fallos": [],
   "series": {
-   "PVPC": "2040 días · 2021-06-01T00:00 → 2026-12-31T00:00",
-   "Precio mercado spot": "4748 días · 2014-01-01T00:00 → 2026-12-31T00:00"
+   "PVPC": "2041 días · 2021-06-01T00:00 → 2027-01-01T00:00",
+   "Precio mercado spot": "4749 días · 2014-01-01T00:00 → 2027-01-01T00:00"
   }
  }
 }

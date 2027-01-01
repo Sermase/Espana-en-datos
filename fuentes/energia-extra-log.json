@@ -1,4 +1,7 @@
 {
+ "_fallos_mercados/componentes-precio-energia-cierre-desglose": [
+  "2027: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
+ ],
  "precio_componentes": {
   "Mercados/Mercado diario": "155 · 2014-01 → 2026-11 170.6",
   "Mercados/Mercado intradiario (subastas MIBEL y continuo)": "155 · 2014-01 → 2026-11 -0.38",
@@ -22,18 +25,27 @@
   "2013: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
  ],
  "intercambios": {
-  "francia/Exportación": "156 · 2014-01 → 2026-12 -914722.6",
-  "francia/Importación": "156 · 2014-01 → 2026-12 876255.15",
-  "francia/saldo": "156 · 2014-01 → 2026-12 -38467.45",
-  "portugal/Exportación": "156 · 2014-01 → 2026-12 -1708263.55",
-  "portugal/Importación": "156 · 2014-01 → 2026-12 292202.65",
-  "portugal/saldo": "156 · 2014-01 → 2026-12 -1416060.9",
-  "marruecos/Exportación": "156 · 2014-01 → 2026-12 -244278.6",
-  "marruecos/saldo": "156 · 2014-01 → 2026-12 -223693",
-  "andorra/Exportación": "153 · 2014-01 → 2026-12 -38047.47",
-  "andorra/saldo": "153 · 2014-01 → 2026-12 -38047.47",
+  "francia/Exportación": "157 · 2014-01 → 2027-01 -61361.45",
+  "francia/Importación": "157 · 2014-01 → 2027-01 18790.25",
+  "francia/saldo": "157 · 2014-01 → 2027-01 -42571.2",
+  "portugal/Exportación": "157 · 2014-01 → 2027-01 -70945.48",
+  "portugal/Importación": "157 · 2014-01 → 2027-01 8369.33",
+  "portugal/saldo": "157 · 2014-01 → 2027-01 -62576.15",
+  "marruecos/Exportación": "157 · 2014-01 → 2027-01 -6635.55",
+  "marruecos/saldo": "157 · 2014-01 → 2027-01 -6635.55",
+  "andorra/Exportación": "154 · 2014-01 → 2027-01 -1255.3",
+  "andorra/saldo": "154 · 2014-01 → 2027-01 -1255.3",
   "marruecos/Importación": "99 · 2015-07 → 2026-12 20585.6"
  },
+ "_fallos_demanda/ire-general": [
+  "2027: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
+ ],
+ "_fallos_demanda/ire-industria": [
+  "2027: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
+ ],
+ "_fallos_demanda/ire-servicios": [
+  "2027: HTTP 502 {\"errors\":[{\"status\":\"502\",\"title\":\"Error Interno\","
+ ],
  "ire": {
   "Índice general": "203 · 2010-01 → 2026-11 97.62",
   "Índice general corregido": "203 · 2010-01 → 2026-11 101.52",
@@ -93,10 +105,8 @@
   "Asia-Pacífico": " |  | Importaciones de crudo por áreas geográficas y países\nActualizado el 14-12-2026 |  |  |  |  | Unidad: miles de toneladas\n |  | Asia-Pacífico\nAño | Mes | China | India | Indonesia | Total Asia-Pacífico\n1968 | total\n1969 | total\n1970 | total\n1971 | total\n1972 | total\n1973 | total\n1974 | total\n1975 | total\n1976 | total\n1977 | total",
   "Todos": " |  | Importaciones de crudo por áreas geográficas y países\nActualizado el 14-12-2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | \n |  | África |  |  |  |  |  |  |  |  |  |  |  |  | \nAño | Mes | Angola | Argelia | Benin | Camerún | Congo | Costa de Marfil | Egipto | Gabón | Ghana | Guinea Ecuatorial | Libia | Nigeria | Senegal | Túnez\n1960 | total |  |  |  |  |  |  |  |  |  |  |  |  |  | \n1961 | total |  |  |  |  |  |  |  |  |  |  |  |  |  | \n1962 | total |  |  |  |  |  |  |  |  |  |  |  |  |  | \n1963 | total |  |  |  |  |  |  |  |  |  |  |  |  |  | \n1964 | total |  |  |  |  |  |  |  |  |  |  |  |  |  | \n1965 | total |  |  |  |  |  |  |  |  |  |  |  |  |  | \n1966 | total |  |  |  |  |  |  |  |  |  |  |  |  |  | \n1967 | total |  |  |  |  |  |  |  |  |  |  |  |  |  | \n1968 | total | 0 | 31.866 | 0 | 0 | 0 |  | 0 | 0 |  | 0 | 7144.101 | 887.907 |  | 0\n1969 | total | 285.315 | 415.851 | 0 | 0 | 0 |  | 700.884 | 0 |  | 0 | 7834.701 | 769.468 |  | 0"
  },
- "_cores_gas": {
-  "CDM GN2026": " | Consumidores directos en el mercado de gas natural (CDM)\n | Año 2026\n | 2026\n | 46053 | 46081 | 46112 | 46142 | 46173 | 46203 | 46234 | 46265 | 46295 | 46326 | 46356 | 46387\nNúmero de CDM activos | 86 | 92 | 97 | 104 | 103 | 102 | 104 | 100 | 106 | 104\nConsumo de gas natural de CDM activos (MWh) | 2089473 | 1871176 | 2173947 | 2058514 | 2189055 | 2413422 | 2753277 | 2441529 | 2569451 | 2532484\n% Consumo de gas natural de CDM activos | 0.058358783994465854 | 0.06793481891464384 | 0.07873572834859555 | 0.08751149895826527 | 0.09048712763043687 | 0.10159925382860757 | 0.10046707197323677 | 0.0967497387609761 | 0.09915761309586198 | 0.09448772480105591\nConsumo total de gas natural (MWh) | 35803916 | 27543696 | 27610680 | 23522783 | 24191894 | 23754328 | 27404770 | 25235510 | 25912796 | 26802254\n |  |  |  |  |  |  |  |  |  |  |  | Fuente: Cores\nNota: Se considera CDM activo aquel consumidor directo en mercado que haya reportado consumos en el mes correspondiente que no hayan sido suministrados por un comercializador.\nActualizado el 14-12-2026 |  |  |  |  |  |  |  |  |  |  |  | Para más información: cores.institucional@cores.es. Tlf.: +34 91 360 09 10, o visite: www.cores.es"
- },
+ "_cores_gas": "ERROR HTTP 404",
  "_cores_gas_ant": {
-  "CDM GN2025": " | Consumidores directos en el mercado de gas natural (CDM)\n | Año 2025\n | 2025\n | 45688 | 45716 | 45747 | 45777 | 45808 | 45838 | 45869 | 45900 | 45930 | 45961 | 45991 | 46022\nNúmero de CDM activos | 48 | 53 | 54 | 54 | 54 | 56 | 57 | 57 | 62 | 63 | 63 | 62\nConsumo de gas natural de CDM activos (MWh) | 1545055 | 1464562 | 1499524 | 1378621 | 1484827 | 1803337 | 2010504 | 1830241 | 1894766 | 1941888 | 1712736 | 1708591\n% Consumo de gas natural de CDM activos | 0.047631111682595595 | 0.05148821537552673 | 0.05346479865539699 | 0.05906979388743635 | 0.0602324114253225 | 0.070424873962838 | 0.07957767749457909 | 0.07881525522897274 | 0.076891919909387 | 0.06690579344907646 | 0.056096772513650514 | 0.04859869976887195\nConsumo total de gas natural (MWh) | 32437937 | 28444606 | 28046940 | 23338849 | 24651628 | 25606535 | 25264673 | 23221913 | 24641939 | 29024213 | 30531810 | 35157134\n |  |  |  |  |  |  |  |  |  |  |  | Fuente: Cores\nNota: Se considera CDM activo aquel consumidor directo en mercado que haya reportado consumos en el mes correspondiente que no hayan sido suministrados por un comercializador.\nActualizado el 13-07-2026 |  |  |  |  |  |  |  |  |  |  |  | Para más información: cores.institucional@cores.es. Tlf.: +34 91 360 09 10, o visite: www.cores.es"
+  "CDM GN2026": " | Consumidores directos en el mercado de gas natural (CDM)\n | Año 2026\n | 2026\n | 46053 | 46081 | 46112 | 46142 | 46173 | 46203 | 46234 | 46265 | 46295 | 46326 | 46356 | 46387\nNúmero de CDM activos | 86 | 92 | 97 | 104 | 103 | 102 | 104 | 100 | 106 | 104\nConsumo de gas natural de CDM activos (MWh) | 2089473 | 1871176 | 2173947 | 2058514 | 2189055 | 2413422 | 2753277 | 2441529 | 2569451 | 2532484\n% Consumo de gas natural de CDM activos | 0.058358783994465854 | 0.06793481891464384 | 0.07873572834859555 | 0.08751149895826527 | 0.09048712763043687 | 0.10159925382860757 | 0.10046707197323677 | 0.0967497387609761 | 0.09915761309586198 | 0.09448772480105591\nConsumo total de gas natural (MWh) | 35803916 | 27543696 | 27610680 | 23522783 | 24191894 | 23754328 | 27404770 | 25235510 | 25912796 | 26802254\n |  |  |  |  |  |  |  |  |  |  |  | Fuente: Cores\nNota: Se considera CDM activo aquel consumidor directo en mercado que haya reportado consumos en el mes correspondiente que no hayan sido suministrados por un comercializador.\nActualizado el 14-12-2026 |  |  |  |  |  |  |  |  |  |  |  | Para más información: cores.institucional@cores.es. Tlf.: +34 91 360 09 10, o visite: www.cores.es"
  }
 }

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-31T22:58:25.265Z",
+ "fecha": "2027-01-01T10:39:45.355Z",
  "avisos": [],
  "t302": 530,
  "nombres302": [
@@ -244,6 +244,41 @@
  },
  "sondaGrandes": [
   [
+   "Q174747",
+   "Repsol",
+   "61810000000",
+   "dólar estadounidense",
+   "2024"
+  ],
+  [
+   "Q339142",
+   "Acciona",
+   "20236000000",
+   "Euro",
+   "2025"
+  ],
+  [
+   "Q474690",
+   "Naturgy",
+   "19455000000",
+   "Euro",
+   "2025"
+  ],
+  [
+   "Q762330",
+   "Banco Sabadell",
+   "6284000000",
+   "Euro",
+   "2025"
+  ],
+  [
+   "Q1408037",
+   "Ferrovial",
+   "7551000000",
+   "Euro",
+   "2022"
+  ],
+  [
    "Q377705",
    "Mercadona",
    null,
@@ -326,41 +361,6 @@
    null,
    null,
    null
-  ],
-  [
-   "Q174747",
-   "Repsol",
-   "61810000000",
-   "dólar estadounidense",
-   "2024"
-  ],
-  [
-   "Q339142",
-   "Acciona",
-   "20236000000",
-   "Euro",
-   "2025"
-  ],
-  [
-   "Q474690",
-   "Naturgy",
-   "19455000000",
-   "Euro",
-   "2025"
-  ],
-  [
-   "Q762330",
-   "Banco Sabadell",
-   "6284000000",
-   "Euro",
-   "2025"
-  ],
-  [
-   "Q1408037",
-   "Ferrovial",
-   "7551000000",
-   "Euro",
-   "2022"
   ]
  ],
  "sondaWiki": {
@@ -376,10 +376,10 @@
   ],
   "en": [
    "List of largest Spanish companies",
-   "List of companies of Spain",
    "List of largest retail companies",
-   "List of largest companies in Europe by revenue",
+   "List of companies of Spain",
    "List of largest banks",
+   "List of largest companies in Europe by revenue",
    "List of largest European manufacturing companies by revenue",
    "Lists of companies",
    "List of largest financial services companies by revenue"

@@ -1,8 +1,7 @@
 {
- "prueba DS-045409 [\"2024\",\"2025\"]": "987 filas · ej. {\"v\":87675709,\"freq\":\"A\",\"reporter\":\"ES\",\"partner\":\"AD\",\"product\":\"TOTAL\",\"flow\":\"1\",\"indicators\":\"VALUE_IN_EUROS\",\"time\":\"2024\"}",
+ "prueba DS-045409 [\"2025\",\"2026\"]": "493 filas · ej. {\"v\":88291184,\"freq\":\"A\",\"reporter\":\"ES\",\"partner\":\"AD\",\"product\":\"TOTAL\",\"flow\":\"1\",\"indicators\":\"VALUE_IN_EUROS\",\"time\":\"2025\"}",
  "resultado": {
   "años": [
-   "2016",
    "2017",
    "2018",
    "2019",

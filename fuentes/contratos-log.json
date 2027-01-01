@@ -1,68 +1,68 @@
 {
- "fecha": "2026-12-31T22:59:44.671Z",
+ "fecha": "2027-01-01T10:41:51.655Z",
  "avisos": [],
  "paginas": {
-  "plataforma": 30,
-  "agregadas": 35
+  "plataforma": 37,
+  "agregadas": 33
  },
  "codigos": {
   "estado": {
-   "ADJ": 4541,
-   "RES": 8861,
-   "PUB": 4907,
-   "EV": 5135,
-   "PRE": 82,
+   "ADJ": 4854,
+   "RES": 9732,
+   "PUB": 5372,
+   "EV": 5655,
+   "PRE": 88,
    "ANUL": 50
   },
   "tipo": {
-   "1": 7045,
-   "2": 11106,
-   "3": 4342,
-   "7": 84,
-   "8": 379,
-   "21": 10,
-   "22": 265,
+   "1": 7703,
+   "2": 11997,
+   "3": 4838,
+   "7": 91,
+   "8": 418,
+   "21": 9,
+   "22": 292,
    "31": 1,
-   "32": 7,
-   "50": 237,
-   "999": 100
+   "32": 9,
+   "50": 294,
+   "999": 99
   },
   "proc": {
-   "1": 12637,
-   "2": 765,
-   "3": 1557,
-   "4": 31,
+   "1": 13580,
+   "2": 819,
+   "3": 1675,
+   "4": 46,
    "5": 3,
-   "7": 122,
-   "8": 26,
-   "9": 6407,
+   "7": 173,
+   "8": 29,
+   "9": 7293,
    "10": 2,
-   "13": 85,
-   "14": 394,
-   "100": 253,
-   "999": 1290,
+   "13": 88,
+   "14": 466,
+   "100": 329,
+   "999": 1244,
    "?": 4
   },
   "nivel": {
-   "Universidades": 1617,
-   "Ayuntamientos y entes locales": 10513,
-   "Comunidades autónomas": 6065,
-   "Empresas y entes públicos": 2097,
-   "Estado": 1453,
-   "Otros": 1831
+   "Universidades": 1696,
+   "Ayuntamientos y entes locales": 11802,
+   "Comunidades autónomas": 6146,
+   "Empresas y entes públicos": 2553,
+   "Estado": 1692,
+   "Otros": 1862
   },
   "sistema": {
-   "0": 20350,
-   "1": 577,
-   "2": 102,
-   "3": 2112,
-   "4": 418,
-   "?": 17
+   "0": 22300,
+   "1": 606,
+   "2": 114,
+   "3": 2257,
+   "4": 455,
+   "?": 19
   },
   "sistemaAM": {
-   "0": 51,
-   "1": 362,
-   "3": 626
+   "0": 58,
+   "1": 393,
+   "3": 680
   }
  },
  "cadenas": {
@@ -127,11 +127,11 @@
   "Ayuntamientos y entes locales · MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL / OTRAS ENTIDADES DEL SECTOR PÚBLICO / Sector Público": "Hospital Intermutual de Euskadi, Centro Mancomunado de Mutuas de Accidentes de Trabajo y Enfermadades Profesionales de la Seguridad Social",
   "Ayuntamientos y entes locales · La Rioja / ENTIDADES LOCALES / Sector Público": "Junta de Gobierno del Ayuntamiento de Logroño"
  },
- "segundos": 901,
- "expedientes": 23576,
+ "segundos": 984,
+ "expedientes": 25751,
  "desdeFeed": {
-  "plataforma": "2026-12-21T12:44:48.108Z",
-  "agregadas": "2026-11-30T05:00:40.888Z"
+  "plataforma": "2026-12-18T11:06:11.801Z",
+  "agregadas": "2026-12-01T01:00:04.334Z"
  },
- "corte": "2026-12-22"
+ "corte": "2026-12-19"
 }
