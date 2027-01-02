@@ -1,68 +1,68 @@
 {
- "fecha": "2027-01-01T23:07:52.740Z",
+ "fecha": "2027-01-02T10:10:31.539Z",
  "avisos": [],
  "paginas": {
-  "plataforma": 27,
-  "agregadas": 30
+  "plataforma": 21,
+  "agregadas": 23
  },
  "codigos": {
   "estado": {
-   "EV": 4657,
-   "PUB": 4552,
-   "ADJ": 4108,
-   "RES": 7939,
-   "PRE": 74,
-   "ANUL": 43
+   "EV": 3743,
+   "PUB": 3777,
+   "ADJ": 3284,
+   "RES": 6305,
+   "PRE": 58,
+   "ANUL": 36
   },
   "tipo": {
-   "1": 6392,
-   "2": 10048,
-   "3": 3939,
-   "7": 79,
-   "8": 344,
-   "21": 9,
-   "22": 245,
+   "1": 5057,
+   "2": 8191,
+   "3": 3144,
+   "7": 62,
+   "8": 294,
+   "21": 8,
+   "22": 189,
    "31": 1,
-   "32": 6,
-   "50": 217,
-   "999": 93
+   "32": 5,
+   "50": 180,
+   "999": 72
   },
   "proc": {
-   "1": 11481,
-   "2": 671,
-   "3": 1424,
-   "4": 30,
+   "1": 9313,
+   "2": 526,
+   "3": 1155,
+   "4": 22,
    "5": 3,
-   "7": 110,
-   "8": 24,
-   "9": 5797,
+   "7": 85,
+   "8": 19,
+   "9": 4622,
    "10": 2,
-   "13": 82,
-   "14": 367,
-   "100": 229,
-   "999": 1149,
-   "?": 4
+   "13": 69,
+   "14": 292,
+   "100": 170,
+   "999": 924,
+   "?": 1
   },
   "nivel": {
-   "Ayuntamientos y entes locales": 9505,
-   "Comunidades autónomas": 5488,
-   "Estado": 1340,
-   "Empresas y entes públicos": 1874,
-   "Universidades": 1477,
-   "Otros": 1689
+   "Ayuntamientos y entes locales": 7590,
+   "Comunidades autónomas": 4580,
+   "Estado": 1100,
+   "Empresas y entes públicos": 1352,
+   "Universidades": 1154,
+   "Otros": 1427
   },
   "sistema": {
-   "0": 18491,
-   "1": 534,
-   "2": 90,
-   "3": 1878,
-   "4": 363,
-   "?": 17
+   "0": 14979,
+   "1": 441,
+   "2": 71,
+   "3": 1420,
+   "4": 276,
+   "?": 16
   },
   "sistemaAM": {
-   "0": 51,
-   "1": 343,
-   "3": 565
+   "0": 44,
+   "1": 290,
+   "3": 400
   }
  },
  "cadenas": {
@@ -127,11 +127,11 @@
   "Estado · SEA 15 Agrupación del Cgea / Sector Público": "Jefatura de la Sección Económico Administrativa 15 Agrupación del Cuartel General del Ejército del Aire",
   "Estado · SAECO de la Jefatura de Intendencia de Asuntos Económicos del Centro / Sector Público": "Jefatura de Intendencia de Asuntos Económicos Centro"
  },
- "segundos": 1029,
- "expedientes": 21373,
+ "segundos": 1039,
+ "expedientes": 17203,
  "desdeFeed": {
-  "plataforma": "2026-12-22T08:57:07.275Z",
-  "agregadas": "2026-12-01T15:07:10.208Z"
+  "plataforma": "2026-12-23T09:38:26.554Z",
+  "agregadas": "2026-12-18T17:39:25.492Z"
  },
- "corte": "2026-12-23"
+ "corte": "2026-12-24"
 }
